@@ -14,3 +14,5 @@ Preserve separate version snapshots under `пераклад гульні/зых�
 The source selection includes EnglishText outside en_us, Russian l10n XML, multilingual ModuleText and startup messages, and English/Russian VTT including the original misspelling subtitiles. Keep multilingual originals intact. Keep translations outside originals. Do not modify the game installation.
 
 After import, run the same script with `-VerifyOnly`. Report version, Steam Build ID, snapshot location and file counts. If files change during import or an existing snapshot differs, investigate the reported paths; retain the existing snapshot and do not silently overwrite it. Steam should finish updating before retrying. An intentionally modified installation with the same version can use a separate DestinationRoot.
+
+Project translation policy: use Belarusian classical orthography (be-tarask), preserve uppercase and lowercase letters according to the English source, and consult the glossaries in `слоўнікі/` at the project root. For translation or glossary edits, follow [civ7-translate](../civ7-translate/SKILL.md). Import keeps original source files intact.

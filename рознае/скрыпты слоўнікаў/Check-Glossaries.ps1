@@ -68,13 +68,13 @@ foreach ($name in @('слоўнік тэрміналогіі.csv', 'слоўні
     $rows = @(Import-Csv -LiteralPath $path -Encoding UTF8)
     if ($rows.Count -eq 0) { throw "Empty glossary: $name" }
     $columns = @($rows[0].PSObject.Properties.Name)
-    if (($columns -join '|') -ne 'англійская|беларуская|удакладненні') {
+    if (($columns -join '|') -ne 'ангельская|беларуская|удакладненьні') {
         throw "Unexpected CSV columns: $name"
     }
     foreach ($row in $rows) {
-        $en = $row.'англійская'
+        $en = $row.'ангельская'
         $be = $row.'беларуская'
-        $notes = $row.'удакладненні'
+        $notes = $row.'удакладненьні'
         if (-not $en -or -not $be -or -not $notes) {
             $errors.Add("Empty field: $name / $en")
             continue
@@ -92,6 +92,18 @@ foreach ($name in @('слоўнік тэрміналогіі.csv', 'слоўні
         $letters = $be -replace ' (I|II|III|IV|V)$', '' -replace '^\[WIP\]', ''
         if ($en -ne 'Note G' -and $letters -match '(?=\p{L})[\u0000-\u024f]') {
             $errors.Add("Unexpected Latin letter in Belarusian: $en / $be")
+        }
+        # Whole-string lowercase and uppercase can be checked without guessing
+        # how words correspond across languages. Mixed/title case needs review.
+        $visibleEn = [regex]::Replace($en, '\[[^\]]+\]', '')
+        $englishLetters = [regex]::Replace($visibleEn, '[^\p{L}]', '')
+        if ($englishLetters -and $englishLetters -ceq $englishLetters.ToLowerInvariant() -and
+            $be -cne $be.ToLowerInvariant()) {
+            $errors.Add("Lowercase source has uppercase translation: $en / $be")
+        }
+        if ($englishLetters -and $englishLetters -ceq $englishLetters.ToUpperInvariant() -and
+            $be -cne $be.ToUpperInvariant()) {
+            $errors.Add("Uppercase source has lowercase translation: $en / $be")
         }
         $reference = [regex]::Match($notes, 'Крыніца: (.+)\.$')
         if (-not $reference.Success -or -not $sourceByTag.ContainsKey($reference.Groups[1].Value)) {
