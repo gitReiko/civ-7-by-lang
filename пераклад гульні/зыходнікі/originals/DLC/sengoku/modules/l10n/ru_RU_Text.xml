@@ -1,0 +1,877 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU1" Language="ru_RU">
+      <Text>Киото</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU10" Language="ru_RU">
+      <Text>Химэдзи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU11" Language="ru_RU">
+      <Text>Окаяма|Окаямы|Окаяме|Окаяму|Окаямой|Окаяме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU12" Language="ru_RU">
+      <Text>Аидзу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU13" Language="ru_RU">
+      <Text>Йонедзава|Йонедзавы|Йонедзаве|Йонедзаву|Йонедзавой|Йонедзаве </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU14" Language="ru_RU">
+      <Text>Сэндай|Сэндая|Сэндаю|Сэндай|Сэндаем|Сэндае</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU15" Language="ru_RU">
+      <Text>Хаката|Хакаты|Хакате|Хакату|Хакатой|Хакате</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU16" Language="ru_RU">
+      <Text>Нагасаки</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU17" Language="ru_RU">
+      <Text>Хёго</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU18" Language="ru_RU">
+      <Text>Цуруга|Цуруги|Цуруге|Цуругу|Цуругой|Цуруге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU19" Language="ru_RU">
+      <Text>Кага|Каги|Каге|Кагу|Кагой|Каге</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU2" Language="ru_RU">
+      <Text>Эдо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU20" Language="ru_RU">
+      <Text>Канадзава|Канадзавы|Канадзаве|Канадзаву|Канадзавой|Канадзаве</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU21" Language="ru_RU">
+      <Text>Кумамото</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU22" Language="ru_RU">
+      <Text>Кагосима|Кагосимы|Кагосиме|Кагосиму|Кагосимой|Кагосиме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU23" Language="ru_RU">
+      <Text>Уцуномия|Уцуномии|Уцуномии|Уцуномию|Уцуномией|Уцуномии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU24" Language="ru_RU">
+      <Text>Мацуяма|Мацуямы|Мацуяме|Мацуяму|Мацуямой|Мацуяме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU3" Language="ru_RU">
+      <Text>Сакаи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU4" Language="ru_RU">
+      <Text>Одавара|Одавары|Одаваре|Одавару|Одаварой|Одаваре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU5" Language="ru_RU">
+      <Text>Сумпу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU6" Language="ru_RU">
+      <Text>Камакура|Камакуры|Камакуре|Камакуру|Камакурой|Камакуре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU7" Language="ru_RU">
+      <Text>Адзути</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU8" Language="ru_RU">
+      <Text>Гифу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SENGOKU9" Language="ru_RU">
+      <Text>Осака|Осаки|Осаке|Осаку|Осакой|Осаке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_1" Language="ru_RU">
+      <Text>Анна|Анны|Анне|Анну|Анной|Анне</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_10" Language="ru_RU">
+      <Text>Смилцена|Смилцены|Смилцене|Смилцену|Смилценой|Смилцене</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_2" Language="ru_RU">
+      <Text>Десислава|Десиславы|Десиславе|Десиславу|Десиславой|Десиславе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_3" Language="ru_RU">
+      <Text>Кераца|Керацы|Кераце|Керацу|Керацей|Кераце</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_4" Language="ru_RU">
+      <Text>Милица|Милицы|Милице|Милицу|Милицей|Милице</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_5" Language="ru_RU">
+      <Text>Рипсиния|Рипсинии|Рипсинии|Рипсинию|Рипсинией|Рипсинии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_6" Language="ru_RU">
+      <Text>Мирослава|Мирославы|Мирославе|Мирославу|Мирославой|Мирославе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_7" Language="ru_RU">
+      <Text>Косара|Косары|Косаре|Косару|Косарой|Косаре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_8" Language="ru_RU">
+      <Text>Мария|Марии|Марии|Марию|Марией|Марии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_FEMALE_9" Language="ru_RU">
+      <Text>Белослава|Белославы|Белославе|Белославу|Белославой|Белославе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_1" Language="ru_RU">
+      <Text>Борис|Бориса|Борису|Бориса|Борисом|Борисе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_10" Language="ru_RU">
+      <Text>Радивой|Радивоя|Радивою|Радивоя|Радивоем|Радивое</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_2" Language="ru_RU">
+      <Text>Аспарух|Аспаруха|Аспаруху|Аспаруха|Аспарухом|Аспарухе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_3" Language="ru_RU">
+      <Text>Радислав|Радислава|Радиславу|Радислава|Радиславом|Радиславе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_4" Language="ru_RU">
+      <Text>Иван|Ивана|Ивану|Ивана|Иваном|Иване</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_5" Language="ru_RU">
+      <Text>Безмер|Безмера|Безмеру|Безмера|Безмером|Безмере</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_6" Language="ru_RU">
+      <Text>Тервель|Тервеля|Тервелю|Тервеля|Тервелем|Тервеле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_7" Language="ru_RU">
+      <Text>Калоян|Калояна|Калояну|Калояна|Калояном|Калояне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_8" Language="ru_RU">
+      <Text>Ивайло|Ивайла|Ивайлу|Ивайло|Ивайлом|Ивайле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SENGOKU_MALE_9" Language="ru_RU">
+      <Text>Петр|Петра|Петру|Петра|Петром|Петре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SENGOKU_ADJECTIVE" Language="ru_RU">
+      <Text>Сэнгокский|Сэнгокск|сэнгокск</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SENGOKU_FULLNAME" Language="ru_RU">
+      <Text>Государство Сэнгоку|государства Сэнгоку|государству Сэнгоку|государство Сэнгоку|государством Сэнгоку|государстве Сэнгоку</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SENGOKU_NAME" Language="ru_RU">
+      <Text>Япония Сэнгоку|Японии Сэнгоку|Японии Сэнгоку|Японию Сэнгоку|Японией Сэнгоку|Японии Сэнгоку</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_EXPLORATION_13_MAJOR_SENGOKU_NAME" Language="ru_RU">
+      <Text>Сюри|Сюри|Сюри|Сюри|Сюри|Сюри</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_EXPLORATION_13_MINOR_SENGOKU_NAME" Language="ru_RU">
+      <Text>Рюкю|Рюкю|Рюкю|Рюкю|Рюкю|Рюкю</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В «плывущем мире» Японии периода Эдо (сёгунат Токугава, 1603–1868 гг. н. э.) в трактирах и местах встреч, где самураи проводили время после дня, посвященного бюрократическим делам, они рассказывали истории о других самураях: воинах в доспехах, что проносились через поле битвы, дерзких побегах, хитрых ниндзя и героических предводителях. Именно эти истории о Сэнгоку Дзидай, эпохе войн, сформировали наше представление о феодальной Японии. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_10" Language="ru_RU">
+      <Text>Он противостоял сторонникам клана Тоётоми в битве при Сэкигахаре, в которой приняли участие около двухсот тысяч воинов, а у Токугавы был тайный запас огнестрельного оружия. Несмотря на небольшое численное превосходство противника, победу одержал Токугава, что повергло клан Тоётоми в хаос. Император назначил Токугаву сёгуном, положив тем самым начало периоду Эдо.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_11" Language="ru_RU">
+      <Text>Однако эпоха Сэнгоку — это не только войны и хаос. Объединение мелких даймё в более крупные, особенно к концу периода Сэнгоку и в начале периода Эдо, стало одним из ключевых этапов, которые привели Японию к формированию современного национального государства. Именно тогда появились разделение на сословия, система налогообложения (кокудака эпохи Эдо) и представление об общественном (коги) как о чем-то отдельном от бакуфу (феодальной системы). В этот переходный период были заложены основы сословия ремесленников, а самураи превратились из героев полей сражений в чиновников-бюрократов. Кроме того, появилось осознание опасности внешнего вмешательства — будь то со стороны чужеземной религии или из-за пороха.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_12" Language="ru_RU">
+      <Text>Эпоха Эдо, напротив, стала временем изоляции и процветания — долгим периодом затишья, наступившим после хаоса эпохи Сэнгоку. В это время рассказы о битвах и ниндзя, призраках и предательствах превратились из истории в легенду, и именно через эту призму был переосмыслен романтический образ прошлого.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Период Сэнгоку, начавшийся в конце XV века и закончившийся в начале XVII века, был также временем безграничных возможностей для будущего Японии. Пока феодальные кланы боролись за контроль над императорским дворцом, на юге начало распространяться христианство, на полях сражений появился порох, а вокруг то возникали, то исчезали крестьянские республики, не подчинявшиеся феодалам. В конце концов хаос был урегулирован с приходом к власти могущественного сёгуната, началом процветающего периода Эдо... и закрытием Японии для внешнего мира.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>«Сэнгоку» означает «воюющие провинции» и поэтому не соответствует ни одному из традиционных периодов японской истории, которые обычно называются по династии, правившей в императорском дворце в то время. Формально большая часть эпохи Сэнгоку пришлась на период Муромати или Асикага (1336–1573 гг. н. э.), названный в честь правившего тогда сёгуната, хотя в его начале подобного хаоса еще не было, и то, что мы называем «Сэнгоку», обозначает период нестабильности, породивший легенды о феодальной Японии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Формально власть в то время принадлежала императору, однако на практике он мало влиял на практические аспекты управления. Эти функции выполнял сёгун — военный лидер, назначаемый из числа даймё, местных правителей. Кланы соперничали за эту должность, хотя на протяжении многих лет в сёгунате доминировали лишь несколько из них.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Определить точную дату начала периода Сэнгоку довольно сложно, поскольку признаки упадка сёгуната Асикага — войны в регионе Канто (в восточной Японии, включая территорию, где позже возник Токио), рост влияния местных даймё и беспорядки из-за недовольства властью сёгуна — проявлялись довольно долго. Однако если попытаться сделать привязку к конкретному событию, то таковым лучше всего выбрать Войну годов Онин, которая привела к масштабным уличным боям; она началась с оспариваемого притязания двух соперничающих кланов, а завершилась масштабным разрушением Киото.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>В результате Войны годов Онин укрепилось представление не только о том, что император существует по воле сёгуна, но и о том, что война является средством укрепления власти. Это касалось как могущественных кланов, так и крестьян, как претендентов на звание военачальников, так и монахов. Многие искали новые возможности в хаосе — среди них были местные даймё, но появлялись и формы, ранее не встречавшиеся в японской истории: крестьяне, вдохновленные ориентированным на простых людей буддизмом Чистой земли, объединились в движение Икко-икки, а даймё Отомо Сорин использовал христианство и внешние связи как средство для построения нового порядка.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>В эту эпоху, когда казалось, что с помощью сражений можно достичь всего, ключом к победе стала не только численность войск, но и технологии. Армии исчислялись уже не сотнями воинов, а десятками тысяч. Поскольку они уходили сражаться далеко за пределы своих родных земель, все большее значение приобретало материально-техническое обеспечение, а позднее в боевых действиях стало применяться огнестрельное оружие. Знать строила замки и выставляла тяжеловооруженных самураев для обороны, а простолюдины объединялись в со (общины) или икки (более крупные союзы). По мере того как рынок наполнялся чужеземными товарами (а даймё соперничали за статус как при дворе, так и на поле боя), происходил рост городов и общин ремесленников.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_8" Language="ru_RU">
+      <Text>Посреди этого хаоса в итоге возвысился один военачальник — Ода Нобунага. В 1568 году этот воин из Нагои захватил Хэйан-кё (Киото), положив конец войне всех против всех... но начав войну Оды против всех, кто оказывал ему сопротивление. Его правление было жестоким в отношении противников и благосклонным в отношении торговли. Однако после предательства одного из вассалов, который заманил Оду в ловушку в его собственных владениях, пока его воины находились далеко, тот покончил с собой, не желая мириться с поражением.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SENGOKU_CHAPTER_HISTORY_PARA_9" Language="ru_RU">
+      <Text>Следующим из великих военачальников этой эпохи стал Тоётоми Хидэёси — вассал Оды, который отомстил за предательство своего господина и продолжил его кампанию по объединению страны. Однако Тоётоми пошел дальше, стремясь завоевать не только Японию, но и — через Корею — Китай династии Мин. Его два вторжения были остановлены, и после смерти Тоётоми Токугава Иэясу, его самый могущественный вассал и основатель сёгуната в Эдо, начал борьбу за опасный престол правителя Японии, оспаривая права наследника Тоётоми.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_TEA_HOUSE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Период Сэнгоку был временем перемен — постоянными были только война и смена правителей. Поэтому не приходится удивляться тому, что идеи простоты и покоя, продвигаемые школой дзен-буддизма, набрали популярность в этот период. В чайных домиках — тясицу — эта простота дополнялась упором на умиротворение деревни, природную обстановку и лаконичную эстетику. В основу эстетики этих мест легла философия ваби-саби — поиск красоты в распаде, несовершенствах и упадке в повседневной жизни. Это были своего рода убежища для представителей высших классов (если о них можно говорить в период Сэнгоку), острова спокойствия, где красота не обязательно стоила дорого, по крайней мере, с точки зрения материалов. Сам Тоётоми Хидэёси был ярым любителем чайных домиков. Правда, его домик, разумеется, был построен из золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_SENGOKU_IKKI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В хаосе периода Сэнгоку за власть и влияние боролись не только кланы. Объединения простолюдинов или самураев, которые собирались вместе с четкой целью, стали основой того, что в более поздние годы можно было бы назвать гражданским обществом. Наиболее известными такими объединениями были Икко-икки — религиозные крестьянские отряды, которые превращались в армии и бросали вызов самим кланам.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_SENGOKU_KINSEI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Если период Сэнгоку был великим пожаром, то период Кинсэй — золотой век — был сталью, которую в нем закалили. В новом сёгунате Токугава, последовавшем за периодом Сэнгоку, были новые и более современные политические структуры, выкованные в Сэнгоку, новая система налогообложения и расширенный бюрократический аппарат. Самураи отложили катаны и взяли в руки кисти для письма — и наступило время процветания.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_SENGOKU_RAKUICHI_RAKUZA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Гильдии обладали большой властью в Японии раннего Средневековья, из-за чего вступали в конфликт с лидерами кланов, стремившимися забрать эту власть себе. Политика свободных рынков и открытых гильдий — ракуити-ракудза — была призвана подорвать силу старых гильдий и привела к наплыву торговцев, особенно в замковых городах. Это повышало благосостояние городов, но при этом большая часть богатств оседала в казне местных правителей даймё. Кроме того, резко возросшее количество торговцев повлекло за собой рост контрабанды и коррупции.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_SENGOKU_TENKA_BITO_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Период Сэнгоку был временем массового конфликта, когда кланы боролись за власть. Никто не подвергал сомнению положение императора, однако реальная власть была в руках сёгуна — военного лидера, который принимал все ключевые решения в империи. Этот конфликт расколол страну, началась война всех (почти) против всех. И вот на поле боя вышел Ода Нобунага, первый из «великих объединителей». Ода никогда не был сёгуном, но его называли «тенка бито», что можно перевести как «правитель мира», — свидетельство его огромной политической власти. Однако, вполне закономерно для этого периода, Оду предательски убил один из его вассалов, и титул тенка бито перешел к отомстившему за него Тоётоми Хидэёси.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_NINJA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Чтобы узнать «реальную» историю синоби (или же ниндзя), нам нужно обратить внимание на крестьянские восстания периода Сэнгоку — Икко-икки и другие. В хаосе смуты влиятельные, но не аристократические семьи могли положиться только на себя. Не обремененные благородным кодексом чести, они могли позволить себе использовать нетрадиционные методы: маскировки, саботаж, диверсии и тому подобное. В популярной культуре распространен образ ассасина в черной маске, однако в основном синоби все же не сновали в тенях с сюрикэном наготове. Вместо этого они притворялись простолюдинами или фермерами, чтобы проникать в осажденные крепости, или нанимались охранниками и конвоирами.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_NINJA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Возможно, именно поэтому многие инструменты и приспособления ниндзя похожи на орудия фермера. Так, например, вместо меча они использовали серп кама. Разумеется, легендарные сюрикэны тоже существовали. Причем разные виды сюрикэнов использовались для различных целей — от поджога и создания ловушек с шипами до метательного оружия ближнего боя. Из всех синоби наиболее известен сегодня клан Ига и служивший Токугаве ниндзя Хаттори Хандзо.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SAMURAI_2_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Самурай — знаковый символ периода Сэнгоку как для нас с вами, так и для японских рассказчиков периода Эдо. Реальные самураи несколько отличались от этих образов. Термин постепенно менял свое значение: до периода Сэнгоку самурай был «благородным рыцарем» Японии, во время Сэнгоку так стали называть более широкий круг людей, а в эпоху Эдо самурай превратился во что-то вроде ученого-бюрократа. В период Сэнгоку самураи служили удельным князьям — даймё. При этом они могли иметь различный статус и происхождение, хотя в это время самурай всегда был вооруженным воином и стоял выше обычного пехотинца, асигару. Так самураи имели право носить фамилии, и ранг самурая можно было получить за подвиги в бою — а искусный самурай мог подняться до уровня даймё.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SAMURAI_2_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Хотя обычно самураи ассоциируются у нас с катаной — японским мечом, который был легче и стремительнее более раннего тати, — эти воины владели разными видами оружия и могли сражаться не только в пешем строю, но и верхом. Самураи-женщины (онна-бугэйся, относившиеся к сословию воинов — буси) часто предпочитали нагинату — японскую глефу.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SAMURAI_3_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Самурай — знаковый символ периода Сэнгоку как для нас с вами, так и для японских рассказчиков периода Эдо. Реальные самураи несколько отличались от этих образов. Термин постепенно менял свое значение: до периода Сэнгоку самурай был «благородным рыцарем» Японии, во время Сэнгоку так стали называть более широкий круг людей, а в эпоху Эдо самурай превратился во что-то вроде ученого-бюрократа. В период Сэнгоку самураи служили удельным князьям — даймё. При этом они могли иметь различный статус и происхождение, хотя в это время самурай всегда был вооруженным воином и стоял выше обычного пехотинца, асигару. Так самураи имели право носить фамилии, и ранг самурая можно было получить за подвиги в бою — а искусный самурай мог подняться до уровня даймё.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SAMURAI_3_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Хотя обычно самураи ассоциируются у нас с катаной — японским мечом, который был легче и стремительнее более раннего тати, — эти воины владели разными видами оружия и могли сражаться не только в пешем строю, но и верхом. Самураи-женщины (онна-бугэйся, относившиеся к сословию воинов — буси) часто предпочитали нагинату — японскую глефу.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SAMURAI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Самурай — знаковый символ периода Сэнгоку как для нас с вами, так и для японских рассказчиков периода Эдо. Реальные самураи несколько отличались от этих образов. Термин постепенно менял свое значение: до периода Сэнгоку самурай был «благородным рыцарем» Японии, во время Сэнгоку так стали называть более широкий круг людей, а в эпоху Эдо самурай превратился во что-то вроде ученого-бюрократа. В период Сэнгоку самураи служили удельным князьям — даймё. При этом они могли иметь различный статус и происхождение, хотя в это время самурай всегда был вооруженным воином и стоял выше обычного пехотинца, асигару. Так самураи имели право носить фамилии, и ранг самурая можно было получить за подвиги в бою — а искусный самурай мог подняться до уровня даймё.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SAMURAI_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Хотя обычно самураи ассоциируются у нас с катаной — японским мечом, который был легче и стремительнее более раннего тати, — эти воины владели разными видами оружия и могли сражаться не только в пешем строю, но и верхом. Самураи-женщины (онна-бугэйся, относившиеся к сословию воинов — буси) часто предпочитали нагинату — японскую глефу.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HIMEJI_CASTLE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Замок Химэдзи был построен в 1333 году в ходе войны, которая положила конец сёгунату Камакура и стала началом периода Муромати. В 1581 году замок значительно расширил Тоётоми Хидэёси. Замок занимает центр города Химэдзи и является крупнейшим в Японии. Его главный архитектурный элемент — центральная цитадель Тоётоми. По сравнению с европейскими замками того времени, замок Химэдзи как будто слишком уж похож на дворец, однако он был построен именно для обороны. В нем есть множество защищенных точек, откуда лучники и стрелки могли атаковать нападающих, а также намеренно сложный вход-лабиринт, где враги могли заплутать, и обширные склады, где хранились припасы для защитников на случай осады.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HIMEJI_CASTLE_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Однако замок Химэдзи так никогда и не подвергся осаде. Вместо этого он стал одним из краеугольных камней японской культуры начиная с периода Эдо и далее. Благодаря своей связи с Тоётоми и призраку в колодце, прославленному художником Хокусаем, «Замок белой цапли» стал символом феодальной Японии.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_TEA_HOUSE_NAME" Language="ru_RU">
+      <Text>Чайный домик|чайного домика|чайному домику|чайный домик|чайным домиком|чайном домике</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HIMEJI_CASTLE_NAME" Language="ru_RU">
+      <Text>Замок Химэдзи|замка Химэдзи|замку Химэдзи|замок Химэдзи|замком Химэдзи|замке Химэдзи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_IKKI_NAME" Language="ru_RU">
+      <Text>Икки|икки|икки|икки|икки|икки</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KINSEI_NAME" Language="ru_RU">
+      <Text>Кинсэй</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_RAKUICHI_RAKUZA_NAME" Language="ru_RU">
+      <Text>Ракуити-ракудза|ракуити-ракудза|ракуити-ракудза|ракуити-ракудза|ракуити-ракудза|ракуити-ракудза</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TENKA_BITO_NAME" Language="ru_RU">
+      <Text>Тэнка-бито|тэнка-бито|тэнка-бито|тэнка-бито|тэнка-бито|тэнка-бито</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_10165A_COMPLETION" Language="ru_RU">
+      <Text>Никто ни во дворце, ни за его пределами не может сказать, чем старый чайный мастер оскорбил Тоётоми Хидэёси, но великий господин в ярости на своего бывшего друга. И вот приходит приказ: Сэн-но Рикю должен умереть. Двор в ужасе.</Text>
+    </Replace>
+    <Replace Tag="LOC_10165A_STORYTITLE" Language="ru_RU">
+      <Text>Сэн-но Рикю</Text>
+    </Replace>
+    <Replace Tag="LOC_10165B_COMPLETION" Language="ru_RU">
+      <Text>Опадают лепестки сакуры. Чай выпит, пиалы разбиты. Сэн-но Рикю сочиняет стихотворение о кинжале, который отнимет у него жизнь.</Text>
+    </Replace>
+    <Replace Tag="LOC_10165B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10165B_IMPERATIVE" Language="ru_RU">
+      <Text>Устройте празднество. Пока задание активно, {1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10165B_NAME" Language="ru_RU">
+      <Text>Провести чайную церемонию в честь мастера. В последний раз.</Text>
+    </Replace>
+    <Replace Tag="LOC_10165B_STORYTITLE" Language="ru_RU">
+      <Text>Сэн-но Рикю</Text>
+    </Replace>
+    <Replace Tag="LOC_10165C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10165C_NAME" Language="ru_RU">
+      <Text>Сэн-но Рикю должен пить свой чай в изгнании.</Text>
+    </Replace>
+    <Replace Tag="LOC_10165D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11186A_COMPLETION" Language="ru_RU">
+      <Text>Вооруженные монахи патрулируют город, утратив доверие к власти своего господина. Скромность их одежд резко контрастирует с железом, которым укреплены их посохи, — но, по крайней мере, здесь у крестьян есть защитники.</Text>
+    </Replace>
+    <Replace Tag="LOC_11186A_STORYTITLE" Language="ru_RU">
+      <Text>Икки</Text>
+    </Replace>
+    <Replace Tag="LOC_11186B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11186B_NAME" Language="ru_RU">
+      <Text>Распустить повстанческое ополчение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11186C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11186C_NAME" Language="ru_RU">
+      <Text>Оказать им поддержку и взять часть подношений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11186D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11186D_NAME" Language="ru_RU">
+      <Text>Подорвать их репутацию несколькими скандалами.</Text>
+    </Replace>
+    <Replace Tag="LOC_11187A_COMPLETION" Language="ru_RU">
+      <Text>Хякусёдай из нескольких деревень обращаются к своим господам со множеством жалоб: налоги слишком высоки, а стражники слишком быстро хватаются за оружие. Однако все это, как они говорят, можно было бы простить, если на предстоящем Гион-мацури будет продемонстрирована щедрая поддержка.</Text>
+    </Replace>
+    <Replace Tag="LOC_11187A_STORYTITLE" Language="ru_RU">
+      <Text>Выслушайте их</Text>
+    </Replace>
+    <Replace Tag="LOC_11187B_DESCRIPTION" Language="ru_RU">
+      <Text>Начните празднество, но {1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11187B_NAME" Language="ru_RU">
+      <Text>Праздничные платформы господ будут самыми красивыми — и самыми дорогими.</Text>
+    </Replace>
+    <Replace Tag="LOC_11187C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но в каждом недовольном поселении разграблено 1 улучшение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11187C_NAME" Language="ru_RU">
+      <Text>В темницах полно места для тех, кто вечно ноет.</Text>
+    </Replace>
+    <Replace Tag="LOC_11187D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11187D_NAME" Language="ru_RU">
+      <Text>Крестьяне готовы жаловаться на что угодно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11188A_COMPLETION" Language="ru_RU">
+      <Text>Преграждая вход в храм {1_religion[2]}, группа фанатиков пристает ко всем, кто готов остановиться и выслушать их. Их лица кажутся знакомыми, но одежда на них чужеземная — как и фолианты, которыми они размахивают, и идеи, которые они проповедуют.</Text>
+    </Replace>
+    <Replace Tag="LOC_11188A_STORYTITLE" Language="ru_RU">
+      <Text>Незнакомая доктрина</Text>
+    </Replace>
+    <Replace Tag="LOC_11188B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в ваших поселениях, исповедующих {2_religion[4]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11188B_NAME" Language="ru_RU">
+      <Text>Изгнать фанатиков.</Text>
+    </Replace>
+    <Replace Tag="LOC_11188C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11188C_NAME" Language="ru_RU">
+      <Text>Отвергнуть их слова.</Text>
+    </Replace>
+    <Replace Tag="LOC_11188D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от клеток с чудесами природы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11188D_NAME" Language="ru_RU">
+      <Text>Духи земли говорят сами за себя.</Text>
+    </Replace>
+    <Replace Tag="LOC_11189A_COMPLETION" Language="ru_RU">
+      <Text>Самурай подбирает на поле боя незнакомое оружие и проводит рукой по его спусковому механизму. Не обращая внимания на запах серы и крови, он отдает дань уважения погибшему воину, который когда-то владел этим оружием.</Text>
+    </Replace>
+    <Replace Tag="LOC_11189A_STORYTITLE" Language="ru_RU">
+      <Text>Меч знакомится с ружьем</Text>
+    </Replace>
+    <Replace Tag="LOC_11189B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехотинцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_11189B_NAME" Language="ru_RU">
+      <Text>Этого врага нельзя недооценивать.</Text>
+    </Replace>
+    <Replace Tag="LOC_11189C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в столице {2_capital}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11189C_NAME" Language="ru_RU">
+      <Text>Обратить оружие врага против него самого.</Text>
+    </Replace>
+    <Replace Tag="LOC_11190A_COMPLETION" Language="ru_RU">
+      <Text>В войне нет победителей, есть только приспособленцы. Это повторяет про себя командир, пока советники устраиваются в хонмару. Пока они преждевременно делят трофеи предстоящей войны, он закрывает фусума.</Text>
+    </Replace>
+    <Replace Tag="LOC_11190A_STORYTITLE" Language="ru_RU">
+      <Text>Зависть к соседу</Text>
+    </Replace>
+    <Replace Tag="LOC_11190B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11190B_NAME" Language="ru_RU">
+      <Text>Ресурсы для торговли!</Text>
+    </Replace>
+    <Replace Tag="LOC_11190C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11190C_NAME" Language="ru_RU">
+      <Text>Ресурсы для обеспечения производства!</Text>
+    </Replace>
+    <Replace Tag="LOC_11190D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11190D_NAME" Language="ru_RU">
+      <Text>Региональное господство!</Text>
+    </Replace>
+    <Replace Tag="LOC_11191A_COMPLETION" Language="ru_RU">
+      <Text>Самурай, только что вернувшийся с поля боя, опускается на колени, чтобы принять похвалу своего господина. Коснувшись лбом земли, он задерживается дольше, чем положено, и затем поднимается. Господин удивлен, когда взгляд самурая не встречается с его собственным.</Text>
+    </Replace>
+    <Replace Tag="LOC_11191A_STORYTITLE" Language="ru_RU">
+      <Text>Самурай из простого рода</Text>
+    </Replace>
+    <Replace Tag="LOC_11191B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехотинцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_11191B_NAME" Language="ru_RU">
+      <Text>Кто бы мог подумать, что простолюдины способны достичь такого величия?</Text>
+    </Replace>
+    <Replace Tag="LOC_11191C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11191C_NAME" Language="ru_RU">
+      <Text>Когда в самураи стали принимать простолюдинов?</Text>
+    </Replace>
+    <Replace Tag="LOC_11191D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для всех текущих командиров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11191D_NAME" Language="ru_RU">
+      <Text>У Тоётоми Хидэёси не было сомнений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11192A_COMPLETION" Language="ru_RU">
+      <Text>Пока в далеких краях бушуют войны, молодая женщина ищет утешения в тясицу. Она опускается коленями на татами и раскладывает простую тябану — ее руки дрожат, пока она готовит утварь для заваривания чая.</Text>
+    </Replace>
+    <Replace Tag="LOC_11192A_STORYTITLE" Language="ru_RU">
+      <Text>Обретение покоя</Text>
+    </Replace>
+    <Replace Tag="LOC_11192B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11192B_NAME" Language="ru_RU">
+      <Text>Эта простая эстетика помогает успокоить дух.</Text>
+    </Replace>
+    <Replace Tag="LOC_11192C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от зданий золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_11192C_NAME" Language="ru_RU">
+      <Text>Красивый пейзаж лучше бы отвлек от тяжелых мыслей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11193A_COMPLETION" Language="ru_RU">
+      <Text>Надеясь убедить прибывших аристократов в преимуществах уникальной планировки замка Химэдзи, Тоётоми Хидэёси отправляет слугу провести их по обманчиво высокому замку. Происходящее, начавшееся с тактической демонстрации, начинает вызывать беспокойство, ведь гости до сих пор не вернулись.</Text>
+    </Replace>
+    <Replace Tag="LOC_11193A_STORYTITLE" Language="ru_RU">
+      <Text>Замок Белой Цапли</Text>
+    </Replace>
+    <Replace Tag="LOC_11193B_DESCRIPTION" Language="ru_RU">
+      <Text>Начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_11193B_NAME" Language="ru_RU">
+      <Text>Занятное любопытство.</Text>
+    </Replace>
+    <Replace Tag="LOC_11193C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11193C_NAME" Language="ru_RU">
+      <Text>Умная стратегия.</Text>
+    </Replace>
+    <Replace Tag="LOC_11194A_COMPLETION" Language="ru_RU">
+      <Text>Под покровом ночи синоби наблюдает за тем, как стражники патрулируют личный тясицу своего господина. Быстро и бесшумно он протискивается через нидзиригучи и осматривает комнату в поисках цели, но встречается взглядом с ошеломленной служанкой, держащей поднос с чаем.</Text>
+    </Replace>
+    <Replace Tag="LOC_11194A_STORYTITLE" Language="ru_RU">
+      <Text>Гостеприимство синоби</Text>
+    </Replace>
+    <Replace Tag="LOC_11194B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11194B_NAME" Language="ru_RU">
+      <Text>Чашка уже отравлена.</Text>
+    </Replace>
+    <Replace Tag="LOC_11194C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11194C_NAME" Language="ru_RU">
+      <Text>Он всего лишь оценивал новый сорт.</Text>
+    </Replace>
+    <Replace Tag="LOC_11195A_COMPLETION" Language="ru_RU">
+      <Text>Путешественница садится в поезд, направляющийся домой, и устраивается у окна, теребя амулет, купленный в дзиндзя. Она размышляет о том, что больше всего запомнилось ей во время поездки, пока серые городские пейзажи за окном сменяются на зеленую сельскую местность.</Text>
+    </Replace>
+    <Replace Tag="LOC_11195A_STORYTITLE" Language="ru_RU">
+      <Text>На протяжении веков</Text>
+    </Replace>
+    <Replace Tag="LOC_11195B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от уникальных зданий и улучшений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11195B_NAME" Language="ru_RU">
+      <Text>Пьем чай в тясицу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11195C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от уникальных зданий и улучшений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11195C_NAME" Language="ru_RU">
+      <Text>Наблюдаем за людьми в дзайбацу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11230A_COMPLETION" Language="ru_RU">
+      <Text>Бусидо. Честь. Кодекс самурая и путь воина. Для поэтов и художников Японии это имеет большое значение. Однако для воинов и правителей эпохи Сэнгоку это лишь ширма, прикрывающая дерзость, с которой они захватывают власть, и упорство, с которым они ее удерживают.</Text>
+    </Replace>
+    <Replace Tag="LOC_11230A_STORYTITLE" Language="ru_RU">
+      <Text>Бусидо</Text>
+    </Replace>
+    <Replace Tag="LOC_11230B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11230B_NAME" Language="ru_RU">
+      <Text>Но важна легенда. Позаботьтесь о том, чтобы сохранилась именно легенда, а не хаос завоеваний.</Text>
+    </Replace>
+    <Replace Tag="LOC_11230C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11230C_NAME" Language="ru_RU">
+      <Text>Стремитесь к открытости во всем. Даже если из-за этого история станет менее захватывающей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11231A_COMPLETION" Language="ru_RU">
+      <Text>Между даймё «Железных дорог Ходзе» и «Транспортным икки» снова конфликт. Один из синоби был пойман при попытке заложить взрывчатку на электростанции «Икки» и признался, что работает на «Ходзе». «Икки», ко всеобщему удивлению, решил предать дело огласке, хотя они могли просто нанять своих синоби для мести.</Text>
+    </Replace>
+    <Replace Tag="LOC_11231A_STORYTITLE" Language="ru_RU">
+      <Text>Промышленная диверсия</Text>
+    </Replace>
+    <Replace Tag="LOC_11231B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11231B_NAME" Language="ru_RU">
+      <Text>Сила. «Икки» не нужно опускаться до диверсий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11231C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11231C_NAME" Language="ru_RU">
+      <Text>Слабость. В следующий раз удар «Ходзе» будет эффективнее.</Text>
+    </Replace>
+    <Replace Tag="LOC_12017A_COMPLETION" Language="ru_RU">
+      <Text>Когда ветеран-самурай показывает доктору Рисалю свое поместье, тот обращает внимание как на тихий сад камней, так и на тренировочное додзё. Хозяин отвечает, что дисциплина не является врожденной, а ее воспитывают и оттачивают.</Text>
+    </Replace>
+    <Replace Tag="LOC_12017A_STORYTITLE" Language="ru_RU">
+      <Text>Добрый доктор и самураи</Text>
+    </Replace>
+    <Replace Tag="LOC_12017B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12017B_NAME" Language="ru_RU">
+      <Text>Надо поработать граблями.</Text>
+    </Replace>
+    <Replace Tag="LOC_12017C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для мечников.</Text>
+    </Replace>
+    <Replace Tag="LOC_12017C_NAME" Language="ru_RU">
+      <Text>Надо помахать боккэном.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_IKKI_AUTHOR" Language="ru_RU">
+      <Text>Сакаэ Осуги</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_IKKI_QUOTE" Language="ru_RU">
+      <Text>«Они кажутся сильными, но слабы. Их сила существует лишь из-за вашего подчинения».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KINSEI_AUTHOR" Language="ru_RU">
+      <Text>Сики</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KINSEI_QUOTE" Language="ru_RU">
+      <Text>«На всех островах в весеннем море появляются сверкающие огни».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_RAKUICHI_RAKUZA_AUTHOR" Language="ru_RU">
+      <Text>Такэда Сингэн</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_RAKUICHI_RAKUZA_QUOTE" Language="ru_RU">
+      <Text>«Люди — это замок, каменная стена и ров».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TENKA_BITO_AUTHOR" Language="ru_RU">
+      <Text>Ода Нобунага</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TENKA_BITO_QUOTE" Language="ru_RU">
+      <Text>«Человеческая жизнь длится всего 50 лет... Это всего лишь сон и иллюзия».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SENGOKU_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_DIPLOMACY] влиянию, +2 к [icon:YIELD_CULTURE] культуре и +2 к [icon:YIELD_SCIENCE] науке за каждое заработанное в бою очко опыта [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира[/TIP] армии.
+
+			[B][icon:YIELD_CULTURE] Культурные[/B] [B] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [icon:CITY_UNIMPROVED] горным ландшафтом.
+
+			[B][icon:YIELD_SCIENCE] Научные[/B] [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP] ресурсами[/TIP].
+
+			[B]+30% [icon:YIELD_PRODUCTION] производства [/B]при строительстве замка [B]Химэдзи[/B].
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_TEA_HOUSE_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Сэнгоку. +2 к [icon:YIELD_FOOD] [b]пище[/b] и +2 к [icon:YIELD_HAPPINESS] [b]довольству[/b]. +1 к [icon:YIELD_CULTURE] [b]культуре[/b] за каждый [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]район[/TIP] по соседству. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Не убирает бонусы от [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]склада[/TIP] с клетки. Размещается только на существующем [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшении[/TIP] не по соседству с другим чайным домиком и на [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]ровном ландшафте[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_TEA_HOUSE_TOOLTIP" Language="ru_RU">
+      <Text>Не убирает бонусы от [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]склада[/TIP] с клетки. Размещается только на существующем [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшении[/TIP] не по соседству с другим чайным домиком и на [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]ровном ландшафте[/TIP].[N][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Сэнгоку.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_SENGOKU" Language="ru_RU">
+      <Text>В Японии эпохи Сэнгоку власть принадлежит храбрым. В хаосе войн самый обычный асигару может стать самураем, и даже мелкие князья могут мечтать стать сёгунами — если переживут бурю. Пришло время прославить свое имя.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_SENGOKU" Language="ru_RU">
+      <Text>При планировании зданий помните, что в Японии Сэнгоку культурные и научные здания не имеют обычных бонусов за соседство. Они по-прежнему получают бонус за соседство с чудом, но вам лучше оставить выгодные места на ландшафте для других типов зданий!</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SENGOKU_COMPLETE_WONDER_HIMEJI_CASTLE_DESC" Language="ru_RU">
+      <Text>Отстройте замок Химэдзи, играя за Японию Сэнгоку.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SENGOKU_COMPLETE_WONDER_HIMEJI_CASTLE_NAME" Language="ru_RU">
+      <Text>Замок Химэдзи</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SENGOKU_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих дипломатических или военных триумфа за одну эпоху зенита, играя за Японию Сэнгоку.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SENGOKU_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 Великих триумфа Японии Сэнгоку</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_SENGOKU_DESCRIPTION" Language="ru_RU">
+      <Text>+30% [icon:YIELD_PRODUCTION] производства за [icon:WONDER] чудо света, связанное с Сэнгоку.</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_AQ_SENGOKU_FOUNDATION_NAME" Language="ru_RU">
+      <Text>Происхождение Сэнгоку</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_MO_SENGOKU_MODERNIZATION_NAME" Language="ru_RU">
+      <Text>Модернизация Сэнгоку</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_HIMEJI_CASTLE" Language="ru_RU">
+      <Text>Токугава Иэясу</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_HIMEJI_CASTLE" Language="ru_RU">
+      <Text>Восемнадцать раз я избежал десяти тысяч смертей.</Text>
+    </Replace>
+    <Replace Tag="LOC_RAKUICH_RAKUZA_MOD_SAMURAI_2_DESCRIPTION" Language="ru_RU">
+      <Text>Новые подготовленные самураи относятся ко 2 уровню.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_DAIMYO_DESCRIPTION" Language="ru_RU">
+      <Text>Сухопутные [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]военные юниты[/TIP] сражаются с полной [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощью[/TIP], даже получив [icon:DAMAGED] урон.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GEKOKUJO_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+100% к [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]опыту[/TIP] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP][/B]. Но у всех [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP] дополнительное [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]содержание[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GEKOKUJO_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+50% к [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]опыту[/TIP] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP][/B]. Но у всех [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP] дополнительное [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]содержание[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_KABUNAKAMA_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_PRODUCTION][/B] во всех [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] за каждый активный [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP]. [B]+3[/B] к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] всех [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]сухопутных юнитов[/TIP]. [B]-25 от [icon:YIELD_GOLD][/B] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] без юнита [TIP:LOC_PEDIA_CONCEPTS_GARRISONED_TOOLTIP]в гарнизоне[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_KABUNAKAMA_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_PRODUCTION][/B] во всех [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] за каждый активный [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP]. [B]+3[/B] к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] всех [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]сухопутных юнитов[/TIP]. [B]-25 от [icon:YIELD_GOLD][/B] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] без юнита [TIP:LOC_PEDIA_CONCEPTS_GARRISONED_TOOLTIP]в гарнизоне[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_ANTIQUITY_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_CULTURE][/B] за каждый [icon:UNIT_ARMY_COMMANDER] уровень [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира[/TIP]. [icon:UNIT_ARMY_COMMANDER] Командиры армии получают [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]повышение[/TIP] «Старая гвардия» бесплатно.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_MODERN_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_CULTURE][/B] и к [icon:YIELD_SCIENCE] за каждый [icon:UNIT_ARMY_COMMANDER] уровень [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира[/TIP]. [icon:UNIT_ARMY_COMMANDER] Командиры армии получают [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]повышение[/TIP] «Старая гвардия» бесплатно.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SENGOKU_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+2 к [icon:YIELD_CULTURE] культуре и +2 к [icon:YIELD_SCIENCE] науке[/B] за каждое заработанное в бою очко опыта [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира[/TIP] [B]армии[/B].
+
+			[LI][B][icon:YIELD_CULTURE] Культурные[/B] [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [B][icon:CITY_UNIMPROVED] горным ландшафтом[/B].
+
+			[LI][B][icon:YIELD_SCIENCE] Научные[/B] [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [B][icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсами[/TIP][/B].[/LIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SENGOKU_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+1 к [icon:YIELD_DIPLOMACY] влиянию, +3 к [icon:YIELD_CULTURE] культуре и +3 к [icon:YIELD_SCIENCE] науке[/B] за каждое заработанное в бою очко опыта [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира[/TIP] [B]армии[/B].
+
+			[LI][B][icon:YIELD_CULTURE] Культурные[/B] [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [B][icon:CITY_UNIMPROVED] горным ландшафтом[/B].
+
+			[LI][B][icon:YIELD_SCIENCE] Научные[/B] [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [B][icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсами[/TIP][/B].
+
+			[LI][B]+30%[icon:YIELD_PRODUCTION] производства [/B]при строительстве [B]замка Химэдзи[/B].[/LIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SENGOKU_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+2 к [icon:YIELD_DIPLOMACY] влиянию, +4 к [icon:YIELD_CULTURE] культуре и +4 к [icon:YIELD_SCIENCE] науке[/B] за каждое заработанное в бою очко опыта [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира[/TIP] [B]армии[/B].
+
+			[LI][B][icon:YIELD_CULTURE] Культурные[/B] [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [B][icon:CITY_UNIMPROVED] горным ландшафтом[/B].
+
+			[LI][B][icon:YIELD_SCIENCE] Научные[/B] [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP][/B] больше не получают бонус за соседство с [B][icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсами[/TIP][/B].[/LIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SENGOKU_ABILITY_NAME" Language="ru_RU">
+      <Text>Сёгунат</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_EX_SENGOKU_NAME" Language="ru_RU">
+      <Text>Социальные институты Сэнгоку</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_NINJA_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный юнит Сэнгоку. 1 заряд для использования действия «Диверсия», которое заставляет [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP] возродиться. Обладает [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]способностью «Скрытность»[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Военный юнит[/TIP] на той же клетке может использовать действие «Разогнать клан синоби», чтобы удалить эти юниты.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SAMURAI_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]пехотный юнит[/TIP] Сэнгоку 2 уровня. Имеет повышенную [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевую мощь[/TIP]. Не открывает дальнейшие уровни на [icon:TECHS] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]дереве технологий[/TIP], но с помощью [icon:CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]социального института[/TIP] «Кинсэй» вы можете подготовить юнита 2 уровня. После 3 убийств на 2 уровне этот юнит улучшается до 3 уровня.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SAMURAI_3_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]пехотный юнит[/TIP] эпохи Сэнгоку 3 уровня. Имеет повышенную [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевую мощь[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SAMURAI_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]пехотный юнит[/TIP] Сэнгоку 3 уровня. Имеет повышенную [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевую мощь[/TIP]. Не открывает дальнейшие уровни на [icon:TECHS] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]дереве технологий[/TIP]. После первого уничтожения вами 3 юнитов этот юнит улучшается до 2 уровня, а после 3 убийств на 2 уровне — до 3 уровня.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SAMURAI_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]пехотный юнит[/TIP] Сэнгоку 1 уровня. Имеет повышенную [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевую мощь[/TIP]. Не открывает дальнейшие уровни на [icon:TECHS] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]дереве технологий[/TIP]. После первого уничтожения вами 3 юнитов этот юнит улучшается до 2 уровня.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_HIMIKO_SENGOKU_TOOLTIP" Language="ru_RU">
+      <Text>[B]Химико[/B] была родом из [B]Японии[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_SENGOKU_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Сэнгоку[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_TOYOTOMI_HIDEYOSHI_SENGOKU_TOOLTIP" Language="ru_RU">
+      <Text>[B]Тоётоми Хидэёси[/B], который был объединителем [B]Японии в эпоху Сэнгоку[/B], убедит вас сыграть за [B]Сэнгоку[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLUNDERS_SENGOKU_TOOLTIP" Language="ru_RU">
+      <Text>Война была важной частью идентичности Сэнгоку.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_WARS_DESCRIPTION" Language="ru_RU">
+      <Text>Будьте в состоянии войны со всеми на родине</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_WARS_SENGOKU_NARRATIVE" Language="ru_RU">
+      <Text>Война разрушает, но она же и создает. В пламени недавних конфликтов — эпохи «воюющих провинций», или Сэнгоку, как ее называют на одном из языков империи, — возникает новая философия власти. Ее суть проста: победа достается смелым. Традиции, законы и сам порядок вещей могут быть уничтожены одним быстрым ударом клинка.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HIMEJI_CASTLE_DESCRIPTION" Language="ru_RU">
+      <Text>+4 к [icon:YIELD_CULTURE] в [icon:Action_Fortify] укреплениях в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] для [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP] во всех поселениях. Считается [icon:CITY_FORTIFIED] укрепленным районом, который необходимо захватить. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Размещается на [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]пересеченной местности[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HIMEJI_CASTLE_TOOLTIP" Language="ru_RU">
+      <Text>+4 к [icon:YIELD_CULTURE] в [icon:Action_Fortify] укреплениях в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] для [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP] во всех поселениях. Считается [icon:CITY_FORTIFIED] укрепленным районом, который необходимо захватить.[n]Размещается на [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]пересеченной местности[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_KABUNAKAMA_PREVIEW" Language="ru_RU">
+      <Text>+{1_Amount} от [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]традиции[/TIP] «Кабунакама»</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_HIMEJI_CASTLE_PREVIEW" Language="ru_RU">
+      <Text>Замок Химэдзи: +{1_Amount}</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_DAIMYO_NAME" Language="ru_RU">
+      <Text>Бусидо|бусидо|бусидо|бусидо|бусидо|бусидо</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GEKOKUJO_I_NAME" Language="ru_RU">
+      <Text>Гэкокудзё I|гэкокудзё I|гэкокудзё I|гэкокудзё I|гэкокудзё I|гэкокудзё I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GEKOKUJO_II_NAME" Language="ru_RU">
+      <Text>Гэкокудзё II|гэкокудзё II|гэкокудзё II|гэкокудзё II|гэкокудзё II|гэкокудзё II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_KABUNAKAMA_I_NAME" Language="ru_RU">
+      <Text>Кабунакама I|кабунакама I|кабунакама I|кабунакама I|кабунакама I|кабунакама I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_KABUNAKAMA_II_NAME" Language="ru_RU">
+      <Text>Кабунакама II|кабунакама II|кабунакама II|кабунакама II|кабунакама II|кабунакама II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Даймё I|даймё I|даймё I|даймё I|даймё I|даймё I</Text>
+      <Gender>male</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_MODERN_NAME" Language="ru_RU">
+      <Text>Даймё II|даймё II|даймё II|даймё II|даймё II|даймё II</Text>
+      <Gender>male</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_NINJA_NAME" Language="ru_RU">
+      <Text>Синоби|синоби|синоби|синоби|синоби|синоби</Text>
+      <Gender>male</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SAMURAI_NAME" Language="ru_RU">
+      <Text>Самурай|самурая|самураю|самурая|самураем|самурае</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

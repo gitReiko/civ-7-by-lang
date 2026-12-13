@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30041A_STORYTITLE">
+            <Text>Ghazi and Bey</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30041A_COMPLETION">
+            <Text>In the eye of each Ottoman leader, each warlord and mayor, each shopkeeper and merchant, shines the dream that they, perhaps, might one day rise to power. These conditions are useful for individual drive – less so for the formation of a centralized state.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30041B_NAME">
+            <Text>The road to unity will be difficult. Each ghazi and each bey must be courted, bribed, cajoled, persuaded or perhaps threatened. Nonetheless, it will be done.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30041B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30041C_NAME">
+            <Text>It is precisely in this drive that the Ottomans will rise.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30041C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30084A_STORYTITLE">
+            <Text>The Av-ı Hümâyûn</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30084A_COMPLETION">
+            <Text>Horns sound through the wood, as foresters scatter. The Ottoman hunt begins, as hoca and bey lead their horses at breakneck speed, chasing boar, jackal or tiger - but willing to send arrows after any woodsman in their path.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30084B_NAME">
+            <Text>Control these lesser nobles. This is not conducive to peace.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30084B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30084C_NAME">
+            <Text>Encourage the hunt. It fosters bravery through all of the Ottoman hierarchy.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30084C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

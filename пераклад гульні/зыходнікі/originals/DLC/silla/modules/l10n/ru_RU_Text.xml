@@ -1,0 +1,851 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_SILLA1" Language="ru_RU">
+      <Text>Сораболь|Сораболя|Сораболю|Сораболь|Сораболем|Сораболе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA10" Language="ru_RU">
+      <Text>Бульса|Бульсы|Бульсе|Бульсу|Бульсой|Бульсе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA11" Language="ru_RU">
+      <Text>Аня|Аня|Аня|Аня|Аня|Аня</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA12" Language="ru_RU">
+      <Text>Пхалло|Пхалло|Пхалло|Пхалло|Пхалло|Пхалло</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA13" Language="ru_RU">
+      <Text>Миояма|Миоямы|Миояме|Миояму|Миоямой|Миояме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA14" Language="ru_RU">
+      <Text>Косунси|Косунси|Косунси|Косунси|Косунси|Косунси</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA15" Language="ru_RU">
+      <Text>Чосон|Чосона|Чосону|Чосон|Чосоном|Чосоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA16" Language="ru_RU">
+      <Text>Андон|Андона|Андону|Андон|Андоном|Андоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA17" Language="ru_RU">
+      <Text>Кичо|Кичо|Кичо|Кичо|Кичо|Кичо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA18" Language="ru_RU">
+      <Text>Кочхильсан|Кочхильсана|Кочхильсану|Кочхильсан|Кочхильсаном|Кочхильсане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA19" Language="ru_RU">
+      <Text>Чинхэ|Чинхэ|Чинхэ|Чинхэ|Чинхэ|Чинхэ</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA2" Language="ru_RU">
+      <Text>Тэгу|Тэгу|Тэгу|Тэгу|Тэгу|Тэгу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA20" Language="ru_RU">
+      <Text>Пхохан|Пхохана|Пхохану|Пхохан|Пхоханом|Пхохане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA21" Language="ru_RU">
+      <Text>Йондок|Йондока|Йондоку|Йондок|Йондоком|Йондоке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA22" Language="ru_RU">
+      <Text>Чхонсон|Чхонсона|Чхонсону|Чхонсон|Чхонсоном|Чхонсоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA23" Language="ru_RU">
+      <Text>Ыйсон|Ыйсона|Ыйсону|Ыйсон|Ыйсоном|Ыйсоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA24" Language="ru_RU">
+      <Text>Кенсан|Кенсана|Кенсану|Кенсан|Кенсаном|Кенсане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA25" Language="ru_RU">
+      <Text>Мирян|Миряна|Миряну|Мирян|Миряном|Миряне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA26" Language="ru_RU">
+      <Text>Чханнен|Чханнена|Чханнену|Чханнен|Чханненом|Чханнене</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA27" Language="ru_RU">
+      <Text>Куми|Куми|Куми|Куми|Куми|Куми</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA28" Language="ru_RU">
+      <Text>Кульчжа|Кульчжи|Кульчже|Кульчжу|Кульчжой|Кульчже</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA29" Language="ru_RU">
+      <Text>Исо|Исо|Исо|Исо|Исо|Исо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA3" Language="ru_RU">
+      <Text>Йодам|Йодама|Йодаму|Йодам|Йодамом|Йодаме</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA30" Language="ru_RU">
+      <Text>Чхухва|Чхухвы|Чхухве|Чхухву|Чхухвой|Чхухве</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA4" Language="ru_RU">
+      <Text>Ульсан|Ульсана|Ульсану|Ульсан|Ульсаном|Ульсане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA5" Language="ru_RU">
+      <Text>Хоро|Хоро|Хоро|Хоро|Хоро|Хоро</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA6" Language="ru_RU">
+      <Text>Камно|Камно|Камно|Камно|Камно|Камно</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA7" Language="ru_RU">
+      <Text>Емхэ|Емхэ|Емхэ|Емхэ|Емхэ|Емхэ</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA8" Language="ru_RU">
+      <Text>Кынги|Кынги|Кынги|Кынги|Кынги|Кынги</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_SILLA9" Language="ru_RU">
+      <Text>Тонно|Тонно|Тонно|Тонно|Тонно|Тонно</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_1" Language="ru_RU">
+      <Text>Гарам|Гарам|Гарам|Гарам|Гарам|Гарам</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_10" Language="ru_RU">
+      <Text>Мира|Миры|Мире|Миру|Мирой|Мире</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_2" Language="ru_RU">
+      <Text>Гыру|Гыру|Гыру|Гыру|Гыру|Гыру</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_3" Language="ru_RU">
+      <Text>Наро|Наро|Наро|Наро|Наро|Наро</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_4" Language="ru_RU">
+      <Text>Нана|Наны|Нане|Нану|Наной|Нане</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_5" Language="ru_RU">
+      <Text>Наре|Наре|Наре|Наре|Наре|Наре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_6" Language="ru_RU">
+      <Text>Ноыль|Ноыль|Ноыль|Ноыль|Ноыль|Ноыль</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_7" Language="ru_RU">
+      <Text>Таль|Таль|Таль|Таль|Таль|Таль</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_8" Language="ru_RU">
+      <Text>Миру|Миру|Миру|Миру|Миру|Миру</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_FEMALE_9" Language="ru_RU">
+      <Text>Парам|Парам|Парам|Парам|Парам|Парам</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_1" Language="ru_RU">
+      <Text>Макдон|Макдона|Макдону|Макдона|Макдоном|Макдоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_10" Language="ru_RU">
+      <Text>Доти|Доти|Доти|Доти|Доти|Доти</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_2" Language="ru_RU">
+      <Text>Танэ|Танэ|Танэ|Танэ|Танэ|Танэ|Танэ</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_3" Language="ru_RU">
+      <Text>Ольмадэ|Ольмадэ|Ольмадэ|Ольмадэ|Ольмадэ|Ольмадэ</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_4" Language="ru_RU">
+      <Text>Омади|Омади|Омади|Омади|Омади|Омади</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_5" Language="ru_RU">
+      <Text>Омадэ|Омадэ|Омадэ|Омадэ|Омадэ|Омадэ</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_6" Language="ru_RU">
+      <Text>Омангди|Омангди|Омангди|Омангди|Омангди|Омангди</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_7" Language="ru_RU">
+      <Text>Омиди|Омиди|Омиди|Омиди|Омиди|Омиди</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_8" Language="ru_RU">
+      <Text>Чагадун|Чагадуна|Чагадуну|Чагадуна|Чагадуном|Чагадуне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_SILLA_MALE_9" Language="ru_RU">
+      <Text>Мадин|Мадина|Мадину|Мадина|Мадином|Мадине</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SILLA_ADJECTIVE" Language="ru_RU">
+      <Text>Силлайский|Силлайск|силлайск</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SILLA_FULLNAME" Language="ru_RU">
+      <Text>Государство Силла|государства Силла|государству Силла|государство Силла|государством Силла|государстве Силла</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SILLA_NAME" Language="ru_RU">
+      <Text>Силла</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_16_MAJOR_SILLA_NAME" Language="ru_RU">
+      <Text>Вангомсон|Вангомсона|Вангомсону|Вангомсон|Вангомсоном|Вангомсоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_16_MINOR_SILLA_NAME" Language="ru_RU">
+      <Text>Кочосон|Кочосона|Кочосону|Кочосон|Кочосоном|Кочосоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_LECTURE_HALL_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Корейская храмовая архитектура представляла собой независимые здания с различными функциями: залы для трапезы и сна монахов, залы для особых изображений и, конечно же, лекторий, где монахи изучали сутры. Хотя лектории часто не являются самыми впечатляющими постройками в храмовом комплексе, они служат важной цели. Развитие и изучение буддизма было одной из отличительных черт Силла: новая религия находилась в шатком равновесии между монархиями, принявшими ее как источник международного авторитета, и знатью, воспринимавшей ее как угрозу своим древним правам.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_PAGODA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Пагода — центральный элемент большинства буддийских храмов. В ней хранятся самые священные предметы, которыми обладает храм, — реликвии Будды или знаменитых монахов и другие ценности. Особенно выделялась пагода Храма Дракона. Это деревянное сооружение, по свидетельствам современников, возвышалось примерно на 76 метров, что делало его самым высоким сооружением в Восточной Азии и самым высоким деревянным строением в мире на тот момент. Сегодня от него остались лишь камни фундамента, хотя они тоже производят внушительное впечатление.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SILLA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Три корейских государства — это группа культурно схожих держав на полуострове в первом тысячелетии нашей эры. Из них Силла было самым старым и наиболее удаленным от китайского влияния, но каждое из трех государств объединяло наличие милитаризированного общества и централизованной системы управления с могущественным монархом и аристократией. В первые годы существования трех государств каждое из них стремилось уравновесить другие посредством избирательных союзов и своевременных наступлений. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SILLA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В этот ранний период Силла система «костных рангов», согласно которой все члены общества имели определенное положение в зависимости от своей родословной, привела к образованию иерархической аристократии с правителем наверху. Хотя в три государства проник буддизм, Силла было самым традиционным из них и сохраняло корейские шаманские традиции в своей основе. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SILLA_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Однако на краях карты всегда существовали другие силы. Силла заключило союз с династией Тан в Китае и подчинило себе два других государства в VII веке нашей эры. Правда, помощь династии Тан имела свою цену — та стремилась создать китайские колонии по всей Корее, и Силла вскоре обнаружило, что вынуждено сражаться бок о бок со своими бывшими соперниками, чтобы изгнать захватчиков. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SILLA_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>После объединения полуострова Силла столкнулось с задачей его удержания. Первым шагом стало укрепление царского абсолютизма, распространявшегося от столицы, теперь называвшейся Сораболь («столица» — слово, сокращенное в последующие годы до «Сеул», хотя нынешний город не является той самой столицей Силла). Совет знати значительно утратил свои полномочия, а земля стала привязана к положению человека по отношению к столице, а не к его семье; таким образом, для сохранения своего положения требовалось умиротворение центра. Ветви знатных родов, отдалившиеся от столицы, видели, как их власть — и доходы — постепенно таяли, что вызывало бурное негодование.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SILLA_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Общество Силла также было организовано вокруг торговли, особенно шелком. Торговля в Силла была важна как политический инструмент, так и источник дохода. Шелковый путь связывал Силла с другими регионами мира — византийская заколка для волос могла добраться из Константинополя до Силла всего за полгода, а в Силла жили и обучались мусульманские ученые и даже изгнанный иранский принц. Именно в период Силла ислам впервые появился на территории Кореи, хотя впоследствии его влияние ослабело. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_SILLA_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>Однако уже начали появляться трещины. Подавление местной знати могло быть эффективным в полностью изолированном обществе, но как только эта знать начала обогащаться за счет торговли, она обрела власть, которую использовала для противостояния центральной власти. Раздираемое гражданской войной, в X веке н. э. Силла сдалось другому государству — Корё. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_SILLA_JINGOL_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Уровнем в системе «костных рангов» ниже сонголь («священная кость») был чинголь («истинная кость»), который обозначал право занимать официальные посты, но не трон. И здесь семьи сохраняли свое назначенное место в иерархии. После упразднения системы сонголь система чинголь продолжала существовать, и именно из этих рангов впоследствии происходили правители поздней Силла. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_SILLA_JINGOL_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Когда Силла пришло в упадок, люди, не имевшие высокого ранга, часто обращались к новым религиям — буддизму и конфуцианству, — чтобы возвыситься, что ознаменовало сдвиг в корейском обществе и стало основой для рождения Корё. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_SILLA_KOLP_UM_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Система «костных рангов» (кольпхум) в Силла служила для помещения каждого члена общества на определенную иерархическую ступень. Эти ранги определяли, кто имел право на престол и кто мог занимать официальные должности, а также кто был отстранен от таких возможностей. После расширения Силла система также укрепила контроль столицы над провинциями, и жители провинций — даже происходившие из бывших знатных родов — не имели права участвовать в управлении Силла.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_SILLA_SAMGUK_SAGI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>«Самгук саги» — это «История трех государств», повествование о противостоянии Силла, Когурё и Пэкче. Хотя она была составлена позже, в эпоху Корё, именно она легла в основу большинства сведений об этом периоде благодаря спискам правителей, сражений и завоеваний, а также описанию бюрократической структуры различных политических образований.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_SILLA_SEONGGOL_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Система «костных рангов» в Силла служила для закрепления власти, обеспечивая доминирование семей, тесно связанных с центром в столице, над остальной частью страны. Наивысшим из этих рангов был сонголь («священная кость»), указывавший на тех, кто имел право занимать трон. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_SILLA_SEONGGOL_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Однако это было характерно для ранней Силла. После правления королевы Чиндок система сонголь вышла из употребления.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_DRAGON_TEMPLE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Буддизм пришел в Корею примерно в IV веке н. э. и стал важным политическим инструментом — и предметом разногласий — для Силла. Корейский анимизм, сосредоточенный на поклонении родовым божествам, занимал центральное место во власти элиты. Однако могущественные знатные семьи мешали централизованной монархии, которая стремилась к превосходству одной семьи над всеми. Поэтому монархи Силла приняли буддийскую религию и стали покровительствовать строительству грандиозных храмов («сачхаль» по-корейски) в пределах столицы.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_DRAGON_TEMPLE_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Наиболее значительным из них был Хваннёнса, Храм Дракона. Это была большая девятиярусная пагода, крупнейшее здание в Восточной Азии того времени. Из Хваннёнса велось управление новым, ориентированным на королевскую власть буддизмом и его распространение по всему королевству. Буддизм оставался предметом споров в Корее из-за его связи с монархией, что особенно заметно проявилось в поздний период династии Чосон, когда буддизм был подавлен в пользу конфуцианства и его класса ученых-чиновников.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_HWARANG_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Хваран — аристократическая молодежь, объединенная кодексом рыцарства и делавшая упор не только на боевые навыки, но и на поэзию и искусство, — стали символом романтики и красоты периода Силла вплоть до наших дней. Хваран следовал сесок о-ке — «пяти заповедям», в которых были отражены конфуцианские и буддийские учения, служение правителю и семье, храбрость и верность друзьям, а также мудрость милосердия. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_HWARANG_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Военная роль хваран уменьшилась после объединения Силла, и они в значительной степени исчезли из исторических записей после падения Силла. Официально хваран были распущены в период династии Чосон.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SANGDAEDEUNG_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В Силла должность сандэдына была одной из высших вне самой монархии и наивысшей среди рангов чинголь (по крайней мере, до тех пор, пока трон не стал доступен для чинголь). Этот сановник возглавлял совет Хвабэк и принимал решения по важнейшим вопросам, касающимся государства.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_LECTURE_HALL_NAME" Language="ru_RU">
+      <Text>Лекторий|лектория|лекторию|лекторий|лекторием|лектории</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_PAGODA_NAME" Language="ru_RU">
+      <Text>Пагода|пагоды|пагоде|пагоду|пагодой|пагоде</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_DRAGON_TEMPLE_NAME" Language="ru_RU">
+      <Text>Сачхаль|сачхаля|сачхалю|сачхаль|сачхалем|сачхале</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_GEUMHO_RIVER_NAME" Language="ru_RU">
+      <Text>Кымхоган|Кымхогана|Кымхогану|Кымхоган|Кымхоганом|Кымхогане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_HWANG_RIVER_NAME" Language="ru_RU">
+      <Text>Хуанг|Хуанга|Хуангу|Хуанг|Хуангом|Хуанге</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_NAM_RIVER_NAME" Language="ru_RU">
+      <Text>Намган|Намгана|Намгану|Намган|Намганом|Намгане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_NAMHAN_RIVER_NAME" Language="ru_RU">
+      <Text>Намханган|Намхангана|Намхангану|Намханган|Намханганом|Намхангане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_SEOMJIN_RIVER_NAME" Language="ru_RU">
+      <Text>Сомджинган|Сомджингана|Сомджингану|Сомджинган|Сомджинганом|Сомджингане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_BAEKDU_MOUNTAIN_NAME" Language="ru_RU">
+      <Text>Пэктусан|Пэктусана|Пэктусану|Пэктусан|Пэктусаном|Пэктусане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_CH_UGA_RYONG_NAME" Language="ru_RU">
+      <Text>Чхугарен|Чхугарена|Чхугарену|Чхугарен|Чхугареном|Чхугарене</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_GEOMEUN_OREUM_NAME" Language="ru_RU">
+      <Text>Ореум Геомун|Ореума Геомун|Ореуму Геомун|Ореум Геомун|Ореумом Геомун|Ореуме Геомун</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_ULLEUNGDO_NAME" Language="ru_RU">
+      <Text>Уллындо|Уллындо|Уллындо|Уллындо|Уллындо|Уллындо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_YONGNUNI_OREUM_NAME" Language="ru_RU">
+      <Text>Ореум Йонгнуни|Ореума Йонгнуни|Ореуму Йонгнуни|Ореум Йонгнуни|Ореумом Йонгнуни|Ореуме Йонгнуни</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_JINGOL_NAME" Language="ru_RU">
+      <Text>Чинголь|чинголь|чинголь|чинголь|чинголь|чинголь</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KOLP_UM_NAME" Language="ru_RU">
+      <Text>Кольпхум|кольпхум|кольпхум|кольпхум|кольпхум|кольпхум</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SAMGUK_SAGI_NAME" Language="ru_RU">
+      <Text>«Самгук саги»|«Самгук саги»|«Самгук саги»|«Самгук саги»|«Самгук саги»|«Самгук саги»</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SEONGGOL_NAME" Language="ru_RU">
+      <Text>Сонголь|сонголь|сонголь|сонголь|сонголь|сонголь</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11054A_COMPLETION" Language="ru_RU">
+      <Text>Феодал изучает дарственную на крошечный участок земли, подаренный ему одним из вельмож. Тот усмехается, ожидая пышной благодарности за это унизительное подношение. Понимая, что он ниже в системе «костных рангов», феодал следит за каждым словом.</Text>
+    </Replace>
+    <Replace Tag="LOC_11054A_STORYTITLE" Language="ru_RU">
+      <Text>Мощный ход</Text>
+    </Replace>
+    <Replace Tag="LOC_11054B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11054B_NAME" Language="ru_RU">
+      <Text>Крестьяне будут рады меньше работать.</Text>
+    </Replace>
+    <Replace Tag="LOC_11054C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11054C_NAME" Language="ru_RU">
+      <Text>Гораздо больше земли просто пропало бы даром.</Text>
+    </Replace>
+    <Replace Tag="LOC_11055A_COMPLETION" Language="ru_RU">
+      <Text>Аристократка, увешанная золотыми украшениями и пахнущая женьшенем, любуется своими наделами. За горизонтом раскинулись поля соседей — такие же участки, пожалованные им царской семьей. Собственность — это власть, и аристократка хочет большего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11055A_STORYTITLE" Language="ru_RU">
+      <Text>Землевладелица</Text>
+    </Replace>
+    <Replace Tag="LOC_11055B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} за продуктовые здания в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11055B_NAME" Language="ru_RU">
+      <Text>Захватить землю силой.</Text>
+    </Replace>
+    <Replace Tag="LOC_11055C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} за продуктовые здания в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11055C_NAME" Language="ru_RU">
+      <Text>Выйти замуж и войти в другую семью.</Text>
+    </Replace>
+    <Replace Tag="LOC_11056A_COMPLETION" Language="ru_RU">
+      <Text>Море юношей стоит неподвижно в ожидании приказа. Новый класс хваранов, происходящий из аристократии, следует рыцарской клятве: сражаться, защищать и распространять свою веру. Надвигающаяся угроза вражеской армии проверяет их боевую готовность.</Text>
+    </Replace>
+    <Replace Tag="LOC_11056A_STORYTITLE" Language="ru_RU">
+      <Text>Хвараны</Text>
+    </Replace>
+    <Replace Tag="LOC_11056B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11056B_NAME" Language="ru_RU">
+      <Text>Отправить их на подготовку в горы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11056C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11056C_NAME" Language="ru_RU">
+      <Text>Поставить командиром сильнейшего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11057A_COMPLETION" Language="ru_RU">
+      <Text>В такт нарастающей музыке танцоры двигаются с каждым словом, что выводит поэтесса. Каждая строфа сопровождается всплеском песни и танца — в них оживает история надежды. Последнюю строчку она поет так, что голос ее гремит и разносится по всему театру.</Text>
+    </Replace>
+    <Replace Tag="LOC_11057A_STORYTITLE" Language="ru_RU">
+      <Text>Хянга</Text>
+    </Replace>
+    <Replace Tag="LOC_11057B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11057B_NAME" Language="ru_RU">
+      <Text>Заказать больше произведений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11057C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от зданий золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_11057C_NAME" Language="ru_RU">
+      <Text>Профинансировать местные гастроли.</Text>
+    </Replace>
+    <Replace Tag="LOC_11058A_COMPLETION" Language="ru_RU">
+      <Text>Чужеземный торговец приближается к лавке купца, разглядывая золотые изделия. Драгоценный металл отбрасывает отблески на его кожу, придавая ему почти неземной облик. Ему нужно привезти домой нечто по-настоящему великолепное, чтобы перепродать за своим прилавком.</Text>
+    </Replace>
+    <Replace Tag="LOC_11058A_STORYTITLE" Language="ru_RU">
+      <Text>Все то, что блестит</Text>
+    </Replace>
+    <Replace Tag="LOC_11058B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11058B_NAME" Language="ru_RU">
+      <Text>Золотые аксессуары, демонстрирующие красоту.</Text>
+    </Replace>
+    <Replace Tag="LOC_11058C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11058C_NAME" Language="ru_RU">
+      <Text>Золотые пояса, демонстрирующие богатство.</Text>
+    </Replace>
+    <Replace Tag="LOC_11059A_COMPLETION" Language="ru_RU">
+      <Text>Молодые конюхи ухаживают за беременной кобылой. Пока они заняты ее копытами, их пугает раскат грома. Двое мужчин смотрят на чистое небо — может ли это быть знаком?</Text>
+    </Replace>
+    <Replace Tag="LOC_11059A_STORYTITLE" Language="ru_RU">
+      <Text>Мистическое послание</Text>
+    </Replace>
+    <Replace Tag="LOC_11059B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11059B_NAME" Language="ru_RU">
+      <Text>Это означает, что родился ребенок, призванный вести за собой в новых открытиях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11059C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11059C_NAME" Language="ru_RU">
+      <Text>Это означает, что родился ребенок, который принесет процветание.</Text>
+    </Replace>
+    <Replace Tag="LOC_11060A_COMPLETION" Language="ru_RU">
+      <Text>Времена изменились, и вместе с ними — способы упокоения мертвых. Маленькая урна, украшенная цветочным узором и покрытая зеленой глазурью, ждет обжига в печи. Вдали раздается звон возвещающего колокола...</Text>
+    </Replace>
+    <Replace Tag="LOC_11060A_STORYTITLE" Language="ru_RU">
+      <Text>Божественное сокровище</Text>
+    </Replace>
+    <Replace Tag="LOC_11060B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11060B_NAME" Language="ru_RU">
+      <Text>Процветание.</Text>
+    </Replace>
+    <Replace Tag="LOC_11060C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11060C_NAME" Language="ru_RU">
+      <Text>Единство.</Text>
+    </Replace>
+    <Replace Tag="LOC_11062A_COMPLETION" Language="ru_RU">
+      <Text>Монархи и аристократы сталкиваются в борьбе за земельные владения и брачные союзы. Пока знатные дома рвутся к власти, простой народ страдает от произвола богачей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11062A_STORYTITLE" Language="ru_RU">
+      <Text>Нет победителя</Text>
+    </Replace>
+    <Replace Tag="LOC_11062B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от зданий золота, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11062B_NAME" Language="ru_RU">
+      <Text>Труд придает простолюдинам смысл жизни.</Text>
+    </Replace>
+    <Replace Tag="LOC_11062C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от зданий, повышающих довольство, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11062C_NAME" Language="ru_RU">
+      <Text>Простолюдины работают эффективно, если им предоставить хотя бы малые удобства.</Text>
+    </Replace>
+    <Replace Tag="LOC_11063A_COMPLETION" Language="ru_RU">
+      <Text>Когда волнения сотрясают Силла, для тонких дискуссий почти не остается места. Споры о том, кто должен править и каким образом, разрешатся лишь на поле боя.</Text>
+    </Replace>
+    <Replace Tag="LOC_11063A_STORYTITLE" Language="ru_RU">
+      <Text>Гражданский конфликт</Text>
+    </Replace>
+    <Replace Tag="LOC_11063B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11063B_NAME" Language="ru_RU">
+      <Text>Твердая рука способна подавить любое восстание.</Text>
+    </Replace>
+    <Replace Tag="LOC_11063C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} всем поселениям.</Text>
+    </Replace>
+    <Replace Tag="LOC_11063C_NAME" Language="ru_RU">
+      <Text>Это мяуканье котят.</Text>
+    </Replace>
+    <Replace Tag="LOC_12009A_COMPLETION" Language="ru_RU">
+      <Text>Бродя по столице Силла, доктор Рисаль оказывается в самой гуще королевской процессии. Когда стражник пытается его увести, он замечает, как солнечный луч отражается от великолепной короны из золота и нефрита на голове одного из мужчин.</Text>
+    </Replace>
+    <Replace Tag="LOC_12009A_STORYTITLE" Language="ru_RU">
+      <Text>Добрый доктор преклоняет колено</Text>
+    </Replace>
+    <Replace Tag="LOC_12009B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12009B_NAME" Language="ru_RU">
+      <Text>Это процветающий народ, раз у них есть такая роскошь.</Text>
+    </Replace>
+    <Replace Tag="LOC_12009C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12009C_NAME" Language="ru_RU">
+      <Text>В этой короне заключена великая сила.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30017A_COMPLETION" Language="ru_RU">
+      <Text>В жизни Силла все управляется системой «костных рангов». Власть передается по наследству от предков; брак, род занятий, одежда, богатство, положение в обществе и сама ценность человека определяются его родом. Но по мере расширения Силла начинает включать людей, не входящих в эту систему, — их семьи никому не известны, а обычаи чужды.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30017A_STORYTITLE" Language="ru_RU">
+      <Text>Ломая систему «костных рангов»</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30017B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30017B_NAME" Language="ru_RU">
+      <Text>Ими должны управлять представители знати Силла из хороших семей и достойные сонголь. Сохраните эту систему.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30017C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30017C_NAME" Language="ru_RU">
+      <Text>Система «костных рангов» должна быть более гибкой. Переименуем в «хрящевые ранги».</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30060A_COMPLETION" Language="ru_RU">
+      <Text>Новые прорывы в биологии принесли результат: теперь костный ранг можно подсчитать. Это позволяет аристократам Силла наконец раз и навсегда доказать свое превосходство над простолюдинами. Здесь только одна загвоздка: во многих знатных семьях есть те, кто раз за разом проваливает тест, что не дает им продвигаться по службе.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30060A_STORYTITLE" Language="ru_RU">
+      <Text>Крепкие кости</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30060B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30060B_NAME" Language="ru_RU">
+      <Text>С этим тестом явно что-то не так.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30060C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30060C_NAME" Language="ru_RU">
+      <Text>С этими аристократами явно что-то не так.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_HWARANG_CULTURE_DESCRIPTION" Language="ru_RU">
+      <Text>Получите [icon:YIELD_CULTURE] культуру в размере 25% от [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] пораженного юнита.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_HWARANG_CULTURE_PREVIEW" Language="ru_RU">
+      <Text>Получите культуру в размере 25% от [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] пораженного юнита.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_LECTURE_HALL_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное культурное здание[/TIP] Силла. +3 к [icon:YIELD_CULTURE] культуре. Бонус за соседство +1 к [icon:YIELD_CULTURE] культуре от [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP]. +1 к [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]максимуму ресурсов[/TIP] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP], если размещается на [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]пересеченной местности[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_LECTURE_HALL_TOOLTIP" Language="ru_RU">
+      <Text>[B]Эффект:[/B] +1 к [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]максимуму ресурсов[/TIP] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP], если размещается на [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]пересеченной[/TIP] местности.[N][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Силла.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_PAGODA_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание довольства[/TIP] Силла. +3 к [icon:YIELD_HAPPINESS] довольству. Бонус за соседство +1 к [icon:YIELD_DIPLOMACY] влиянию от чудес природы, гор и [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_PAGODA_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Силла.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_JINGOL_AUTHOR" Language="ru_RU">
+      <Text>Ода воину Кипе</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_JINGOL_QUOTE" Language="ru_RU">
+      <Text>«О, Хваран, ты высокая ветвь сосны, которой не касается мороз».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KOLP_UM_AUTHOR" Language="ru_RU">
+      <Text>Кюнё</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KOLP_UM_QUOTE" Language="ru_RU">
+      <Text>«Как блистает осеннее поле, полное спелых плодов просветления в свете полной луны».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SAMGUK_SAGI_AUTHOR" Language="ru_RU">
+      <Text>Самгук саги</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SAMGUK_SAGI_QUOTE" Language="ru_RU">
+      <Text>«В третьем месяце на юго-востоке появилась комета, и дракон пролетел мимо горы Янсан».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SEONGGOL_AUTHOR" Language="ru_RU">
+      <Text>Самгук юса</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SEONGGOL_QUOTE" Language="ru_RU">
+      <Text>«Неудивительно, что основатели трех государств имели божественное происхождение».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_SILLA_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре от [icon:RADIAL_RESOURCES] ресурсов.</Text>
+    </Replace>
+    <Replace Tag="LOC_INTRO_SILLA" Language="ru_RU">
+      <Text>Поднявшись над хаосом, Силла стало первым из трех королевств. С хитростью и милостью богов, оно может стать величайшим.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_SILLA" Language="ru_RU">
+      <Text>Звон храмового колокола разносится по Корее, и Силла отвечает. Во дворцах сонголь стремятся к роскошной жизни и вдохновляют на свершения ремесленников, поэтов и воинов. Правьте Силла и станьте лучом света в темном мире.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_SILLA" Language="ru_RU">
+      <Text>Союзы играют ключевую роль в стратегии Силла, поэтому поддерживайте дружественные отношения и разумно распоряжайтесь своим влиянием в инициативах.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SILLA_COMPLETE_EMILE_BELL_DESC" Language="ru_RU">
+      <Text>Отстройте Колокол короля Сондока, играя за Силлу.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SILLA_COMPLETE_EMILE_BELL_NAME" Language="ru_RU">
+      <Text>Колокол короля Сондока|Колокола короля Сондока|Колоколу короля Сондока|Колокол короля Сондока|Колоколом короля Сондока|Колоколе короля Сондока|</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SILLA_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих дипломатических или экономических триумфа за одну эпоху зенита, играя за Силла.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_SILLA_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 великих триумфа Силла</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_SILLA_DESCRIPTION" Language="ru_RU">
+      <Text>+30% [icon:YIELD_PRODUCTION] производства за [icon:WONDER] чудо света, связанное с Силлой.</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_EX_SILLA_RENAISSANCE_NAME" Language="ru_RU">
+      <Text>Возрождение Силла</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_MO_SILLA_MODERNIZATION_NAME" Language="ru_RU">
+      <Text>Модернизация Силла</Text>
+    </Replace>
+    <Replace Tag="LOC_NOTIFICATION_TRADE_ROUTE_TERMINATED_MESSAGE" Language="ru_RU">
+      <Text>Торговый путь прекращен</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_DRAGON_TEMPLE_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Уникальный квартал[/TIP] Силла. Чтобы создать его, постройте лекторий и пагоду в одном [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP]. +1 к [icon:YIELD_GOLD] золоту в этом городе для каждого [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурса[/TIP], назначенного этому [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городу[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_DRAGON_TEMPLE_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту за каждый [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурс[/TIP], назначенный этому [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городу[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BEOPSEONG_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_HAPPINESS][/B] от [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсов[/TIP] в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP] со [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданием довольства[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BEOPSEONG_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_HAPPINESS][/B] от [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсов[/TIP] в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SEORABEOL_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_GOLD][/B] и [icon:YIELD_DIPLOMACY] от [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсов[/TIP], назначенных в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городки[/TIP] с торговыми форпостами.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SEORABEOL_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_GOLD][/B] и [icon:YIELD_DIPLOMACY] от [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсов[/TIP], назначенных в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городки[/TIP] с торговыми форпостами.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SILLA_SYNCRETISM_EXPLORATION_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_CULTURE][/B] и к [icon:YIELD_SCIENCE] за каждый импортируемый [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурс[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SILLA_SYNCRETISM_MODERN_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_CULTURE][/B] и к [icon:YIELD_SCIENCE] за каждый импортируемый [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурс[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SILLA_SYNCRETISM_TOOLTIP" Language="ru_RU">
+      <Text>Пересмотренная система «костных рангов»</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_STRATEGIC_ALLIES_DESCRIPTION" Language="ru_RU">
+      <Text>Все [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговые пути[/TIP] между вами и вашими [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союзниками[/TIP] приносят [icon:YIELD_FOOD] и [icon:YIELD_PRODUCTION] обоим игрокам в размере [icon:TRADE_INCOME] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]торговой прибыли[/TIP] пути.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_THE_GOLDEN_ROAD_I_DESCRIPTION" Language="ru_RU">
+      <Text>Все [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговые пути[/TIP] между вами и вашими [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союзниками[/TIP] приносят [icon:YIELD_SCIENCE] и [icon:YIELD_CULTURE] обоим игрокам в размере 50% от [icon:TRADE_INCOME] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]торгового дохода[/TIP] пути.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_THE_GOLDEN_ROAD_I_TOOLTIP" Language="ru_RU">
+      <Text>Золотой путь</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_THE_GOLDEN_ROAD_II_DESCRIPTION" Language="ru_RU">
+      <Text>Все [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговые пути[/TIP] между вами и вашими [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союзниками[/TIP] приносят [icon:YIELD_SCIENCE] и [icon:YIELD_CULTURE] обоим игрокам [icon:YIELD_CULTURE] в размере [icon:TRADE_INCOME] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]торговой прибыли[/TIP] пути.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SILLA_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]При заключении [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союза[/TIP] оба лидера получают бесплатный [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] из [icon:NOTIFICATION_SELECT_CAPITAL] столицы другого лидера. Эти [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговые пути[/TIP] не исчезают при разрыве [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союза[/TIP].[LI][B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] за [B]каждую цивилизацию[/B], с которой у вас есть хотя бы [B]1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP][/B].[LI][B]+30%[icon:YIELD_PRODUCTION] производства [/B]при строительстве [B]Колокола короля Сондока[/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SILLA_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]При заключении [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союза[/TIP] оба лидера получают бесплатный [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] из [icon:NOTIFICATION_SELECT_CAPITAL] столицы другого лидера. Эти [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговые пути[/TIP] не исчезают при разрыве [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союза[/TIP].[LI][B]+2 к [icon:YIELD_DIPLOMACY] влиянию[/B] за [B]каждую цивилизацию[/B], с которой у вас есть хотя бы [B]1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP][/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SILLA_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]При заключении [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союза[/TIP] оба лидера получают бесплатный [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] из [icon:NOTIFICATION_SELECT_CAPITAL] столицы другого лидера. Эти [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговые пути[/TIP] не исчезают при разрыве [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союза[/TIP].[LI][B]+3 к [icon:YIELD_DIPLOMACY] влиянию[/B] за [B]каждую цивилизацию[/B], с которой у вас есть хотя бы [B]1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP][/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_SILLA_ABILITY_NAME" Language="ru_RU">
+      <Text>Марипкан</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_AQ_SILLA_NAME" Language="ru_RU">
+      <Text>Социальные институты Силла</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWARANG_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Силла 2-го уровня. Получает +1 к [icon:Action_Move] перемещению и +3 к [icon:Action_Ranged] силе обстрела. Считается [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийским юнитом[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWARANG_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Силла. Получает +1 к [icon:Action_Move] перемещению и +3 к [icon:Action_Ranged] силе обстрела. Считается [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийским юнитом[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWARANG_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Силла 1-го уровня. Получает +1 к [icon:Action_Move] перемещению и +3 к [icon:Action_Ranged] силе обстрела. Считается [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийским юнитом[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SANGDAEDEUNG_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный торговец Силла. При создании [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торгового пути[/TIP] получите +5 [icon:YIELD_GOLD] золота за текущий уровень отношений с лидером (при стандартной скорости), не относится к [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]городам-государствам[/TIP]. Минимум 5 [icon:YIELD_GOLD] золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_MACHIAVELLI_SILLA_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Силла[/B] стратегически сочетаются с игрой за [B]Макиавелли[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_SILLA_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Силлу[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_SILLA_SILLA_TOOLTIP" Language="ru_RU">
+      <Text>[B]Силла[/B] способна выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_NOTIFICATION_TRADE_ROUTE_TERMINATED_DUE_TO_ALLIANCE_SUMMARY" Language="ru_RU">
+      <Text>Ваш союз с {1_LeaderName[5]} предоставляет вам бесплатные торговые пути между вашими столицами. Ваш предыдущий торговый путь отменен, и торговец, который его начал, теперь находится в вашей столице.</Text>
+    </Replace>
+    <Replace Tag="LOC_NOTIFICATION_TRADE_ROUTE_TERMINATED_SUMMARY" Language="ru_RU">
+      <Text>Ваш союз с {1_LeaderName[5]} завершен. Бесплатные торговые пути между вашими столицами удалены.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BEOPSEONG_I_NAME" Language="ru_RU">
+      <Text>Попсон I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BEOPSEONG_II_NAME" Language="ru_RU">
+      <Text>Попсон II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SEORABEOL_I_NAME" Language="ru_RU">
+      <Text>Сораболь I|Сораболя I|Сораболю I|Сораболь I|Сораболем I|Сораболе I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SEORABEOL_II_NAME" Language="ru_RU">
+      <Text>Сораболь II|Сораболя II|Сораболю II|Сораболь II|Сораболем II|Сораболе II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SILLA_SYNCRETISM_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Пересмотренная система «костных рангов» I|Пересмотренной системы «костных рангов» I|Пересмотренной системе «костных рангов» I|Пересмотренную систему «костных рангов» I|Пересмотренной системой «костных рангов» I|Пересмотренной системе «костных рангов» I</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SILLA_SYNCRETISM_MODERN_NAME" Language="ru_RU">
+      <Text>Пересмотренная система «костных рангов» II|Пересмотренной системы «костных рангов» II|Пересмотренной системе «костных рангов» II|Пересмотренную систему «костных рангов» II|Пересмотренной системой «костных рангов» II|Пересмотренной системе «костных рангов» II</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_STRATEGIC_ALLIES_NAME" Language="ru_RU">
+      <Text>Стратегические союзники|стратегических союзников|стратегическим союзникам|стратегических союзников|стратегическими союзниками|стратегических союзниках</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_THE_GOLDEN_ROAD_I_NAME" Language="ru_RU">
+      <Text>Золотой путь I|Золотого пути I|Золотому пути I|Золотой путь I|Золотым путем I|Золотом пути I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_THE_GOLDEN_ROAD_II_NAME" Language="ru_RU">
+      <Text>Золотой путь II|Золотого пути II|Золотому пути II|Золотой путь II|Золотым путем II|Золотом пути II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWARANG_NAME" Language="ru_RU">
+      <Text>Хваран|хварана|хварану|хварана|хвараном|хваране</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SANGDAEDEUNG_NAME" Language="ru_RU">
+      <Text>Сандэдын|сандэдына|сандэдыну|сандэдына|сандэдыном|сандэдыне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

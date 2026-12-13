@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	SILLA							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_AQ_SILLA_NAME">
+			<Text>Silla Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_KOLP_UM_NAME">
+			<Text>Kolp'um</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_KOLP_UM_QUOTE">
+			<Text>"How brilliant is the autumn field, ripe with the fruit of enlightenment beneath the full moon."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_KOLP_UM_AUTHOR">
+			<Text>Kyunyeo</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAMGUK_SAGI_NAME">
+			<Text>Samguk Sagi</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAMGUK_SAGI_QUOTE">
+			<Text>"In the third month, a comet appeared in the southeast and a dragon flew past Mount Yangsan."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAMGUK_SAGI_AUTHOR">
+			<Text>Samguk Sagi</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SEONGGOL_NAME">
+			<Text>Seonggol</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SEONGGOL_QUOTE">
+			<Text>"It is no wonder that the founders of the Three Kingdoms had divine origins."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SEONGGOL_AUTHOR">
+			<Text>Samguk Yusa</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_JINGOL_NAME">
+			<Text>Jingol</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_JINGOL_QUOTE">
+			<Text>"Ah, Hwarang, you are the high pine branch that does not know frost."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_JINGOL_AUTHOR">
+			<Text>Ode to Knight Kipa</Text>
+		</Row>
+
+		<Row Tag="LOC_NODE_CIVIC_EX_SILLA_RENAISSANCE_NAME">
+			<Text>Silla Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_SILLA_MODERNIZATION_NAME">
+			<Text>Silla Modernization</Text>
+		</Row>
+		<!--Silla Unique Traditions-->
+		<Row Tag="LOC_TRADITION_BEOPSEONG_I_NAME">
+			<Text>Beopseong I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BEOPSEONG_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] with a [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BEOPSEONG_II_NAME">
+			<Text>Beopseong II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BEOPSEONG_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATEGIC_ALLIES_NAME">
+			<Text>Strategic Allies</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATEGIC_ALLIES_DESCRIPTION">
+			<Text>All [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP] between you and your [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]Allies[/TIP] grant [icon:YIELD_FOOD] and [icon:YIELD_PRODUCTION] to both players equal to the route's [icon:TRADE_INCOME] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]Trade Income[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_THE_GOLDEN_ROAD_I_TOOLTIP">
+			<Text>The Golden Road</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_THE_GOLDEN_ROAD_I_NAME">
+			<Text>The Golden Road I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_THE_GOLDEN_ROAD_I_DESCRIPTION">
+			<Text>All [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP] between you and your [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]Allies[/TIP] grant [icon:YIELD_SCIENCE] and [icon:YIELD_CULTURE] to both players equal to 50% of the route's [icon:TRADE_INCOME] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]Trade Income[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_THE_GOLDEN_ROAD_II_NAME">
+			<Text>The Golden Road II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_THE_GOLDEN_ROAD_II_DESCRIPTION">
+			<Text>All [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP] between you and your [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]Allies[/TIP] grant [icon:YIELD_SCIENCE] and [icon:YIELD_CULTURE] to both players [icon:YIELD_CULTURE] equal to the route's [icon:TRADE_INCOME] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]Trade Income[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEORABEOL_I_NAME">
+			<Text>Seorabeol I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEORABEOL_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] and [icon:YIELD_DIPLOMACY] on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to Trade Outpost [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEORABEOL_II_NAME">
+			<Text>Seorabeol II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEORABEOL_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_GOLD][/B] and [icon:YIELD_DIPLOMACY] on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to Trade Outpost [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SILLA_SYNCRETISM_TOOLTIP">
+			<Text>Revised Bone-Rank</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SILLA_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Revised Bone-Rank I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SILLA_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] and [icon:YIELD_SCIENCE] for each imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SILLA_SYNCRETISM_MODERN_NAME">
+			<Text>Revised Bone-Rank II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SILLA_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] and [icon:YIELD_SCIENCE] for each imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

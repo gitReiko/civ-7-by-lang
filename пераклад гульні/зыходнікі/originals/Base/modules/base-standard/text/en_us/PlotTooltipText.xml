@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_PLOT_TOOLTIP_YOU">
+			<Text>You</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_RIVER">
+			<Text>River</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_LAKE">
+			<Text>Lake</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_RIVER_NAVIGABLE">
+			<Text>Navigable</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_RIVER_MINOR">
+			<Text>Minor</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_BLOCKS_SIGHT">
+			<Text>Blocks Sight</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_ENDS_MOVEMENT">
+			<Text>Ends Movement</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_THIS_AGE_BUILDINGS">
+			<Text>Buildings: Current Age</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_PREVIOUS_AGE_BUILDINGS">
+			<Text>Buildings: Earlier Ages</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_DEBUG_TITLE">
+			<Text>Debug Info</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_PLOT">
+			<Text>Tile</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_INDEX">
+			<Text>Index</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_INSPECT">
+			<Text>INSPECT</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_TAG">
+			<Text>Tag</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_ISLAND">
+			<Text>Island</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_HEMISPHERE_WEST">
+			<Text>Distant Lands</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_HEMISPHERE_EAST">
+			<Text>Homelands</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_UNIMPROVED">
+			<Text>Unimproved</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOTAL_YIELDS">
+			<Text>[style:text-accent-3]Total Yields:[/style] {1_Yields}</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_URBAN_DISTRICT">
+			<Text>District</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_URBAN_QUARTER">
+			<Text>Quarter</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_UNIQUE_QUARTER">
+			<Text>Unique Quarter</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_UNIQUE_BUILDING">
+			<Text>Unique Building</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_QUARTER">
+			<Text>Quarter</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_RESOURCE">
+			<Text>Resource</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_TREASURE_RESOURCE">
+			<Text>Treasure Resource</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_RURAL_DISTRICT">
+			<Text>Rural</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_OVERBUILDABLE">
+			<Text>Overbuildable</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_NATURAL_WONDER">
+			<Text>Natural Wonder</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_DAMAGED">
+			<Text>Damaged</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_IN_PROGRESS">
+			<Text>In Progress</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_GROWTH_IMPROVEMENT">
+			<Text>Improve here to get:[N][style:text-secondary]{1_ImprovementName}[/style]</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_GROWTH_IMPROVEMENT_PREFIX_ONLY">
+			<Text>Improve here to get:</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_OWNER">
+			<Text>Owner</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_CONQUEROR">
+			<Text>Conquered by</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_INDEPENDENT_CONQUEROR">
+			<Text>Independent Power</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_CIVILIZATION_ABBREVIATION">
+			<Text>Civ</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_RELATIONSHIP">
+			<Text>Relationship</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_DIVIDER_DOT">
+			<Text>•</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_OWNER">
+			<Text>Owner</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_UNOWNED">
+			<Text>Unowned</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_CANT_SETTLE_RESOURCES">
+			<Text>Settlers cannot build over a Resource!</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_CANT_SETTLE_TOO_CLOSE">
+			<Text>Settlers cannot build too close to another Settlement!</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_CANT_SETTLE_TOO_FAR">
+			<Text>This location is too far from your starting location!</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_NO_FRESH_WATER">
+			<Text>No fresh water available on this tile!</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_RESEARCH_TITLE">
+			<Text>Research</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_EXCAVATE_TITLE">
+			<Text>Excavate Artifact</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_EXCAVATE_RUINS_DESCRIPTION">
+			<Text>This Ruin can be Excavated by an Explorer to obtain an Artifact.</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_STUDY_NATURAL_WONDER">
+			<Text>Excavate Artifact</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_NATURAL_WONDER_RESEARCH_DESCRIPTION">
+			<Text>An Explorer on or adjacent to this Natural Wonder can study it to obtain an Artifact.</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_DISTRICT_HEALTH_TITLE">
+			<Text>District Health</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_DISTRICT_HEALTH">
+			<Text>{1_HEALTH} HP</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_DISTRICT_FORTIFIED">
+			<Text>Fortified</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_UNDER_SIEGE">
+			<Text>Under Siege</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_HEALING_DISTRICT">
+			<Text>Healing District</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_DAMAGED_WALLS">
+			<Text>Damaged Walls</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_ALERT_OCCUPIED">
+			<Text>Occupied</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_ALERT_OCCUPIED_DETAILS">
+			<Text>Enemy Military Unit on Tile</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_ALERT_UNITS_MAY_TAKE_DAMAGE">
+			<Text>Units may take damage</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_ALERT_NO_TILE_EFFECTS_OR_YIELDS">
+			<Text>Not providing Tile Effects or Yields</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_ALERT_TURNS_REMAINING">
+			<Text>{1_Turns} {1_Turns: plural 1?Turn; other?Turns;} Remaining</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_SPECIALISTS_ASSIGNED">
+			<Text>{1_Current} of {2_Possible} Specialists Assigned</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_SPECIALISTS">
+			<Text>Specialists</Text>
+		</Row>
+		<Row Tag="LOC_PLOT_TOOLTIP_TERRAIN_WITH_BIOME">
+			<Text>{1_TerrainName} {2_BiomeName}</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_TREE_CIVICS_AQ_MAIN_NAME">
+			<Text>Antiquity Civics</Text>
+		</Row>
+		<Row Tag="LOC_TREE_CIVICS_EX_MAIN_NAME">
+			<Text>Exploration Civics</Text>
+		</Row>
+		<Row Tag="LOC_TREE_CIVICS_MO_MAIN_NAME">
+			<Text>Modern Civics</Text>
+		</Row>
+		<Row Tag="LOC_POLICY_SLOT_NAME">
+			<Text>Policy Slot</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SLOT_NAME">
+			<Text>Tradition Slot</Text>
+		</Row>
+		<Row Tag="LOC_CRISIS_SLOT_NAME">
+			<Text>Crisis Slot</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_REPLACEMENT_NAME">
+			<Text>Replaces {1_civic}</Text>
+		</Row>
+		<!--Attributes-->
+		<Row Tag="LOC_ATTRIBUTE_CULTURAL">
+			<Text>Cultural</Text>
+		</Row>
+		<Row Tag="LOC_ATTRIBUTE_POLITICAL">
+			<Text>Diplomatic</Text>
+		</Row>
+		<Row Tag="LOC_ATTRIBUTE_ECONOMIC">
+			<Text>Economic</Text>
+		</Row>
+		<Row Tag="LOC_ATTRIBUTE_EXPANSIONIST">
+			<Text>Expansionist</Text>
+		</Row>
+		<Row Tag="LOC_ATTRIBUTE_MILITARISTIC">
+			<Text>Militaristic</Text>
+		</Row>
+		<Row Tag="LOC_ATTRIBUTE_SCIENTIFIC">
+			<Text>Scientific</Text>
+		</Row>
+		<Row Tag="LOC_ATTRIBUTE_WILDCARD">
+			<Text>Wildcard</Text>
+		</Row>
+		<Row Tag="LOC_ATTRIBUTE_LEVEL">
+			<Text>{1_AttrName} Attribute Level</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	Generic Civic Modifiers					-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_MOD_TOT_TRADITION_SLOT_DESCRIPTION">
+			<Text>+1 Tradition slot.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_TOT_TRADITION_SLOT_TWO_DESCRIPTION">
+			<Text>+2 Tradition slots.</Text>
+		</Row>
+		<Row Tag="LOC_INNOVATION_LITERACY_NAME">
+			<Text>Literacy</Text>
+		</Row>
+		<Row Tag="LOC_INNOVATION_SOCIAL_CLASS_NAME">
+			<Text>Social Class</Text>
+		</Row>
+	</EnglishText>
+</Database>

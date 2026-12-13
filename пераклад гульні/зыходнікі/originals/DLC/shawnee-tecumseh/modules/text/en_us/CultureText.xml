@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	SHAWNEE							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_EX_SHAWNEE_NAME">
+			<Text>Shawnee Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WYEHI_SIMEKOFI_NAME">
+			<Text>Wiyehi Simekofi</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WYEHI_SIMEKOFI_QUOTE">
+			<Text>"I am the maker of my own destiny."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WYEHI_SIMEKOFI_QUOTE_AUTHOR">
+			<Text>Tecumseh</Text>
+		</Row>
+
+		<Row Tag="LOC_CIVIC_MIYASKA_LATOWEKI_NAME">
+			<Text>Miyaska Latoweki</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MIYASKA_LATOWEKI_QUOTE">
+			<Text>"Our words are to be believed, when we say a thing we stand to it."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MIYASKA_LATOWEKI_QUOTE_AUTHOR">
+			<Text>Kekewepelethy</Text>
+		</Row>
+
+		<Row Tag="LOC_CIVIC_TELWATIKI_NAME">
+			<Text>Telwatiki</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TELWATIKI_QUOTE">
+			<Text>"Annihilation is at hand unless we unite in one common cause against the common foe."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TELWATIKI_QUOTE_AUTHOR">
+			<Text>Tecumseh</Text>
+		</Row>
+
+		<Row Tag="LOC_CIVIC_MALEKI_KINTAKE_NAME">
+			<Text>Maleki Kintake</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MALEKI_KINTAKE_QUOTE">
+			<Text>"Kill no more animals than are necessary to feed and clothe you."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MALEKI_KINTAKE_QUOTE_AUTHOR">
+			<Text>Tenskwatawa</Text>
+		</Row>
+
+		<Row Tag="LOC_NODE_CIVIC_AQ_SHAWNEE_ORIGINS_NAME">
+			<Text>Shawnee Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_SHAWNEE_MODERNIZATION_NAME">
+			<Text>Shawnee Modernization</Text>
+		</Row>
+		<!--Shawnee Unique Traditions-->
+		<Row Tag="LOC_TRADITION_BREAD_DANCE_I_NAME">
+			<Text>Bread Dance I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BREAD_DANCE_I_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_CULTURE][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Farming Towns[/TIP] and [B]+4 [icon:YIELD_FOOD][/B] in [icon:YIELD_TOWNS] Fishing Towns.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BREAD_DANCE_II_NAME">
+			<Text>Bread Dance II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BREAD_DANCE_II_DESCRIPTION">
+			<Text>[B]+8 [icon:YIELD_CULTURE][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Farming Towns[/TIP] and [B]+8 [icon:YIELD_FOOD][/B] in [icon:YIELD_TOWNS] Fishing Towns.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NIWIITIKEEMEKONAAKI_NAME">
+			<Text>Niwiitikeemekonaaki I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NIWIITIKEEMEKONAAKI_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] on the [icon:CITY_RURAL] Mawaskawe Skote for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NIWIITIKEEMEKONAAKI_II_NAME">
+			<Text>Niwiitikeemekonaaki II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NIWIITIKEEMEKONAAKI_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] on the [icon:CITY_RURAL] Mawaskawe Skote for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HELIKHILENAWEWIPE_I_NAME">
+			<Text>Helikhilenawewipe I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HELIKHILENAWEWIPE_I_DESCRIPTION">
+			<Text>[B]+33% [icon:YIELD_DIPLOMACY][/B] towards the initiating and progressing the [icon:PROJECT] Befriend Independent [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]Project[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HELIKHILENAWEWIPE_II_NAME">
+			<Text>Helikhilenawewipe II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HELIKHILENAWEWIPE_II_DESCRIPTION">
+			<Text>[B]+50% [icon:YIELD_DIPLOMACY][/B] towards the initiating and progressing the [icon:PROJECT] Befriend Independent [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]Project[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KAKAWFE_PAFKOTAWETA_NAME">
+			<Text>Kakawfe Pafkotaweta</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KAKAWFE_PAFKOTAWETA_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] and [B]+2 [icon:YIELD_GOLD][/B] for every time a Storm, Flood, or Volcanic Eruption has provided Fertility this [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP], [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP], and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] do not get [icon:DAMAGED] Damaged by Storms.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TAKESIYAKE_YEPEPOKI_NAME">
+			<Text>Takesiyake Yepepoki</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TAKESIYAKE_YEPEPOKI_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_PRODUCTION][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [icon:CITY_UNIMPROVED] Tundra, Desert, and Plains Terrain in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. These numbers are doubled if the tile is also [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable River[/TIP] Terrain.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAWNEE_SYNCRETISM_TOOLTIP">
+			<Text>Strategic Gifts</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAWNEE_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Strategic Gifts I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAWNEE_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_DIPLOMACY][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] adjacent to [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP]. [B]+2 [icon:YIELD_GOLD][/B] per [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAWNEE_SYNCRETISM_MODERN_NAME">
+			<Text>Strategic Gifts II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAWNEE_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_DIPLOMACY][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] adjacent to [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP]. [B]+4 [icon:YIELD_GOLD][/B] per [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+	</EnglishText>
+</Database>

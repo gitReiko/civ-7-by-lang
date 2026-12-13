@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LOADING_CIV_INTRO_TEXT_ICELAND">
+			<Text>From the rugged north, the Icelanders burst forth on dragon-headed ships with Óðinn on their side. No shore is spared the fury of Norse warriors. Their ample spoils adorn longhouse walls, their deeds are made immortal by saga-writers and skalds. Ready your axe and raise your oar – the Viking Age begins.</Text>
+		</Row>
+	</EnglishText>
+	<EnglishText>
+		<Row Tag="LOC_LOADING_CIV_TIPS_TEXT_ICELAND">
+			<Text>The Hugins Drekka Tradition lets the Víkingr Unique Unit pillage and coastal raid within 2 tiles. Sail it up Navigable Rivers and let the raiding begin!</Text>
+		</Row>
+	</EnglishText>
+</Database>

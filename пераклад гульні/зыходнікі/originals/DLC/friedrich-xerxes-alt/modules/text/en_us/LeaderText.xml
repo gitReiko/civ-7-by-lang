@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- Friedrich, Baroque -->
+		<Row Tag="LOC_LEADER_FRIEDRICH_ALT_NAME">
+			<Text>Friedrich, Baroque</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_FRIEDRICH_ALT_DESCRIPTION">
+			<Text>Gain a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] when you capture a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] for the first time. [B]+1 [icon:YIELD_CULTURE] Culture[/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on displayed [icon:NAR_REW_GREATWORK] Great Works. Gain an [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP] in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] when you complete a [TIP:LOC_PEDIA_CONCEPTS_MASTERY_TOOLTIP]Civic Mastery[/TIP], and in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] where you construct a [icon:YIELD_CULTURE] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_FRIEDRICH_ALT_ABILITY_NAME">
+			<Text>Hohenfriedberger Marsch</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_FRIEDRICH_ALT_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gain a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] when you capture a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] for the first time.[LI]+1 [icon:YIELD_CULTURE] Culture per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on displayed [icon:NAR_REW_GREATWORK] Great Works.[LI]Gain an [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP] in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] when you complete a [TIP:LOC_PEDIA_CONCEPTS_MASTERY_TOOLTIP]Civic Mastery[/TIP], and in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] where you construct a [icon:YIELD_CULTURE] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Building[/TIP].[/LIST]</Text>
+		</Row>
+		<!-- Xerxes, the Achaemenid -->
+		<Row Tag="LOC_LEADER_XERXES_ALT_NAME">
+			<Text>Xerxes, the Achaemenid</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_XERXES_ALT_DESCRIPTION">
+			<Text>[B]+1 [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Limit with all other Leaders. [B]+10 [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]Trade Range[/TIP]. Gain [B]50 [icon:YIELD_CULTURE] Culture[/B] and [B]100 [icon:YIELD_GOLD] Gold[/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] when you create a [icon:TRADE_ROUTE] Trade Route or Road. [B]+1 [icon:YIELD_CULTURE] Culture[/B] and [icon:YIELD_GOLD] Gold per Age on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Buildings[/TIP] and [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_XERXES_ALT_ABILITY_NAME">
+			<Text>Silk Road</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_XERXES_ALT_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Limit with all other Leaders.[LI]+10 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]Trade Range[/TIP].[LI]Gain [B]50 [icon:YIELD_CULTURE] Culture[/B] and [B]100 [icon:YIELD_GOLD] Gold[/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] when you create a [icon:TRADE_ROUTE] Trade Route or Road.[LI]+1 [icon:YIELD_CULTURE] Culture and [icon:YIELD_GOLD] Gold per Age on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Buildings[/TIP] and [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP].[/LIST]</Text>
+		</Row>
+	</EnglishText>
+</Database>

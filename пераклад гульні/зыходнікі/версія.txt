@@ -1,0 +1,92 @@
+Civilization VII: 1.5.1.41
+File version: 1, 5, 1, 41, (1334128) (11/13/2026)
+Product version: 1, 5, 1, 41, (1334128) (11/13/2026)
+Steam App ID: 1295660
+Steam Build ID: 26660673
+Steam last updated (UTC): 2026-11-19T17:48:17.0000000+00:00
+Import time (UTC): 2026-12-13T11:45:30.2448430+00:00
+Game directory: C:\Program Files (x86)\Steam\steamapps\common\Sid Meier's Civilization VII
+Files: 1598; XML: 900; VTT: 698
+English: 1164; Russian: 435; multilingual files count in both.
+Depot manifests:
+  1295661: 1775923482240641748
+  1295662: 8192454339750216673
+DLC directories present (not an ownership or activation claim):
+  ada-lovelace
+  ada-lovelace-shell
+  alexander
+  alexander-shell
+  ashoka-himiko-alt
+  ashoka-himiko-alt-shell
+  asia-wonders
+  assyria
+  assyria-shell
+  babylon
+  babylon-shell
+  bolivar
+  bolivar-shell
+  boot-shell
+  bulgaria
+  bulgaria-shell
+  carthage
+  carthage-shell
+  dai-viet
+  dai-viet-shell
+  edward-teach
+  edward-teach-shell
+  elizabeth
+  elizabeth-shell
+  england
+  england-shell
+  friedrich-xerxes-alt
+  friedrich-xerxes-alt-shell
+  gaul
+  gaul-shell
+  genghis-khan
+  genghis-khan-shell
+  gilgamesh
+  gilgamesh-shell
+  goryeo
+  goryeo-shell
+  great-britain
+  great-britain-shell
+  heian
+  heian-shell
+  iceland
+  iceland-shell
+  japan-korea-wonders
+  joseon
+  joseon-shell
+  lakshmibai
+  lakshmibai-shell
+  mountain-natural-wonders
+  napoleon
+  napoleon-alt
+  napoleon-alt-shell
+  napoleon-shell
+  nepal
+  nepal-shell
+  ottomans
+  ottomans-shell
+  pirate-republic
+  pirate-republic-shell
+  qajar
+  qajar-shell
+  sayyida-al-hurra
+  sayyida-al-hurra-shell
+  sengoku
+  sengoku-shell
+  shawnee-tecumseh
+  shawnee-tecumseh-shell
+  silla
+  silla-shell
+  tonga
+  tonga-shell
+  toyotomi-hideyoshi
+  toyotomi-hideyoshi-shell
+  trung-nhi
+  washington
+  washington-shell
+  water-wonders
+  yi-sun-sin
+  yi-sun-sin-shell

@@ -1,0 +1,1646 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- ==================================================	-->
+		<!--	MAIN TREE							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_CIVIC_CHIEFDOM_NAME">
+			<Text>Chiefdom</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHIEFDOM_QUOTE">
+			<Text>"I protect thee with this flame, and I drive away the foe and the sand from thy feet."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHIEFDOM_QUOTE_AUTHOR">
+			<Text>The Book of the Dead</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MYSTICISM_NAME">
+			<Text>Mysticism</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MYSTICISM_QUOTE">
+			<Text>"There is another world, but it is in this one."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MYSTICISM_QUOTE_AUTHOR">
+			<Text>Paul Éluard</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_DISCIPLINE_NAME">
+			<Text>Discipline</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_DISCIPLINE_QUOTE">
+			<Text>"Do nothing which is of no use."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_DISCIPLINE_QUOTE_AUTHOR">
+			<Text>Miyamoto Musashi</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CITIZENSHIP_NAME">
+			<Text>Citizenship</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CITIZENSHIP_QUOTE">
+			<Text>"After the assembly gathered, the elders gave their answer."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CITIZENSHIP_QUOTE_AUTHOR">
+			<Text>The Epic of Gilgamesh</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PHILOSOPHY_NAME">
+			<Text>Philosophy</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PHILOSOPHY_QUOTE">
+			<Text>"The unexamined life is not worth living."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PHILOSOPHY_QUOTE_AUTHOR">
+			<Text>Socrates</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CODE_OF_LAWS_NAME">
+			<Text>Code of Laws</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CODE_OF_LAWS_QUOTE">
+			<Text>"An eye for an eye, a tooth for a tooth."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CODE_OF_LAWS_QUOTE_AUTHOR">
+			<Text>Exodus 21:24</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LITERACY_NAME">
+			<Text>Literacy</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LITERACY_QUOTE">
+			<Text>"God, with such splendid irony, granted me books and night at one touch."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LITERACY_QUOTE_AUTHOR">
+			<Text>Jorge Luis Borges</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_BANNERS_NAME">
+			<Text>Tactics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_BANNERS_QUOTE">
+			<Text>"Those who delight to attack and to display their valour and fealty should be formed in companies."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_BANNERS_QUOTE_AUTHOR">
+			<Text>Sun Tzu</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ORG_MILITARY_NAME">
+			<Text>Organized Military</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ORG_MILITARY_QUOTE">
+			<Text>"An army is a miniature of the society which produces it."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ORG_MILITARY_QUOTE_AUTHOR">
+			<Text>C. L. R. James</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_COMMERCE_NAME">
+			<Text>Commerce</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_COMMERCE_QUOTE">
+			<Text>"The dogs bark, but the caravan moves on."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_COMMERCE_QUOTE_AUTHOR">
+			<Text>Turkish Proverb</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SKILLED_TRADES_NAME">
+			<Text>Skilled Trades</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SKILLED_TRADES_QUOTE">
+			<Text>"Skill is handed down to me from my ancestors in a perpetual line of accumulated wisdom."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SKILLED_TRADES_QUOTE_AUTHOR">
+			<Text>Shuji Nakagawa</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PUBLIC_LIFE_NAME">
+			<Text>Public Life</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PUBLIC_LIFE_QUOTE">
+			<Text>"Remain less interested in who we imagine ourselves to be than in what we can do for one another."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PUBLIC_LIFE_QUOTE_AUTHOR">
+			<Text>Paul Gilroy</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENTERTAINMENT_NAME">
+			<Text>Entertainment</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENTERTAINMENT_QUOTE">
+			<Text>"All the world's a stage, and all the men and women merely players."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENTERTAINMENT_QUOTE_AUTHOR">
+			<Text>William Shakespeare</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_FUTURE_CIVIC_AQ_NAME">
+			<Text>Future Civic</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_FUTURE_CIVIC_AQ_QUOTE">
+			<Text />
+		</Row>
+		<Row Tag="LOC_CIVIC_FUTURE_CIVIC_AQ_AUTHOR">
+			<Text />
+		</Row>
+		<Row Tag="LOC_MOD_AQ_FUTURE_CIVIC_ATTRIBUTE_DESCRIPTION">
+			<Text>[B]+1 [icon:ATTRIBUTE][/B] random [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Attribute[/TIP] Point.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_AQ_FUTURE_CIVIC_BOOST_DESCRIPTION">
+			<Text>A boost for a non-Civilization-unique starting [icon:CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP] in the next [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_AQ_FUTURE_CIVIC_AGE_PROGRESS_DESCRIPTION">
+			<Text>[B]+10 [icon:NOTIFICATION_TEAM_VICTORIOUS][/B] [TIP:LOC_PEDIA_CONCEPTS_AGE_PROGRESS_TOOLTIP]Age Progress[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_AQ_ENTERTAINMENT_CELEBRATION_VP_DESCRIPTION">
+			<Text>[B]+2 [icon:CULTURE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] for [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_AQ_SKILLED_TRADES_GDP_IMPORTED_RESOURCES_DESCRIPTION">
+			<Text>[B]+1 [icon:ECONOMIC_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] per turn for imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] (not [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]).</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	MODIFIER STRINGS							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_MOD_CODE_OF_LAWS_REVEAL_CIV_CULTURE_TREE_DESCRIPTION">
+			<Text>Unlocks Civilization Unique [icon:CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civics Tree[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_PANTHEON_UNLOCK_DESCRIPTION">
+			<Text>Unlocks founding a [icon:NAR_REW_RELIGION] [TIP:LOC_PEDIA_CONCEPTS_PANTHEON_TOOLTIP]Pantheon[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_DISCIPLINE_FREE_COMMANDER_DESCRIPTION">
+			<Text>Gain a free [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commander[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_AQ_FREE_MERCHANT_DESCRIPTION">
+			<Text>Gain a free [icon:UNIT_MERCHANT] Merchant.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_AQ_TRADITION_SLOT_DESCRIPTION">
+			<Text>[B]+1 [icon:NAR_REW_TRADITION_SLOT] Social Policy Slot[/B].</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	TRADITIONS							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TRADITION_DIPLOMACY_FAVOR_ACCRUE_DESCRIPTION">
+			<Text>+25% [icon:RELATIONSHIP] [TIP:LOC_PEDIA_CONCEPTS_RELATIONSHIP_TOOLTIP]Relationship[/TIP] gained for supporting Diplomatic Actions.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CASTES_NAME">
+			<Text>Castes</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CASTES_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CHARISMATIC_LEADER_NAME">
+			<Text>Charismatic Leader</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CHARISMATIC_LEADER_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on the [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CITY_GUARD_NAME">
+			<Text>City Guard</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CITY_GUARD_PREVIEW">
+			<Text>+{1_Amount} City Guard</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CITY_GUARD_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CLAN_NETWORKS_NAME">
+			<Text>Clan Networks</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CLAN_NETWORKS_DESCRIPTION">
+			<Text>[B]+20% [icon:GROWTH_RATE][/B] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] with a Growing Focus.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_COINAGE_NAME">
+			<Text>Coinage</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_COINAGE_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] for each imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP]. [B]+1 [icon:Action_Move] Movement[/B] for [icon:UNIT_MERCHANT] Merchants.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_COMMODITIES_NAME">
+			<Text>Commodities</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_COMMODITIES_DESCRIPTION">
+			<Text>[B]+1 [icon:RADIAL_RESOURCES][/B] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CONSCRIPTION_NAME">
+			<Text>Conscription</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CONSCRIPTION_DESCRIPTION">
+			<Text>[B]-1 [icon:YIELD_GOLD][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] for Units.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DRAMA_AND_POETRY_NAME">
+			<Text>Drama and Poetry</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DRAMA_AND_POETRY_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP]. [B]+20% [icon:YIELD_PRODUCTION][/B] towards constructing [icon:CITY_BUILDING_LIST] Culture Buildings.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DRILLS_NAME">
+			<Text>Drills</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DRILLS_DESCRIPTION">
+			<Text>[B]+30% [icon:YIELD_PRODUCTION][/B] towards training Infantry and [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ETHICS_NAME">
+			<Text>Ethics</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ETHICS_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] from [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP]. [B]+1 [icon:YIELD_HAPPINESS][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] on [icon:SPECIALIST] Specialists.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HONOR_NAME">
+			<Text>Honor</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HONOR_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:INDEPENDENT_POWER] [TIP:LOC_PEDIA_CONCEPTS_INDEPENDENT_POWER_TOOLTIP]Independent Powers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HOSPITALITY_NAME">
+			<Text>Hospitality</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HOSPITALITY_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_CULTURE][/B] for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LITERATURE_NAME">
+			<Text>Literature</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LITERATURE_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Buildings[/TIP]. [B]+20% [icon:YIELD_PRODUCTION][/B] towards constructing [icon:CITY_BUILDING_LIST] Science Buildings.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MEDICINE_NAME">
+			<Text>Medicine</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MEDICINE_DESCRIPTION">
+			<Text>Units gain +5 Healing.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ORATORY_NAME">
+			<Text>Oratory</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ORATORY_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_DIPLOMACY][/B] per turn.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRIESTHOOD_NAME">
+			<Text>Priesthood</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRIESTHOOD_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_GOLD][/B] in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RITES_AND_RITUALS_NAME">
+			<Text>Rites and Rituals</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RITES_AND_RITUALS_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SCHOLARS_NAME">
+			<Text>Scholars</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SCHOLARS_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] from [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP]. [B]+1 [icon:YIELD_HAPPINESS][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] on [icon:SPECIALIST] Specialists.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SURVEY_NAME">
+			<Text>Survey</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SURVEY_DESCRIPTION">
+			<Text>Scouts gain [B]+1 [icon:Action_Move] Movement[/B] and [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TOOL_MAKING_NAME">
+			<Text>Tool Making</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TOOL_MAKING_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_PRODUCTION][/B] and [icon:YIELD_SCIENCE] on the [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP].</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	Government Traditions					-->
+		<!-- ==================================================	-->
+		<!-- Classical Republic -->
+		<Row Tag="LOC_TRADITION_YAXCHE_NAME">
+			<Text>Yaxche</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_YAXCHE_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] on [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_POIEISIS_NAME">
+			<Text>Poiesis</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_POIEISIS_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] on displayed [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP] in Joyous [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], or [B]+2 [icon:YIELD_CULTURE][/B] in Ecstatic Settlements.</Text>
+		</Row>
+		<!-- Despotism -->
+		<Row Tag="LOC_TRADITION_COMMANDERIES_NAME">
+			<Text>Commanderies</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_COMMANDERIES_DESCRIPTION">
+			<Text>[B]+20% [icon:YIELD_GOLD][/B] towards upgrading Units.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FAJIA_NAME">
+			<Text>Fajia</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FAJIA_DESCRIPTION">
+			<Text>[B]+1[/B] War Support on Wars you Declare.</Text>
+		</Row>
+		<!-- Oligarchy -->
+		<Row Tag="LOC_TRADITION_ANNONA_NAME">
+			<Text>Annona</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ANNONA_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_FOOD][/B] on Food Warehouse Buildings in Happy or happier [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], or +2 in Joyous or happier Settlements.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HANGJIAO_NAME">
+			<Text>Hangjiao</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HANGJIAO_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_PRODUCTION][/B] on Production Warehouse Buildings in Happy or happier [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], or +2 in Joyous or happier Settlements.</Text>
+		</Row>
+		<!-- Mexico Government Traditions -->
+		<Row Tag="LOC_TRADITION_MURALISMO_I_NAME">
+			<Text>Muralismo I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MURALISMO_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	CRISIS POLICIES					-->
+		<!-- ==================================================	-->
+		<!-- Invasion Crisis -->
+		<Row Tag="LOC_TRADITION_BANDITRY_NAME">
+			<Text>Banditry</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BANDITRY_DESCRIPTION">
+			<Text>[B]-5 [icon:YIELD_GOLD][/B] for each imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BARBARIAN_MERCENARIES_NAME">
+			<Text>Barbarian Mercenaries</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BARBARIAN_MERCENARIES_DESCRIPTION">
+			<Text>[B]+100% [icon:YIELD_GOLD][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DECENTRALIZATION_NAME">
+			<Text>Decentralization</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DECENTRALIZATION_DESCRIPTION">
+			<Text>[B]-75% [icon:YIELD_GOLD][/B] and [icon:YIELD_FOOD] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] with a Specialization.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_INFERIOR_TACTICS_NAME">
+			<Text>Inferior Tactics</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_INFERIOR_TACTICS_DESCRIPTION">
+			<Text>[B]-6 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:INDEPENDENT_POWER] [TIP:LOC_PEDIA_CONCEPTS_INDEPENDENT_POWER_TOOLTIP]Independent Powers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_REBELLIOUS_COMMANDERS_NAME">
+			<Text>Rebellious Commanders</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_REBELLIOUS_COMMANDERS_DESCRIPTION">
+			<Text>[B]-1 [icon:YIELD_HAPPINESS][/B] in all [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for each [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TRIBUTE_NAME">
+			<Text>Tribute</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TRIBUTE_DESCRIPTION">
+			<Text>[B]-10 [icon:YIELD_GOLD][/B] for each [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<!-- Plague Crisis -->
+		<Row Tag="LOC_TRADITION_HEALING_CULTS_NAME">
+			<Text>Healing Cults</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HEALING_CULTS_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_HAPPINESS][/B] on Altars in [TIP:LOC_PEDIA_CONCEPTS_INFECTED_TOOLTIP]Infected[/TIP] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] but [B]-10 [icon:YIELD_GOLD][/B] on Altars.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PROGNOSIS_NAME">
+			<Text>Prognosis</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PROGNOSIS_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Buildings[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_INFECTED_TOOLTIP]Infected[/TIP] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] but [B]-4 [icon:YIELD_GOLD][/B] on [icon:CITY_BUILDING_LIST] Science Buildings.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MIASMA_NAME">
+			<Text>Miasma</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MIASMA_DESCRIPTION">
+			<Text>Gain [B]1 [icon:UNIT_MIGRANT] Migrant[/B] when a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] is [TIP:LOC_PEDIA_CONCEPTS_INFECTED_TOOLTIP]Infected[/TIP] but [B]-25% [icon:GROWTH_RATE][/B] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP] in [icon:YIELD_CITIES] Cities.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PROSECUTE_APOSTATES_NAME">
+			<Text>Prosecute Apostates</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PROSECUTE_APOSTATES_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_HAPPINESS][/B] in [TIP:LOC_PEDIA_CONCEPTS_INFECTED_TOOLTIP]Infected[/TIP] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with a [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP] [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]Stationed[/TIP] but [B]-5 [icon:YIELD_HAPPINESS][/B] in Settlements with no Altar.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RECRUITMENT_SHORTFALLS_NAME">
+			<Text>Recruitment Shortfalls</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RECRUITMENT_SHORTFALLS_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] but -15 Healing on all Units.</Text>
+		</Row>
+		<!-- Loyalty Crisis -->
+		<Row Tag="LOC_TRADITION_REPUBLIC_UNHAPPINESS_NAME">
+			<Text>Poleis</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_REPUBLIC_UNHAPPINESS_DESCRIPTION">
+			<Text>[B]-6 [icon:YIELD_HAPPINESS][/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] more than 9 tiles away from your [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DESPOTISM_UNHAPPINESS_NAME">
+			<Text>Zhuhou</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DESPOTISM_UNHAPPINESS_DESCRIPTION">
+			<Text>[B]-6 [icon:YIELD_HAPPINESS][/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] without a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_WALL_TOOLTIP]Wall[/TIP] Fortification.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OLIGARCHY_UNHAPPINESS_NAME">
+			<Text>Decadence</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OLIGARCHY_UNHAPPINESS_DESCRIPTION">
+			<Text>[B]-6 [icon:YIELD_HAPPINESS][/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with unfilled [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_INCOMPETENT_MINISTERS_NAME">
+			<Text>Incompetent Ministers</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_INCOMPETENT_MINISTERS_DESCRIPTION">
+			<Text>[B]-1 [icon:YIELD_DIPLOMACY][/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] you founded.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SUPPRESS_LOCAL_TRADITIONS_NAME">
+			<Text>Suppress Local Traditions</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SUPPRESS_LOCAL_TRADITIONS_DESCRIPTION">
+			<Text>[B]-3 [icon:YIELD_HAPPINESS][/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] you did not found.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AMBITIOUS_GOVERNORS_NAME">
+			<Text>Ambitious Governors</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AMBITIOUS_GOVERNORS_DESCRIPTION">
+			<Text>[B]-6 [icon:YIELD_HAPPINESS][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PROVINCIAL_SCORN_NAME">
+			<Text>Provincial Scorn</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PROVINCIAL_SCORN_DESCRIPTION">
+			<Text>[B]-6 [icon:YIELD_HAPPINESS][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CAPITAL_UNHAPPINESS_NAME">
+			<Text>Independent Nobility</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CAPITAL_UNHAPPINESS_DESCRIPTION">
+			<Text>[B]-10 [icon:YIELD_HAPPINESS][/B] in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LOYALTY_SETTLEMENT_CAP_NAME">
+			<Text>Stagnation</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LOYALTY_SETTLEMENT_CAP_DESCRIPTION">
+			<Text>[B]-1 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP].</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	GOVERNMENTS							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_GOVERNMENT_CLASSICAL_REPUBLIC_NAME">
+			<Text>Classical Republic</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_CLASSICAL_REPUBLIC_DESCRIPTION">
+			<Text>This [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP] grants you a choice between these effects during a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_CLASSICAL_REPUBLIC_PASSIVE_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] Culture in Happy or happier Settlements. +4 additional [icon:YIELD_CULTURE] Culture in Joyous or happier Cities.</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_CLASSICAL_REPUBLIC_CELEBRATION_NAME">
+			<Text>We Love The Assembly Day!</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_DESPOTISM_NAME">
+			<Text>Despotism</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_DESPOTISM_DESCRIPTION">
+			<Text>This [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP] grants you a choice between these effects during a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_DESPOTISM_PASSIVE_DESCRIPTION">
+			<Text>+2 [icon:YIELD_SCIENCE] Science for each conquered Settlement. Unhappiness causes -3% reduction in Yields in your Settlements per point of negative [icon:YIELD_HAPPINESS] Happiness (usually -5%).</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_DESPOTISM_CELEBRATION_NAME">
+			<Text>We Love The Tyrant Day!</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_OLIGARCHY_NAME">
+			<Text>Oligarchy</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_OLIGARCHY_DESCRIPTION">
+			<Text>This [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP] grants you a choice between these effects during a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_OLIGARCHY_PASSIVE_DESCRIPTION">
+			<Text>+10% [icon:YIELD_PRODUCTION] Production towards Buildings. +10% [icon:YIELD_GOLD] Gold towards purchasing Warehouses in Fishing and Farming Towns.</Text>
+		</Row>
+		<Row Tag="LOC_GOVERNMENT_OLIGARCHY_CELEBRATION_NAME">
+			<Text>We Love The Council Day!</Text>
+		</Row>
+		<!-- Mexico Revolucion Passive -->
+		<Row Tag="LOC_GOVERNMENT_REVOLUCION_AQ_PASSIVE_DESCRIPTION">
+			<Text>+2 [icon:YIELD_HAPPINESS] Happiness in Cities for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	Time-Tested Civics Tree					-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_AQ_NAME">
+			<Text>Antiquity Test of Time</Text>
+		</Row>
+		<Row Tag="LOC_TREE_CIVICS_AQ_CIV_NAME">
+			<Text>{1_Civilization_Adjective} Antiquity Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_ORIGINS_QUOTE">
+			<Text>"There will be time to prepare a face to meet the faces that you meet; there will be time to murder and create."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_ORIGINS_AUTHOR">
+			<Text>T. S. Eliot</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_FOUNDATION_NAME">
+			<Text>Foundation</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_CIV_FOUNDATION_NAME">
+			<Text>{1_Civilization_Adjective} Foundation</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_FOUNDATION_QUOTE">
+			<Text>"The whole wild woods are teeming with the sweet breath of the morn."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_FOUNDATION_AUTHOR">
+			<Text>Liliʻuokalani</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_SYNCRETISM_CHOICE_NAME">
+			<Text>Syncretism</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_ATTRIBUTE_SYNCRETISM_CHOICE_QUOTE">
+			<Text>"Syncretism is the borrowing, affirmation, or integration of concepts, symbols, or practices of one Tradition into another."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AQ_ATTRIBUTE_SYNCRETISM_CHOICE_AUTHOR">
+			<Text>Judith Berling</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	Time-Tested Civic Tree Modifiers				-->
+		<!-- ==================================================	-->
+		<!-- ========== Culture ========== -->
+		<!-- ========== Diplomatic ========== -->
+		<!-- ========== Economic ========== -->
+		<!-- ========== Expansionist ========== -->
+		<Row Tag="LOC_CIVIC_AQ_ATTRIBUTE_EXPANSIONIST_SPECIALIST_CAP_INCREASE_DESCRIPTION">
+			<Text>[B]+1 [icon:SPECIALIST][/B] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for this [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<!-- ========== Militaristic ========== -->
+		<!-- ========== Scientific ========== -->
+		<!-- ==================================================	-->
+		<!--	Time-Tested Traditions						-->
+		<!-- ==================================================	-->
+		<!-- Antiquity -->
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_CULTURAL_01_NAME">
+			<Text>Enlightened Rule</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_CULTURAL_01_DESCRIPTION">
+			<Text>[B]+15% [icon:YIELD_PRODUCTION][/B] towards constructing [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_DIPLOMATIC_01_HAPPINESS_NAME">
+			<Text>Priestly Class</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_DIPLOMATIC_01_HAPPINESS_DESCRIPTION">
+			<Text>[icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP] cost no [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_DIPLOMATIC_01_INFLUENCE_NAME">
+			<Text>Emissaries</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_DIPLOMATIC_01_INFLUENCE_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_DIPLOMACY][/B] towards initiating [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP]. [B]+1 [icon:YIELD_GOLD][/B] from active [icon:ENDEAVOR] Endeavors you started or supported.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_ECONOMIC_01_NAME">
+			<Text>Merchant Class</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_ECONOMIC_01_DESCRIPTION">
+			<Text>[B]+1 [icon:RADIAL_RESOURCES][/B] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Gold Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_EXPANSIONIST_01_NAME">
+			<Text>Fractal Cities</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_EXPANSIONIST_01_DESCRIPTION">
+			<Text>[B]+10% [icon:YIELD_PRODUCTION][/B] towards constructing and [B]+10% [icon:YIELD_GOLD][/B] towards purchasing [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_MILITARISTIC_01_NAME">
+			<Text>Warrior Class</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_MILITARISTIC_01_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_PRODUCTION][/B] towards training all [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commanders[/TIP]. [B]+1 [icon:YIELD_GOLD][/B] for every Unit packed into [icon:UNIT_ARMY_COMMANDER] Commanders.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_SCIENTIFIC_01_NAME">
+			<Text>Experimentation</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AQ_ATTRIBUTE_SCIENTIFIC_01_DESCRIPTION">
+			<Text>[B]+5% [icon:YIELD_PRODUCTION][/B] towards [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] for every [TIP:LOC_PEDIA_CONCEPTS_MASTERY_TOOLTIP]Tech Mastery[/TIP] completed in an [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	AKSUM										-->
+		<!-- ==================================================	-->
+		<!-- Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_AKSUM_NAME">
+			<Text>Aksumite Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PERIPLUS_OF_THE_ERYTHRAEAN_SEA_NAME">
+			<Text>Periplus of the Erythraean Sea</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PERIPLUS_OF_THE_ERYTHRAEAN_SEA_QUOTE">
+			<Text>"To that place all the ivory is brought."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PERIPLUS_OF_THE_ERYTHRAEAN_SEA_QUOTE_AUTHOR">
+			<Text>The Periplus of the Erythraean Sea</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MONUMENTUM_ADULITANUM_NAME">
+			<Text>Monumentum Adulitanum</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MONUMENTUM_ADULITANUM_QUOTE">
+			<Text>"I set up here this throne and consecrated it to Ares."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MONUMENTUM_ADULITANUM_QUOTE_AUTHOR">
+			<Text>Monumentum Adulitanum</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_BOOK_OF_THE_HIMYARITES_NAME">
+			<Text>Book of the Himyarites</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_BOOK_OF_THE_HIMYARITES_QUOTE">
+			<Text>"Africa will write its own history, and in both north and south it will be a history of glory and dignity."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_BOOK_OF_THE_HIMYARITES_QUOTE_AUTHOR">
+			<Text>Patrice Lumumba</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_AKSUM_RENAISSANCE_NAME">
+			<Text>Aksumite Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_AKSUM_MODERNIZATION_NAME">
+			<Text>Aksumite Modernization</Text>
+		</Row>
+		<!-- Aksum Traditions -->
+		<Row Tag="LOC_TRADITION_PORT_OF_NATIONS_I_NAME">
+			<Text>Port of Nations I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PORT_OF_NATIONS_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] for every active [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP]. [B]+100% [icon:TRADE_INCOME][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]Trade Income[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PORT_OF_NATIONS_II_NAME">
+			<Text>Port of Nations II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PORT_OF_NATIONS_II_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] for every active [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP]. [B]+200% [icon:TRADE_INCOME][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]Trade Income[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PORT_OF_NATIONS_TOOLTIP">
+			<Text>Port of Nations</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_THRONE_OF_MY_FATHERS_NAME">
+			<Text>Throne Of My Fathers</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_THRONE_OF_MY_FATHERS_DESCRIPTION">
+			<Text>[B]+15% [icon:YIELD_GOLD][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] adjacent to Coast. Gain [icon:YIELD_CULTURE] equal to 25% of your [icon:TRADE_INCOME] [TIP:LOC_PEDIA_CONCEPTS_TRADE_INCOME_TOOLTIP]Trade Income[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAY_THIS_PLEASE_THE_PEOPLE_I_NAME">
+			<Text>May This Please The People I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAY_THIS_PLEASE_THE_PEOPLE_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] on or adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAY_THIS_PLEASE_THE_PEOPLE_II_NAME">
+			<Text>May This Please The People II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAY_THIS_PLEASE_THE_PEOPLE_II_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_CULTURE][/B] on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] on or adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAY_THIS_PLEASE_THE_PEOPLE_TOOLTIP">
+			<Text>May This Please The People</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKSUM_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Incense Road I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKSUM_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_PRODUCTION][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every active [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP]. [icon:TRADE_ROUTE] Trade Routes gain [B]+2 [icon:Action_Showall][/B] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP] and cannot be Pillaged.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKSUM_SYNCRETISM_MODERN_NAME">
+			<Text>Incense Road II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKSUM_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_PRODUCTION][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every active [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP]. [icon:TRADE_ROUTE] Trade Routes gain [B]+2 [icon:Action_Showall][/B] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP] and cannot be Pillaged.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKSUM_SYNCRETISM_TOOLTIP">
+			<Text>Incense Road</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	EGYPT										-->
+		<!-- ==================================================	-->
+		<!-- Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_EGYPT_NAME">
+			<Text>Egyptian Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ARRIVAL_OF_HAPI_NAME">
+			<Text>Arrival of Hapi</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ARRIVAL_OF_HAPI_QUOTE">
+			<Text>"The River begins to rise when other Rivers diminish and begins to subside just when other Rivers increase."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ARRIVAL_OF_HAPI_QUOTE_AUTHOR">
+			<Text>Ibn Battuta</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SCALES_OF_ANUBIS_NAME">
+			<Text>Scales of Anubis</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SCALES_OF_ANUBIS_QUOTE">
+			<Text>"The god Anubis said: Pass, thou, for thou knowest the names."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SCALES_OF_ANUBIS_QUOTE_AUTHOR">
+			<Text>The Book of the Dead</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LIGHT_OF_AMUN_RA_NAME">
+			<Text>Light of Amun-Ra</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LIGHT_OF_AMUN_RA_QUOTE">
+			<Text>"Behold, thou image of gold, thou lord of terror; thou rollest along and art renewed day by day."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LIGHT_OF_AMUN_RA_QUOTE_AUTHOR">
+			<Text>The Book of the Dead</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_EGYPT_RENAISSANCE_NAME">
+			<Text>Egyptian Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_EGYPT_MODERNIZATION_NAME">
+			<Text>Egyptian Modernization</Text>
+		</Row>
+		<!-- Egypt Traditions -->
+		<Row Tag="LOC_TRADITION_AKHET_I_NAME">
+			<Text>Akhet I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKHET_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKHET_II_NAME">
+			<Text>Akhet II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKHET_II_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_FOOD][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AKHET_TOOLTIP">
+			<Text>Akhet</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RICHES_OF_THE_DUAT_NAME">
+			<Text>Riches of the Duat</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RICHES_OF_THE_DUAT_DESCRIPTION">
+			<Text>[B]+10% [icon:YIELD_PRODUCTION][/B] towards constructing [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP], doubled when constructed in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with [icon:YIELD_CITIES] City Centers in Desert Terrain. [B]+2 [icon:YIELD_PRODUCTION][/B] on [icon:WONDER] Wonders on Desert.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KEMET_I_NAME">
+			<Text>Kemet I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KEMET_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KEMET_II_NAME">
+			<Text>Kemet II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KEMET_II_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_CULTURE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KEMET_TOOLTIP">
+			<Text>Kemet</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EGYPT_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Golden Horus I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EGYPT_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] on [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP], doubled on Antiquity [icon:WONDER] Wonders.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EGYPT_SYNCRETISM_MODERN_NAME">
+			<Text>Golden Horus II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EGYPT_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] on [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP], doubled on Antiquity [icon:WONDER] Wonders.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EGYPT_SYNCRETISM_TOOLTIP">
+			<Text>Golden Horus</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	GREECE										-->
+		<!-- ==================================================	-->
+		<!-- Greece Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_GREECE_NAME">
+			<Text>Greek Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CLASSICAL_ORDERS_NAME">
+			<Text>Classical Orders</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CLASSICAL_ORDERS_QUOTE">
+			<Text>"The architect must not only understand drawing, but music."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CLASSICAL_ORDERS_QUOTE_AUTHOR">
+			<Text>Vitruvius</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AGOGE_NAME">
+			<Text>Agoge</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AGOGE_QUOTE">
+			<Text>"If you think that I rely on numbers, then all Greece is not sufficient. If on men's valor, then this number will do."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AGOGE_QUOTE_AUTHOR">
+			<Text>Leonidas</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EKKLESIA_NAME">
+			<Text>Ekklesia</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EKKLESIA_QUOTE">
+			<Text>"The administration is in the hands of the many and not of the few."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EKKLESIA_QUOTE_AUTHOR">
+			<Text>Pericles</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THALASSOCRACY_NAME">
+			<Text>Thalassocracy</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THALASSOCRACY_QUOTE">
+			<Text>"Through the music of the languid hours, they hear like Ocean on a western beach the surge and thunder of the Odyssey."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THALASSOCRACY_QUOTE_AUTHOR">
+			<Text>Andrew Lang</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SYMMACHIA_NAME">
+			<Text>Symmachia</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SYMMACHIA_QUOTE">
+			<Text>"Right, as the world goes, is only in question between equals in power, while the strong do what they can and the weak suffer what they must."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SYMMACHIA_QUOTE_AUTHOR">
+			<Text>Thucydides</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_GREECE_RENAISSANCE_NAME">
+			<Text>Greek Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_GREECE_MODERNIZATION_NAME">
+			<Text>Greek Modernization</Text>
+		</Row>
+		<!-- Greece Traditions -->
+		<Row Tag="LOC_TRADITION_XENIA_I_NAME">
+			<Text>Xenia I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XENIA_I_DESCRIPTION">
+			<Text>[B]+50% [icon:YIELD_DIPLOMACY][/B] towards initiating and progressing the Befriend Independent [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]Project[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XENIA_II_NAME">
+			<Text>Xenia II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XENIA_II_DESCRIPTION">
+			<Text>[B]+50% [icon:YIELD_DIPLOMACY][/B] towards initiating and progressing the Befriend Independent [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]Project[/TIP]. [B]+4 [icon:YIELD_CULTURE][/B] for each [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XENIA_TOOLTIP">
+			<Text>Xenia</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATEGOI_NAME">
+			<Text>Strategoi</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATEGOI_DESCRIPTION">
+			<Text>[B]+1 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP] for each [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATEGOI_PREVIEW">
+			<Text>+{1_Amount} Strategoi</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DELIAN_LEAGUE_I_NAME">
+			<Text>Delian League I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DELIAN_LEAGUE_I_DESCRIPTION">
+			<Text>[B]+30% [icon:YIELD_DIPLOMACY][/B] towards initiating [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DELIAN_LEAGUE_II_NAME">
+			<Text>Delian League II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DELIAN_LEAGUE_II_DESCRIPTION">
+			<Text>[B]+50% [icon:YIELD_DIPLOMACY][/B] towards initiating and supporting [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PELOPONNESIAN_LEAGUE_I_NAME">
+			<Text>Peloponnesian League I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PELOPONNESIAN_LEAGUE_I_DESCRIPTION">
+			<Text>[B]+30% [icon:YIELD_DIPLOMACY][/B] towards initiating [icon:SANCTIONS] [TIP:LOC_PEDIA_CONCEPTS_SANCTION_TOOLTIP]Sanctions[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PELOPONNESIAN_LEAGUE_II_NAME">
+			<Text>Peloponnesian League II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PELOPONNESIAN_LEAGUE_II_DESCRIPTION">
+			<Text>[B]+50% [icon:YIELD_DIPLOMACY][/B] towards initiating [icon:SANCTIONS] [TIP:LOC_PEDIA_CONCEPTS_SANCTION_TOOLTIP]Sanctions[/TIP] and [icon:ESPIONAGE] [TIP:LOC_PEDIA_CONCEPTS_ESPIONAGE_TOOLTIP]Espionage Actions[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREECE_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Hellenism I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREECE_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_HAPPINESS][/B] and [icon:YIELD_PRODUCTION] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for each [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREECE_SYNCRETISM_MODERN_NAME">
+			<Text>Hellenism II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREECE_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] and [icon:YIELD_PRODUCTION] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for each [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREECE_SYNCRETISM_TOOLTIP">
+			<Text>Hellenism</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	HAN											-->
+		<!-- ==================================================	-->
+		<!-- Han Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_HAN_NAME">
+			<Text>Han Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ZHI_NAME">
+			<Text>Zhi</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ZHI_QUOTE">
+			<Text>"I do not open up the truth to one who is not eager to get knowledge."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ZHI_QUOTE_AUTHOR">
+			<Text>Confucius</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LI_NAME">
+			<Text>Li</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LI_QUOTE">
+			<Text>"Always and in everything let there be reverence."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LI_QUOTE_AUTHOR">
+			<Text>The Book of Rites</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_YI_NAME">
+			<Text>Yi</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_YI_QUOTE">
+			<Text>"Riches and honors acquired by unrighteousness are to me as a floating cloud."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_YI_QUOTE_AUTHOR">
+			<Text>Confucius</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_REN_NAME">
+			<Text>Ren</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_REN_QUOTE">
+			<Text>"Looked at from a distance, the scholar appears stern; when approached, he is mild; when he is heard to speak, his language is firm."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_REN_QUOTE_AUTHOR">
+			<Text>Confucius</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_HAN_RENAISSANCE_NAME">
+			<Text>Han Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_HAN_MODERNIZATION_NAME">
+			<Text>Han Modernization</Text>
+		</Row>
+		<!-- Han Modifier Strings -->
+		<!-- N/A -->
+		<!-- Han Traditions -->
+		<Row Tag="LOC_TRADITION_FENGHUO_NAME">
+			<Text>Fenghuo I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FENGHUO_DESCRIPTION">
+			<Text>[B]+1 [icon:Action_Move] Movement[/B] and [B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Fortification Buildings[/TIP] and [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] in your territory. [B]+2 [icon:YIELD_GOLD][/B] on [icon:CITY_BUILDING_LIST] Fortification Buildings and [icon:CITY_RURAL] Improvements.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FENGHUO_II_NAME">
+			<Text>Fenghuo II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FENGHUO_II_DESCRIPTION">
+			<Text>[B]+1 [icon:Action_Move] Movement[/B] and [B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Fortification Buildings[/TIP] and [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] in your territory. [B]+3 [icon:YIELD_GOLD][/B] on [icon:CITY_BUILDING_LIST] Fortification Buildings and [icon:CITY_RURAL] Improvements.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FENGHUO_PREVIEW">
+			<Text>+{1} Fenghuo</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XUMIN_ZHAO_NAME">
+			<Text>Xumin Zhao</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XUMIN_ZHAO_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP]. [B]+1 [icon:YIELD_DIPLOMACY][/B] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XIU_TAIXUE_NAME">
+			<Text>Xiu Taixue</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_XIU_TAIXUE_DESCRIPTION">
+			<Text>[icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Buildings[/TIP] gain a [B]+1 [icon:YIELD_SCIENCE][/B] Adjacency for [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JU_XIAN_NAME">
+			<Text>Ju Xian I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JU_XIAN_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] from [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JU_XIAN_II_NAME">
+			<Text>Ju Xian II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JU_XIAN_II_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] from [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP]. [B]+10% [icon:YIELD_SCIENCE][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAN_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Capable Rule I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAN_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAN_SYNCRETISM_MODERN_NAME">
+			<Text>Capable Rule II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAN_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAN_SYNCRETISM_TOOLTIP">
+			<Text>Capable Rule</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	KHMER										-->
+		<!-- ==================================================	-->
+		<!-- Khmer Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_KHMER_NAME">
+			<Text>Khmer Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MOUSONG_NAME">
+			<Text>Mousong</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MOUSONG_QUOTE">
+			<Text>"Rain fell like crystal, swelling the River and giving life to the forest, on the bodies of the young and old alike."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MOUSONG_QUOTE_AUTHOR">
+			<Text>Moni Mekhala and Ream Eyso</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AMNACH_NAME">
+			<Text>Amnach</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AMNACH_QUOTE">
+			<Text>"The king's fire was like the moon, and his enemies drooped to the ground like lotuses at night."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AMNACH_QUOTE_AUTHOR">
+			<Text>Preah Khan Inscription</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHAKRAVARTI_NAME">
+			<Text>Chakravarti</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHAKRAVARTI_QUOTE">
+			<Text>"Live with the Dhamma as your island, the Dhamma as your refuge, with nothing else as your refuge."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHAKRAVARTI_QUOTE_AUTHOR">
+			<Text>The Cakkavatti Sutta</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_KHMER_RENAISSANCE_NAME">
+			<Text>Khmer Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_KHMER_MODERNIZATION_NAME">
+			<Text>Khmer Modernization</Text>
+		</Row>
+		<!--Khmer Unique Traditions-->
+		<Row Tag="LOC_TRADITION_PITHI_CHRAT_TOOLTIP">
+			<Text>Pithi Chrat</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PITHI_CHRAT_I_NAME">
+			<Text>Pithi Chrat I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PITHI_CHRAT_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_FOOD][/B] on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_FLOODPLAINS_TOOLTIP]Floodplains[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], but [B]-5 [icon:YIELD_FOOD][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] other than your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PITHI_CHRAT_II_NAME">
+			<Text>Pithi Chrat II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PITHI_CHRAT_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_FLOODPLAINS_TOOLTIP]Floodplains[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], but [B]-10 [icon:YIELD_FOOD][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] other than your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BON_OM_TOUK_NAME">
+			<Text>Bon Om Touk</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BON_OM_TOUK_DESCRIPTION">
+			<Text>[icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Buildings[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] gain an adjacency for [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_FLOODPLAINS_TOOLTIP]Floodplains[/TIP]. [B]+3 [icon:NAR_REW_GREATWORK][/B] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] Slots on the [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KAMBU_MERA_TOOLTIP">
+			<Text>Kambu-Mera</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KAMBU_MERA_I_NAME">
+			<Text>Kambu-Mera I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KAMBU_MERA_I_DESCRIPTION">
+			<Text>[B]+50% [icon:YIELD_FOOD][/B] and [icon:YIELD_HAPPINESS] towards maintaining [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KAMBU_MERA_II_NAME">
+			<Text>Kambu-Mera II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KAMBU_MERA_II_DESCRIPTION">
+			<Text>[B]+100% [icon:YIELD_FOOD][/B] and [icon:YIELD_HAPPINESS] towards maintaining [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP]. [B]+1 [icon:SPECIALIST][/B] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KHMER_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Varna I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KHMER_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KHMER_SYNCRETISM_MODERN_NAME">
+			<Text>Varna II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KHMER_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] and [icon:YIELD_SCIENCE] on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KHMER_SYNCRETISM_TOOLTIP">
+			<Text>Varna</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	MAURYA										-->
+		<!-- ==================================================	-->
+		<!-- Maurya Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_MAURYA_NAME">
+			<Text>Mauryan Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ACHARYA_NAME">
+			<Text>Acharya</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ACHARYA_QUOTE">
+			<Text>"Those who know true wisdom are one with Thee, O God."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ACHARYA_QUOTE_AUTHOR">
+			<Text>Vishnu Purana</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_VYUHAM_NAME">
+			<Text>Vyuham</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_VYUHAM_QUOTE">
+			<Text>"For those who are born, death is certain, and for those who are dead, birth is certain."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_VYUHAM_QUOTE_AUTHOR">
+			<Text>The Mahābhārata</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AYURVEDA_NAME">
+			<Text>Ayurveda</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AYURVEDA_QUOTE">
+			<Text>"Preserve the health of the healthy, and break the cause of disease."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AYURVEDA_QUOTE_AUTHOR">
+			<Text>Ayurveda Motto</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MANTRIPARISHAD_NAME">
+			<Text>Mantriparishad</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MANTRIPARISHAD_QUOTE">
+			<Text>"Test a servant in duty, a relative in difficulty, a friend in adversity, and a wife in misfortune."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MANTRIPARISHAD_QUOTE_AUTHOR">
+			<Text>Chanakya</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_MAURYA_RENAISSANCE_NAME">
+			<Text>Maurya Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_MAURYA_MODERNIZATION_NAME">
+			<Text>Maurya Modernization</Text>
+		</Row>
+		<!-- Maurya Modifier Descriptions -->
+		<Row Tag="LOC_MOD_ACHARYA_PANTHEON_DESCRIPTION">
+			<Text>Unlocks founding a [icon:NAR_REW_RELIGION] [TIP:LOC_PEDIA_CONCEPTS_PANTHEON_TOOLTIP]Pantheon[/TIP], or grants an additional [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]Belief[/TIP] if you have already founded one.</Text>
+		</Row>
+		<!-- Maurya Traditions -->
+		<Row Tag="LOC_TRADITION_CHARVAKA_I_NAME">
+			<Text>Charvaka I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CHARVAKA_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] for every 5 excess [icon:YIELD_HAPPINESS] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CHARVAKA_II_NAME">
+			<Text>Charvaka II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CHARVAKA_II_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] for every 5 excess [icon:YIELD_HAPPINESS] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. [B]+10% [icon:YIELD_PRODUCTION][/B] in [icon:YIELD_CITIES] Cities while in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CHARVAKA_TOOLTIP">
+			<Text>Charvaka</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KSHATRIYA_NAME">
+			<Text>Kshatriya</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KSHATRIYA_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Infantry and [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] when adjacent to each other, or +5 while in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KSHATRIYA_PREVIEW">
+			<Text>+{1_Amount} Kshatriya</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ARTHASHASTRA_I_NAME">
+			<Text>Arthashastra I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ARTHASHASTRA_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] for every 5 excess [icon:YIELD_HAPPINESS] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ARTHASHASTRA_II_NAME">
+			<Text>Arthashastra II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ARTHASHASTRA_TOOLTIP">
+			<Text>Arthashastra</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ARTHASHASTRA_II_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] for every 5 excess [icon:YIELD_HAPPINESS] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. [B]+10% [icon:YIELD_SCIENCE][/B] in [icon:YIELD_CITIES] Cities while in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAURYA_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Chhatrapati I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAURYA_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_PRODUCTION][/B] and [icon:YIELD_SCIENCE] on the [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP] and on [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] Halls in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Captured Settlements[/TIP] from any [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP], doubled while in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAURYA_SYNCRETISM_MODERN_NAME">
+			<Text>Chhatrapati II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAURYA_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_PRODUCTION][/B] and [icon:YIELD_SCIENCE] on the [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP] and on [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] Halls in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Captured Settlements[/TIP] from any [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP], doubled while in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAURYA_SYNCRETISM_TOOLTIP">
+			<Text>Chhatrapati</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	MAYA										-->
+		<!-- ==================================================	-->
+		<!-- Maya Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_MAYA_NAME">
+			<Text>Maya Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RAIN_OF_CHAAC_NAME">
+			<Text>Rain of Chaac</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RAIN_OF_CHAAC_QUOTE">
+			<Text>"All alone the sky exists. The face of the earth has not yet appeared."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RAIN_OF_CHAAC_QUOTE_AUTHOR">
+			<Text>Popol Vuh</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LORDS_OF_XIBALBA_NAME">
+			<Text>Lords of Xibalba</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LORDS_OF_XIBALBA_QUOTE">
+			<Text>"The monarchs of Xibalba requested to be slain and resuscitated. They were killed, but the brothers refrained from resuscitating."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LORDS_OF_XIBALBA_QUOTE_AUTHOR">
+			<Text>Popol Vuh</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CALENDAR_ROUND_NAME">
+			<Text>Calendar Round</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CALENDAR_ROUND_QUOTE">
+			<Text>"It is 12 Ahau 8 Pax. The Holy Lord of Ixtutz drives the stone into the ground."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CALENDAR_ROUND_QUOTE_AUTHOR">
+			<Text>The Geneva Stela</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_MAYA_RENAISSANCE_NAME">
+			<Text>Maya Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_MAYA_MODERNIZATION_NAME">
+			<Text>Maya Modernization</Text>
+		</Row>
+		<!-- Maya Traditions -->
+		<Row Tag="LOC_TRADITION_PET_KOT_NAME">
+			<Text>Pet Kot</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PET_KOT_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] in [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MIRACLES_OF_THE_TWINS_I_NAME">
+			<Text>Miracles of the Twins I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MIRACLES_OF_THE_TWINS_I_DESCRIPTION">
+			<Text>All Units gain the Poison ability, [B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:DAMAGED] Wounded Units. Scouts and [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Units[/TIP] gain [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Stealth[/TIP] in [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MIRACLES_OF_THE_TWINS_II_NAME">
+			<Text>Miracles of the Twins II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MIRACLES_OF_THE_TWINS_II_DESCRIPTION">
+			<Text>All Units gain the Poison ability, [B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:DAMAGED] Wounded Units. Scouts and [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Units[/TIP] gain [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Stealth[/TIP] in [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP]. Ranged Units ignore [icon:CITY_UNIMPROVED] Vegetation for [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAAB_I_NAME">
+			<Text>Haab' I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAAB_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAAB_II_NAME">
+			<Text>Haab' II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAAB_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP], doubled while in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HAAB_TOOLTIP">
+			<Text>Haab'</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TZOLKIN_I_NAME">
+			<Text>Tzolk'in I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TZOLKIN_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TZOLKIN_II_NAME">
+			<Text>Tzolk'in II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TZOLKIN_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP], doubled while in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TZOLKIN_TOOLTIP">
+			<Text>Tzolk'in</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAYA_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Milpa I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAYA_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Buildings[/TIP] placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAYA_SYNCRETISM_MODERN_NAME">
+			<Text>Milpa II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAYA_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] on Happiness and [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Buildings[/TIP] placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAYA_SYNCRETISM_TOOLTIP">
+			<Text>Milpa</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	MISSISSIPPIAN								-->
+		<!-- ==================================================	-->
+		<!-- Mississippian Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_MISSISSIPPIAN_NAME">
+			<Text>Mississippian Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EARTHWORKS_NAME">
+			<Text>Earthworks</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EARTHWORKS_QUOTE">
+			<Text>"The king's cup was placed on a tumulus, with many arrows set about it."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EARTHWORKS_QUOTE_AUTHOR">
+			<Text>Jacques le Moyne</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CAH_NAH_HA_NAME">
+			<Text>Cah-nah-ha</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CAH_NAH_HA_QUOTE">
+			<Text>"The things the worshipper gives to his gods are not the food he places on the altar, or the blood in his veins. It is his thought."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CAH_NAH_HA_QUOTE_AUTHOR">
+			<Text>Émile Durkheim</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WAAHIH_NAME">
+			<Text>Waahih</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WAAHIH_QUOTE">
+			<Text>"This is a good day to die!"</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WAAHIH_QUOTE_AUTHOR">
+			<Text>Sitting Bull</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_MISSISSIPPIAN_RENAISSANCE_NAME">
+			<Text>Mississippian Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_MISSISSIPPIAN_MODERNIZATION_NAME">
+			<Text>Mississippian Modernization</Text>
+		</Row>
+		<!-- Mississippian Traditions -->
+		<Row Tag="LOC_TRADITION_ATASSA_NAME">
+			<Text>Buzzard Cult</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ATASSA_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] when defending. When making Peace with another Leader, [icon:RELATIONSHIP] [TIP:LOC_PEDIA_CONCEPTS_RELATIONSHIP_TOOLTIP]Relationship[/TIP] with that Leader returns to Neutral and you get a free [icon:UNIT_MERCHANT] Merchant in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ATASSA_PREVIEW">
+			<Text>+{1_Amount} Buzzard Cult</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GIFT_ECONOMY_NAME">
+			<Text>Gift Economy I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GIFT_ECONOMY_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] and [icon:YIELD_HAPPINESS] for every imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GIFT_ECONOMY_II_NAME">
+			<Text>Gift Economy II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GIFT_ECONOMY_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_GOLD][/B] and [B]+2 [icon:YIELD_HAPPINESS][/B] from imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHELL_TEMPERED_POTTERY_NAME">
+			<Text>Shell-Tempered Pottery I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHELL_TEMPERED_POTTERY_DESCRIPTION">
+			<Text>Food, Gold, and [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP] receive a [B]+1 [icon:YIELD_GOLD][/B] Adjacency for [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHELL_TEMPERED_POTTERY_II_NAME">
+			<Text>Shell Tempered Pottery II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHELL_TEMPERED_POTTERY_II_DESCRIPTION">
+			<Text>All [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a [B]+1 [icon:YIELD_GOLD][/B] adjacency for [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MISSISSIPPIAN_SYNCRETISM_TOOLTIP">
+			<Text>Sacrificial Effigies</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MISSISSIPPIAN_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Sacrificial Effigies I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MISSISSIPPIAN_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Units[/TIP] apply the [icon:PLOT_BURNING] [TIP:LOC_PEDIA_CONCEPTS_BURNING_TOOLTIP]Burning Status[/TIP] to tiles for 2 turns when attacking.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MISSISSIPPIAN_SYNCRETISM_MODERN_NAME">
+			<Text>Sacrificial Effigies II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MISSISSIPPIAN_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Units[/TIP] apply the [icon:PLOT_BURNING] [TIP:LOC_PEDIA_CONCEPTS_BURNING_TOOLTIP]Burning Status[/TIP] to tiles for 2 turns when attacking. [B]+50 [icon:YIELD_GOLD][/B] per [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] on [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] creation. Scales by Gamespeed.</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	PERSIA										-->
+		<!-- ==================================================	-->
+		<!-- Persia Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_PERSIA_NAME">
+			<Text>Achaemenid Persian Civic</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SPADA_NAME">
+			<Text>Spada</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SPADA_QUOTE">
+			<Text>"Be eager in the face of danger."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SPADA_QUOTE_AUTHOR">
+			<Text>Xenophon</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SATRAPIES_NAME">
+			<Text>Satrapies</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SATRAPIES_QUOTE">
+			<Text>"Better to live in a rugged land and rule than to cultivate rich plains and serve."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SATRAPIES_QUOTE_AUTHOR">
+			<Text>Cyrus the Great</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HAZARABAM_NAME">
+			<Text>Hazarabam</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HAZARABAM_QUOTE">
+			<Text>"Kings that, to the power of the emperor obedient, march."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HAZARABAM_QUOTE_AUTHOR">
+			<Text>Aeschylus</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ROYAL_ROAD_NAME">
+			<Text>Royal Road</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ROYAL_ROAD_QUOTE">
+			<Text>"A Persian has delivered battle far indeed from Persia."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ROYAL_ROAD_QUOTE_AUTHOR">
+			<Text>Darius I</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ACHAEMENID_EMPIRE_NAME">
+			<Text>Baziš</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ACHAEMENID_EMPIRE_QUOTE">
+			<Text>"Should I pass you by and leave you lying there because of your war against us, or should I set you up again because of your virtues?"</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ACHAEMENID_EMPIRE_QUOTE_AUTHOR">
+			<Text>Plutarch</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_PERSIA_RENAISSANCE_NAME">
+			<Text>Achaemenid Persian Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_PERSIA_MODERNIZATION_NAME">
+			<Text>Achaemenid Persian Modernization</Text>
+		</Row>
+		<!-- Persia Traditions -->
+		<Row Tag="LOC_TRADITION_ANGARIUM_NAME">
+			<Text>Čāpār-Kāna I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ANGARIUM_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_GOLD][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], doubled in Captured [icon:YIELD_TOWNS] Towns from any [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ANGARIUM_II_NAME">
+			<Text>Čāpār-Kāna II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ANGARIUM_II_DESCRIPTION">
+			<Text>[B]+6 [icon:YIELD_GOLD][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], doubled in Captured [icon:YIELD_TOWNS] Towns from any [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KARA_NAME">
+			<Text>Kara I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KARA_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_PRODUCTION][/B] towards training [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP]. [B]-2 [icon:YIELD_GOLD][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] for Infantry Units.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KARA_II_NAME">
+			<Text>Kara II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KARA_II_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_PRODUCTION][/B] towards training [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP]. [B]-3 [icon:YIELD_GOLD][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] for Infantry Units. Infantry Units [icon:Action_Heal] Heal [B]15 [icon:Action_Heal] HP[/B] after defeating an enemy Unit.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAHANSHAH_NAME">
+			<Text>Shahanshah I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAHANSHAH_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units in enemy territory. [B]+5 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] for every different Civilization you have captured a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] from.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAHANSHAH_II_NAME">
+			<Text>Shahanshah II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAHANSHAH_II_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units fighting in enemy territory. [B]+10 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] for every different Civilization you have captured a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] from.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SHAHANSHAH_PREVIEW">
+			<Text>+{1_Amount} Shahanshah</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PERSIA_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Fractal Rule I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PERSIA_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvements[/TIP]. [B]+1 [icon:YIELD_GOLD][/B] on Unique Improvements and [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Captured Settlements[/TIP] from any [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PERSIA_SYNCRETISM_MODERN_NAME">
+			<Text>Fractal Rule II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PERSIA_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvements[/TIP]. [B]+2 [icon:YIELD_GOLD][/B] on Unique Improvements and [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Captured Settlements[/TIP] from any [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	ROME										-->
+		<!-- ==================================================	-->
+		<!-- Rome Civic Tree -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_ROME_NAME">
+			<Text>Roman Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EXERCITUS_ROMANUS_NAME">
+			<Text>Exercitus Romanus</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EXERCITUS_ROMANUS_QUOTE">
+			<Text>"It is easier to find men who will volunteer to die, than to find those who are willing to endure pain with patience."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_EXERCITUS_ROMANUS_QUOTE_AUTHOR">
+			<Text>Julius Caesar</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CIVIS_ROMANUS_NAME">
+			<Text>Civis Romanus</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CIVIS_ROMANUS_QUOTE">
+			<Text>"Avoid any specific discussion of public Policy at public meetings."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CIVIS_ROMANUS_QUOTE_AUTHOR">
+			<Text>Cicero</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LEGATUS_PRO_PRAETORE_NAME">
+			<Text>Legatus Pro Praetore</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LEGATUS_PRO_PRAETORE_QUOTE">
+			<Text>"Those who steal from one person spend their lives in shackles and chains - those who steal from all people, in purple and [icon:YIELD_GOLD]."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LEGATUS_PRO_PRAETORE_QUOTE_AUTHOR">
+			<Text>Cato</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SENATUS_POPULUSQUE_ROMANUS_NAME">
+			<Text>Senatus Populusque Romanus</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SENATUS_POPULUSQUE_ROMANUS_QUOTE">
+			<Text>"Let arms yield to the toga."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SENATUS_POPULUSQUE_ROMANUS_QUOTE_AUTHOR">
+			<Text>Cicero</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_ROMAN_RENAISSANCE_NAME">
+			<Text>Roman Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_ROMAN_MODERNIZATION_NAME">
+			<Text>Roman Modernization</Text>
+		</Row>
+		<!-- Rome Modifier Strings -->
+		<Row Tag="LOC_MOD_SENATUS_POPULUSQUE_ROMANUS_TRADITION_SLOTS_DESCRIPTION">
+			<Text>[B]+1 [icon:NAR_REW_TRADITION_SLOT] Tradition Slot[/B].</Text>
+		</Row>
+		<!-- Rome Traditions -->
+		<Row Tag="LOC_TRADITION_AUXILIA_I_NAME">
+			<Text>Auxilia I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AUXILIA_I_DESCRIPTION">
+			<Text>[B]+3% [icon:YIELD_PRODUCTION][/B] towards [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP]. Training an [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP] grants [icon:YIELD_CULTURE] equal to 25% of its [icon:YIELD_PRODUCTION] cost.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AUXILIA_II_NAME">
+			<Text>Auxilia II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AUXILIA_II_DESCRIPTION">
+			<Text>[B]+5% [icon:YIELD_PRODUCTION][/B] towards [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP]. Training an [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP] grants [icon:YIELD_CULTURE] equal to 50% of its [icon:YIELD_PRODUCTION] cost.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AUXILIA_TOOLTIP">
+			<Text>Auxilia</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CURSUS_HONORUM_NAME">
+			<Text>Cursus Honorum</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CURSUS_HONORUM_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on Diplomacy and [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Military Buildings[/TIP], doubled if a [icon:CITY_BUILDING_LIST] Building is both. [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commanders[/TIP] gain the Bulwark [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP] for free.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LATINITAS_I_NAME">
+			<Text>Latinitas I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LATINITAS_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] and [icon:YIELD_CULTURE] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], doubled in Fort [icon:YIELD_TOWNS] Towns.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LATINITAS_II_NAME">
+			<Text>Latinitas II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LATINITAS_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] and [icon:YIELD_CULTURE] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], doubled in Fort [icon:YIELD_TOWNS] Towns. These numbers are doubled again in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LATINITAS_TOOLTIP">
+			<Text>Latinitas</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRINCEPS_CIVITATIS_I_NAME">
+			<Text>Princeps Civitatis I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRINCEPS_CIVITATIS_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_PRODUCTION][/B] on [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRINCEPS_CIVITATIS_II_NAME">
+			<Text>Princeps Civitatis II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRINCEPS_CIVITATIS_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_PRODUCTION][/B] on [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRINCEPS_CIVITATIS_TOOLTIP">
+			<Text>Princeps Civitatis</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ROME_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Limitanei I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ROME_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ROME_SYNCRETISM_MODERN_NAME">
+			<Text>Limitanei II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ROME_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+1 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP]. [B]+3 [icon:YIELD_CULTURE][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ROME_SYNCRETISM_COMBAT_PREVIEW">
+			<Text>+{1_Amount} Limitanei</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ROME_SYNCRETISM_TOOLTIP">
+			<Text>Limitanei</Text>
+		</Row>
+	</EnglishText>
+</Database>

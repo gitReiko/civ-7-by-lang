@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LEGACY_PATH_MODERN_ECONOMIC_VICTORY_TEXT">
+			<Text>Congratulations, you won an Economic Victory!</Text>
+		</Row>
+		<Row Tag="LOC_LEGACY_PATH_MODERN_ECONOMIC_VICTORY_DESCRIPTION">
+			<Text>Use John Maynard to establish the World Bank in all other player's capitals. Cost of establishment is cheaper for each Economic Legacy Point you have earned throughout the campaign.</Text>
+		</Row>
+
+		<Row Tag="LOC_LEGACY_PATH_MODERN_MILITARY_VICTORY_TEXT">
+			<Text>Congratulations, you won a Military Victory!</Text>
+		</Row>
+		<Row Tag="LOC_LEGACY_PATH_MODERN_MILITARY_VICTORY_DESCRIPTION">
+			<Text>Complete the Manhattan Project, and then complete the Operation Ivy Project. Both are cheaper for each Militaristic Legacy Point you have earned throughout the campaign.</Text>
+		</Row>
+
+		<Row Tag="LOC_LEGACY_PATH_MODERN_SCIENCE_VICTORY_TEXT">
+			<Text>Congratulations, you won a Science Victory!</Text>
+		</Row>
+		<Row Tag="LOC_LEGACY_PATH_MODERN_SCIENCE_VICTORY_DESCRIPTION">
+			<Text>Complete the First Crewed Space Flight Project. The Project is cheaper for each Scientific Legacy Point you have earned throughout the campaign.</Text>
+		</Row>
+
+		<Row Tag="LOC_LEGACY_PATH_MODERN_CULTURE_VICTORY_TEXT">
+			<Text>Congratulations, you won a Culture Victory!</Text>
+		</Row>
+		<Row Tag="LOC_LEGACY_PATH_MODERN_CULTURE_VICTORY_DESCRIPTION">
+			<Text>Complete the World's Fair Wonder. The World's Fair is cheaper for each Cultural Legacy Point you have earned throughout the campaign.</Text>
+		</Row>
+	</EnglishText>
+</Database>

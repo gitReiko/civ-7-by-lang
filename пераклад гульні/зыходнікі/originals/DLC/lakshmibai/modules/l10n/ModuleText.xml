@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="pt_BR">
+      <Text>Contém uma nova Líder: Lakshmibai.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="pt_BR">
+      <Text>Lakshmibai</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="fr_FR">
+      <Text>Contient une nouvelle dirigeante : Lakshmî Bâî.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="fr_FR">
+      <Text>Lakshmî Bâî</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="de_DE">
+      <Text>Enthält eine neue Anführerin: Lakshmibai.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="de_DE">
+      <Text>Lakshmibai</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="it_IT">
+      <Text>Contiene un nuovo leader, Lakshmi Bai.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="it_IT">
+      <Text>Lakshmi Bai</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="ja_JP">
+      <Text>新たな指導者「ラクシュミー・バーイー」を含みます。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="ja_JP">
+      <Text>ラクシュミー・バーイー</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="ko_KR">
+      <Text>새로운 지도자 락슈미 바이가 포함되어 있습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="ko_KR">
+      <Text>락슈미 바이</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="pl_PL">
+      <Text>Zawiera nową przywódczynię – Lakszmi Bai.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="pl_PL">
+      <Text>Lakszmi Bai</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="ru_RU">
+      <Text>Содержит нового лидера Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="ru_RU">
+      <Text>Лакшми Баи</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>包含1位新领袖：拉克什米芭伊。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="zh_Hans_CN">
+      <Text>拉克什米芭伊</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="es_ES">
+      <Text>Contiene una nueva líder, Lakshmibai.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="es_ES">
+      <Text>Lakshmibai</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>包含一位新的領袖——拉克什米芭伊。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LAKSHMIBAI_NAME" Language="zh_Hant_HK">
+      <Text>拉克什米芭伊</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

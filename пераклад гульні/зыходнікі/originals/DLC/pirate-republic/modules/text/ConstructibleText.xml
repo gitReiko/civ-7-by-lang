@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_BUILDING_NAVAL_STATION_NAME">
+			<Text>Naval Station</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_NAVAL_STATION_DESCRIPTION">
+			<Text>Republic of Pirates [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Production Building[/TIP]. +5[icon:YIELD_PRODUCTION] Production. +1[icon:YIELD_PRODUCTION] Production Adjacency for Military [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP], Gold [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP], and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]. Must be placed on Coast. Has no [icon:YIELD_GOLD] Gold [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]maintenance[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_NAVAL_STATION_TOOLTIP">
+			<Text>Must be placed on Coast.[n]Republic of Pirates [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_NAVAL_ARSENAL_NAME">
+			<Text>Naval Arsenal</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_NAVAL_ARSENAL_DESCRIPTION">
+			<Text>Republic of Pirates [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Gold Building[/TIP]. +4[icon:YIELD_GOLD] Gold. +1[icon:YIELD_GOLD] Gold Adjacency for [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]. Must be placed on Coast.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_NAVAL_ARSENAL_TOOLTIP">
+			<Text>Must be placed on Coast.[n]Republic of Pirates [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_HAVEN_NAME">
+			<Text>Haven</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_HAVEN_DESCRIPTION">
+			<Text>Republic of Pirates [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Naval Station and Naval Arsenal in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +1 [icon:YIELD_GOLD] Gold for every [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]Treasure Resource[/TIP] in your Pool. Friendly [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] receive +50 [icon:Action_Heal] Healing in this tile.</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_HAVEN_TOOLTIP">
+			<Text>+1 [icon:YIELD_GOLD] Gold for every [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]Treasure Resource[/TIP] in your Pool. Friendly [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] receive +50 [icon:Action_Heal] Healing in this tile.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HAVANA_HARBOR_NAME">
+			<Text>Havana Harbor</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HAVANA_HARBOR_DESCRIPTION">
+			<Text>+3 [icon:YIELD_GOLD]. This [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] generates [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP] worth 3 Cargo in the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Exploration Age[/TIP]. +1 [icon:ATTRIBUTE_ECONOMIC] Economic [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Attribute[/TIP] Point. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be built in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP] Coast adjacent to Land that is not a Lake.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HAVANA_HARBOR_TOOLTIP">
+			<Text>This [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] generates [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP] worth 3 Cargo in the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Exploration Age[/TIP]. +1 [icon:ATTRIBUTE_ECONOMIC] Economic [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Attribute[/TIP] Point.[N]Must be built in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP] Coast adjacent to Land that is not a Lake.</Text>
+		</Row>
+    	<Row Tag="LOC_QUOTE_WONDER_HAVANA_HARBOR">
+     		 <Text>In the immediate nearness of the gold, all else had been forgotten.</Text>
+   		 </Row>
+   		 <Row Tag="LOC_QUOTE_AUTHOR_WONDER_HAVANA_HARBOR">
+      		<Text>Robert Louis Stevenson</Text>
+    	</Row> 
+	</EnglishText>
+</Database>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_RIVER_HARSIT_CAYI_NAME">
+			<Text>Harşit Çayı</Text>
+		</Row>
+		<Row Tag="LOC_RIVER_YESILIRMAK_NAME">
+			<Text>Yeşilırmak</Text>
+		</Row>
+		<Row Tag="LOC_RIVER_YAGLIDERE_NAME">
+			<Text>Yağlıdere </Text>
+		</Row>
+		<Row Tag="LOC_RIVER_AKSU_DERESI_NAME">
+			<Text>Aksu Deresi</Text>
+		</Row>
+		<Row Tag="LOC_RIVER_BARTIN_CAYI_NAME">
+			<Text>Bartın Çayı</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_ACIGOL_NEVSEHIR_NAME">
+			<Text>Acıgöl-Nevşehir</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_GOLLU_DAG_NAME">
+			<Text>Göllü Dağ</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_KARADAG_NAME">
+			<Text>Karadağ</Text>
+		</Row>
+	</EnglishText>
+</Database>

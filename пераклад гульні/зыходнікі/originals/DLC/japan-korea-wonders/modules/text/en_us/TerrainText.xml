@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- Natural Wonders -->
+		<Row Tag="LOC_FEATURE_NACHI_FALLS_NAME">
+			<Text>Nachi Falls</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_NACHI_FALLS_DESCRIPTION">
+			<Text>+3 [icon:YIELD_CULTURE]. An additional +3 [icon:YIELD_CULTURE] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. Can purchase 2 [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP] for free every Age if Nachi Falls is in the territory of at least 1 of your [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_NACHI_FALLS_TOOLTIP">
+			<Text>Can purchase 2 [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Buildings[/TIP] for free every [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] if Nachi Falls is in the territory of at least 1 of your [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_FEATURE_NACHI_FALLS">
+			<Text>The sound of the waterfall ceased long ago. Its name flows on.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_FEATURE_NACHI_FALLS">
+			<Text>Fujiwara no Kinto</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_SEONGSAN_ILCHULBONG_NAME">
+			<Text>Seongsan Ilchulbong</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_SEONGSAN_ILCHULBONG_DESCRIPTION">
+			<Text>+3 [icon:YIELD_HAPPINESS]. An additional +3 [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +20% [icon:YIELD_PRODUCTION] towards [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] if Seongsan Ilchulbong is in the territory of at least 1 of your [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_SEONGSAN_ILCHULBONG_TOOLTIP">
+			<Text>+20% [icon:YIELD_PRODUCTION] towards [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] if Seongsan Ilchulbong is in the territory of at least 1 of your [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_FEATURE_SEONGSAN_ILCHULBONG">
+			<Text>The wind is always warm, and the beasts are gentle.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_FEATURE_SEONGSAN_ILCHULBONG">
+			<Text>Tamna-ji</Text>
+		</Row>
+	</EnglishText>
+</Database>

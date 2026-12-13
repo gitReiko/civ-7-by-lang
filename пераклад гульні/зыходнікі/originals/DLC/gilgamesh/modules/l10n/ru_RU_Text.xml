@@ -1,0 +1,1132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Гильгамеш, царь шумерского города-государства Урук, не существовал в том виде, в каком мы представляем его сегодня. Тем не менее, он остается чрезвычайно важной фигурой как герой древнейшего из дошедших до нас эпосов. Его история сохранилась не полностью, но повествует о высокомерии, героизме, утрате и скорби, которые остаются нам близки даже спустя четыре тысячи лет со дня, когда ее запечатлели на глиняных табличках.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Эпос о Гильгамеше, особенно в более поздней аккадской версии, рассказывает о том, как жестокость тщеславного царя пробуждает гнев богов. Они посылают дикаря Энкиду, чтобы он стал проклятием Гильгамеша, но двое воителей братаются и отправляются в путешествие по шумерским землям, вступая в схватки с чудовищами.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Сила Гильгамеша – и, возможно, его великолепная борода – привлекают внимание богини Иштар, но Гильгамеш не отвечает ей взаимностью, что достаточно мудро, если принять во внимание печальную судьбу ее прежних возлюбленных. Оскорбленная Иштар приказывает небесному быку напасть на двоих друзей, но Гильгамеш и Энкиду побеждают его, после чего Энкиду бросает ногу быка в Иштар, что оскорбляет саму власть богов.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>В ответ боги посылают Энкиду смертельную болезнь. Друзья сетуют на свою судьбу, проклиная людей и события, которые привели их к этому исходу, и когда Энкиду наконец умирает, скорбь Гильгамеша не знает границ: он называет бывшего врага топором у себя на боку, плащом на спине, и призывает всех обитателей земли и населяющих ее зверей лить слезы. После смерти дикаря Гильгамеш начинает страшиться смерти и отправляется в тщетное путешествие в поисках эликсира вечной жизни.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Эпос известен нам благодаря нескольким табличкам, датируемыми периодом от шумерской до вавилонской и позднейшей аккадской эпох — здесь представлен аккадский вариант «Гильгамеша». В 1853 году эпос нашли в библиотеке ассирийского царя Ашшурбанипала, жившего в VII веке до н. э. То, что Ашшурбанипал сохранил эпос, свидетельствует о непреходящей ценности этой истории: версия Ашшурбанипала была написана более чем через тысячу лет после появления самого раннего из сохранившихся экземпляров.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>Существовал ли Гильгамеш на самом деле? В шумерских списках царей упоминается Гильгамеш из Урука, живший около 2900 года до н. э., но между героическим Гильгамешем и какой-либо исторической личностью связи нет почти никакой. В то время Урук был городом-государством на территории современного Ирака и правил над всё более неспокойными землями, приближаясь к концу своего расцвета. Он был оплотом городской жизни в совершенно ином мире, где крупных поселений почти не существовало, а на границах государств обитали дикари и лесные чудовища. И все же Гильгамеш взывает к нам и по сей день, напоминая, что человек смертен, и даже сильнейшие из нас не вечны.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_GILGAMESH_ANY" Language="ru_RU">
+      <Text>Идем, Энкиду! Нас ждут новые подвиги!</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_GILGAMESH_ANY" Language="ru_RU">
+      <Text>Что же делать, Утнапишти, куда пойду я? Плотью моей овладел Похититель.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DEFEAT_AI_LEADER_GILGAMESH_ANY" Language="ru_RU">
+      <Text>В моих покоях смерть обитает, и куда взор я ни брошу — смерть повсюду.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_GILGAMESH_ANY" Language="ru_RU">
+      <Text>Я — Гильгамеш, стража леса убивший, в кедровом лесу погубивший Хумбабу; сразивший Быка, что с неба спустился; браду пышную взрастивший и дружбы высшей достойный.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_GILGAMESH_ANY" Language="ru_RU">
+      <Text>Я — Гильгамеш, стража леса убивший, в кедровом лесу погубивший Хумбабу; сразивший Быка, что с неба спустился; браду пышную взрастивший и дружбы высшей достойный.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_GILGAMESH_ANY" Language="ru_RU">
+      <Text>Я — Гильгамеш, стража леса убивший, в кедровом лесу погубивший Хумбабу; сразивший Быка, что с неба спустился; браду пышную взрастивший и дружбы высшей достойный.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_GILGAMESH" Language="ru_RU">
+      <Text>Да будет так! Пожмем же руки!</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_GILGAMESH" Language="ru_RU">
+      <Text>У твоей сделки вкус пепла.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_GILGAMESH" Language="ru_RU">
+      <Text>Вы кричите, как птица Анзу, и пресмыкаетесь, как Лилиту.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_GILGAMESH" Language="ru_RU">
+      <Text>Отлично! Давайте поборемся.</Text>
+    </Replace>
+    <Replace Tag="LOC_MAIN_CHAR_SELECT_LEADER_GILGAMESH_ANY" Language="ru_RU">
+      <Text>Прочие мнят себя царями. Кто из них сравнится с моей божественной силой, лазурной бородой, яркими очами?</Text>
+    </Replace>
+    <Replace Tag="LOC_VICTORY_LEADER_GILGAMESH" Language="ru_RU">
+      <Text>Какая радость может быть в победе, когда мысли о смерти по-прежнему преследуют меня ночами?</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300B_NAME" Language="ru_RU">
+      <Text>Новые горизонты, новые лица, новые впечатления отвлекают от скуки родного дома.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300C_NAME" Language="ru_RU">
+      <Text>Барабаны войны и лязг бронзы зовут.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300D_NAME" Language="ru_RU">
+      <Text>Стилос, глиняная табличка и тишина библиотеки зовут.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301B_NAME" Language="ru_RU">
+      <Text>Найдите другого лидера — только он может справиться с этой задачей.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301C_NAME" Language="ru_RU">
+      <Text>Достаньте зеркало.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302B_NAME" Language="ru_RU">
+      <Text>Отправьте патрули на поиски чудес и, возможно, чудовищ из легенд.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302C_NAME" Language="ru_RU">
+      <Text>Постройте театр, чтобы изобразить эпические битвы из легенд.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1303B_NAME" Language="ru_RU">
+      <Text>Друг.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1303C_NAME" Language="ru_RU">
+      <Text>Враг.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304B_NAME" Language="ru_RU">
+      <Text>Укрепить дружбу.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304C_NAME" Language="ru_RU">
+      <Text>Приютить питомца.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1305B_NAME" Language="ru_RU">
+      <Text>Чудеса — новые, разные и лучше прежних.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306B_NAME" Language="ru_RU">
+      <Text>Передайте царю рассказ о большом пожаре.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306C_NAME" Language="ru_RU">
+      <Text>Подготовить больше рассказчиков.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1307B_NAME" Language="ru_RU">
+      <Text>Вернуть богов домой.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308B_NAME" Language="ru_RU">
+      <Text>Дружба возникает через совместную борьбу.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308E_NAME" Language="ru_RU">
+      <Text>Дружба возникает через взаимную борьбу.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309B_NAME" Language="ru_RU">
+      <Text>Отправьте плоть сражаться со сталью.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_GILGAMESH_NAME" Language="ru_RU">
+      <Text>Гильгамеш|Гильгамеша|Гильгамешу|Гильгамеша|Гильгамешем|Гильгамеше</Text>
+      <Gender>male</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_10145A_COMPLETION" Language="ru_RU">
+      <Text>Дворец Гильгамеша украшен частями тел легендарных чудовищ: перо анзу, клешня человека-скорпиона. Но вот Гильгамеш прослышал о персидских Бессмертных. Он уже освободил на стене место для одного из их щитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10145A_STORYTITLE" Language="ru_RU">
+      <Text>Трофеи Гильгамеша</Text>
+    </Replace>
+    <Replace Tag="LOC_10145C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} {1: plural 1?пехотинец; 2?пехотинца; 3? пехотинцев;}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10145C_NAME" Language="ru_RU">
+      <Text>Слава достается стратегам, а не самопровозглашенным героям.</Text>
+    </Replace>
+    <Replace Tag="LOC_10146A_COMPLETION" Language="ru_RU">
+      <Text>Бессмертный оказался недостоин своего имени.</Text>
+    </Replace>
+    <Replace Tag="LOC_10146A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10146A_IMPERATIVE" Language="ru_RU">
+      <Text>Победите отряд Бессмертных.</Text>
+    </Replace>
+    <Replace Tag="LOC_10146A_NAME" Language="ru_RU">
+      <Text>Взять его себе.</Text>
+    </Replace>
+    <Replace Tag="LOC_10146A_STORYTITLE" Language="ru_RU">
+      <Text>Трофеи Гильгамеша</Text>
+    </Replace>
+    <Replace Tag="LOC_10147A_COMPLETION" Language="ru_RU">
+      <Text>Клык Тиамат. Клок волос из бороды Хумбабы. Щит Бессмертного. Гильгамеш смотрит на них и вспоминает азарт битвы. Теперь он прознал о мамлюках Аббасидов, которых считают лучшими всадниками на свете — и возмечтал о новых сражениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10147A_STORYTITLE" Language="ru_RU">
+      <Text>Трофеи Гильгамеша — 2</Text>
+    </Replace>
+    <Replace Tag="LOC_10147C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для военных юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10147C_NAME" Language="ru_RU">
+      <Text>Нам надлежит думать о победе, не о трофеях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10148A_COMPLETION" Language="ru_RU">
+      <Text>Ай да боевой клич! Aй да удар, мамлюка низвергнувший! Гильгамеш вспоминает тот миг и взирает на свои богатства. Конный доспех блестит в алом свете жаровен.</Text>
+    </Replace>
+    <Replace Tag="LOC_10148A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10148A_IMPERATIVE" Language="ru_RU">
+      <Text>Победите отряд мамлюков</Text>
+    </Replace>
+    <Replace Tag="LOC_10148A_NAME" Language="ru_RU">
+      <Text>Конный доспех хорошо будет смотреться в вашей коллекции.</Text>
+    </Replace>
+    <Replace Tag="LOC_10148A_STORYTITLE" Language="ru_RU">
+      <Text>Трофеи Гильгамеша II</Text>
+    </Replace>
+    <Replace Tag="LOC_10149A_COMPLETION" Language="ru_RU">
+      <Text>Нынче бои уже не то, что прежде. В прошлом воители бросались друг на друга и катались в пыли, обливаясь потом и напрягая мышцы. Ныне же раздается гром, взлетает облачко дыма, и герой падает замертво. Но ружья дарят смерть, и Гильгамеш должен заполучить их.</Text>
+    </Replace>
+    <Replace Tag="LOC_10149A_STORYTITLE" Language="ru_RU">
+      <Text>Трофеи Гильгамеша — 3</Text>
+    </Replace>
+    <Replace Tag="LOC_10149C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} {1: plural 1?воздушный юнит; 2?воздушных юнита; 3? воздушных юнитов;}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10149C_NAME" Language="ru_RU">
+      <Text>Покончить с этим безумием.</Text>
+    </Replace>
+    <Replace Tag="LOC_10150A_COMPLETION" Language="ru_RU">
+      <Text>Мушкет сипая вышел из мастерской; он поцарапан, его приклад отполирован до блеска многими руками. Его нельзя назвать чудом техники, но он стал символом победы.</Text>
+    </Replace>
+    <Replace Tag="LOC_10150A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10150A_IMPERATIVE" Language="ru_RU">
+      <Text>Победите отряд сипаев.</Text>
+    </Replace>
+    <Replace Tag="LOC_10150A_NAME" Language="ru_RU">
+      <Text>Забрать мушкет сипая.</Text>
+    </Replace>
+    <Replace Tag="LOC_10150A_STORYTITLE" Language="ru_RU">
+      <Text>Трофеи Гильгамеша III</Text>
+    </Replace>
+    <Replace Tag="LOC_10151A_COMPLETION" Language="ru_RU">
+      <Text>Библиотека горит, таблички падают с полок и разбиваются в пыль на каменном полу. Когда пепел остынет, писцы соберут уцелевшие осколки и отнесут их в храм.</Text>
+    </Replace>
+    <Replace Tag="LOC_10151A_STORYTITLE" Language="ru_RU">
+      <Text>Падение табличек</Text>
+    </Replace>
+    <Replace Tag="LOC_10151B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10151B_NAME" Language="ru_RU">
+      <Text>Священники постараются вернуть утраченное.</Text>
+    </Replace>
+    <Replace Tag="LOC_10151C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10151C_NAME" Language="ru_RU">
+      <Text>Священники оставят их в память о мертвых.</Text>
+    </Replace>
+    <Replace Tag="LOC_10152A_COMPLETION" Language="ru_RU">
+      <Text>Гильгамеш — герой, а не полководец. Он предпочитает сражаться один на один, а царь для него — пастырь, оберегающий стадо. Но ассирийские воины взывают к нему, просят надеть шлем и обратиться к ним с вершины зиккурата.</Text>
+    </Replace>
+    <Replace Tag="LOC_10152A_STORYTITLE" Language="ru_RU">
+      <Text>Воин и пастырь</Text>
+    </Replace>
+    <Replace Tag="LOC_10152B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_10152B_NAME" Language="ru_RU">
+      <Text>Отказать им. Гильгамеш войдет в историю как царь-пастырь.</Text>
+    </Replace>
+    <Replace Tag="LOC_10152C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} всем командирам.</Text>
+    </Replace>
+    <Replace Tag="LOC_10152C_NAME" Language="ru_RU">
+      <Text>Дать им, что они хотят. Стать царем-воином.</Text>
+    </Replace>
+    <Replace Tag="LOC_10153A_COMPLETION" Language="ru_RU">
+      <Text>Предательство. Некогда близкий друг Гильгамеша собрал против него армию. Дворец полон глухих ударов, эхо от бьющихся горшков гуляет по коридорам. Предательство. Гильгамеш этого не забудет.</Text>
+    </Replace>
+    <Replace Tag="LOC_10153A_STORYTITLE" Language="ru_RU">
+      <Text>Глубочайшая рана</Text>
+    </Replace>
+    <Replace Tag="LOC_10153B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10153B_NAME" Language="ru_RU">
+      <Text>И не простит.</Text>
+    </Replace>
+    <Replace Tag="LOC_10153C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к военной поддержке во всех войнах.</Text>
+    </Replace>
+    <Replace Tag="LOC_10153C_NAME" Language="ru_RU">
+      <Text>Но он может простить. Когда долг будет уплачен.</Text>
+    </Replace>
+    <Replace Tag="LOC_10154A_COMPLETION" Language="ru_RU">
+      <Text>Гильгамеш любуется собой в зеркале, втирает масло в бороду, бицепсы, грудные мышцы, живот и плечи. Он вновь смотрит в зеркало, и его посещает мысль: «Я не единственный правитель, — говорит он, — найдется ли кто-то сильнее меня?»</Text>
+    </Replace>
+    <Replace Tag="LOC_10154A_STORYTITLE" Language="ru_RU">
+      <Text>Сколько ты жмешь?</Text>
+    </Replace>
+    <Replace Tag="LOC_10154C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} {1: plural 1?культурное здание; 2?культурных здания; 3? культурных зданий;}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10154C_NAME" Language="ru_RU">
+      <Text>Сильнее, возможно. Но вряд ли красивее.</Text>
+    </Replace>
+    <Replace Tag="LOC_10155A_COMPLETION" Language="ru_RU">
+      <Text>Стальная спина, кубики на животе. Гильгамеш приказывает придворным швырнуть в него слиток железа и с легкостью отбивает его грудью.</Text>
+    </Replace>
+    <Replace Tag="LOC_10155A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от военных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_10155A_IMPERATIVE" Language="ru_RU">
+      <Text>Получить еще 2 очка характеристик в области военного дела.</Text>
+    </Replace>
+    <Replace Tag="LOC_10155A_NAME" Language="ru_RU">
+      <Text>Никогда!</Text>
+    </Replace>
+    <Replace Tag="LOC_10155A_STORYTITLE" Language="ru_RU">
+      <Text>Сколько ты жмешь?</Text>
+    </Replace>
+    <Replace Tag="LOC_10156A_COMPLETION" Language="ru_RU">
+      <Text>Состязания утомили Гильгамеша. Он знает, что с его мудростью, мощью и бородой никто не сравнится. Чем же теперь его может удивить мир?</Text>
+    </Replace>
+    <Replace Tag="LOC_10156A_STORYTITLE" Language="ru_RU">
+      <Text>Величайший из царей</Text>
+    </Replace>
+    <Replace Tag="LOC_10156C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10156C_NAME" Language="ru_RU">
+      <Text>Бдительность и трудолюбие ведут к величию.</Text>
+    </Replace>
+    <Replace Tag="LOC_10157A_COMPLETION" Language="ru_RU">
+      <Text>Другие могут пытаться, но они не полубоги.</Text>
+    </Replace>
+    <Replace Tag="LOC_10157A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_10157A_IMPERATIVE" Language="ru_RU">
+      <Text>Получайте больше всех [icon:YIELD_DIPLOMACY] влияния за ход в течении еще 10 ходов (не обязательно подряд). -2 [icon:YIELD_PRODUCTION] от производства, [icon:YIELD_SCIENCE] науки и [icon:YIELD_CULTURE] культуры во всех поселениях во время выполнения этого задания.</Text>
+    </Replace>
+    <Replace Tag="LOC_10157A_NAME" Language="ru_RU">
+      <Text>Взять выходной. Он всё равно останется величайшим из царей.</Text>
+    </Replace>
+    <Replace Tag="LOC_10157A_STORYTITLE" Language="ru_RU">
+      <Text>Величайший из царей</Text>
+    </Replace>
+    <Replace Tag="LOC_10157G_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}. Штрафы за активные задания удалены.</Text>
+    </Replace>
+    <Replace Tag="LOC_10157G_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_10158A_COMPLETION" Language="ru_RU">
+      <Text>Гильгамеш внимательно слушает отчеты своих послов о поклонении богам в чужих землях и обращается к алтарю. Глина запечатлела лики тех, кто сотворил мир, но для него они — его родичи.</Text>
+    </Replace>
+    <Replace Tag="LOC_10158A_STORYTITLE" Language="ru_RU">
+      <Text>Ему было даровано знание о поклонении</Text>
+    </Replace>
+    <Replace Tag="LOC_10158B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10158B_NAME" Language="ru_RU">
+      <Text>Поклоняться так, как это делают другие.</Text>
+    </Replace>
+    <Replace Tag="LOC_10158C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10158C_NAME" Language="ru_RU">
+      <Text>Поклоняться так, как привык он сам.</Text>
+    </Replace>
+    <Replace Tag="LOC_10159A_COMPLETION" Language="ru_RU">
+      <Text>Некто другой – ДРУГОЙ – завершил то, что пытался построить Гильгамеш. Он проводит дни на строительной площадке, с трудом укладывая огромные кирпичи. Всё бесполезно.</Text>
+    </Replace>
+    <Replace Tag="LOC_10159A_STORYTITLE" Language="ru_RU">
+      <Text>Высочайший зиккурат</Text>
+    </Replace>
+    <Replace Tag="LOC_10159B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10159B_NAME" Language="ru_RU">
+      <Text>Гильгамеш построит что-то еще.</Text>
+    </Replace>
+    <Replace Tag="LOC_10159C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} {1_reward: 1?кавалерист; 2?кавалериста; 3?кавалериста; 4?кавалериста; other?кавалеристов;}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10159C_NAME" Language="ru_RU">
+      <Text>Гильгамеш получит свое чудо.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300A_COMPLETION" Language="ru_RU">
+      <Text>Двор Гильгамеша растет, а вместе с ним и его обязанности, и рутина. Великий царь шагает по каменным плитам как бык — с высоко поднятой головой, ругая своих подданных и впадая в ярость. Нужно что-то предпринять.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300A_STORYTITLE" Language="ru_RU">
+      <Text>Бык во дворце</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300B_COMPLETION" Language="ru_RU">
+      <Text>Гильгамеш повидал мир, раскрыл его секреты... но по-прежнему жаждет найти достойного противника. Или, быть может, друга.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300B_IMPERATIVE" Language="ru_RU">
+      <Text>Активировать еще 3 открытия.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300B_STORYTITLE" Language="ru_RU">
+      <Text>Бык во дворце</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300C_COMPLETION" Language="ru_RU">
+      <Text>Под градом стрел, среди запахов пота и страха — вот где рождается дружба.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} {1: plural 1?кавалерия; 2?кавалерии; 3? кавалерий;}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300C_IMPERATIVE" Language="ru_RU">
+      <Text>Использовать в городе-государстве действие «Мобилизация юнитов».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300C_STORYTITLE" Language="ru_RU">
+      <Text>Бык во дворце</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1300D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301A_COMPLETION" Language="ru_RU">
+      <Text>Гильгамеш любит состязания. Он борется с генералами, играет в игру Ур со своими писцами, но жаждет обрести друга, который во всем был бы равен ему — или его мнению о себе.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301A_STORYTITLE" Language="ru_RU">
+      <Text>Ибру</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301B_COMPLETION" Language="ru_RU">
+      <Text>Хотя они живут в разных краях, Гильгамеш нашел человека, которого может назвать ибру — своим другом.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301B_IMPERATIVE" Language="ru_RU">
+      <Text>Заключите союз с другой цивилизацией.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301B_STORYTITLE" Language="ru_RU">
+      <Text>Ибру</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1301C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302A_COMPLETION" Language="ru_RU">
+      <Text>Бык лежит в дворцовом саду, оглушенный неожиданным ударом. Войны неизбежны, однако Гильгамеш желает бороться с чудищами и монстрами, что очень беспокоит его скотоводов и пастухов.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302A_STORYTITLE" Language="ru_RU">
+      <Text>Хумбаба</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302B_COMPLETION" Language="ru_RU">
+      <Text>Монстров пока никто не видел, однако Гильгамеша увлекла сама идея подвига. Он часами рассматривает карты и планирует новые экспедиции.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302B_IMPERATIVE" Language="ru_RU">
+      <Text>Победите 3 осадных юнита.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302B_STORYTITLE" Language="ru_RU">
+      <Text>Хумбаба</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1302C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1303A_COMPLETION" Language="ru_RU">
+      <Text>Все мысли угрюмого царя Гильгамеша занимает будущее. Он неотрывно смотрит в чашу с водой и требует от богов знамений о том, что его ждет. В конце концов в чаше появляется смутная фигура.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1303A_STORYTITLE" Language="ru_RU">
+      <Text>Первый из царей</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1303B_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1303C_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304A_COMPLETION" Language="ru_RU">
+      <Text>Даже сидя в одиночестве в своем дворце, Гильгамеш думает о своем ибру — ближайшем друге. Планируя стратегическое наступление, он спрашивает своего генерала, как бы поступил его союзник. Увидев тяжелый валун, он думает, смог ли бы ибру его поднять. Увидев сильного быка, он спрашивает себя, захотел ли бы ибру посмотреть на бой с этим быком. Интерес превратился в одержимость.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304A_STORYTITLE" Language="ru_RU">
+      <Text>Отсутствующий друг</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304B_COMPLETION" Language="ru_RU">
+      <Text>Дипломатический гонец, бегающий из одной столицы в другую, знаком всем во дворце. Каждое утро он получает послание Гильгамеша и отправляется в долгий путь к адресату. Жаль, что нет второго гонца, который каждое утро приносил бы Гильгамешу ответ.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304B_IMPERATIVE" Language="ru_RU">
+      <Text>Поддержите союзников или получите их поддержку в 5 инициативах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304B_STORYTITLE" Language="ru_RU">
+      <Text>Отсутствующий друг</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1304C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1305A_COMPLETION" Language="ru_RU">
+      <Text>Одно Гильгамеш точно знает о дружбе — друзья любят бороться. Однако его ибру так далеко, что ему не хватает вдохновения.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1305A_STORYTITLE" Language="ru_RU">
+      <Text>Состязание по измерению обелисков</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1305B_COMPLETION" Language="ru_RU">
+      <Text>Путники восторгаются городами Гильгамеша, но ему всё равно. Он ждет ответа лишь от одного человека.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1305B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1305B_IMPERATIVE" Language="ru_RU">
+      <Text>Постройте и контролируйте всего 3 чуда света эпохи исследований.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1305B_STORYTITLE" Language="ru_RU">
+      <Text>Состязание по измерению обелисков</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306A_COMPLETION" Language="ru_RU">
+      <Text>Все мысли Гильгамеша занимают государственные дела, но он всё равно собирает истории о великих ратных подвигах со всех своих командиров. Чем страшнее битва, тем лучше.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306A_STORYTITLE" Language="ru_RU">
+      <Text>Герои по доверенности</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306B_COMPLETION" Language="ru_RU">
+      <Text>Царь наклоняется ближе и жадно слушает рассказ вояки, в глазах его мерцает пламя. Его восхищает не стратегия, а первобытная сила пламени.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для всех командиров.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306B_IMPERATIVE" Language="ru_RU">
+      <Text>Разграбьте 20 клеток.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306B_STORYTITLE" Language="ru_RU">
+      <Text>Герои прошлого</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1306C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для разведчиков.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1307A_COMPLETION" Language="ru_RU">
+      <Text>Гильгамеш приходит в ужас от описания храмов в далеких землях. Говорят, что богов — его предков — называют там ложными именами и поклоняются им не так, как положено. Во сне боги умоляют его освободить их от этой напасти.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1307A_STORYTITLE" Language="ru_RU">
+      <Text>Воссоединение семьи</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1307B_COMPLETION" Language="ru_RU">
+      <Text>Теперь богов называют правильными именами и делают им подобающие подношения.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1307B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1307B_IMPERATIVE" Language="ru_RU">
+      <Text>Захватите священный город другой цивилизации.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1307B_STORYTITLE" Language="ru_RU">
+      <Text>Воссоединение семьи</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308A_COMPLETION" Language="ru_RU">
+      <Text>Все идеологии — ничто по сравнению с рукой ибру. Да, народ Гильгамеша жаждет обрести идеологию, и он ее получит. Однако ни один философский трактат не разрушит великую дружбу.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308A_STORYTITLE" Language="ru_RU">
+      <Text>Дружба дороже слов</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308B_IMPERATIVE" Language="ru_RU">
+      <Text>Заключите союз ровно с одним лидером. Поддержите или получите поддержку этого лидера в 10 инициативах. Если вы заключите больше союзов или потеряете этого союзника, задание считается проваленным.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308B_STORYTITLE" Language="ru_RU">
+      <Text>Дружба дороже слов</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308E_COMPLETION" Language="ru_RU">
+      <Text>Гильгамеш и его ибру стоят бок о бок, готовые бросит вызов всему миру. Чем выше вздымается пламя войны, тем ярче горит любовь друга. Победа или поражение — это уже неважно.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308E_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308E_IMPERATIVE" Language="ru_RU">
+      <Text>Заключите союз ровно с одним лидером. Поддержите или получите поддержку этого лидера в 10 инициативах. Если вы заключите больше союзов или потеряете этого союзника, задание считается проваленным.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1308E_STORYTITLE" Language="ru_RU">
+      <Text>Дружба дороже слов</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309A_COMPLETION" Language="ru_RU">
+      <Text>Чудовищ и монстров больше нет. Во все эпохи этого мира Гильгамеш искал противника, который мог бы одолеть его в схватке. И вот наконец нашел — сухопутный корабль. Сталь и железо, извергающие дым и пламя. Настоящее чудище.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309A_STORYTITLE" Language="ru_RU">
+      <Text>Стальное чудовище</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309B_COMPLETION" Language="ru_RU">
+      <Text>Это не драконы, не птица Анзуд. Даже не страшный страж кедровых лесов. Но это чудовища, и теперь их разбитые тела дымятся на поле боя.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309B_IMPERATIVE" Language="ru_RU">
+      <Text>Победите 10 юнитов кавалерии с помощью пехоты.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309B_STORYTITLE" Language="ru_RU">
+      <Text>Стальное чудовище</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1309D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_GILGAMESH_L1_DESCRIPTION" Language="ru_RU">
+      <Text>+25% к отношениям за внедрение и поддержку инициатив. -25% от отношений за введение санкций и отказ от инициатив.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_GILGAMESH_L1_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики дипломатии</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_GILGAMESH_L2_DESCRIPTION" Language="ru_RU">
+      <Text>+5 к боевой мощи всех юнитов против районов.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_GILGAMESH_L2_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики военного дела</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_GILGAMESH_NAME" Language="ru_RU">
+      <Text>Медаль 1 «Гильгамеш»</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_GILGAMESH_P_NAME" Language="ru_RU">
+      <Text>Медаль 2 «Гильгамеш»</Text>
+    </Replace>
+    <Replace Tag="LOC_BANNER_GILGAMESH_NAME" Language="ru_RU">
+      <Text>Штандарт «Гильгамеш»</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_GILGAMESH_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% [icon:YIELD_DIPLOMACY] влияния в обмен на -2 боевой мощи ваших морских юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_GILGAMESH_1_NAME" Language="ru_RU">
+      <Text>Устремление Гильгамеша в эпоху исследований: дипломатия</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_GILGAMESH_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +3 к боевой мощи морских юнитов в обмен на -10% [icon:YIELD_DIPLOMACY] влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_GILGAMESH_2_NAME" Language="ru_RU">
+      <Text>Устремление Гильгамеша в эпоху исследований: военное дело</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_GILGAMESH_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% к [icon:YIELD_DIPLOMACY] влиянию в обмен на -2 к боевой мощи ваших воздушных юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_GILGAMESH_1_NAME" Language="ru_RU">
+      <Text>Устремление Гильгамеша в современную эпоху: дипломатия</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_GILGAMESH_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +3 к боевой мощи воздушных юнитов в обмен на -10% [icon:YIELD_DIPLOMACY] влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_GILGAMESH_2_NAME" Language="ru_RU">
+      <Text>Устремление Гильгамеша в современную эпоху: военное дело</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_DESC" Language="ru_RU">
+      <Text>Этому лидеру нравится лидер, который начал или поддержал больше всего [icon:ENDEAVOR] инициатив, и не нравятся те, кто состоит в [icon:PLAYER_RELATIONSHIP_ALLIANCE] союзе с кем-либо еще.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_DESC_DISLIKES" Language="ru_RU">
+      <Text>Гильгамешу не нравятся лидеры, которые состоят в [icon:PLAYER_RELATIONSHIP_ALLIANCE] союзе с кем-либо еще.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_DESC_LIKES" Language="ru_RU">
+      <Text>Гильгамешу нравится лидер, который начал или поддержал больше всего [icon:ENDEAVOR] инициатив.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_NAME" Language="ru_RU">
+      <Text>Соратник Энкиду</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_GILGAMESH_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:WAR_SUPPORT] военной поддержке, если вы состоите только в одном [icon:PLAYER_RELATIONSHIP_ALLIANCE] союзе. Когда один из ваших военных юнитов побеждает вражеского юнита, получите [icon:YIELD_DIPLOMACY] влияние в размере 50% от [icon:NAR_REW_COMBAT] боевой мощи побежденного юнита. Все основные инициативы автоматически разблокируются. Инициативы, выполняемые с союзниками, не учитываются в лимите на одну активную инициативу определенного типа одновременно. Союзники могут поддерживать ваши инициативы бесплатно.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_LEADER_INTRO_TEXT_GILGAMESH" Language="ru_RU">
+      <Text>Никто не любит жизнь больше тебя, Гильгамеш, первый из героев и лучший из друзей. Кедровые рощи сотрясаются от твоего смеха, Тигр разливается от твоих слез, а твои враги трепещут при твоем приближении. Тебя ждет новое испытание — иди же и напиши новую строфу к своему эпосу.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MAGIC_PLANT_DESCRIPTION" Language="ru_RU">
+      <Text>Ключ к бессмертию.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MAGIC_PLANT_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>Дружеское приветствие дает [B]+100 к улучшению [icon:RELATIONSHIP][/B] [TIP:LOC_PEDIA_CONCEPTS_RELATIONSHIP_TOOLTIP]отношений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MAGIC_PLANT_NAME" Language="ru_RU">
+      <Text>Волшебное растение</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MAGIC_PLANT_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 2-м уровне Гильгамеша</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MIKKU_DESCRIPTION" Language="ru_RU">
+      <Text>Дар Инанны.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MIKKU_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_DIPLOMACY][/B] во всех [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP], пока у вас ровно один [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союзник[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MIKKU_NAME" Language="ru_RU">
+      <Text>Микку</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_MIKKU_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 9-м уровне Гильгамеша</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_PUKKU_DESCRIPTION" Language="ru_RU">
+      <Text>Утрачена была любовь.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_PUKKU_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_HAPPINESS][/B] во всех [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP], пока у вас ровно один [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]союзник[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_PUKKU_NAME" Language="ru_RU">
+      <Text>Пукку</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_GILGAMESH_PUKKU_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 5-м уровне Гильгамеша</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_ANTIQUITY_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности дважды, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_ANTIQUITY_2_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_ANTIQUITY_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности трижды, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_ANTIQUITY_3_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_EXPLORATION_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований дважды, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_EXPLORATION_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований трижды, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_EXPLORATION_3_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_MODERN_2_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху дважды, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_MODERN_2_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_MODERN_3_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху трижды, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_MODERN_3_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_AGE_COMPLETED_MODERN_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орфические тайны», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Орфические тайны</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Царство небесное», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Царство небесное</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Страна чудес», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Страна чудес</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Чудеса древнего мира», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Чудеса древнего мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Тошахана», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Тошахана</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Географическое общество», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Географическое общество</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите культурную победу, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_CULTURE_VICTORY_NAME" Language="ru_RU">
+      <Text>Культурная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DEITY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите победу на уровне сложности «Божество», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DEITY_VICTORY_NAME" Language="ru_RU">
+      <Text>Победа на уровне «Божество»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Хлеб и зрелища», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Хлеб и зрелища</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четверной союз», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Четверной союз</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Код "Энигмы"», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Код «Энигмы»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Дергая за ниточки», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Дергая за ниточки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орден ассасинов», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Орден ассасинов</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Лига Наций», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_DIPLOMATIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Лига Наций</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Жадность — золото», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Жадность — золото</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Каликутская сделка», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Каликутская сделка</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Всемирная мастерская», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Всемирная мастерская</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Шелковые пути», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Шелковые пути</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Серебряный флот», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Серебряный флот</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Железнодорожный магнат», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Железнодорожный магнат</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите экономическую победу, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_ECONOMIC_VICTORY_NAME" Language="ru_RU">
+      <Text>Экономическая победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вавилонская башня», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вавилонская башня</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «А у нас Габсбурги», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>А у нас Габсбурги</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Мегаполис», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Мегаполис</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четыре стороны света», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Четыре стороны света</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Здесь обитают драконы», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Здесь обитают драконы</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Над империей не заходит солнце», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_EXPANSIONIST_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Над империей не заходит солнце</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху античности, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху античности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_FOUR_MAJOR_TRIUMPHS_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху исследований, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_FOUR_MAJOR_TRIUMPHS_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вот это Гай», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вот это Гай</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Mongolica, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Pax Mongolica</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Враг мира», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Враг мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Imperatoria, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Pax Imperatoria</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «И целого мира мало», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>И целого мира мало</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Императив нравственности», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Императив нравственности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите военную победу, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_MILITARY_VICTORY_NAME" Language="ru_RU">
+      <Text>Военная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_PLAY_GAMES_1_DESC" Language="ru_RU">
+      <Text>Завершите великий триумф, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_PLAY_GAMES_1_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 1</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_PLAY_GAMES_2_DESC" Language="ru_RU">
+      <Text>Завершите 5 великих триумфов за любое количество эпох, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_PLAY_GAMES_2_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_PLAY_GAMES_3_DESC" Language="ru_RU">
+      <Text>Завершите 25 великих триумфов за любое количество эпох, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_PLAY_GAMES_3_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Круглая Земля», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Круглая Земля</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «О вращении небесных сфер», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>О вращении небесных сфер</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Уже не мечом», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Уже не мечом</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Библиотека Ашшурбанапала», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Библиотека Ашшурбанапала</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Просвещение», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Просвещение</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Начало космической гонки», играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Начало космической гонки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите научную победу, играя за Гильгамеша.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GILGAMESH_SCIENCE_VICTORY_NAME" Language="ru_RU">
+      <Text>Научная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_A_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Играя за Гильгамеша в эпоху античности, завершите задание и найдите лучшего друга.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_A_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Ибру</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_A_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Гильгамеша в эпоху исследований, завершите задание и нырните с головой в дружбу.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_A_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Отсутствующий друг</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_A_MODERN_DESC" Language="ru_RU">
+      <Text>Играя за Гильгамеша в современную эпоху, завершите задание и возьмите друга за руку.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_A_MODERN_NAME" Language="ru_RU">
+      <Text>Дружба дороже слов</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_B_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Играя за Гильгамеша в эпоху античности, завершите задание и отправьтесь на поиски легенд.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_B_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Хумбаба</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_B_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Гильгамеша в эпоху исследований, завершите задание и освободите богов.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_B_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Воссоединение семьи</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_B_MODERN_DESC" Language="ru_RU">
+      <Text>Играя за Гильгамеша в современную эпоху, завершите задание и сразите чудовище.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_GILGAMESH_QUEST_B_MODERN_NAME" Language="ru_RU">
+      <Text>Стальное чудовище</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_DIPLOMATIC_LEGEND_GILGAMESH_L1_DESCRIPTION" Language="ru_RU">
+      <Text>Открывается легендой. +25% к [icon:RELATIONSHIP] отношениям за запуск и поддержку [icon:ENDEAVOR] инициатив. -25% к [icon:RELATIONSHIP] отношениям за запуск [icon:SANCTIONS] санкций и отказ от [icon:ENDEAVOR] инициатив.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_MILITARISTIC_LEGEND_GILGAMESH_L2_DESCRIPTION" Language="ru_RU">
+      <Text>Открывается легендой. +5 к [icon:NAR_REW_COMBAT] боевой мощи всех юнитов против [icon:CITY_FORTIFIED] укрепленных районов.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROFILE_TITLE_GILGAMESH" Language="ru_RU">
+      <Text>Единожды смертный, дважды божественный</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_EXPLORATION_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Гильгамеша, получите доступ к новому устремлению в эпоху исследований:[n]
+
+				+15% влияния, -2 к боевой мощи для морских юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_EXPLORATION_1_NAME" Language="ru_RU">
+      <Text>Дипломатическое устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_EXPLORATION_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Гильгамеша, получите доступ к новому устремлению в эпоху исследований:[n]
+
+				+3 к боевой мощи для ваших морских юнитов, -10% влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Военное устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_MODERN_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Гильгамеша, получите доступ к новому устремлению в современную эпоху:[n]
+
+				+15% влияния, -2 к боевой мощи для воздушных юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_MODERN_1_NAME" Language="ru_RU">
+      <Text>Дипломатическое устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_MODERN_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Гильгамеша, получите доступ к новому устремлению в современную эпоху:[n]
+
+				+3 к боевой мощи для ваших воздушных юнитов, -10% влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_GILGAMESH_MODERN_2_NAME" Language="ru_RU">
+      <Text>Военное устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_TITLE_GILGAMESH_NAME" Language="ru_RU">
+      <Text>Однажды смертный, дважды божественный</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_GILGAMESH_ABILITY_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]+2 к [B][icon:WAR_SUPPORT] военной поддержке[/B], если вы состоите только в одном [icon:PLAYER_RELATIONSHIP_ALLIANCE] союзе.
+
+				[LI]Когда один из ваших военных юнитов побеждает вражеского юнита, получите [B][icon:YIELD_DIPLOMACY] влияние[/B] в размере 50% от [icon:NAR_REW_COMBAT] боевой мощи побежденного юнита. 
+
+				[LI]Все основные инициативы автоматически разблокируются. Инициативы, выполняемые с союзниками, не учитываются в лимите на одну активную инициативу определенного типа одновременно. Союзники могут поддерживать ваши инициативы бесплатно.[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_GILGAMESH_ABILITY_NAME" Language="ru_RU">
+      <Text>Единожды смертный, дважды божественный</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_ABBASID_TOOLTIP" Language="ru_RU">
+      <Text>[B]Гильгамеш[/B] был родом с того же континента, где находились [B]Аббасиды[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_ASSYRIA_TOOLTIP" Language="ru_RU">
+      <Text>[B]Гильгамеш[/B] был родом с того же континента, где находилась [B]Ассирия[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_CHOLA_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Чола[/B] стратегически сочетаются с игрой за [B]Гильгамеша[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Гильгамеша[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_FRENCH_EMPIRE_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Французской империи[/B] стратегически сочетаются с игрой за [B]Гильгамеша[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_NORMAN_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]норманнов[/B] стратегически сочетаются с игрой за [B]Гильгамеша[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_OTTOMANS_TOOLTIP" Language="ru_RU">
+      <Text>[B]Гильгамеш[/B] был родом с того же континента, где находились [B]Османы[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_PERSIA_TOOLTIP" Language="ru_RU">
+      <Text>[B]Гильгамеш[/B] был родом с того же континента, где находилась [B]Персия Ахеменидов[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_QAJAR_TOOLTIP" Language="ru_RU">
+      <Text>[B]Гильгамеш[/B] был родом с того же континента, где находился [B]Иран Каджаров[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_MILITARISTIC_LEGEND_GILGAMESH_L2_COMBAT_PREVIEW" Language="ru_RU">
+      <Text>+{1_Value} оч. характеристик легенды в области военного дела</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

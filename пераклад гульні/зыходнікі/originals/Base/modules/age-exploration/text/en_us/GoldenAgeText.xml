@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Feudal Monarchy -->
+		<Row Tag="LOC_GOLDEN_AGE_FEUDAL_MONARCHY_NAME">
+			<Text>Feudal Monarchy</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_FEUDAL_MONARCHY_1_DESCRIPTION">
+			<Text>+3 [icon:NAR_REW_COMBAT] Combat Strength for Military Units for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GOLDEN_AGE_FEUDAL_MONARCHY_PREVIEW">
+			<Text>+{1_Amount} Feudal Monarchy Celebration</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_FEUDAL_MONARCHY_2_DESCRIPTION">
+			<Text>Your highest level [icon:UNIT_ARMY_COMMANDER] Commander receives a free Promotion.</Text>
+		</Row>
+		<!-- Plutocracy -->
+		<Row Tag="LOC_GOLDEN_AGE_PLUTOCRACY_NAME">
+			<Text>Plutocracy</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_PLUTOCRACY_1_DESCRIPTION">
+			<Text>+600 [icon:YIELD_GOLD] Gold immediately (Scales by Game Speed).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_PLUTOCRACY_2_DESCRIPTION">
+			<Text>-2 [icon:YIELD_FOOD] Food and [icon:YIELD_HAPPINESS] Happiness Maintenance for Specialists for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<!-- Theocracy -->
+		<Row Tag="LOC_GOLDEN_AGE_THEOCRACY_NAME">
+			<Text>Theocracy</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_THEOCRACY_1_DESCRIPTION">
+			<Text>Receive a free [icon:NAR_REW_GREATWORK] Relic. +1 [icon:YIELD_CULTURE] Culture and [icon:YIELD_HAPPINESS] Happiness on displayed Relics for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_THEOCRACY_2_DESCRIPTION">
+			<Text>+1 [icon:YIELD_GOLD] Gold and [icon:YIELD_DIPLOMACY] Influence on displayed [icon:NAR_REW_GREATWORK] Relics for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<!-- Revolucion -->
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_EX_NAME">
+			<Text>Revolución</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_EX_1_DESCRIPTION">
+			<Text>+2[icon:YIELD_CULTURE] Culture in Happy Settlements, or +6 in Joyous Settlements, or +10 in Ecstatic Settlements, for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_EX_2_DESCRIPTION">
+			<Text>+100% Production towards training and Gold towards purchasing [icon:UNIT_MISSIONARY] Missionaries and +2 Charges and Movement for [icon:UNIT_MISSIONARY] Missionaries for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<!-- Crisis Governments -->
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUTIONARY_AUTHORITARIANISM_NAME">
+			<Text>Revolutionary Authoritarianism</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_CONSTITUTIONAL_MONARCHY_NAME">
+			<Text>Constitutional Monarchy</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUTIONARY_REPUBLIC_NAME">
+			<Text>Revolutionary Republic</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUTIONARY_AUTHORITARIANISM_1_DESCRIPTION">
+			<Text>+100%[icon:YIELD_PRODUCTION] Production towards training Military Units for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUTIONARY_AUTHORITARIANISM_2_DESCRIPTION">
+			<Text>+6 War Support on wars you declare for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_CONSTITUTIONAL_MONARCHY_1_DESCRIPTION">
+			<Text>+40%[icon:YIELD_GOLD] Gold for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_CONSTITUTIONAL_MONARCHY_2_DESCRIPTION">
+			<Text>+100%[icon:YIELD_DIPLOMACY] Influence towards initiating Diplomatic Endeavors for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUTIONARY_REPUBLIC_1_DESCRIPTION">
+			<Text>+20%[icon:YIELD_CULTURE] Culture and[icon:YIELD_SCIENCE] Science for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUTIONARY_REPUBLIC_2_DESCRIPTION">
+			<Text>+100%[icon:YIELD_DIPLOMACY] Influence towards initiating Diplomatic Sanctions for {1_numTurns} Turn(s).</Text>
+		</Row>
+	</EnglishText>
+</Database>

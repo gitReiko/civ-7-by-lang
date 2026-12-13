@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_QAJAR_DESCRIPTION">
+			<Text>Play as [B]Qajar[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_QAJAR_QAJAR_TOOLTIP">
+			<Text>[B]Qajar[/B] is able to endure throughout the Ages.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_5_CITY_WORKERS_DESCRIPTION">
+			<Text>Have 1 Settlement with at least five [B]Specialists[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_CITY_WORKERS_QAJAR_TOOLTIP">
+			<Text>[B]Specialists[/B] were an important part of [B]Qajar's[/B] identity.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_CITY_WORKERS_QAJAR_NARRATIVE">
+			<Text>In the centuries of {1_Civilization_Adj} rule, nomads from near lands have found service and eventually wealth, especially in the {1_Civilization_Adj} military. They form their own guarded clan, no longer in tents on the plains, but in salons and universities.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_XERXES_QAJAR_TOOLTIP">
+			<Text>[B]Xerxes[/B] ruled the region that would become [B]Qajar Iran[/B].</Text>
+		</Row>
+	</EnglishText>
+</Database>

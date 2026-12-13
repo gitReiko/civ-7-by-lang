@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30029A_STORYTITLE">
+            <Text>Ice and Fire</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30029A_COMPLETION">
+            <Text>A pair of carved pillars wander the sea. Once they stood at the high seat, treasures of a chief who rejected the crown and departed his crowded fjord to sail his household towards rumors and hope. Now, guided by the gods, the pillars lead their owner to a new shore.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30029B_NAME">
+            <Text>Through strength and stubbornness, these Icelanders will realize their full potential.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30029B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30029C_NAME">
+            <Text>The story of his departure is the greater gift.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30029C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30072A_STORYTITLE">
+            <Text>Thought and Memory</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30072A_COMPLETION">
+            <Text>For young Icelandic sailors, the days of viking raids belong not to their grandfathers, but to some distant “Iceland” long in the past. A new military ad campaign, though, seeks to make these relevant again: “Write your own saga”, the poster proclaims in runes, and features an image of a bearded warrior leaping to the shore, assault rifle in hand.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30072B_NAME">
+            <Text>Keep the sagas as poems of a gone but remembered age.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30072B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30072C_NAME">
+            <Text>Valhalla is timeless, and the valkyries still fly.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30072C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- ==================================================	-->
+		<!--	Đại Việt							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_EX_DAI_VIET_NAME">
+			<Text>Đại Việt Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CAM_QUAN_NAME">
+			<Text>Cấm Quân</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CAM_QUAN_QUOTE">
+			<Text>"Swinging gleaming blades will cleave you into bamboo chips!"</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CAM_QUAN_AUTHOR">
+			<Text>Nam quốc sơn hà</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHU_NOM_NAME">
+			<Text>Chữ Nôm</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHU_NOM_QUOTE">
+			<Text>"Which door leads to fortune and which to misfortune? The result is determined by people."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHU_NOM_AUTHOR">
+			<Text>Nguyễn Bỉnh Khiêm</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THANH_HOANG_NAME">
+			<Text>Thành Hoàng</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THANH_HOANG_QUOTE">
+			<Text>"As the lotus withers, the chrysanthemums bloom. Long sadness, short days – then winter turns to spring."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THANH_HOANG_AUTHOR">
+			<Text>The Tale of Kiều</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TU_DAN_NAME">
+			<Text>Tứ Dân</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TU_DAN_QUOTE">
+			<Text>"The path to fame is one amid a hundred paths to failure."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TU_DAN_AUTHOR">
+			<Text>Đặng Trần Côn</Text>
+		</Row>
+		<!--Đại Việt Unique Traditions-->
+		<Row Tag="LOC_TRADITION_CAM_BINH_I_NAME">
+			<Text>Cấm Binh I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CAM_BINH_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] on [icon:CITY_FORTIFIED] Fortifications. [B]+50% [icon:YIELD_PRODUCTION][/B] towards constructing [icon:CITY_FORTIFIED] Fortification Constructibles.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CAM_BINH_II_NAME">
+			<Text>Cấm Binh II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CAM_BINH_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_GOLD][/B] on [icon:CITY_FORTIFIED] Fortifications. [B]+50% [icon:YIELD_PRODUCTION][/B] towards constructing and [icon:YIELD_GOLD] towards purchasing [icon:CITY_FORTIFIED] Fortification Constructibles.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CAM_BINH_TOOLTIP">
+			<Text>Cấm Binh</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CON_KENH_NAME">
+			<Text>Con Kênh</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CON_KENH_DESCRIPTION">
+			<Text>Culture and [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Food Buildings[/TIP] gain a [B]+1 [icon:YIELD_CULTURE][/B] Adjacency for [icon:CITY_UNIMPROVED] Tropical Terrain.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RUONG_LANG_XA_I_NAME">
+			<Text>Ruộng Làng Xã I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RUONG_LANG_XA_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_FOOD][/B] on Farms, Plantations, and Fortifications in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] in [icon:CITY_UNIMPROVED] Tropical Terrain. [B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] in friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RUONG_LANG_XA_II_NAME">
+			<Text>Ruộng Làng Xã II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RUONG_LANG_XA_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_FOOD][/B] on Farms, Plantations, and Fortifications in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] in [icon:CITY_UNIMPROVED] Tropical Terrain. [B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] in friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RUONG_LANG_XA_TOOLTIP">
+			<Text>Ruộng Làng Xã</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_RUONG_LANG_XA_PREVIEW">
+			<Text>+{1_Amount} Ruộng Làng Xã</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	Time Tested										-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_NODE_CIVIC_AQ_DAI_VIET_ORIGINS_NAME">
+			<Text>Vietnamese Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_DAI_VIET_MODERNIZATION_NAME">
+			<Text>Vietnamese Modernization</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DAI_VIET_SYNCRETISM_TOOLTIP">
+			<Text>Hành Chính Công</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DAI_VIET_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Hành Chính Công I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DAI_VIET_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetation[/TIP] in [icon:CITY_UNIMPROVED] Tropical Terrain.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DAI_VIET_SYNCRETISM_MODERN_NAME">
+			<Text>Hành Chính Công II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DAI_VIET_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] and [icon:YIELD_FOOD] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetation[/TIP] in [icon:CITY_UNIMPROVED] Tropical Terrain.</Text>
+		</Row>
+	</EnglishText>
+</Database>

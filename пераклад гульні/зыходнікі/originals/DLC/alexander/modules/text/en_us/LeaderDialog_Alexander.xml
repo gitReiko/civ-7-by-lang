@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<!-- ALEX_TO_DO implementation by Justin -->
+	<EnglishText>
+		<!-- Alexander Main Menu Char Select Text-->
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_ALEXANDER_ANY">
+			<Text>One day, the Muses will sing of me – godlike Alexander, the greatest of the Greek heroes.</Text>
+		</Row>
+
+		<!-- Alexander Statement Text-->
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_ALEXANDER_ANY">
+			<Text>Greetings, my soon-to-be subject. You can bow or not, whichever is your preference.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_ALEXANDER_ANY">
+			<Text>Greetings, my soon-to-be subject. You can bow or not, whichever is your preference.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_ALEXANDER_ANY">
+			<Text>Greetings, my soon-to-be subject. You can bow or not, whichever is your preference.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_ALEXANDER_ANY">
+			<Text>I am conquering the world. You are part of the world.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_ALEXANDER_ANY">
+			<Text>Excellent! Enemies who strike first fall all the faster.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_AI_LEADER_ALEXANDER_ANY">
+			<Text>I had such plans! Now the world will have no hero.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_ALEXANDER">
+			<Text>A fair offer. I will accept your autonomy in this case.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_ALEXANDER">
+			<Text>Where did you come up with this? On the krepis?</Text>
+		</Row>
+		<!-- Alexander Victory Flythrough Text -->
+		<Row Tag="LOC_VICTORY_LEADER_ALEXANDER">
+			<Text>After the victory festival, we march. The rest of the world awaits.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_ALEXANDER">
+			<Text>You'd make a fine member of my Companions.</Text>
+		</Row>		
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_ALEXANDER">
+			<Text>You will regret disgracing me, the greatest of the heroes.</Text>
+		</Row>			
+	</EnglishText>
+</Database>

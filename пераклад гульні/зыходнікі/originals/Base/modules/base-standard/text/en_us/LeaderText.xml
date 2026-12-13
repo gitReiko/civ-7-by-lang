@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LEADER_UNKNOWN_NAME">
+			<Text>Unknown</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_UNMET_NAME">
+			<Text>Unmet</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_GENERIC">
+			<Text>Your actions are not entirely displeasing.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_GENERIC">
+			<Text>Have you no respect?</Text>
+		</Row>				
+		<!-- ==================================================	-->
+		<!-- Amina -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_AMINA_NAME">
+			<Text>Amina</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_AMINA_DESCRIPTION">
+			<Text>+1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. +1 [icon:YIELD_GOLD] Gold per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for each [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] in Plains and Desert.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_AMINA_ABILITY_NAME">
+			<Text>Warrior-Queen of Zazzau</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_AMINA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[LI]+1 [icon:YIELD_GOLD] Gold per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for each [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[LI]+5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] in Plains and Desert.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Ashoka, World Renouncer -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_ASHOKA_NAME">
+			<Text>Ashoka, World Renouncer</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_ASHOKA_DESCRIPTION">
+			<Text>+1 [icon:YIELD_FOOD] Food in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for every 5 excess [icon:YIELD_HAPPINESS] Happiness. +10% [icon:YIELD_FOOD] Food in Happy [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] during a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP], or 15% in Joyous Settlements, or 20% in Ecstatic Settlements. [icon:CITY_BUILDING_LIST] Unique, [icon:YIELD_HAPPINESS] Happiness, and [icon:YIELD_FOOD] Food [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] gain a +1 [icon:YIELD_HAPPINESS] Happiness adjacency for all [icon:CITY_RURAL] Improvements.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ASHOKA_ABILITY_NAME">
+			<Text>Dhammaraja</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ASHOKA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:YIELD_FOOD] Food in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for every 5 excess [icon:YIELD_HAPPINESS] Happiness.[LI]+10% [icon:YIELD_FOOD] Food in Happy [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] during a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP], or 15% in Joyous Settlements, or 20% in Ecstatic Settlements.[LI][icon:CITY_BUILDING_LIST] Unique, [icon:YIELD_HAPPINESS] Happiness, and [icon:YIELD_FOOD] Food [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] gain a +1 [icon:YIELD_HAPPINESS] Happiness adjacency for all [icon:CITY_RURAL] Improvements.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Augustus -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_AUGUSTUS_NAME">
+			<Text>Augustus</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_AUGUSTUS_DESCRIPTION">
+			<Text>+2 [icon:YIELD_PRODUCTION] Production in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital for every [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP]. Can purchase [icon:YIELD_CULTURE] Culture [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] with any Focus. +15% [icon:YIELD_GOLD] Gold towards purchasing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. Doubled if that [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP] is present in your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_AUGUSTUS_ABILITY_NAME">
+			<Text>Imperium Maius</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_AUGUSTUS_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_PRODUCTION] Production in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital for every [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP].[LI]Can purchase [icon:YIELD_CULTURE] Culture [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] with any Focus.[LI]+15% [icon:YIELD_GOLD] Gold towards purchasing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. Doubled if that [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP] is present in your [icon:NOTIFICATION_SELECT_CAPITAL] Capital. [/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Benjamin Franklin -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_BENJAMIN_FRANKLIN_NAME">
+			<Text>Benjamin Franklin</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_BENJAMIN_FRANKLIN_DESCRIPTION">
+			<Text>+1 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on [icon:YIELD_PRODUCTION] Production and [icon:YIELD_SCIENCE] Science [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. +5% [icon:YIELD_PRODUCTION] Production towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] for active [icon:ENDEAVOR] Endeavors you have started or supported. +2 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] from active [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] you started or supported. Can have two [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] of the same type active at a time.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_BENJAMIN_FRANKLIN_ABILITY_NAME">
+			<Text>The First American</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_BENJAMIN_FRANKLIN_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on [icon:YIELD_PRODUCTION] Production and [icon:YIELD_SCIENCE] Science [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[LI]+5% [icon:YIELD_PRODUCTION] Production towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] for active [icon:ENDEAVOR] Endeavors you have started or supported.[LI]+2 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] from active [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] you started or supported.[LI]Can have two [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] of the same type active at a time.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Catherine the Great -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_CATHERINE_NAME">
+			<Text>Catherine the Great</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_CATHERINE_DESCRIPTION">
+			<Text>+2 [icon:YIELD_CULTURE] Culture per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on displayed [icon:GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] with [icon:GREATWORK] Great Work slots gain 1 additional slot. [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] settled in Tundra gain [icon:YIELD_SCIENCE] Science equal to 25% of their [icon:YIELD_CULTURE] Culture per turn.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_CATHERINE_ABILITY_NAME">
+			<Text>Star of the North</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_CATHERINE_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_CULTURE] Culture per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on displayed [icon:GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP].[LI][TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] with [icon:GREATWORK] Great Work slots gain 1 additional slot.[LI][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] settled in Tundra gain [icon:YIELD_SCIENCE] Science equal to 25% of their [icon:YIELD_CULTURE] Culture per turn.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Charlemagne -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_CHARLEMAGNE_NAME">
+			<Text>Charlemagne</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_CHARLEMAGNE_DESCRIPTION">
+			<Text>[icon:MILITARY] Military and [icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a +1 [icon:YIELD_HAPPINESS] Happiness adjacency for [TIP:LOC_PEDIA_CONCEPTS_DEFENSIVE_FORTIFICATION_TOOLTIP]Fortifications[/TIP]. Gain 2 free [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP], once unlocked, when entering a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] during a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_CHARLEMAGNE_ABILITY_NAME">
+			<Text>Father of Europe</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_CHARLEMAGNE_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][icon:MILITARY] Military and [icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a +1 [icon:YIELD_HAPPINESS] Happiness adjacency for [TIP:LOC_PEDIA_CONCEPTS_DEFENSIVE_FORTIFICATION_TOOLTIP]Fortifications[/TIP].[LI]Gain 2 free [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP], once unlocked, when entering a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].[LI]+5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] during a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Confucius -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_CONFUCIUS_NAME">
+			<Text>Confucius</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_CONFUCIUS_DESCRIPTION">
+			<Text>+25% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. +2 [icon:YIELD_SCIENCE] Science from [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_CONFUCIUS_ABILITY_NAME">
+			<Text>Keju</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_CONFUCIUS_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+25% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[LI]+2 [icon:YIELD_SCIENCE] Science from [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP].[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Friedrich, Oblique -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_FRIEDRICH_NAME">
+			<Text>Friedrich, Oblique</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_FRIEDRICH_DESCRIPTION">
+			<Text>[icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commanders[/TIP] start with the Merit [TIP:LOC_PEDIA_CONCEPTS_COMMENDATION_TOOLTIP]Commendation[/TIP], granting them +1 [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]Command Radius[/TIP]. Gain an [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP] in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] when you complete a [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology Mastery[/TIP], and in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] where you construct a [icon:YIELD_SCIENCE] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Building[/TIP]. +2 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for each [TIP:LOC_PEDIA_CONCEPTS_COMMENDATION_TOOLTIP]Commendation[/TIP] earned by your [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commanders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_FRIEDRICH_ABILITY_NAME">
+			<Text>Berlin Academy</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_FRIEDRICH_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commanders[/TIP] start with the Merit [TIP:LOC_PEDIA_CONCEPTS_COMMENDATION_TOOLTIP]Commendation[/TIP], granting them +1 [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]Command Radius[/TIP].[LI]Gain an [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP] in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] when you complete a [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology Mastery[/TIP], and in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] where you construct a [icon:YIELD_SCIENCE] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Building[/TIP].[LI]+2 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for each [TIP:LOC_PEDIA_CONCEPTS_COMMENDATION_TOOLTIP]Commendation[/TIP] earned by your [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commanders[/TIP].[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Harriet Tubman -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_HARRIET_TUBMAN_NAME">
+			<Text>Harriet Tubman</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_HARRIET_TUBMAN_DESCRIPTION">
+			<Text>+100% [icon:YIELD_DIPLOMACY] Influence towards initiating [icon:ESPIONAGE] [TIP:LOC_PEDIA_CONCEPTS_ESPIONAGE_TOOLTIP]Espionage[/TIP] Actions. Gain a Migrant in the Capital whenever you complete an [TIP:LOC_PEDIA_CONCEPTS_ESPIONAGE_TOOLTIP]Espionage[/TIP] Action without being detected. Gain 5 [icon:WAR_SUPPORT] [TIP:LOC_PEDIA_CONCEPTS_WAR_SUPPORT_TOOLTIP]War Support[/TIP] on all [icon:WAR] Wars declared against you. [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] does not end Unit [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_HARRIET_TUBMAN_ABILITY_NAME">
+			<Text>Combahee Raid</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_HARRIET_TUBMAN_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+100% [icon:YIELD_DIPLOMACY] Influence towards initiating [icon:ESPIONAGE] [TIP:LOC_PEDIA_CONCEPTS_ESPIONAGE_TOOLTIP]Espionage[/TIP] Actions. Gain a Migrant in the Capital whenever you complete an [TIP:LOC_PEDIA_CONCEPTS_ESPIONAGE_TOOLTIP]Espionage[/TIP] Action without being detected.[LI]Gain 5 [icon:WAR_SUPPORT] [TIP:LOC_PEDIA_CONCEPTS_WAR_SUPPORT_TOOLTIP]War Support[/TIP] on all [icon:WAR] Wars declared against you.[LI][icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] does not end Unit [icon:Action_Move] Movement.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Hatshepsut -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_HATSHEPSUT_NAME">
+			<Text>Hatshepsut</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_HATSHEPSUT_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] Culture for every unique [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP]. +15% [icon:YIELD_PRODUCTION] Production towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] adjacent to [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_HATSHEPSUT_ABILITY_NAME">
+			<Text>God's Wife of Amun</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_HATSHEPSUT_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:YIELD_CULTURE] Culture per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for every unique [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP].[LI]+15% [icon:YIELD_PRODUCTION] Production towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] adjacent to [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Himiko, Queen of Wa -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_HIMIKO_NAME">
+			<Text>Himiko, Queen of Wa</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_HIMIKO_DESCRIPTION">
+			<Text>Gain a unique [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] called Friend of Wei that can be performed in an [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]Alliance[/TIP] to grant you and your ally +25% [icon:YIELD_SCIENCE] Science. +4 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for every Leader you are [icon:PLAYER_RELATIONSHIP_FRIENDLY] Friendly or [icon:PLAYER_RELATIONSHIP_HELPFUL] Helpful with. Can Support [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] for free, but Rejecting [icon:DIPLOMATIC_ACTION] Diplomatic Actions costs +100% [icon:YIELD_DIPLOMACY] Influence.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_HIMIKO_ABILITY_NAME">
+			<Text>Friend of Wei</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_HIMIKO_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gain a unique [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] called Friend of Wei that can be performed in an [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]Alliance[/TIP] to grant you and your ally +25% [icon:YIELD_SCIENCE] Science.[LI]+4 [icon:YIELD_SCIENCE] Science per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for every Leader you are [icon:PLAYER_RELATIONSHIP_FRIENDLY] Friendly or [icon:PLAYER_RELATIONSHIP_HELPFUL] Helpful with.[LI]Can Support [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] for free, but Rejecting [icon:DIPLOMATIC_ACTION] Diplomatic Actions costs +100% [icon:YIELD_DIPLOMACY] Influence.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Ibn Battuta -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_IBN_BATTUTA_NAME">
+			<Text>Ibn Battuta</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_IBN_BATTUTA_DESCRIPTION">
+			<Text>Gains 2 [icon:ATTRIBUTE_WILDCARD] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Wildcard Attribute[/TIP] Points after the first [icon:RADIAL_CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP] in every [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP] for all Units. Gain a unique [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] called Trade Maps that allows you to gradually see other Leaders' claimed territory.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_IBN_BATTUTA_ABILITY_NAME">
+			<Text>The Marvels of Traveling</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_IBN_BATTUTA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gains 2 [icon:ATTRIBUTE_WILDCARD] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Wildcard Attribute[/TIP] Points after the first [icon:RADIAL_CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP] in every [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].[LI]+1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP] for all Units.[LI]Gain a unique [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] called Trade Maps that allows you to gradually see other Leaders' claimed territory.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_IBN_BATTUTA_MOD_EX_WILDCARD_ATTRIBUTE_DESCRIPTION">
+			<Text>+2 Wildcard [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Attribute[/TIP] Points.</Text>
+		</Row>
+		<Row Tag="LOC_IBN_BATTUTA_MOD_MO_WILDCARD_ATTRIBUTE_DESCRIPTION">
+			<Text>+2 Wildcard [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Attribute[/TIP] Points.</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Isabella -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_ISABELLA_NAME">
+			<Text>Isabella</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_ISABELLA_DESCRIPTION">
+			<Text>Gain 100 [icon:YIELD_GOLD] Gold every time you discover a [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder. This is doubled if the Natural Wonder is in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP]. +50% tile yields from [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonders for every Natural Wonder in your Empire. +50% [icon:YIELD_GOLD] Gold towards purchasing [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]. -1 [icon:YIELD_GOLD] Gold [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]maintenance[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ISABELLA_ABILITY_NAME">
+			<Text>Seven Cities of Gold</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ISABELLA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gain 100 [icon:YIELD_GOLD] Gold per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] every time you discover a [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder. This is doubled if the Natural Wonder is in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].[LI]+50% tile yields from [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonders for every Natural Wonder in your Empire.[LI]+50% [icon:YIELD_GOLD] Gold towards purchasing [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].[LI]-1 [icon:YIELD_GOLD] Gold [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]maintenance[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Jose Rizal -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_JOSE_RIZAL_NAME">
+			<Text>José Rizal</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_JOSE_RIZAL_DESCRIPTION">
+			<Text>When gaining rewards from a [icon:NAR_REW_DEFAULT] Narrative Event, gain an additional 20 [icon:YIELD_CULTURE] Culture, [icon:YIELD_GOLD] Gold and [icon:YIELD_DIPLOMACY] Influence per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. Has additional [icon:NAR_REW_DEFAULT] Narrative Events. +50% [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] duration. +50% [icon:YIELD_HAPPINESS] Happiness towards [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_JOSE_RIZAL_ABILITY_NAME">
+			<Text>Pambansang Bayani</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_JOSE_RIZAL_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]When gaining rewards from a [icon:NAR_REW_DEFAULT] Narrative Event, gain an additional 20 [icon:YIELD_CULTURE] Culture, [icon:YIELD_GOLD] Gold and [icon:YIELD_DIPLOMACY] Influence per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].[LI]Has additional [icon:NAR_REW_DEFAULT] Narrative Events.[LI]+50% [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] duration.[LI]+50% [icon:YIELD_HAPPINESS] Happiness towards [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_RIZAL_MOD_CELEBRATION_LENGTH_DESCRIPTION">
+			<Text>+50% [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] duration.</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Lafayette -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_LAFAYETTE_NAME">
+			<Text>Lafayette</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_LAFAYETTE_DESCRIPTION">
+			<Text>Gains a unique [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] called Reform, which grants an additional [icon:NAR_REW_TRADITION_SLOT] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slot. Supporting this [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] also grants the other Leader an additional [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slot, otherwise they are granted a [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP] slot. Reform is usable once with each other Leader. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP], but not [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP], slotted in the [icon:GOVERNMENT] Government. +1 [icon:YIELD_CULTURE] Culture and [icon:YIELD_HAPPINESS] Happiness per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_LAFAYETTE_ABILITY_NAME">
+			<Text>Hero of Two Worlds</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_LAFAYETTE_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gains a unique [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] called Reform, which grants an additional [icon:NAR_REW_TRADITION_SLOT] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slot. Supporting this [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavor[/TIP] also grants the other Leader an additional [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slot, otherwise they are granted a [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP] slot. Reform is usable once with each other Leader. [LI]+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP], but not [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP], slotted in the [icon:GOVERNMENT] Government.[LI]+1 [icon:YIELD_CULTURE] Culture and [icon:YIELD_HAPPINESS] Happiness per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Machiavelli -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_MACHIAVELLI_NAME">
+			<Text>Machiavelli</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_MACHIAVELLI_DESCRIPTION">
+			<Text>+3 [icon:YIELD_DIPLOMACY] Influence per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. Gains 50 [icon:YIELD_GOLD] Gold per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] when your [icon:DIPLOMATIC_ACTION] Diplomatic Action proposals are accepted, or 100 [icon:YIELD_GOLD] Gold when they are rejected. Ignores [icon:RELATIONSHIP] Relationship requirements for declaring [icon:WAR] Formal Wars. Can Levy Troops from [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-States[/TIP] you are not [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_MACHIAVELLI_ABILITY_NAME">
+			<Text>Il Principe</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_MACHIAVELLI_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+3 [icon:YIELD_DIPLOMACY] Influence per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].[LI]Gains 50 [icon:YIELD_GOLD] Gold per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] when your [icon:DIPLOMATIC_ACTION] Diplomatic Action proposals are accepted, or 100 [icon:YIELD_GOLD] Gold when they are rejected.[LI]Ignores [icon:RELATIONSHIP] Relationship requirements for declaring [icon:WAR] Formal Wars.[LI]Can Levy Troops from [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-States[/TIP] you are not [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Pachacuti -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_PACHACUTI_NAME">
+			<Text>Pachacuti</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_PACHACUTI_DESCRIPTION">
+			<Text>All [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a +1 [icon:YIELD_FOOD] Food Adjacency for Mountains. -2 [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] adjacent to Mountains. +1 [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] not adjacent to Mountains. [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] gain a bonus to [icon:YIELD_PRODUCTION] Production equal to 10% of that City’s [icon:YIELD_FOOD] Food.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_PACHACUTI_ABILITY_NAME">
+			<Text>Earth Shaker</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_PACHACUTI_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]All [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a +1 [icon:YIELD_FOOD] Food Adjacency for Mountains.[LI]-2 [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] adjacent to Mountains. +1 [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] not adjacent to Mountains. [LI][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] gain a bonus to [icon:YIELD_PRODUCTION] Production equal to 10% of that City’s [icon:YIELD_FOOD] Food.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Trung Trac -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_TRUNG_TRAC_NAME">
+			<Text>Trung Trac</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_TRUNG_TRAC_DESCRIPTION">
+			<Text>Gain the Unique [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commander[/TIP] Trung Nhi after obtaining your first Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Unit[/TIP] of the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. [icon:UNIT_ARMY_COMMANDER] Trung Nhi persists across [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] Transitions, and begins with 2 [icon:NAR_REW_PROMOTION] Promotions in Exploration Advanced Starts or 3 [icon:NAR_REW_PROMOTION] Promotions in Modern Advanced Starts, and has a unique  [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP] Tree. +20% [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]Commander Experience[/TIP]. +10% [icon:YIELD_SCIENCE] Science in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] in Tropical. This is doubled while in a [icon:WAR] Formal War you declare.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_TRUNG_TRAC_ABILITY_NAME">
+			<Text>Hai Bà Trung</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_TRUNG_TRAC_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gain the Unique [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commander[/TIP] Trung Nhi after obtaining your first Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Unit[/TIP] of the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. [icon:UNIT_ARMY_COMMANDER] Trung Nhi persists across [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] Transitions, and begins with 2 [icon:NAR_REW_PROMOTION] Promotions in Exploration Advanced Starts or 3 [icon:NAR_REW_PROMOTION] Promotions in Modern Advanced Starts, and has a unique  [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP] Tree.[LI]+20% [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]Commander Experience[/TIP].[LI]+10% [icon:YIELD_SCIENCE] Science in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] in Tropical. This is doubled while in a [icon:WAR] Formal War you declare.[/BLIST]</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!-- Xerxes, King of Kings -->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_LEADER_XERXES_NAME">
+			<Text>Xerxes, King of Kings</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_XERXES_DESCRIPTION">
+			<Text>+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units that are attacking in neutral or enemy territory. Gain 100 [icon:YIELD_CULTURE] Culture and [icon:YIELD_GOLD] Gold per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] when you capture a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] for the first time. +10% [icon:YIELD_GOLD] Gold in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Captured Settlements[/TIP] from any Age. +1 [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP] each [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_XERXES_ABILITY_NAME">
+			<Text>Crusher of Rebellions</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_XERXES_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units that are attacking in neutral or enemy territory.[LI]Gain 100 [icon:YIELD_CULTURE] Culture and [icon:YIELD_GOLD] Gold per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] when you capture a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] for the first time.[LI]+10% [icon:YIELD_GOLD] Gold in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Captured Settlements[/TIP] from any Age.[LI]+1 [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP] each [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_XERXES_MOD_CULTURE_ON_CAPTURE_SETTLEMENT_DESCRIPTION">
+			<Text>+{1_Amount} Crusher of Rebellions</Text>
+		</Row>
+		<Row Tag="LOC_XERXES_MOD_YIELD_ON_CAPTURE_TOWN_DESCRIPTION">
+			<Text>+{1_Amount} Crusher of Rebellions</Text>
+		</Row>
+	</EnglishText>
+</Database>

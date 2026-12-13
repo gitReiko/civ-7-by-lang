@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civ Unique Buildings-->
+		<Row Tag="LOC_QUARTER_DRAGON_TEMPLE_NAME">
+			<Text>Sachal</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_DRAGON_TEMPLE_DESCRIPTION">
+			<Text>Silla [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Lecture Hall and Pagoda in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +1 [icon:YIELD_GOLD] Gold for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_DRAGON_TEMPLE_TOOLTIP">
+			<Text>+1 [icon:YIELD_GOLD] Gold for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LECTURE_HALL_NAME">
+			<Text>Lecture Hall</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LECTURE_HALL_DESCRIPTION">
+			<Text>Silla [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Culture Building[/TIP]. +3 [icon:YIELD_CULTURE] Culture. +1[icon:YIELD_CULTURE] Culture Adjacency for [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]. +1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] if placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LECTURE_HALL_TOOLTIP">
+			<Text>[B]Effect:[/B] +1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] if placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP].[N]Silla [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PAGODA_NAME">
+			<Text>Pagoda</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PAGODA_DESCRIPTION">
+			<Text>Silla [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Happiness Building[/TIP]. +3 [icon:YIELD_HAPPINESS] Happiness. +1[icon:YIELD_DIPLOMACY] Influence Adjacency for Natural Wonders, Mountains, and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PAGODA_TOOLTIP">
+			<Text>Silla [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

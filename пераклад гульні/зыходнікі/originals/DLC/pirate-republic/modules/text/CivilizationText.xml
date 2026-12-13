@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_NAME">
+			<Text>Flying Gang</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_PIRATE_REPUBLIC_DESCRIPTION">
+			<Text>Naval Units receive [B]+100% [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing[/B]. [icon:UNIT_SETTLER] Settlers cannot be trained or purchased, but you can capture other Civilizations' [icon:UNIT_SETTLER] Settlers. Naval, Treasure Convoy, and Buccaneer Units can move into other Civilization's borders without being at [icon:WAR] War or having Open Borders. +5 [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] from your [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] defeating other [B]Units[/B].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]Naval Units[/B] can move into other [B]Civilization's[/B] borders without being at [icon:WAR] [B]War[/B] or having [B]Open Borders[/B].[LI][icon:UNIT_SETTLER] [B]Settlers[/B] cannot be trained or purchased, but you can capture other Civilizations' [icon:UNIT_SETTLER] [B]Settlers[/B]. Gain a free [icon:UNIT_SETTLER] [B]Settler[/B] upon completing the [icon:RADIAL_TECH] Sailing and Navigation Technologies and the [icon:RADIAL_CIVICS] Pirate Origins Civic.[LI]+5 [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] from your [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] defeating other [B]Units[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]Naval Units, [icon:UNIT_TREASURE_FLEET] Treasure Convoys, and [icon:UNIT_BUCCANEER] Buccaneers[/B] can move into other [B]Civilization's[/B] borders without being at [icon:WAR] [B]War[/B] or having [B]Open Borders[/B].[LI][B][icon:UNIT_BUCCANEER] Buccaneers[/B] gain [B]1 charge to create a new [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] after receiving their [B]first [icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP][/B].[LI][icon:UNIT_SETTLER] [B]Settlers[/B] cannot be trained or purchased, but you can capture other Civilizations' [icon:UNIT_SETTLER] [B]Settlers[/B].[LI]+5 [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] from your [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] defeating other [B]Units[/B].[LI][B]+30%[icon:YIELD_PRODUCTION] Production[/B] towards constructing [B]Havana Harbor[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]Naval Units, and [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Fleet Commanders[/TIP][/B] can move into other [B]Civilization's[/B] borders without being at [icon:WAR] [B]War[/B] or having [B]Open Borders[/B].[LI][B][icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Fleet Commanders[/TIP][/B] gain [B]1 charge to create a new [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] after receiving their [B]first [icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP][/B].[LI][icon:UNIT_SETTLER] [B]Settlers[/B] cannot be trained or purchased, but you can capture other Civilizations' [icon:UNIT_SETTLER] [B]Settlers[/B].[LI]+5 [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] from your [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] defeating other [B]Units[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_PIRATE_REPUBLIC_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Republic of Pirates's associated [icon:WONDER] Wonder.</Text>
+		</Row>
+	</EnglishText>
+</Database>

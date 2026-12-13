@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_TUTORIAL_PIRATE_ANTIQUITY_TITLE">
+			<Text>Pirating</Text>
+		</Row>
+		<Row Tag="LOC_TUTORIAL_PIRATE_ANTIQUITY_BODY">
+			<Text>Some Units have the [icon:UNIT_CAUTION] [b]Pirate [/b]ability, such as Naval Units commanded by {LOC_LEADER_EDWARD_TEACH_NAME}. With Pirating, Units can attack other Units that they are not at War with. Be on the lookout for [icon:UNIT_CAUTION] [b]Pirates[/b]: you may need to fight back.</Text>
+		</Row>
+	</EnglishText>
+</Database>

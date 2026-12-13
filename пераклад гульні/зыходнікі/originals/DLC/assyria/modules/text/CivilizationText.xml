@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_ASSYRIA_ABILITY_NAME">
+			<Text>Treasures of Nineveh</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_ASSYRIA_DESCRIPTION">
+			<Text>Gain a [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP] and a [icon:GREATWORK] [B][TIP:LOC_PEDIA_CONCEPTS_CODEX_TOOLTIP]Codex[/TIP][/B] upon capturing a [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] for the first time.[icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_CODEX_TOOLTIP]Codices[/TIP] are not awarded from [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technologies[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ASSYRIA_ABILITY_DESCRIPTION">
+            <Text>[BLIST][LI]Gain a [icon:RADIAL_TECH] [B][TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP][/B] and a [icon:GREATWORK] [B][TIP:LOC_PEDIA_CONCEPTS_CODEX_TOOLTIP]Codex[/TIP][/B] upon capturing a [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] for the first time.[LI][icon:NAR_REW_GREATWORK] [B][TIP:LOC_PEDIA_CONCEPTS_CODEX_TOOLTIP]Codices[/TIP][/B] are not awarded from [B][TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technologies[/TIP][/B].[LI]+30%[icon:YIELD_PRODUCTION] Production towards constructing Dur-Sharrukin.[/BLIST]</Text>
+        </Row>
+        <Row Tag="LOC_TRAIT_ASSYRIA_ABILITY_EX_DESCRIPTION">
+            <Text>[BLIST][LI]Gain a [icon:RADIAL_TECH] [B][TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP][/B] and a [icon:GREATWORK] [B][TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]Relic[/TIP][/B] upon capturing a [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] for the first time.[LI][icon:GREATWORK] [B][TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]Relics[/TIP][/B] are not awarded from [icon:RADIAL_CIVICS] [B][TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civics[/TIP][/B] or [icon:RADIAL_TECH] [B][TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technologies[/TIP][/B].[/BLIST]</Text>
+        </Row>
+        <Row Tag="LOC_TRAIT_ASSYRIA_ABILITY_MO_DESCRIPTION">
+            <Text>[BLIST][LI]Gain a [icon:RADIAL_TECH] [B][TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP][/B] and an [icon:GREATWORK] [B][TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP][/B] upon capturing a [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] for the first time. [LI][B][icon:UNIT_EXPLORER] Explorers[/B] cannot gain the ability to use the [B]Excavate Artifacts[/B] action on [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonders.[/BLIST]</Text>
+        </Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_ASSYRIA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Assyria's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

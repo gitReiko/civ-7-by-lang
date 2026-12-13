@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	Babylon							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_AQ_BABYLON_NAME">
+			<Text>Babylon Civics</Text>
+		</Row>
+		<!-- Civics-->
+		<Row Tag="LOC_NODE_CIVIC_EX_BABYLON_RENAISSANCE_NAME">
+			<Text>Babylonian Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_BABYLON_MODERNIZATION_NAME">
+			<Text>Babylonian Modernization</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PURATTU_NAME">
+			<Text>Purattu</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PURATTU_QUOTE">
+			<Text>"Sing of Ishtar, most formidable of goddesses! May she be honored, queen of all beings, greatest of the Igigi. Her lips are sweet as honey, her mouth is life."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PURATTU_AUTHOR">
+			<Text>Agušaya Hymn</Text>
+		</Row>        
+		<Row Tag="LOC_CIVIC_AKITU_NAME">
+			<Text>Akitu</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AKITU_QUOTE">
+			<Text>"The produce of mountains, the fullness of seas - a rich present, a splendid gift, to my City of Babylon."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_AKITU_AUTHOR">
+			<Text>Nebuchadnezzar II</Text>
+		</Row>                  
+		<Row Tag="LOC_CIVIC_ENUMA_ELISH_NAME">
+			<Text>Enuma Elish</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENUMA_ELISH_QUOTE">
+			<Text>"O god Marduk, you are our avenger. Your weapon will never miss its mark, but it will break your enemies."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENUMA_ELISH_AUTHOR">
+			<Text>Enuma Elish</Text>
+		</Row>           
+		<Row Tag="LOC_CIVIC_GOLDEN_INTERVAL_NAME">
+			<Text>Golden Interval</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_GOLDEN_INTERVAL_QUOTE">
+			<Text>"Is not this great Babylon, that I have built for the house of the kingdom by the might of my power, and for the honour of my majesty?"</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_GOLDEN_INTERVAL_AUTHOR">
+			<Text>Daniel 4:30</Text>
+		</Row>             
+		<!--Babylon Unique Traditions-->
+		<Row Tag="LOC_TRADITION_MUBALLITUM_I_NAME">
+			<Text>Muballitum I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MUBALLITUM_II_NAME">
+			<Text>Muballitum II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MUBALLITUM_I_DESCRIPTION">
+			<Text>[B]+10% [icon:YIELD_PRODUCTION][/B] towards [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP], doubled in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with more [TIP:LOC_PEDIA_CONCEPTS_RURAL_TOOLTIP]Rural[/TIP] than [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Urban Population[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MUBALLITUM_II_DESCRIPTION">
+			<Text>[B]+15% [icon:YIELD_PRODUCTION][/B] towards [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP], doubled in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with more than 20 [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Population[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HARRANU_I_NAME">
+			<Text>Harrānu I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HARRANU_I_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for each active [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] you started.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HARRANU_II_NAME">
+			<Text>Harrānu II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HARRANU_II_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE] and [icon:YIELD_FOOD][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] for each active [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] you started.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AMMI_DITANAS_HYMN_NAME">
+			<Text>Ammī-ditāna's Hymn</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_AMMI_DITANAS_HYMN_DESCRIPTION">
+			<Text>All [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] gain a [B]+1[icon:YIELD_HAPPINESS][/B] Adjacency with [icon:CITY_BUILDING_LIST] Happiness Buildings in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAR_BANE_NAME">
+			<Text>Mār-banê</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAR_BANE_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Urban Population[/TIP] and [B]+1 [icon:SPECIALIST][/B] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP]. [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] receive [B]-10% [icon:YIELD_GOLD][/B].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BABYLON_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Ugārum I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BABYLON_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>All [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] gain a [B]+1 [icon:YIELD_FOOD][/B] Adjacency with [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BABYLON_SYNCRETISM_MODERN_NAME">
+			<Text>Ugārum II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BABYLON_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>All [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] gain a [B]+1 [icon:YIELD_FOOD][/B] Adjacency with [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

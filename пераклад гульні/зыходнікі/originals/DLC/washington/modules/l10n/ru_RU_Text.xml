@@ -1,0 +1,1145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WASHINGTON_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>История Джорджа Вашингтона напоминает нить, которой прошито множество важных аспектов американской истории: верность Великобритании и разрыв с ней; сельское хозяйство Юга; индустриальное развитие Севера и баланс между военной и дипломатической гранями революции. Главными ценностями для него были человеческое достоинство, свобода мнений, верность новому государству, которое он ставил выше любых личных привязанностей. А также он знал, когда нужно уйти: Вашингтон, который столько лет отдал борьбе с королевской короной, не хотел сам превратиться в монарха.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WASHINGTON_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Вашингтон родился в 1732 году в простой семье землевладельца из Вирджинии, которую в те времена можно было назвать образцовой колонией: с британскими корнями, высоким уровнем образованности, при этом полностью сосредоточенной на сельском хозяйстве и идеалам эпохи Просвещения. После смерти отца семья не смогла обеспечить Вашингтону официальное образование, и он готовился стать топографом.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WASHINGTON_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>На плантации Вашингтонов, как и везде на Юге, трудились рабы из Африки. Но в течение жизни его отношение к этому заметно изменилось (не в последнюю очередь под влиянием маркиза де Лафайета и Бенджамина Франклина), и перед смертью он завещал освободить всех своих рабов. Так и случилось, но только после смерти Марты Вашингтон.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WASHINGTON_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Но на западе было неспокойно. Французские торговцы перебрались в долину реки Огайо — на земли, уже занятые британцами, и Вашингтон стал майором вооруженных сил Великобритании. Его поражение в битве за форт Несессити положило начало франко-индейской войне — американскому театру Семилетней войны Франции и Британии.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WASHINGTON_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>В этом конфликте проявились отвага и упорство Вашингтона — например, в стычке на реке Мононгахила он выводил выживших из-под обстрелов, хотя под ним дважды убивали лошадей. После этого британцы не придумали ничего лучше, как отправить Вашингтона в отставку. Для него это стало непростительным оскорблением, и обида со временем только усиливалась.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WASHINGTON_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>В мирное время Вашингтон занялся усадьбой и с головой ушел в сельское хозяйство: внедрял инновационные идеи, например, севооборот табака и пшеницы, ставил на поток помол муки. Маунт-Вернон процветала... пока в дело вновь не вмешалась война.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_WASHINGTON_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>Революция началась на севере, но американцы вспомнили об упорстве Вашингтона и в 1775 году предложили ему возглавить Континентальную армию. Под командованием Вашингтона войско выдержало и засады, и жестокие зимы, а в 1781 году одержало решающую победу при Йорктауне. Два года спустя Вашингтон подал в отставку, чтобы вернуться к благоустройству Маунт-Вернон.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_WASHINGTON_ANY" Language="ru_RU">
+      <Text>Мы нарушаем спокойствие сейчас, чтобы наши дети познали мир.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_WASHINGTON_ANY" Language="ru_RU">
+      <Text>Господа! Наступает зима. Мы должны быть едины духом и сердцем — и тогда, быть может, весна еще придет.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DEFEAT_AI_LEADER_WASHINGTON_ANY" Language="ru_RU">
+      <Text>Я знал, чем рискую, когда брался за это начинание. Но прошу, будьте милосердны к моим людям.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_WASHINGTON_ANY" Language="ru_RU">
+      <Text>Я Джордж Вашингтон, генерал и государственный деятель, но ни в коем случае не король.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_WASHINGTON_ANY" Language="ru_RU">
+      <Text>Я Джордж Вашингтон, генерал и государственный деятель, но ни в коем случае не король.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_WASHINGTON_ANY" Language="ru_RU">
+      <Text>Я Джордж Вашингтон, генерал и государственный деятель, но ни в коем случае не король.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_WASHINGTON" Language="ru_RU">
+      <Text>Вы убедили меня в обоснованности ваших доводов.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_WASHINGTON" Language="ru_RU">
+      <Text>Заверения в доброй воле весьма далеки от истинного положения дел.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_WASHINGTON" Language="ru_RU">
+      <Text>Спорить с вами — все равно что давать лекарство мертвому.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_WASHINGTON" Language="ru_RU">
+      <Text>Выражаю свое восхищение. Вот и выразил.</Text>
+    </Replace>
+    <Replace Tag="LOC_MAIN_CHAR_SELECT_LEADER_WASHINGTON_ANY" Language="ru_RU">
+      <Text>Власть — это бремя, которое следует нести лишь ради свободы других. Последуй я своим желаниям, я мог бы его сбросить.</Text>
+    </Replace>
+    <Replace Tag="LOC_VICTORY_LEADER_WASHINGTON" Language="ru_RU">
+      <Text>Мы одерживаем победу не как король-завоеватель, а как союз патриотов.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340B_NAME" Language="ru_RU">
+      <Text>Порядок держится на землевладельцах и образованных людях. Организовать Палату бюргеров в столице.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340C_NAME" Language="ru_RU">
+      <Text>Порядок держится на народе. Организовать собрания жителей в каждом поселении.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340D_NAME" Language="ru_RU">
+      <Text>Порядок держится на солдатах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341B_NAME" Language="ru_RU">
+      <Text>Официально сформировать кабинет с советниками по науке, дипломатии, культуре и военному делу.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341C_NAME" Language="ru_RU">
+      <Text>Вашингтону нужны друзья, а не официальные советники.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342B_NAME" Language="ru_RU">
+      <Text>Это отсутствие единства ведет к распаду.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342C_NAME" Language="ru_RU">
+      <Text>Оставить их в покое.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1343B_NAME" Language="ru_RU">
+      <Text>Сосредоточиться на должности.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1343C_NAME" Language="ru_RU">
+      <Text>Сосредоточиться на поместье.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344B_NAME" Language="ru_RU">
+      <Text>Поддержать «Сынов свободы».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344C_NAME" Language="ru_RU">
+      <Text>Осудить террористов и не бояться их возмездия.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1345B_NAME" Language="ru_RU">
+      <Text>Двигаться к мирным отношениям.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346B_NAME" Language="ru_RU">
+      <Text>Вашингтон заверяет их: «Здесь мы не притесняем и не преследуем тех, кто хочет присоединиться к нашему союзу».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346C_NAME" Language="ru_RU">
+      <Text>Побуждать чужеземцев перенимать местные обычаи.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1347B_NAME" Language="ru_RU">
+      <Text>Должна существовать единая {1_civilization_adj}ая валюта, которую будут чеканить в столице. Найти золото для ее чеканки.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348B_NAME" Language="ru_RU">
+      <Text>Упразднить политические партии. Но приготовиться к последствиям.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349B_NAME" Language="ru_RU">
+      <Text>Расширение требует связей.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_WASHINGTON_NAME" Language="ru_RU">
+      <Text>Джордж Вашингтон|Джорджа Вашингтона|Джорджу Вашингтону|Джорджа Вашингтона|Джорджем Вашингтоном|Джордже Вашинтоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_10197A_COMPLETION" Language="ru_RU">
+      <Text>Вашингтон не правит. Он возделывает землю. Пока его народ процветает, он обустраивает сады своего поместья и тратит на управление им не меньше времени, чем на государственные дела. Одна за другой появляются новые усадьбы, построенные по образцу поместья Вашингтона, но теперь земли становится мало.</Text>
+    </Replace>
+    <Replace Tag="LOC_10197A_STORYTITLE" Language="ru_RU">
+      <Text>Бескрайнее пограничье</Text>
+    </Replace>
+    <Replace Tag="LOC_10197B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10197B_NAME" Language="ru_RU">
+      <Text>Будущим земледельцам придется самим искать место для поселения.</Text>
+    </Replace>
+    <Replace Tag="LOC_10197C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward} в городках, но {3_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10197C_NAME" Language="ru_RU">
+      <Text>Вашингтон может способствовать появлению новых поселений. Основать компанию для организованного освоения дальних земель.</Text>
+    </Replace>
+    <Replace Tag="LOC_10198A_COMPLETION" Language="ru_RU">
+      <Text>Заболоченные земли простираются вдаль: черная почва слишком кислая и влажная для посевов, липкая грязь мешает идти, а змеи представляют явную угрозу для охотников. Единственные обитатели земель Вашингтона, которым, похоже, по душе такое место, — это слепни, в изобилии роящиеся здесь.</Text>
+    </Replace>
+    <Replace Tag="LOC_10198A_STORYTITLE" Language="ru_RU">
+      <Text>Болото Грейт-Дисмал</Text>
+    </Replace>
+    <Replace Tag="LOC_10198B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} на болотных клетках.</Text>
+    </Replace>
+    <Replace Tag="LOC_10198B_NAME" Language="ru_RU">
+      <Text>Это болото можно отвоевать у воды. Начать рыть дренажную канаву.</Text>
+    </Replace>
+    <Replace Tag="LOC_10198C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} на болотных клетках.</Text>
+    </Replace>
+    <Replace Tag="LOC_10198C_NAME" Language="ru_RU">
+      <Text>У болота есть свое предназначение.</Text>
+    </Replace>
+    <Replace Tag="LOC_10199A_COMPLETION" Language="ru_RU">
+      <Text>Снег приносит тишину в армейский лагерь, и все войско сливается с белым снегом. Палатки скрываются под снежными сугробами, а шаги подкованных железом сапог превращаются в приглушенный хруст. Голод безмолвен.</Text>
+    </Replace>
+    <Replace Tag="LOC_10199A_STORYTITLE" Language="ru_RU">
+      <Text>Велли-Фордж</Text>
+    </Replace>
+    <Replace Tag="LOC_10199B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для всех текущих командиров.</Text>
+    </Replace>
+    <Replace Tag="LOC_10199B_NAME" Language="ru_RU">
+      <Text>История выживания перед лицом ярости природы служит уроком для командиров в полевых условиях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10199C_DESCRIPTION" Language="ru_RU">
+      <Text>Пехотинцы получают иммунитет к урону от снежных бурь.</Text>
+    </Replace>
+    <Replace Tag="LOC_10199C_NAME" Language="ru_RU">
+      <Text>Замерзающие солдаты учатся выживать в холоде.</Text>
+    </Replace>
+    <Replace Tag="LOC_10200A_COMPLETION" Language="ru_RU">
+      <Text>Караваны беженцев из соседних воюющих земель прибывают во владения Вашингтона один за другим. Лица покрыты дорожной пылью, а раненые ветераны протягивают руки, огрубевшие от рукоятей мечей, и тоскуют по тишине и миру.</Text>
+    </Replace>
+    <Replace Tag="LOC_10200A_STORYTITLE" Language="ru_RU">
+      <Text>Островки нейтралитета</Text>
+    </Replace>
+    <Replace Tag="LOC_10200C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10200C_NAME" Language="ru_RU">
+      <Text>Вашингтон объявляет свои земли нейтральной территорией.</Text>
+    </Replace>
+    <Replace Tag="LOC_10201A_COMPLETION" Language="ru_RU">
+      <Text>Измученные войной ветераны возвращаются на фронт. Новый фронт, но война все та же.</Text>
+    </Replace>
+    <Replace Tag="LOC_10201A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10201A_IMPERATIVE" Language="ru_RU">
+      <Text>Объявите войну игроку на своей родине в течение {1_turn_timer}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10201A_NAME" Language="ru_RU">
+      <Text>Такую хорошую возможность нельзя упускать. Вернуть их на службу.</Text>
+    </Replace>
+    <Replace Tag="LOC_10201A_STORYTITLE" Language="ru_RU">
+      <Text>Островки нейтралитета</Text>
+    </Replace>
+    <Replace Tag="LOC_10202A_COMPLETION" Language="ru_RU">
+      <Text>Ночная переправа через реку коварна, но Вашингтон стоит на носу лодки, всматриваясь в темноту. Ночь может скрывать не только опасность, но и возможность.</Text>
+    </Replace>
+    <Replace Tag="LOC_10202A_STORYTITLE" Language="ru_RU">
+      <Text>Речная переправа</Text>
+    </Replace>
+    <Replace Tag="LOC_10202B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехотинцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_10202B_NAME" Language="ru_RU">
+      <Text>Не упустить ночь.</Text>
+    </Replace>
+    <Replace Tag="LOC_10202C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} при производстве пехотинцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_10202C_NAME" Language="ru_RU">
+      <Text>Подождать подкрепления.</Text>
+    </Replace>
+    <Replace Tag="LOC_10203A_COMPLETION" Language="ru_RU">
+      <Text>В лучах раннего рассвета американского флага уже нет. На поле остаются британцы, и среди солдат раздается песня в честь их предводителя Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_10203A_STORYTITLE" Language="ru_RU">
+      <Text>Звездно-полосатый Юнион Джек</Text>
+    </Replace>
+    <Replace Tag="LOC_10203B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10203B_NAME" Language="ru_RU">
+      <Text>Попросить спеть «Боже, храни президента».</Text>
+    </Replace>
+    <Replace Tag="LOC_10203C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10203C_NAME" Language="ru_RU">
+      <Text>Попросить спеть «Вашингтон правит волнами».</Text>
+    </Replace>
+    <Replace Tag="LOC_10204A_COMPLETION" Language="ru_RU">
+      <Text>Вашингтон мрачен, а речь его странным образом невнятна. На самые простые вопросы советников он отвечает резкими репликами. Когда наконец один из них спрашивает, что его беспокоит, Вашингтон тихо бормочет: «Занозы в деснах».</Text>
+    </Replace>
+    <Replace Tag="LOC_10204A_STORYTITLE" Language="ru_RU">
+      <Text>Занозы в деснах</Text>
+    </Replace>
+    <Replace Tag="LOC_10204B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10204B_NAME" Language="ru_RU">
+      <Text>Заказать новый комплект человеческих зубов. Источник неизвестен.</Text>
+    </Replace>
+    <Replace Tag="LOC_10205A_COMPLETION" Language="ru_RU">
+      <Text>Золотые зубы, если угодно, господа.</Text>
+    </Replace>
+    <Replace Tag="LOC_10205A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10205A_IMPERATIVE" Language="ru_RU">
+      <Text>Улучшить ресурс «Золото».</Text>
+    </Replace>
+    <Replace Tag="LOC_10205A_NAME" Language="ru_RU">
+      <Text>Заказать новый комплект зубов из золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_10205A_STORYTITLE" Language="ru_RU">
+      <Text>Занозы в деснах</Text>
+    </Replace>
+    <Replace Tag="LOC_10206A_COMPLETION" Language="ru_RU">
+      <Text>Новые зубы Вашингтона сделаны из красного дерева цвета крови. Его улыбка пугает, но он утверждает, что еда с ними стала вкуснее.</Text>
+    </Replace>
+    <Replace Tag="LOC_10206A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10206A_IMPERATIVE" Language="ru_RU">
+      <Text>Улучшить ресурс «Крепкая древесина».</Text>
+    </Replace>
+    <Replace Tag="LOC_10206A_NAME" Language="ru_RU">
+      <Text>Заказать новый комплект зубов из крепкой тропической древесины.</Text>
+    </Replace>
+    <Replace Tag="LOC_10206A_STORYTITLE" Language="ru_RU">
+      <Text>Занозы в деснах</Text>
+    </Replace>
+    <Replace Tag="LOC_10207A_COMPLETION" Language="ru_RU">
+      <Text>Вашингтон хвастается своими новыми зубами и никак не остановится. Советники утверждают, что его нос стал длиннее.</Text>
+    </Replace>
+    <Replace Tag="LOC_10207A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10207A_IMPERATIVE" Language="ru_RU">
+      <Text>Улучшить ресурс «Слоновая кость».</Text>
+    </Replace>
+    <Replace Tag="LOC_10207A_NAME" Language="ru_RU">
+      <Text>Заказать новый комплект зубов из слоновой кости.</Text>
+    </Replace>
+    <Replace Tag="LOC_10207A_STORYTITLE" Language="ru_RU">
+      <Text>Занозы в деснах</Text>
+    </Replace>
+    <Replace Tag="LOC_10208A_COMPLETION" Language="ru_RU">
+      <Text>Война обходится дорого. Она проявляется в наличии погибших и пропавших без вести, но приносит с собой также долги, налоги и бремя, которое особенно тяжело ложится на тех, кому едва ли доведется увидеть плоды этой войны. Отдаленное поселение, уставшее от роста расходов и повышения налогов, отказывается платить.</Text>
+    </Replace>
+    <Replace Tag="LOC_10208A_STORYTITLE" Language="ru_RU">
+      <Text>Восстание из-за виски</Text>
+    </Replace>
+    <Replace Tag="LOC_10208B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках, но {2_reward} в {3_capital}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10208B_NAME" Language="ru_RU">
+      <Text>Настоять на своем.</Text>
+    </Replace>
+    <Replace Tag="LOC_10208C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к военной поддержке во всех войнах, но {1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_10208C_NAME" Language="ru_RU">
+      <Text>Уступить в этом вопросе.</Text>
+    </Replace>
+    <Replace Tag="LOC_10209A_COMPLETION" Language="ru_RU">
+      <Text>Приходит очередное письмо от маркиза с просьбой к Вашингтону дать ему совет по государственным делам. И еще одно — с просьбой посоветовать, что нынче в моде. И еще одно — с вопросом о том, какой калибр мушкетной пули лучше всего подходит для стрельбы по легкой пехоте с двухсот ярдов. И еще одно...</Text>
+    </Replace>
+    <Replace Tag="LOC_10209A_STORYTITLE" Language="ru_RU">
+      <Text>Верный товарищ по переписке</Text>
+    </Replace>
+    <Replace Tag="LOC_10209B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от укреплений.</Text>
+    </Replace>
+    <Replace Tag="LOC_10209B_NAME" Language="ru_RU">
+      <Text>Великий союзник.</Text>
+    </Replace>
+    <Replace Tag="LOC_10209C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10209C_NAME" Language="ru_RU">
+      <Text>Ценный друг.</Text>
+    </Replace>
+    <Replace Tag="LOC_10210A_COMPLETION" Language="ru_RU">
+      <Text>На городской площади разбушевавшаяся толпа вытаскивает британского дипломата из посольства. Под хохот изрядно выпивших людей его тащат в центр площади, после чего обливают горячей смолой и осыпают куриными перьями. Британцы возмущены, но люди Вашингтона находят этот инцидент весьма забавным.</Text>
+    </Replace>
+    <Replace Tag="LOC_10210A_STORYTITLE" Language="ru_RU">
+      <Text>Невыносимые законы</Text>
+    </Replace>
+    <Replace Tag="LOC_10210B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10210B_NAME" Language="ru_RU">
+      <Text>Наладить отношения с Британией.</Text>
+    </Replace>
+    <Replace Tag="LOC_10210C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах, но -10 к отношениям с Великобританией.</Text>
+    </Replace>
+    <Replace Tag="LOC_10210C_NAME" Language="ru_RU">
+      <Text>Наконец-то выяснилось, что британцы — трусливые цыплята.</Text>
+    </Replace>
+    <Replace Tag="LOC_10211A_COMPLETION" Language="ru_RU">
+      <Text>Вашингтон не король. Тайный советник возлагает ему на голову лавровый венец, но он не король. Его меч украшен золотой рукоятью и усыпан драгоценными камнями, но он не король. Он утверждает, что он обычный гражданин, такой же, как любой житель его земель. «Да, милорд», — отвечает его главный придворный.</Text>
+    </Replace>
+    <Replace Tag="LOC_10211A_STORYTITLE" Language="ru_RU">
+      <Text>Не король</Text>
+    </Replace>
+    <Replace Tag="LOC_10211B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от зданий довольства в {2_capital}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10211B_NAME" Language="ru_RU">
+      <Text>Принять титул императора. Это, по крайней мере, не король.</Text>
+    </Replace>
+    <Replace Tag="LOC_10211C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях, но сменить правительство на выборную республику.</Text>
+    </Replace>
+    <Replace Tag="LOC_10211C_NAME" Language="ru_RU">
+      <Text>Отвергнуть корону. Отвергнуть меч. Отвергнуть титул.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340A_COMPLETION" Language="ru_RU">
+      <Text>Вашингтон ездит между столицей и отдаленными поселениями. В каждом болоте его воображение рисует каналы. На каждом лугу он видит возделанные поля. Но одной мысли мало — чтобы воплотить эти образы в жизнь, нужна организация.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340A_STORYTITLE" Language="ru_RU">
+      <Text>Землемер</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340B_COMPLETION" Language="ru_RU">
+      <Text>Создана Палата бюргеров — собрание, где образованные землевладельцы могут встречаться, вести дебаты и быть услышанными.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте зданием золота и достигните не менее 15 ед. населения в {1_capital[3]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340B_STORYTITLE" Language="ru_RU">
+      <Text>Землемер</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340C_COMPLETION" Language="ru_RU">
+      <Text>Одни собрания проходят в церквях, другие — в каменных залах, третьи — в амбарах. Но так или иначе, они проходят.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340C_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте 4 городками с приоритетом не по умолчанию.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340C_STORYTITLE" Language="ru_RU">
+      <Text>Землемер</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1340D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от зданий, повышающих довольство.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341A_COMPLETION" Language="ru_RU">
+      <Text>Глубокой ночью Вашингтон и его ближайшие друзья, склонившись над столом в освещенной свечами комнате, обсуждают свои планы. Здесь, за непринужденным обедом у Вашингтона, звучат жаркие споры, аргументы и порой смех.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341A_STORYTITLE" Language="ru_RU">
+      <Text>Кабинет</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341B_COMPLETION" Language="ru_RU">
+      <Text>То, что прежде было неформальным кругом друзей, теперь обрело официальный статус: друзья стали секретарями, а направления деятельности — департаментами.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте поселением с алтарем, казармами, садом, библиотекой, рынком и монументом.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341B_STORYTITLE" Language="ru_RU">
+      <Text>Кабинет</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1341C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342A_COMPLETION" Language="ru_RU">
+      <Text>Земли Вашингтона состоят из разных небольших поселений, и каждое собрание горожан в этих глухих местах кажется высшей властью. Между городами стоят небольшие фермы и усадьбы, живущие по собственным законам: формально признавая власть Вашингтона, они яростно отстаивают свою независимость.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342A_STORYTITLE" Language="ru_RU">
+      <Text>Федерализм</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342B_COMPLETION" Language="ru_RU">
+      <Text>Новая инфраструктура означает большее единство. Земли Вашингтона будут объединены.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте 4 городами.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342B_STORYTITLE" Language="ru_RU">
+      <Text>Федерализм</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1342C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1343A_COMPLETION" Language="ru_RU">
+      <Text>Джордж Вашингтон — стратег и планировщик. Он мыслит линиями и правилами, стандартами и мерками. В его поместье посевы тянутся длинными ровными рядами, орошаемые тщательно спланированными каналами. В его кабинете выстраиваются политические курсы. И здесь, и там чувствуется продолжение законов природы.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1343A_STORYTITLE" Language="ru_RU">
+      <Text>Землемер и президент</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1343B_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1343C_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344A_COMPLETION" Language="ru_RU">
+      <Text>На причалах громоздятся непроданные иностранные товары. Торговцы сообщают, что к ним приходили «Сыны свободы» и вынуждали присоединиться к бойкотам. Напряжение нарастает.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344A_STORYTITLE" Language="ru_RU">
+      <Text>Сыны свободы</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344B_COMPLETION" Language="ru_RU">
+      <Text>Импортные товары заполняют гавань. Бойкоты теперь считаются проявлением патриотизма.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344B_IMPERATIVE" Language="ru_RU">
+      <Text>Наложите 5 санкций. -4 к [icon:YIELD_HAPPINESS] довольству во всех поселениях, пока задание активно.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344B_STORYTITLE" Language="ru_RU">
+      <Text>Сыны свободы</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1344C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1345A_COMPLETION" Language="ru_RU">
+      <Text>Вашингтон не боится войны. Но к войне следует прибегать лишь в крайнем случае. Его кабинет представил ему план дипломатического урегулирования конфликтов с соседями… хотя его народ может принять это за проявление слабости.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1345A_STORYTITLE" Language="ru_RU">
+      <Text>Во имя мира</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1345B_COMPLETION" Language="ru_RU">
+      <Text>В Палате бюргеров Вашингтона как только не называют. Но он знает: будущее в безопасности — по крайней мере пока.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1345B_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_DIPLOMACY] влиянию от торговых путей.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1345B_IMPERATIVE" Language="ru_RU">
+      <Text>Инициируйте 5 примирений.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1345B_STORYTITLE" Language="ru_RU">
+      <Text>Во имя мира</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346A_COMPLETION" Language="ru_RU">
+      <Text>В город Вашингтона прибывают иностранцы. Их обычаи непривычны, а вера непонятна. Чужеземцы передвигаются по улицам небольшими группами, опасаясь косых взглядов местных жителей.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346A_STORYTITLE" Language="ru_RU">
+      <Text>Эмигранты</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346B_COMPLETION" Language="ru_RU">
+      <Text>Пусть где-то царит хаос, но здесь, в землях Вашингтона, мир найдется для каждого.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346B_IMPERATIVE" Language="ru_RU">
+      <Text>В течение 10 ходов (не обязательно подряд) входите в число 75% игроков с наивысшим показателем [icon:YIELD_HAPPINESS] довольства за ход.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346B_STORYTITLE" Language="ru_RU">
+      <Text>Эмигранты</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1346C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре от специалистов в {1_capital}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1347A_COMPLETION" Language="ru_RU">
+      <Text>Очередь к менялам тянется через всю городскую площадь. Рев вьючных животных и ворчание торговцев, ожидающих своей очереди, сливаются в раздраженный гул. Но каждое утро происходит одно и то же: у каждого города своя бумажная валюта, и каждый, кто ведет дела, вынужден платить. Комиссии за обмен приносят немалую прибыль.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1347A_STORYTITLE" Language="ru_RU">
+      <Text>Монетный акт</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1347B_COMPLETION" Language="ru_RU">
+      <Text>Единая валюта требует единой банковской системы. Торговля процветает.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1347B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от зданий золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1347B_IMPERATIVE" Language="ru_RU">
+      <Text>Улучшить ресурс «Золото».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1347B_STORYTITLE" Language="ru_RU">
+      <Text>Монетный акт</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348A_COMPLETION" Language="ru_RU">
+      <Text>Вашингтон мечтал о стране достойных людей, где благо нации превыше личных разногласий. Но теперь перед ним стоят фракции — политические партии, преследующие собственные интересы.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348A_STORYTITLE" Language="ru_RU">
+      <Text>Партийная политика</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348B_COMPLETION" Language="ru_RU">
+      <Text>«Быть частью единой нации, — провозглашает Вашингтон, — значит испытывать законное чувство гордости за свою страну и ставить ее интересы выше личных».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348B_IMPERATIVE" Language="ru_RU">
+      <Text>Исследуйте национализм. Пока задание активно, -9 к [icon:YIELD_GOLD] золоту во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348B_STORYTITLE" Language="ru_RU">
+      <Text>Партийная политика</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1348D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349A_COMPLETION" Language="ru_RU">
+      <Text>Железные дороги протянулись по землям Вашингтона, и с каждым оборотом колес его граждане оказываются все дальше от центров власти, на самых окраинах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349A_STORYTITLE" Language="ru_RU">
+      <Text>Цепи, что нас связывают</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349B_COMPLETION" Language="ru_RU">
+      <Text>Стальными нитями и паровыми иглами нация сплетается воедино.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте ж/д станцией в каждом поселении.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349B_STORYTITLE" Language="ru_RU">
+      <Text>Цепи, что нас связывают</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1349D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_WASHINGTON_L1_DESCRIPTION" Language="ru_RU">
+      <Text>+25% отношений за внедрение и поддержку инициатив. -25% отношений за введение санкций и отказ от инициатив.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_WASHINGTON_L1_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики дипломатии</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_WASHINGTON_L2_DESCRIPTION" Language="ru_RU">
+      <Text>+50% золота для превращения городка в город.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_WASHINGTON_L2_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики экспансионизма</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_WASHINGTON_NAME" Language="ru_RU">
+      <Text>Медаль 1 «Джордж Вашингтон»</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_WASHINGTON_P_NAME" Language="ru_RU">
+      <Text>Медаль 2 «Джордж Вашингтон»</Text>
+    </Replace>
+    <Replace Tag="LOC_BANNER_WASHINGTON_NAME" Language="ru_RU">
+      <Text>Штандарт «Джордж Вашингтон»</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_WASHINGTON_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% [icon:YIELD_DIPLOMACY] влияния в обмен на -2 боевой мощи ваших морских юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_WASHINGTON_1_NAME" Language="ru_RU">
+      <Text>Устремление Джорджа Вашингтона в эпоху исследований: дипломатия</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_WASHINGTON_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% [icon:YIELD_FOOD] пищи в обмен на -10% [icon:YIELD_GOLD] золота</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_WASHINGTON_2_NAME" Language="ru_RU">
+      <Text>Устремление Джорджа Вашингтона в эпоху исследований: экспансионизм</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_WASHINGTON_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% к [icon:YIELD_DIPLOMACY] влиянию в обмен на -2 боевой мощи ваших воздушных юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_WASHINGTON_1_NAME" Language="ru_RU">
+      <Text>Устремление Джорджа Вашингтона в современную эпоху: дипломатия</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_WASHINGTON_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% [icon:YIELD_FOOD] пищи в обмен на -10% [icon:YIELD_GOLD] золота</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_WASHINGTON_2_NAME" Language="ru_RU">
+      <Text>Устремление Джорджа Вашингтона в современную эпоху: экспансионизм</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_HEARTS_OF_HIS_COUNTRYMEN_DESC" Language="ru_RU">
+      <Text>Этому лидеру нравится лидер, у которого больше всего городков с уровнем довольства «Счастье» или выше, и не нравится тот, у которого больше всего городков с уровнем довольства «Несчастье» или ниже.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_HEARTS_OF_HIS_COUNTRYMEN_DESC_DISLIKES" Language="ru_RU">
+      <Text>Джорджу Вашингтону не нравится лидер, у которого больше всего городков с уровнем довольства «Несчастье» или ниже.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_HEARTS_OF_HIS_COUNTRYMEN_DESC_LIKES" Language="ru_RU">
+      <Text>Джорджу Вашингтону нравится лидер, у которого больше всего городков с уровнем довольства «Счастье» или выше.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_HEARTS_OF_HIS_COUNTRYMEN_NAME" Language="ru_RU">
+      <Text>Сердца его соотечественников</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_WASHINGTON_DESCRIPTION" Language="ru_RU">
+      <Text>В начале празднества получите эмигранта в вашей столице. Вы начинаете с двумя дополнительными политическими курсами и одной дополнительной ячейкой общественного курса. За каждый политический курс, но не традицию, размещенный в правительстве, вы получаете +1 к пище за каждую эпоху в городках и +2 к довольству за эпоху в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_LEADER_INTRO_TEXT_WASHINGTON" Language="ru_RU">
+      <Text>Джордж Вашингтон, вы ведете свой народ, чтобы он научился вести себя сам. Долг, а не гордость, любовь к свободе, а не собственное тщеславие — вот что зовет вас вперед, сквозь дым от пушек и град мушкетного огня, чтобы свобода наконец воссияла.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_BASTILLE_KEY_DESCRIPTION" Language="ru_RU">
+      <Text>Ключ без замка.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_BASTILLE_KEY_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_FOOD][/B] и [icon:YIELD_HAPPINESS] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] за каждую [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]традицию[/TIP], но не за [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]политический курс[/TIP] в ячейках вашего [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]правительства[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_BASTILLE_KEY_NAME" Language="ru_RU">
+      <Text>Ключ от Бастилии</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_BASTILLE_KEY_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 9 уровне Джорджа Вашингтона</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CIRCUMFERENTOR_DESCRIPTION" Language="ru_RU">
+      <Text>Определитесь с направлением.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CIRCUMFERENTOR_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>Получите [icon:UNIT_MIGRANT] эмигранта при каждом создании [icon:UNIT_SETTLER] поселенца.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CIRCUMFERENTOR_NAME" Language="ru_RU">
+      <Text>Геодезический компас</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CIRCUMFERENTOR_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 5 уровне Джорджа Вашингтона</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CONSTITUTION_DESCRIPTION" Language="ru_RU">
+      <Text>Мы, народ...</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CONSTITUTION_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_DIPLOMACY][/B] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] за каждую [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]традицию[/TIP] в ячейках вашего [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]правительства[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CONSTITUTION_NAME" Language="ru_RU">
+      <Text>Конституция</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_WASHINGTON_CONSTITUTION_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 2 уровне Джорджа Вашингтона</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_A_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона в эпоху античности, завершите задание и соберите лучших из лучших.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_A_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Кабинет</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_A_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона в эпоху исследований, завершите задание и введите санкции против враждебных держав.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_A_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Сыновья свободы</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_A_MODERN_DESC" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона в современную эпоху, завершите задание и привейте нации чувство единства.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_A_MODERN_NAME" Language="ru_RU">
+      <Text>Партийная политика</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_B_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона в эпоху античности, завершите задание и освойте фронтир.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_B_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Федерализм</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_B_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона в эпоху исследований, завершите задание и станьте убежищем для угнетенных.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_B_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Эмигранты</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_B_MODERN_DESC" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона в современную эпоху, завершите задание и соедините каждый город железной дорогой.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_WASHINGTON_QUEST_B_MODERN_NAME" Language="ru_RU">
+      <Text>Связывающие цепи</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_ANTIQUITY_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности дважды, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_ANTIQUITY_2_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_ANTIQUITY_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности трижды, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_ANTIQUITY_3_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_EXPLORATION_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований дважды, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_EXPLORATION_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований трижды, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_EXPLORATION_3_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_MODERN_2_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху дважды, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_MODERN_2_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_MODERN_3_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху трижды, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_MODERN_3_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_AGE_COMPLETED_MODERN_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орфические тайны», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Орфические тайны</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Царство небесное», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Царство небесное</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Страна чудес», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Страна чудес</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Чудеса древнего мира», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Чудеса древнего мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Тошахана», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Тошахана</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Географическое общество», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Географическое общество</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите культурную победу, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_CULTURE_VICTORY_NAME" Language="ru_RU">
+      <Text>Культурная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DEITY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите победу на уровне сложности «Божество», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DEITY_VICTORY_NAME" Language="ru_RU">
+      <Text>Победа на уровне «Божество»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Хлеб и зрелища», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Хлеб и зрелища</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четверной союз», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Четверной союз</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Код "Энигмы"», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Код «Энигмы»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Дергая за ниточки», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Дергая за ниточки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орден ассасинов», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Орден ассасинов</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Лига Наций», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_DIPLOMATIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Лига Наций</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Жадность — золото», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Жадность — золото</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Каликутская сделка», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Каликутская сделка</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Всемирная мастерская», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Всемирная мастерская</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Шелковые пути», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Шелковые пути</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Серебряный флот», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Серебряный флот</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Железнодорожный магнат», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Железнодорожный магнат</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите экономическую победу, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_ECONOMIC_VICTORY_NAME" Language="ru_RU">
+      <Text>Экономическая победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вавилонская башня», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вавилонская башня</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «А у нас Габсбурги», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>А у нас Габсбурги</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Мегаполис», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Мегаполис</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четыре стороны света», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Четыре стороны света</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Здесь обитают драконы», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Здесь обитают драконы</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Над империей не заходит солнце», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_EXPANSIONIST_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Над империей не заходит солнце</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху античности, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху античности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_FOUR_MAJOR_TRIUMPHS_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху исследований, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_FOUR_MAJOR_TRIUMPHS_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вот это Гай», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вот это Гай</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Mongolica, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Pax Mongolica</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Враг мира», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Враг мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Imperatoria, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Pax Imperatoria</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «И целого мира мало», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>И целого мира мало</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Императив нравственности», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Императив нравственности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите военную победу, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_MILITARY_VICTORY_NAME" Language="ru_RU">
+      <Text>Военная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_PLAY_GAMES_1_DESC" Language="ru_RU">
+      <Text>Завершите 1 великий триумф, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_PLAY_GAMES_1_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 1</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_PLAY_GAMES_2_DESC" Language="ru_RU">
+      <Text>Завершите 5 великих триумфов за любое количество эпох, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_PLAY_GAMES_2_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_PLAY_GAMES_3_DESC" Language="ru_RU">
+      <Text>Завершите 25 великих триумфов за любое количество эпох, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_PLAY_GAMES_3_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Круглая Земля», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Круглая Земля</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «О вращении небесных сфер», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>О вращении небесных сфер</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Уже не мечом», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Уже не мечом</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Библиотека Ашшурбанапала», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Библиотека Ашшурбанапала</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Просвещение», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Просвещение</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Начало космической гонки», играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Начало космической гонки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите научную победу, играя за Джорджа Вашингтона.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_WASHINGTON_SCIENCE_VICTORY_NAME" Language="ru_RU">
+      <Text>Научная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_DIPLOMATIC_LEGEND_WASHINGTON_L1_DESCRIPTION" Language="ru_RU">
+      <Text>Открывает легенду. +25% к [icon:RELATIONSHIP] отношениям за запуск и поддержку [icon:ENDEAVOR] инициатив. -25% к [icon:RELATIONSHIP] отношениям за запуск [icon:SANCTIONS] санкций и отказ от [icon:ENDEAVOR] инициатив.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_EXPANSIONIST_LEGEND_WASHINGTON_L2_DESCRIPTION" Language="ru_RU">
+      <Text>Открывается легендой. +50% [icon:YIELD_GOLD] золота для превращения [icon:YIELD_TOWNS] городка в [icon:YIELD_CITIES] город.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROFILE_TITLE_WASHINGTON" Language="ru_RU">
+      <Text>Первый президент</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_EXPLORATION_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона, получите доступ к новому устремлению в эпоху исследований:[n]
+				+15% влияния, -2 к боевой мощи для морских юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_EXPLORATION_1_NAME" Language="ru_RU">
+      <Text>Дипломатическое устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_EXPLORATION_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона, получите доступ к новому устремлению в эпоху исследований:[n]
+				+15% пищи, -10% золота</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Экспансионистское устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_MODERN_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона, получите доступ к новому устремлению в современную эпоху:[n]
+				+15% влияния, -2 к боевой мощи для воздушных юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_MODERN_1_NAME" Language="ru_RU">
+      <Text>Дипломатическое устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_MODERN_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Джорджа Вашингтона, получите доступ к новому устремлению в современную эпоху:[n]
+				+15% пищи, -10% золота</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_WASHINGTON_MODERN_2_NAME" Language="ru_RU">
+      <Text>Экспансионистское устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_TITLE_WASHINGTON_NAME" Language="ru_RU">
+      <Text>Первый президент</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BILL_OF_RIGHTS_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 [icon:YIELD_CULTURE][/B] и [icon:YIELD_PRODUCTION] за каждую эпоху дворца.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_CONTINENTAL_AMBITION_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+25% [icon:YIELD_PRODUCTION][/B] при подготовке поселенцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]При наступлении [B][icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]празднества[/TIP][/B] вы получаете [B][icon:UNIT_MIGRANT] мигранта[/B] в [B][icon:NOTIFICATION_SELECT_CAPITAL]столице[/B].[LI]Вы начинаете с двумя дополнительными [B][icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]политическими курсами[/TIP][/B] и одной дополнительной [icon:SOCIAL_POLICY] ячейкой общественного курса.[LI]За каждый [icon:SOCIAL_POLICY] политический курс (но не [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]традицию[/TIP]), размещенный в [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]правительстве[/TIP], вы получаете +1 к [icon:YIELD_FOOD] пище за каждую [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху[/TIP] в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP] и +2 к [icon:YIELD_HAPPINESS] довольству за эпоху в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_NAME" Language="ru_RU">
+      <Text>Конституционный конвент</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_AMERICA_TOOLTIP" Language="ru_RU">
+      <Text>[B]Вашингтон[/B] был первым президентом [B]Америки[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_DESCRIPTION" Language="ru_RU">
+      <Text>Игра за [B]Вашингтона[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_ENGLAND_TOOLTIP" Language="ru_RU">
+      <Text>Предки [B]Вашингтона[/B] были англичанами.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_GREECE_TOOLTIP" Language="ru_RU">
+      <Text>Философия [B]Вашингтона[/B] была основана на [B]Древней Греции[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_NORMAN_TOOLTIP" Language="ru_RU">
+      <Text>Предки [B]Вашингтона[/B] были англичанами — народом, на который оказали глубокое влияние [B]норманны[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BILL_OF_RIGHTS_NAME" Language="ru_RU">
+      <Text>Билль о правах|Билля о правах|Биллю о правах|Билль о правах|Биллем о правах|Билле о правах</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_CONTINENTAL_AMBITION_NAME" Language="ru_RU">
+      <Text>континентальные амбиции|континентальных амбиций|контитентальным амбициям|континентальные амбиции|контитентальными амбициями|континентальных амбициях</Text>
+      <Gender>feminine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

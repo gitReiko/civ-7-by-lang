@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civ Unique Improvements-->
+		<Row Tag="LOC_IMPROVEMENT_WATER_PUPPET_THEATER_NAME">
+			<Text>Water Puppet Theater</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_WATER_PUPPET_THEATER_DESCRIPTION">
+			<Text>Đại Việt [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +4 [icon:YIELD_FOOD] Food. +2 [icon:YIELD_HAPPINESS] Happiness if placed on [TIP:LOC_PEDIA_CONCEPTS_FLOODPLAINS_TOOLTIP]Floodplains[/TIP]. +1 [icon:YIELD_CULTURE] Culture for every time a Storm, Flood, or Volcanic Eruption has provided Fertility to this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] this [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP], [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP], and [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] do not get pillaged by Floods. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a River not adjacent to another Water Puppet Theater.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_WATER_PUPPET_THEATER_TOOLTIP">
+			<Text>+2 [icon:YIELD_HAPPINESS] if placed on [TIP:LOC_PEDIA_CONCEPTS_FLOODPLAINS_TOOLTIP]Floodplains[/TIP].[n][B]Effect:[/B] +1 [icon:YIELD_CULTURE] Culture for every time a Storm, Flood, or Volcanic Eruption has provided Fertility to this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] this [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP], [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP], and [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] do not get pillaged by Floods.[N]Must be placed adjacent to a River not adjacent to another Water Puppet Theater.[N]Đại Việt [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<!--Wonders-->
+		<Row Tag="LOC_WONDER_THANH_HUE_NAME">
+			<Text>Thành Huế</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_THANH_HUE_DESCRIPTION">
+			<Text>+4 [icon:YIELD_CULTURE]. +1 [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with 7 [icon:Action_Fortify] Fortification Constructibles. Acts as a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified District[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be built adjacent to Medieval Walls, in a [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with 7 Medieval [TIP:LOC_PEDIA_CONCEPTS_WALL_TOOLTIP]Walls[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_THANH_HUE_TOOLTIP">
+			<Text>+1 [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with 7 [icon:Action_Fortify] Fortification Constructibles. Acts as a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified District[/TIP].[N]Must be built adjacent to Medieval Walls, in a [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with 7 Medieval [TIP:LOC_PEDIA_CONCEPTS_WALL_TOOLTIP]Walls[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_THANH_HUE">
+			<Text>If heroes remained home to die by the fire, would their names be inscribed upon bamboo and silk for all eternity?</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_THANH_HUE">
+			<Text>Trần Hưng Đạo</Text>
+		</Row>
+	</EnglishText>
+</Database>

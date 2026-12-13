@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_11111A_STORYTITLE">
+            <Text>The Articles</Text>
+        </Row>
+        <Row Tag="LOC_11111A_COMPLETION">
+            <Text>A pirate code of conduct seems a contradiction, but here it stands, drafted, ready for ratification by a council of pirates. “Bit thin,” remarks a haggard old seafarer. “Could use some more notes,” says another.</Text>
+        </Row>
+        <Row Tag="LOC_11111B_STORYTITLE">
+            <Text>The Articles</Text>
+        </Row>
+        <Row Tag="LOC_11111B_NAME">
+            <Text>Give it some more heft.</Text>
+        </Row>
+        <Row Tag="LOC_11111B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11111B_COMPLETION">
+            <Text>Scribes have worked for years to refine the Code. It stands now on wrinkled vellum – a monument to pirate solidarity. “Bit thick,” remarks the old sailor. “Too long to read,” says another.</Text>
+        </Row>
+        <Row Tag="LOC_11111B_IMPERATIVE">
+            <Text>Unlock 2 more Policy Slots.</Text>
+        </Row>
+        <Row Tag="LOC_11111C_NAME">
+            <Text>It’s fine as it is.</Text>
+        </Row>
+        <Row Tag="LOC_11111C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11112A_STORYTITLE">
+            <Text>Sea Dogs</Text>
+        </Row>
+        <Row Tag="LOC_11112A_COMPLETION">
+            <Text>The Norman sailors fancy themselves sea dogs, scourges of the waters. The pirates cannot abide another laying claim to their domain.</Text>
+        </Row>
+        <Row Tag="LOC_11112B_STORYTITLE">
+            <Text>Sea Dogs</Text>
+        </Row>
+        <Row Tag="LOC_11112B_NAME">
+            <Text>Ensure that the seas remain under the black flag.</Text>
+        </Row>
+        <Row Tag="LOC_11112B_DESCRIPTION">
+            <Text>{1_reward} on Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_11112B_COMPLETION">
+            <Text>Sea dogs can bark all they want, but they remain on land.</Text>
+        </Row>
+        <Row Tag="LOC_11112B_IMPERATIVE">
+            <Text>Pillage 3 Norman Coastal Tiles</Text>
+        </Row>
+        <Row Tag="LOC_11112C_NAME">
+            <Text>Let the dogs bark.</Text>
+        </Row>
+        <Row Tag="LOC_11112C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11113A_STORYTITLE">
+            <Text>Pirate Math</Text>
+        </Row>
+        <Row Tag="LOC_11113A_COMPLETION">
+            <Text>The Five Hundred Lords of the Chola Empire are merchant kings, draped in gold and jewels, their names synonymous with wealth and luxury. Today, one has walked the plank. How many Lords are left?</Text>
+        </Row>
+        <Row Tag="LOC_11113B_STORYTITLE">
+            <Text>Pirate Math</Text>
+        </Row>
+        <Row Tag="LOC_11113B_NAME">
+            <Text>“Four Hundred and Ninety-None.”</Text>
+        </Row>
+        <Row Tag="LOC_11113B_DESCRIPTION">
+            <Text>{1_reward} worth 1 Cargo.</Text>
+        </Row>
+        <Row Tag="LOC_11113B_COMPLETION">
+            <Text>Four Hundred and Ninety-Nine Lords meet Four Hundred and Ninety-Nine Swords.</Text>
+        </Row>
+        <Row Tag="LOC_11113B_IMPERATIVE">
+            <Text>Use a Buccaneer's "Raiding Party" action against the Chola.</Text>
+        </Row>
+        <Row Tag="LOC_11113C_NAME">
+            <Text>“We must divide by arr!”</Text>
+        </Row>
+        <Row Tag="LOC_11113C_DESCRIPTION">
+            <Text>{1_reward} Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_11114A_STORYTITLE">
+            <Text>The Lost Treasure of the Ming</Text>
+        </Row>
+        <Row Tag="LOC_11114A_COMPLETION">
+            <Text>The purser paces the length of the captured Ming vessel. After going over the numbers again and again, she reaches a conclusion: a sizeable part of the treasure has gone missing.</Text>
+        </Row>
+        <Row Tag="LOC_11114B_NAME">
+            <Text>It comes out of the captain’s share.</Text>
+        </Row>
+        <Row Tag="LOC_11114B_DESCRIPTION">
+            <Text>{1_reward} but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11114C_NAME">
+            <Text>Such things happen.</Text>
+        </Row>
+        <Row Tag="LOC_11114C_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_11116A_STORYTITLE">
+            <Text>Booty Lost</Text>
+        </Row>
+        <Row Tag="LOC_11116A_COMPLETION">
+            <Text>The initial reports come in: a ship, laden with wealth, en route to pirate harbors. But as the weeks turn to months with no ship, the plans for spending this wealth turn to grumbles. Eventually, a captain returns – the ship, he claims, is in another’s hands.</Text>
+        </Row>
+        <Row Tag="LOC_11116B_NAME">
+            <Text>Get the ship back.</Text>
+        </Row>
+        <Row Tag="LOC_11116B_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11116C_NAME">
+            <Text>Take the captain’s funds.</Text>
+        </Row>
+        <Row Tag="LOC_11116C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11117A_STORYTITLE">
+            <Text>Booty Reclaimed</Text>
+        </Row>
+        <Row Tag="LOC_11117A_COMPLETION">
+            <Text>The bosun of the treasure fleet surrenders along with the rest of the crew. With a sigh of exasperation, he signals that the pirate flag be flown from the mast. Again.</Text>
+        </Row>
+        <Row Tag="LOC_11117B_NAME">
+            <Text>All is forgiven.</Text>
+        </Row>
+        <Row Tag="LOC_11117B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11117C_NAME">
+            <Text>A good lashing will ensure this does not happen again.</Text>
+        </Row>
+        <Row Tag="LOC_11117C_DESCRIPTION">
+            <Text>{1_reward} on Naval Units, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11118A_STORYTITLE">
+            <Text>Fool Me Once…</Text>
+        </Row>
+        <Row Tag="LOC_11118A_COMPLETION">
+            <Text>Another treasure fleet has gone missing, another sack of excuses given at admiralty headquarters. The admiral looks at the captain suspiciously. “Fool me once, shame on you. Fool me twice…”</Text>
+        </Row>
+        <Row Tag="LOC_11118B_NAME">
+            <Text>“Shame on me.” Seize the captain’s assets.</Text>
+        </Row>
+        <Row Tag="LOC_11118B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11118C_NAME">
+            <Text>“Can’t get fooled again!” Capture another.</Text>
+        </Row>
+        <Row Tag="LOC_11118C_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11120A_STORYTITLE">
+            <Text>Black Sails on the High Seas</Text>
+        </Row>
+        <Row Tag="LOC_11120A_COMPLETION">
+            <Text>Over the seas, the pirates reign. They come from all nations of the world, speaking every tongue known to humanity, all with one overriding goal:</Text>
+        </Row>
+        <Row Tag="LOC_11120B_NAME">
+            <Text>Gold.</Text>
+        </Row>
+        <Row Tag="LOC_11120B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11120C_NAME">
+            <Text>Freedom.</Text>
+        </Row>
+        <Row Tag="LOC_11120C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11121A_STORYTITLE">
+            <Text>The Cycle of Exploited Wealth</Text>
+        </Row>
+        <Row Tag="LOC_11121A_COMPLETION">
+            <Text>The workers on distant sites toil tirelessly in the sun, gleaning treasures from the land, treasures snatched, taken up, and loaded on ships bound for the motherland. In turn, these treasure ships are halted, boarded, and their goods taken up and bound for the Republic of Pirates.</Text>
+        </Row>
+        <Row Tag="LOC_11121B_NAME">
+            <Text>The profits shall inspire new crews.</Text>
+        </Row>
+        <Row Tag="LOC_11121B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11121C_NAME">
+            <Text>Workers, like sailors, deserve a share.</Text>
+        </Row>
+        <Row Tag="LOC_11121C_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11122A_STORYTITLE">
+            <Text>Libertatia</Text>
+        </Row>
+        <Row Tag="LOC_11122A_COMPLETION">
+            <Text>Those pirates who remember the Republic of antiquity have formed a new center of power in the new, distant settlement. They declare that it will be a city different from all others – a place entirely free of chains and shackles – of both mind and body.</Text>
+        </Row>
+        <Row Tag="LOC_11122B_NAME">
+            <Text>Declare it the island of the free!</Text>
+        </Row>
+        <Row Tag="LOC_11122B_DESCRIPTION">
+            <Text>{1_reward} in Towns.</Text>
+        </Row>
+        <Row Tag="LOC_11122C_NAME">
+            <Text>Arrest them.</Text>
+        </Row>
+        <Row Tag="LOC_11122C_DESCRIPTION">
+            <Text>{1_reward} in Cities.</Text>
+        </Row>
+        <Row Tag="LOC_11123A_STORYTITLE">
+            <Text>Orang Laut</Text>
+        </Row>
+        <Row Tag="LOC_11123A_COMPLETION">
+            <Text>The Orang Laut – a group once within the Majapahit Empire, and now in the Republic of Pirates – spend their entire lives on the sea. Homes rock with the waves, residents fish from their docks, and children seem just as at ease in the sea as on the land.</Text>
+        </Row>
+        <Row Tag="LOC_11123B_NAME">
+            <Text>These might make fine spies.</Text>
+        </Row>
+        <Row Tag="LOC_11123B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11123C_NAME">
+            <Text>They shall pilot the fishing fleet.</Text>
+        </Row>
+        <Row Tag="LOC_11123C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_12012A_STORYTITLE">
+            <Text>Dr. Rizal on the Open Sea</Text>
+        </Row>
+        <Row Tag="LOC_12012A_COMPLETION">
+            <Text>Though no stranger to ships, Dr. Rizal feels uneasy on the deck of the pirate sloop. Violence seems to simmer under the surface, and each of these sailors has a gallows waiting for them in some foreign port.</Text>
+        </Row>
+        <Row Tag="LOC_12012B_NAME">
+            <Text>Befriend one. They might cut the doctor in on some loot.</Text>
+        </Row>
+        <Row Tag="LOC_12012B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_12012C_NAME">
+            <Text>A rare chance to see them in action!</Text>
+        </Row>
+        <Row Tag="LOC_12012C_DESCRIPTION">
+            <Text>{1_reward} on Cogs.</Text>
+        </Row>
+        <Row Tag="LOC_11115A_STORYTITLE">
+            <Text>The Found Treasure of the Ming</Text>
+        </Row>
+        <Row Tag="LOC_11115A_COMPLETION">
+            <Text>As workmen tear up the remnants of an old pirate inn, under the flooboards they discover a trove of plundered Ming valuables.</Text>
+        </Row>
+        <Row Tag="LOC_11115B_NAME">
+            <Text>The treasures shall grace a museum of the pirate age.</Text>
+        </Row>
+        <Row Tag="LOC_11115B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11115C_NAME">
+            <Text>The treasures become fashion icons.</Text>
+        </Row>
+        <Row Tag="LOC_11115C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11119A_STORYTITLE">
+            <Text>Piratical Pirates</Text>
+        </Row>
+        <Row Tag="LOC_11119A_COMPLETION">
+            <Text>Underneath an old wharf, construction workers find an enormous stash of gold – treasure pilfered from the old Republic of Pirates. The loot is of historical importance, but also is raw bullion that could feed {1_Civilization_Adj} coffers.</Text>
+        </Row>
+        <Row Tag="LOC_11119B_NAME">
+            <Text>Sell it and feed the income to the treasury.</Text>
+        </Row>
+        <Row Tag="LOC_11119B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11119C_NAME">
+            <Text>It is a window into the golden era of pirates!</Text>
+        </Row>
+        <Row Tag="LOC_11119C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

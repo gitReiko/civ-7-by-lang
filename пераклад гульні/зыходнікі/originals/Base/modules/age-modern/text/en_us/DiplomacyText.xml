@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_OPEN_BORDERS_ACCEPT">
+			<Text>Open your borders to them.[n][icon:YIELD_GOLD] +6 per turn.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_RESEARCH_COLLABORATION_INITIAL">
+			<Text>Do a Research Collaboration with another Leader.[n]Accepted: You receive +12 [icon:YIELD_SCIENCE] Science per turn. Other Leader receives +6 [icon:YIELD_SCIENCE] Science per turn.[n]Supported: Both Leaders receive +18 [icon:YIELD_SCIENCE] Science per turn.[n]Rejected: [icon:RELATIONSHIP] Relationships worsen.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_RESEARCH_COLLABORATION_SUPPORT">
+			<Text>+18 [icon:YIELD_SCIENCE] per turn for both Leaders.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_RESEARCH_COLLABORATION_ACCEPT">
+			<Text>+6 [icon:YIELD_SCIENCE] per turn.[n]{1_initialName} receives +12 [icon:YIELD_SCIENCE] per turn.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_CULTURAL_EXCHANGE_INITIAL">
+			<Text>Have a Cultural Exchange with another Leader.[n]Accepted: You receive +12 [icon:YIELD_CULTURE] Culture per turn. Other Leader receives +6 [icon:YIELD_CULTURE] Culture per turn.[n]Supported: Both Leaders receive +18 [icon:YIELD_CULTURE] Culture per turn.[n]Rejected: [icon:RELATIONSHIP] Relationships worsen.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_CULTURAL_EXCHANGE_SUPPORT">
+			<Text>+18 [icon:YIELD_CULTURE] per turn for both Leaders.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_CULTURAL_EXCHANGE_ACCEPT">
+			<Text>+6 [icon:YIELD_CULTURE] per turn.[n]{1_initialName} receives +12 [icon:YIELD_CULTURE] per turn.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_MINOR_TRADE_INITIAL">
+			<Text>Have Open Markets with another Leader.[n]Accepted: You receive +12 [icon:YIELD_GOLD] Gold per turn. Other Leader receives +6 [icon:YIELD_GOLD] Gold per turn.[n]Supported: Both Leaders receive +18 [icon:YIELD_GOLD] Gold per turn.[n]Rejected: [icon:RELATIONSHIP] Relationships worsen.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_MINOR_TRADE_SUPPORT">
+			<Text>+18 [icon:YIELD_GOLD] per turn received by both Leaders.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_MINOR_TRADE_ACCEPT">
+			<Text>+6 [icon:YIELD_GOLD] per turn.[n]{1_initialName} receives +12 [icon:YIELD_GOLD] per turn.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_LOCAL_FESTIVALS_INITIAL">
+			<Text>Have Local Festivals with another Leader.[n]Accepted: You receive +6 [icon:YIELD_HAPPINESS] Happiness per turn in all [icon:YIELD_CITIES] Cities. Other Leader receives +6 [icon:YIELD_DIPLOMACY] Influence per turn.[n]Supported: Both Leaders receive +9 [icon:YIELD_HAPPINESS] Happiness per turn in [icon:YIELD_CITIES] Cities.[n]Rejected: [icon:RELATIONSHIP] Relationships worsen.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_LOCAL_FESTIVALS_SUPPORT">
+			<Text>+9 [icon:YIELD_HAPPINESS] per turn in [icon:YIELD_CITIES] Cities for both Leaders.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_LOCAL_FESTIVALS_ACCEPT">
+			<Text>+6 [icon:YIELD_DIPLOMACY] per turn.[n]{1_initialName} receives [icon:YIELD_HAPPINESS] +6 per turn in [icon:YIELD_CITIES] Cities.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_FARMERS_MARKET_INITIAL">
+			<Text>Share agricultural goods with another Leader.[n]Accepted: You receive +6 [icon:YIELD_FOOD] Food per turn in [icon:YIELD_TOWNS] Towns. Other Leader receives +6 [icon:YIELD_GOLD] Gold per turn.[n]Supported: Both Leaders receive +9 [icon:YIELD_FOOD] Food per turn in [icon:YIELD_TOWNS] Towns.[n]Rejected: [icon:RELATIONSHIP] Relationships worsen.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_FARMERS_MARKET_SUPPORT">
+			<Text>+9 [icon:YIELD_FOOD] per turn in [icon:YIELD_TOWNS] Towns for both Leaders.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_FARMERS_MARKET_ACCEPT">
+			<Text>+6 [icon:YIELD_GOLD] per turn.[n]{1_initialName} receives +6 [icon:YIELD_FOOD] per turn in [icon:YIELD_TOWNS] Towns.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_TRADE_MAP_ACCEPT">
+			<Text>+6 [icon:YIELD_GOLD] per turn.[n]The other Leader has your claimed territory revealed to them over time.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_MILITARY_AID_ACCEPT">
+			<Text>+6 [icon:YIELD_GOLD] per turn.[n]Other Leader's Units get +2 [icon:NAR_REW_COMBAT] Combat Strength.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_IMPROVE_TRADE_RELATIONS_ACCEPT">
+			<Text>+90 [icon:YIELD_GOLD] .[n]{1_initialName} can start an additional [icon:TRADE_ROUTE] Trade Route with you.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_GINSING_AGREEMENT_INITIAL">
+			<Text>Have Ginseng Agreements with another Leader.[n]Accepted: You receive +9 [icon:YIELD_FOOD] Food per turn in your [icon:YIELD_CITIES] Cities. Other Leader receives +6 [icon:YIELD_FOOD] Food per turn in their [icon:YIELD_CITIES] Cities.[n]Supported: Both Leaders receive +15 [icon:YIELD_FOOD] Food per turn in their [icon:YIELD_CITIES] Cities.[n]Rejected: [icon:RELATIONSHIP] Relationships worsen.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_GINSING_AGREEMENT_SUPPORT">
+			<Text>+15 [icon:YIELD_FOOD] per turn in both Leaders in their [icon:YIELD_CITIES] Cities.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_GINSING_AGREEMENT_ACCEPT">
+			<Text>+6 [icon:YIELD_FOOD] per turn in your [icon:YIELD_CITIES] Cities.[n]{1_initialName} receives +9 [icon:YIELD_FOOD] per turn in their [icon:YIELD_CITIES] Cities.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_FRIEND_OF_WA_INITIAL">
+			<Text>Make an ally into a Friend of Wei.[n]Accepted: Both Leaders receive +25% [icon:YIELD_SCIENCE] Science.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_FRIEND_OF_WA">
+			<Text>Make an ally into a Friend of Wei.[n]+25% [icon:YIELD_SCIENCE] received by both Leaders.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_FRIEND_OF_WA_ACCEPT">
+			<Text>+25% [icon:YIELD_SCIENCE].[n]{1_initialName} receives +25% [icon:YIELD_SCIENCE].</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_IDEOLOGIES_NAME">
+			<Text>Ideologies</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_IDEOLOGIES_DESC">
+			<Text>Increase [icon:RELATIONSHIP] Relationship with Leaders in the same [icon:NOTIFICATION_IDEOLOGY_CHOSEN] Ideology. Decrease [icon:RELATIONSHIP] Relationship with Leaders in different [icon:NOTIFICATION_IDEOLOGY_CHOSEN] Ideologies.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_WORKER_DISRUPTION_NAME">
+			<Text>Worker Disruption</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_WORKER_DISRUPTION_REQUEST">
+			<Text>{1_leaderName} is attempting to reduce your [icon:YIELD_PRODUCTION] Production towards [icon:WONDER] Wonders and [icon:DEFAULT_PROJECT] Projects.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_WORKER_DISRUPTION_NO_DATA">
+			<Text>While active, reduces the [icon:YIELD_PRODUCTION] Production towards [icon:WONDER] Wonders and [icon:DEFAULT_PROJECT] Projects for the target player by 50%.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_WORKER_DISRUPTION_INITIAL">
+			<Text>Hinder producing Wonders and Projects of another leader. While active, reduces the [icon:YIELD_PRODUCTION] Production towards [icon:WONDER] Wonders and [icon:DEFAULT_PROJECT] Projects of the target player by 50%.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_WORKER_DISRUPTION_ACCEPT">
+			<Text>50% less [icon:YIELD_PRODUCTION] Production towards [icon:WONDER] Wonders and [icon:DEFAULT_PROJECT] Projects.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_PROJECT_WORKER_DISRUPTION_REJECT">
+			<Text>Cancels the Diplomatic Action.</Text>
+		</Row>
+	</EnglishText>
+</Database>

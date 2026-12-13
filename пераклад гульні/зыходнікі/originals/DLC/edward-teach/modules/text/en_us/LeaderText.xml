@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LEADER_EDWARD_TEACH_NAME">
+			<Text>Edward Teach</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_EDWARD_TEACH_DESCRIPTION">
+			<Text>All Naval Units gain the [icon:UNIT_CAUTION] Pirate Ability, allowing them to cross borders of other Civilizations, [icon:Action_Pillage] Plunder Trade Routes from non-Allied Civilizations, and attack Units of non-Allied Civilizations without declaring [icon:WAR] War. Defeating any Naval Unit with your own Naval Units provides [icon:YIELD_GOLD] Gold equal to 50% of its [icon:NAR_REW_COMBAT] Combat Strength and captures that Unit under your control. +1 Gold Maintenance for Naval Units.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_EDWARD_TEACH_ABILITY_NAME">
+			<Text>Blackbeard</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_EDWARD_TEACH_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]All Naval Units gain the [icon:UNIT_CAUTION] [B]Pirate Ability[/B], allowing them to cross borders of other Civilizations, [icon:Action_Pillage] [B]Plunder Trade Routes[/B] from non-Allied Civilizations, and attack Units of non-Allied Civilizations [B]without declaring [icon:WAR] War[/B].[LI]Defeating any Naval Unit with your own Naval Units provides [B][icon:YIELD_GOLD] Gold[/B] equal to 50% of its [icon:NAR_REW_COMBAT] [B]Combat Strength[/B] and captures that Unit under your control. [LI][B]+1 [icon:YIELD_GOLD] Gold [/B]Maintenance for [B]Naval Units[/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_NAME">
+			<Text>Queen Anne’s Revenge</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_DESC">
+			<Text>Likes leaders that build Naval Units. Dislikes leaders that neglect to build Naval Units.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_DESC_LIKES">
+			<Text>Edward Teach likes Leaders that build Naval Units.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_DESC_DISLIKES">
+			<Text>Edward Teach dislikes Leaders that neglect to build Naval Units.</Text>
+		</Row>
+	</EnglishText>
+</Database>

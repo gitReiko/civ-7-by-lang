@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_DESCRIPTION">
+			<Text>Play as [B]Washington[/B].</Text>
+		</Row>
+
+		<Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_GREECE_TOOLTIP">
+			<Text>[B]Washington's[/B] philosophy was based in [B]Ancient Greece[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_NORMAN_TOOLTIP">
+			<Text>[B]Washington's[/B] ancestry was English, who were profoundly shaped by [B]the Normans[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_ENGLAND_TOOLTIP">
+			<Text>[B]Washington's[/B] ancestry was English.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_AMERICA_TOOLTIP">
+			<Text>[B]Washington[/B] was the first President of [B]America[/B].</Text>
+		</Row>
+	</EnglishText>
+</Database>

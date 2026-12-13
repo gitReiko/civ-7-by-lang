@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="pt_BR">
+      <Text>Contém 2 novas Maravilhas: Mireuksa e Forno Revérbero de Nirayama. Contém 2 novas Maravilhas da Natureza: Cachoeira de Nachi e Seongsan Ilchulbong.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="pt_BR">
+      <Text>Coleção 4: Pacote de Maravilhas Pincel e Lâmina</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="fr_FR">
+      <Text>Contient 2 nouvelles merveilles : Mireuksa et le four à réverbère de Nirayama. Contient 2 nouvelles merveilles naturelles : la chute d'eau de Nachi et le Seongsan Ilchulbong.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="fr_FR">
+      <Text>Collection 4 : pack de merveilles Pinceau et lame</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="de_DE">
+      <Text>Enthält 2 neue Wunder: Mireuksa-Tempel und Flammofen in Nirayama. Enthält 2 neue Naturwunder: Nachi-Wasserfall und Seongsan Ilchulbong.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="de_DE">
+      <Text>Sammlung 4: Tusche und Stahl-Wunder-Pack</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="it_IT">
+      <Text>Contiene 2 nuove Meraviglie; Mireuksa e il Forno a riverbero di Nirayama. Contiene 2 nuove Meraviglie naturali; Cascata di Nachi e Seongsan Ilchulbong.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="it_IT">
+      <Text>Collezione 4: Pacchetto Meraviglie Pennello e lama</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="ja_JP">
+      <Text>2つの新たな遺産、彌勒寺と韮山反射炉、それに2つの新たな自然遺産、那智の滝と城山日出峰を含みます。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="ja_JP">
+      <Text>コレクション4:「文武両道」遺産パック</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="ko_KR">
+      <Text>새로운 2개의 불가사의인 '미륵사, 니라야마 반사로'와 새로운 2개의 자연경관인 '나치 폭포, 성산일출봉'이 포함되어 있습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="ko_KR">
+      <Text>컬렉션 4: 붓과 검 불가사의 팩</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="pl_PL">
+      <Text>Zawiera 2 nowe cuda: Mireuksę i piec płomieniowy w Nirayamie. Zawiera 2 nowe cuda: Wodospad Nachi i Seongsan Ilchulbong.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="pl_PL">
+      <Text>Kolekcja 4: Pakiet cudów Pędzla i Ostrza</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="ru_RU">
+      <Text>Содержит 2 новых чуда света: Мирыксу и отражательную печь Нираяма. Содержит 2 новых чуда природы: водопад Нати и Сонсан Ильчульбон.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="ru_RU">
+      <Text>Коллекция 4: набор чудес «Кисть и клинок»</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>包含2个新奇观：弥勒寺和韭山反射炉。包含2个新自然奇观：那智瀑布和城山日出峰。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="zh_Hans_CN">
+      <Text>合集4：笔毫与刀锋奇观包</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="es_ES">
+      <Text>Contiene 2 Maravillas nuevas: Mireuksa y el Horno de reverbero de Nirayama. Contiene 2 Maravillas naturales nuevas: Cascada Nachi y Seongsan Ilchulbong.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="es_ES">
+      <Text>Colección 4: pack de Maravillas Pincel y espada</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>包含2個新的奇觀：彌勒寺和韮山反射爐。包含2個新的自然奇觀：那智瀑布和城山日出峰。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_BB_WONDERS_NAME" Language="zh_Hant_HK">
+      <Text>合集4：筆墨與刀鋒奇觀包</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

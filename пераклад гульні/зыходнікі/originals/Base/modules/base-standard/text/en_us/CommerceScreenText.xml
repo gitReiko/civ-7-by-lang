@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_COMMERCE_SCREEN_TITLE">
+			<Text>{1_civ_name} Commerce</Text>
+		</Row>
+
+		<Row Tag="LOC_COMMERCE_TRADE_ROUTE_TAB">
+			<Text>TRADE ROUTES</Text>
+		</Row>
+
+		<Row Tag="LOC_COMMERCE_RESOURCE_ALLOCATION_DESCRIPTION">
+			<Text>Assign resources to your Settlements to maximize their yields!</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_EMPIRE_RESOURCES_DESCRIPTION">
+			<Text>There are no Empire Resources in your empire. Improve an Empire Resource or start a Trade Route to gain access.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_FACTORY_RESOURCES_LABEL">
+			<Text>Factory is currently producing {1_resourceType}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_FACTORY_RESOURCES_LABEL_NO_PRODUCTION">
+			<Text>No factory resources are being produced</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_EMPIRE_ORIGIN_CITIES">
+			<Text>Origin Cities</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_EMPIRE_ORIGIN_CITY_CONTRIBUTION_COUNTER">
+			<Text>{1_number}x {2_cityName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_CONNECTED_TITLE">
+			<Text>Connected</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_DISCONNECTED_TITLE">
+			<Text>Disconnected</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_PLOT_NEEDS_IMPROVEMENT">
+			<Text>Only improved Resources provide Cargo for Treasure Convoys.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_PLOT_DAMAGED">
+			<Text>Plot is damaged and must be Repaired before this Resource will provide Cargo for a Treasure Convoy.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GENERATING_TREASURE_CONVOY">
+			<Text>Generating Treasure Convoys</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_TREASURE_FLEETS_ESTABLISHED">
+			<Text>You currently have no Treasure Convoys established.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_TREASURE_FLEETS_ESTABLISHED_DESCRIPTION">
+			<Text>Treasure Resources generate Treasure Convoys, which provide GDP towards the Economic Victory plus Gold for your empire.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NOT_GENERATING_TITLE">
+			<Text>Not Generating</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_ACTIVE_TRADE_ROUTES_TITLE">
+			<Text>Active Trade Routes</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_ACTIVE_TRADE_ROUTES_EMPTY_DESCRIPTION">
+			<Text>There are no active Trade Routes. Use a Merchant to start a Trade Route with a foreign Settlement.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_AVAILABLE_TRADE_ROUTES_TITLE">
+			<Text>Available Trade Routes</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_AVAILABLE_TRADE_ROUTES_EMPTY_DESCRIPTION">
+			<Text>There are no Settlements available to start a new Trade Route.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_UNAVAILABLE_TRADE_ROUTES_TITLE">
+			<Text>Unavailable Trade Routes</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_UNAVAILABLE_TRADE_ROUTES_EMPTY_DESCRIPTION">
+			<Text>There are no unavailable Trade Routes.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_AT_WAR">
+			<Text>You must be at peace with this leader</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_OUT_OF_RANGE">
+			<Text>This city is outside of your trade range</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_RELATIONSHIP">
+			<Text>You must improve your relationship with this leader</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_NO_RESOURCES">
+			<Text>No resources available to trade in this city</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_DELIVERED_TO">
+			<Text>Delivered to {1_settlementName} by {2_domainName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_DOMAIN_LAND">
+			<Text>Land</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_DOMAIN_SEA">
+			<Text>Sea</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_AVAILABLE_RESOURCES_TITLE">
+			<Text>Unassigned</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SETTLEMENTS_TITLE">
+			<Text>Settlements</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_EMPTY_DESCRIPTION">
+			<Text>Treasure Resources generate Treasure Convoys, which provide GDP towards the Economic Victory plus Gold for your empire.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEETS_TITLE">
+			<Text>Treasure Convoys</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEETS_EMPTY_TITLE">
+			<Text>You currently have no treasure routes established</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEETS_EMPTY_DESCRIPTION">
+			<Text>Improve Treasure Resources in the Distant Lands to begin generating Treasure Convoys</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_RESOURCES_TITLE">
+			<Text>Treasure Resources</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_NO_RESOURCE">
+			<Text>Improve a Treasure Resource to start forming a Treasure Convoy</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEET_SUMMARY">
+			<Text>{1_Amount: number +#.##;-#.##} [icon:YIELD_GOLD] {2_GoldName} and {3_Amount} GDP per Convoy when unloaded in Homelands</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEET_LOADING">
+			<Text>Loading up Treasure Convoy</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEET_PROGRESS">
+			<Text>{1_current} / {2_total}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_ROUTES_DESCRIPTION">
+			<Text>Trade Routes improve the wealth of both parties by providing copies of resources, generating gold, and improving relationships.</Text>
+		</Row>
+		<Row Tag='LOC_COMMERCE_TRADE_ROUTES_TITLE'>
+			<Text>Trade Routes</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_EMPIRE_RESOURCES_DESCRIPTION">
+			<Text>Empire Resources provide passive buffs to your empire for each copy of a Resource you have access to.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_EMPIRE_RESOURCE_TITLE">
+			<Text>Empire Resources</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_EMPIRE_RESOURCES_QUANTITY">
+			<Text>[STYLE:text-secondary]Quantity:[/S] {1_num}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_EMPIRE_RESOURCES_ORIGIN_TITLE">
+			<Text>Origin</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_EMPIRE_RESOURCES_ORIGIN_CITY">
+			<Text>[STYLE:text-white]Origin:[/S] {1_CityName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_CAPACITY">
+			<Text>Trade Route Capacity ({1_current}/{2_total})</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_CAPACITY_TOOLTIP">
+			<Text>You do not have enough Trade Route Capacity to send another Trade Route to this player. Enact the Improve Trade Relations Endeavor with this player to increase Trade Route Capacity.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_CAPACITY_INAPPLICABLE_TOOLTIP">
+			<Text>Although you would not ordinarily have enough Trade Route Capacity to send another Trade Route to this player, your civilization allows you to trade with them regardless.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_IN_RANGE">
+			<Text>In Range</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_IN_RANGE_TOOLTIP">
+			<Text>This Settlement is too far from any of your Settlements to establish a Trade Route. Increase your Trade Range via policies, tech, or other measures or found a new Settlement closer.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_AT_PEACE">
+			<Text>At Peace</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_AT_PEACE_TOOLTIP">
+			<Text>You are [STYLE:text-negative]AT WAR[/S] with this player! Make peace if you wish to trade with this player.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_STATUS_AT_PEACE_INAPPLICABLE_TOOLTIP">
+			<Text>Although you are at War with this player, your Civilization doesn't require peace to trade.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_ROUTE_CITY_STATE_TOOLTIP_TITLE">
+			<Text>Independent Power</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_ROUTE_CITY_STATE_TOOLTIP">
+			<Text>{1_settlement_name} is a City-State with {2_suzerain_name} as its Suzerain.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SORT_LABEL">
+			<Text>Sort</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_SORT_BY_RESOURCE">
+			<Text>Resource Count</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_SORT_BY_LEADER_NAME">
+			<Text>Leader Name</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TRADE_SORT_BY_LEADER_RELATIONSHIP">
+			<Text>Leader Relationship</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SORT_BY_SETTLEMENT_NAME">
+			<Text>Settlement Name</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_UNASSIGNED_CONNECTED_RESOURCES_NO_RESOURCES">
+			<Text>There are no resources connected to your Trade Network. Connect a Settlement to your Trade Network, improve a Resource, or start a Trade Route to get access to Resources.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_UNASSIGNED_CONNECTED_RESOURCES">
+			<Text>The resources connected to your trade network are all already assigned.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_UNASSIGNED_DISCONNECTED_RESOURCES_NO_RESOURCES">
+			<Text>There are no resources disconnected from your Trade Network.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_UNASSIGNED_DISCONNECTED_RESOURCES">
+			<Text>The resources disconnected from your trade network are all already assigned.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_CONNECTED_SETTLEMENTS">
+			<Text>You have no Settlements in your trade network. Found your first settlement to begin assigning resources.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_NO_DISCONNECTED_SETTLEMENTS">
+			<Text>There are no Settlements disconnected from your Trade Network.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SORT_FILTER_DEFAULT_LABEL">
+			<Text>Default</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_OPEN_SLOTS">
+			<Text>Available Resource Slots</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_TOTAL_SLOTS">
+			<Text>Total Resource Slots</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_WAREHOUSE_COUNT">
+			<Text>Warehouse Count</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_DISTANCE_TYPE">
+			<Text>Home/Distant Lands</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_RAIL_CONNECTED">
+			<Text>Rail Connected</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_HAS_FACTORY">
+			<Text>Has Factory</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_FOOD_YIELD">
+			<Text>Food Yield</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_PRODUCTION_YIELD">
+			<Text>Production Yield</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_GOLD_YIELD">
+			<Text>Gold Yield</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_SCIENCE_YIELD">
+			<Text>Science Yield</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_CULTURE_YIELD">
+			<Text>Culture Yield</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_HAPPINESS_YIELD">
+			<Text>Happiness Yield</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_SETTLEMENT_SORT_INFLUENCE_YIELD">
+			<Text>Influence Yield</Text>
+		</Row>
+		
+		<Row Tag="LOC_COMMERCE_UNASSIGN_FACTORY_RESOURCES">
+			<Text>Unassign {1_resourceType} from {2_cityName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_UNASSIGN_RESOURCES">
+			<Text>Unassign All Resources from {1_cityName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_UNASSIGN_ALL_RESOURCES_LABEL">
+			<Text>Unassign All</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_UNASSIGN_ALL_RESOURCES_TOOLTIP">
+			<Text>Unassign Resources from all settlements</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_UNASSIGN_ALL_RESOURCES_CONFIRMATION_TITLE">
+			<Text>Are you sure you want to unassign all Resources?</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_UNASSIGN_ALL_RESOURCES_CONFIRMATION_CONTENT">
+			<Text>This will remove all Resources from all Settlements. This cannot be undone.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_SELECT_CITY_HINT">
+			<Text>Edit {1_cityName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_SELECT_RESOURCE_HINT">
+			<Text>Select Resource</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_ASSIGN_RESOURCE_HINT">
+			<Text>Assign Resource</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_SWAP_RESOURCE_HINT">
+			<Text>Swap Resource</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_DESELECT_CITY_HINT">
+			<Text>Stop Editing {1_cityName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_VIEW_CONTAINER_HINT">
+			<Text>View {1_containerName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_STOP_VIEWING_CONTAINER_HINT">
+			<Text>Stop viewing {1_containerName}</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_DESELECT_RESOURCE_HINT">
+			<Text>Deselect Resource</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_QUICK_ASSIGN_HINT">
+			<Text>Quick Assign</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_GAMEPAD_UNASSIGN_RESOURCE_HINT">
+			<Text>Unassign Resource</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEET_DISTANT_LAND_STATUS">
+			<Text>Settled in distant land</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEET_DISTANT_LAND_STATUS_TOOLTIP">
+			<Text>Only Settlements in Distant Lands generate Treasure Convoys</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEET_NO_IMPROVED_STATUS">
+			<Text>At least one improved Treasure Resource</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_TREASURE_FLEET_NO_IMPROVED_STATUS_TOOLTIP">
+			<Text>Only improved Treasure Resources provide Cargo for Treasure Convoys</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SETTLEMENT_INFO_TYPE_TOOLTIP">
+			<Text>Settlement Type</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SETTLEMENT_INFO_DISTANCE_TYPE_TOOLTIP">
+			<Text>Settlement Location</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SETTLEMENT_INFO_TOWN_FOCUS_TOOLTIP">
+			<Text>Town Focus</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SETTLEMENT_INFO_RAIL_TOOLTIP">
+			<Text>This settlement has a rail station</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SETTLEMENT_INFO_WAREHOUSE_TOOLTIP">
+			<Text>Warehouses in this settlement</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_SETTLEMENT_INFO_WATER_TOOLTIP">
+			<Text>Water Buildings in this settlement</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_REPLACE_RESOURCE_LABEL">
+			<Text>Replace</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_REPLACEMENT_FAILED_LABEL">
+			<Text>Resource Replacement Failed</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_CANNOT_REPLACE_RESOURCE_LABEL">
+			<Text>The Current Resource Cannot Be Replaced</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_RESOURCE_CAMELS_REPLACE_FAIL">
+			<Text>Free Some Resource Slots Before Moving The Camels Resource, As It Grants +2 [icon:RADIAL_RESOURCES] Resource Capacity To The [icon:YIELD_CITIES] City It Is Assigned To.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_CITY_RESOURCES_CANNOT_BE_ASSIGNED_TO_A_TOWN">
+			<Text>[icon:YIELD_CITIES] City Resources Cannot Be Assigned To A Town.</Text>
+		</Row>
+		<Row Tag="LOC_COMMERCE_PLOT_DAMAGED">
+			<Text>Plot is damaged and must be Repaired before this Resource will provide yields.</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- antiquity -->
+		<Row Tag="LOC_ANT_RESOURCE_COTTON_TOOLTIP">
+			<Text>+5%[icon:YIELD_PRODUCTION] Production towards training [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_FISH_TOOLTIP">
+			<Text>+8[icon:YIELD_FOOD] Food in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with a Port, +4[icon:YIELD_FOOD] Food in any other [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GOLD_TOOLTIP">
+			<Text>+1[icon:YIELD_GOLD] Gold and [icon:YIELD_HAPPINESS] Happiness in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GOLD_DISTANT_LANDS_TOOLTIP">
+			<Text>+20% [icon:YIELD_GOLD] Gold towards purchasing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_IVORY_TOOLTIP">
+			<Text>+4[icon:YIELD_HAPPINESS] Happiness, +4[icon:YIELD_PRODUCTION] Production</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_KAOLIN_TOOLTIP">
+			<Text>+3%[icon:YIELD_CULTURE] Culture.</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_MARBLE_TOOLTIP">
+			<Text>+10% [icon:YIELD_PRODUCTION] Production towards constructing [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_PEARLS_TOOLTIP">
+			<Text>+8 [icon:YIELD_HAPPINESS] Happiness in [icon:NOTIFICATION_SELECT_CAPITAL] Capital. +4 [icon:YIELD_HAPPINESS] Happiness in any other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILK_TOOLTIP">
+			<Text>+8 [icon:YIELD_CULTURE] Culture in [icon:NOTIFICATION_SELECT_CAPITAL] Capital. +4 [icon:YIELD_CULTURE] Culture in any other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILVER_TOOLTIP">
+			<Text>+1[icon:YIELD_GOLD] Gold and [icon:YIELD_FOOD] Food in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILVER_DISTANT_LANDS_TOOLTIP">
+			<Text>+20%[icon:YIELD_GOLD] Gold towards purchasing Units</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_WINE_TOOLTIP">
+			<Text>+4[icon:YIELD_FOOD] Food, +4[icon:YIELD_PRODUCTION] Production</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_HORSES_TOOLTIP">
+			<Text>+8[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<!-- exploration -->
+		<Row Tag="LOC_EXP_RESOURCE_COCOA_TOOLTIP">
+			<Text>+3%[icon:YIELD_HAPPINESS] Happiness.</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_FURS_TOOLTIP">
+			<Text>+8 [icon:YIELD_HAPPINESS] Happiness in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with a Rail Station. +4 [icon:YIELD_HAPPINESS] Happiness in any other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_SPICES_TOOLTIP">
+			<Text>+4[icon:YIELD_FOOD] Food, +4[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_SUGAR_TOOLTIP">
+			<Text>+8[icon:YIELD_FOOD] Food</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_TEA_TOOLTIP">
+			<Text>+3%[icon:YIELD_SCIENCE] Science.</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_TRUFFLES_TOOLTIP">
+			<Text>+8 [icon:YIELD_FOOD] Food in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with a Rail Station. +4 [icon:YIELD_FOOD] Food in any other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_NITER_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP], [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged[/TIP], and Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] (Max +6)</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_WHALES_TOOLTIP">
+			<Text>+8[icon:YIELD_PRODUCTION] Production</Text>
+		</Row>
+		<!-- modern -->
+		<Row Tag="LOC_MOD_RESOURCE_COFFEE_TOOLTIP">
+			<Text>+5% [icon:YIELD_PRODUCTION] Production towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RESOURCE_TOBACCO_TOOLTIP">
+			<Text>+8 [icon:YIELD_PRODUCTION] Production in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with a Rail Station. +4 [icon:YIELD_PRODUCTION] Production in any other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RESOURCE_CITRUS_TOOLTIP">
+			<Text>+5% [icon:YIELD_PRODUCTION] Production towards training [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RESOURCE_COAL_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] (Max +6). +10%[icon:YIELD_PRODUCTION] Production towards Rail Stations and Ports.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RESOURCE_OIL_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry[/TIP] and Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] (Max +6). +10%[icon:YIELD_PRODUCTION] Production towards Factories.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RESOURCE_NICKEL_TOOLTIP">
+			<Text>+10%[icon:YIELD_GOLD] Gold, +10%[icon:YIELD_SCIENCE] Science</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RESOURCE_QUININE_TOOLTIP">
+			<Text>Units heal +1 [icon:Action_Heal] HP.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RESOURCE_RUBBER_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP] (Max +6)</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_NICKEL_TOOLTIP">
+			<Text>+10%[icon:YIELD_GOLD] Gold, 10%[icon:YIELD_SCIENCE] Science</Text>
+		</Row>
+	</EnglishText>
+</Database>

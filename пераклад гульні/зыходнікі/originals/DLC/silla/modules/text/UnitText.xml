@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Silla Unique Units -->
+		<Row Tag="LOC_UNIT_HWARANG_NAME">
+			<Text>Hwarang</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HWARANG_BASE_DESCRIPTION">
+			<Text>Silla Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has +1 [icon:Action_Move] Movement and +3 [icon:Action_Ranged] Bombard Strength. Counts as a [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HWARANG_DESCRIPTION">
+			<Text>Tier 1 Silla Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has +1 [icon:Action_Move] Movement and +3 [icon:Action_Ranged] Bombard Strength. Counts as a [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HWARANG_2_DESCRIPTION">
+			<Text>Tier 2 Silla Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has +1 [icon:Action_Move] Movement and +3 [icon:Action_Ranged] Bombard Strength. Counts as a [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SANGDAEDEUNG_NAME">
+			<Text>Sangdaedeung</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SANGDAEDEUNG_DESCRIPTION">
+			<Text>Silla Unique Merchant. When you create a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP], gain +5 [icon:YIELD_GOLD] Gold for the current Relationship Level with the Leader (On Standard Speed), does not apply to [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-States[/TIP]. Minimum 5 [icon:YIELD_GOLD] Gold.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HWARANG_CULTURE_DESCRIPTION">
+			<Text>Gain [icon:YIELD_CULTURE] Culture equal to 25% of the defeated Unit's [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HWARANG_CULTURE_PREVIEW">
+			<Text>Gain Culture equal to 25% of the defeated Unit's [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_SILLA_DESCRIPTION">
+			<Text>Play as [B]Silla[/B].</Text>
+		</Row>
+	</EnglishText>
+</Database>

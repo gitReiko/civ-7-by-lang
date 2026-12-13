@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Maori Unique Units-->
+		<Row Tag="LOC_UNIT_JANISSARY_NAME">
+			<Text>Janissary</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_JANISSARY_BASE_DESCRIPTION">
+			<Text>Ottoman [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP] replacement. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP]. All Civilizations’ [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] suffer a -2 [icon:YIELD_HAPPINESS] Happiness penalty for every Janissary [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in or occupying a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_JANISSARY_DESCRIPTION">
+			<Text>Tier 1 Ottoman [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP] replacement. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP]. All Civilizations’ [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] suffer a -2 [icon:YIELD_HAPPINESS] Happiness penalty for every Janissary [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in or occupying a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_JANISSARY_2_DESCRIPTION">
+			<Text>Tier 2 Ottoman [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP] replacement. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP]. All Civilizations’ [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] suffer a -2 [icon:YIELD_HAPPINESS] Happiness penalty for every Janissary [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in or occupying a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_JANISSARY_3_DESCRIPTION">
+			<Text>Tier 3 Ottoman [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP] replacement. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP]. All Civilizations’ [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] suffer a -2 [icon:YIELD_HAPPINESS] Happiness penalty for every Janissary [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in or occupying a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_JANISSARY_PREVIEW">
+			<Text>+{1_Amount} against [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BARBARY_CORSAIR_NAME">
+			<Text>Barbary Corsair</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BARBARY_CORSAIR_BASE_DESCRIPTION">
+			<Text>Ottoman Unique Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. It costs no [icon:Action_Move] Movement to [icon:Action_Pillage] Coastal Raid.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BARBARY_CORSAIR_DESCRIPTION">
+			<Text>Tier 1 Ottoman Unique Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. It costs no [icon:Action_Move] Movement to [icon:Action_Pillage] Coastal Raid.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BARBARY_CORSAIR_2_DESCRIPTION">
+			<Text>Tier 2 Ottoman Unique Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. It costs no [icon:Action_Move] Movement to [icon:Action_Pillage] Coastal Raid.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BARBARY_CORSAIR_3_DESCRIPTION">
+			<Text>Tier 3 Ottoman Unique Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. It costs no [icon:Action_Move] Movement to [icon:Action_Pillage] Coastal Raid.</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30015A_STORYTITLE">
+            <Text>The Power of the Purse</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30015A_COMPLETION">
+            <Text>Nearly every market in the known world has Carthaginian traders; Carthaginian guilds negotiate for safe passage, and Carthaginian customs bring profits back to Carthage. This creates resentment. Carthage’s neighbors’ complaints grow louder by the day.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30015B_NAME">
+            <Text>Mercantile power is political power. Tighten the screws.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30015B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30015C_NAME">
+            <Text>Soldiers have a way of smoothing deals out.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30015C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30058A_STORYTITLE">
+            <Text>The Hannonids Against the Heart</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30058A_COMPLETION">
+            <Text>The Carthaginians – the real Carthaginians – are those merchant families that rule from behind gated compounds. But now, the heir to the Hannonid fortune has had the insolence to fall in love with a commoner. The entire dynasty, perhaps the entire power structure rests on the decisions of one fickle heart.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30058B_NAME">
+            <Text>Strange connections are innovative. Allow the youth to marry.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30058B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30058C_NAME">
+            <Text>Tradition is all. Disinherit them.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30058C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_GREAT_BRITAIN_ABILITY_NAME">
+			<Text>Workshop of the World</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_GREAT_BRITAIN_DESCRIPTION">
+			<Text>+25% [icon:YIELD_GOLD] Gold towards purchasing [icon:CITY_BUILDING_LIST] Buildings and +25% [icon:YIELD_PRODUCTION] Production towards constructing [icon:CITY_BUILDING_LIST] Buildings. It costs 50% more to Convert [icon:YIELD_TOWNS] Towns into [icon:YIELD_CITIES] Cities.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_GREAT_BRITAIN_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI] [B]+25%[icon:YIELD_GOLD] Gold[/B] towards purchasing [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] and [B]+25% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B].[LI] It costs [B]50% more[/B] to convert [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] into [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP][/B].[BLIST][LI][B]+1 [icon:YIELD_SCIENCE] Science[/B] on [B]Active [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] adjacent to Coast.[/BLIST][/BLIST]</Text>
+		</Row>		
+		<Row Tag="LOC_TRAIT_GREAT_BRITAIN_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI] [B]+25%[icon:YIELD_GOLD] Gold[/B] towards purchasing [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] and [B]+25% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B].[LI] It costs [B]50% more[/B] to convert [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] into [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP][/B].[BLIST][LI][B]+2 [icon:YIELD_SCIENCE] Science[/B] on [B]Active [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] adjacent to Coast.[/BLIST][/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_GREAT_BRITAIN_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI] [B]+25%[icon:YIELD_GOLD] Gold[/B] towards purchasing [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] and [B]+25% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B].[LI] It costs [B]50% more[/B] to convert [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] into [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP][/B].[BLIST][LI][B]+3 [icon:YIELD_SCIENCE] Science[/B] on [B]Active [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] adjacent to Coast.[LI] [B]+30%[icon:YIELD_PRODUCTION] Production[/B] towards constructing [B]Battersea Power Station[/B].[/BLIST][/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_GREAT_BRITAIN_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Great Britain's associated [icon:WONDER] Wonder.</Text>
+		</Row>
+	</EnglishText>
+</Database>

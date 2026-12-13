@@ -1,0 +1,571 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_IMPROVEMENT_MOUNTAIN_NAME">
+			<Text>Expedition Base</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_MOUNTAIN_DESCRIPTION">
+			<Text>The Expedition Base sits upon Natural Wonders and Mountains, allowing these tiles to be worked.</Text>
+		</Row>
+		<!-- Buildings -->
+		<Row Tag="LOC_BUILDING_AIRFIELD_NAME">
+			<Text>Aerodrome</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_BUILDING_AIRFIELD_DESCRIPTION">
+			<Text>+9[icon:YIELD_PRODUCTION] Production. Modern Military [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP]. Required to train [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP] trained in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] will spawn at this [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building's[/TIP] location. Packed [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP] have +1 Intercept Range. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. Occupies a full tile and cannot be paired with another [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_AIRFIELD_TOOLTIP">
+			<Text>[B]Effect:[/B] Required to train [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP] trained in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] will spawn at this [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building's[/TIP] location. Packed [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP] have +1 Intercept Range.[n]Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. Occupies a full tile and cannot be paired with another [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_AERODROME_FREE_SQUADRON_COMMANDER_DESCRIPTION">
+			<Text>When built for the first time, grants a free Squadron Commander.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CANNERY_NAME">
+			<Text>Cannery</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CANNERY_DESCRIPTION">
+			<Text>+9 [icon:YIELD_FOOD] Food. +10% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP]. +1 [icon:YIELD_FOOD] Food for each Adjacent Fish Resource. Modern Food [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CANNERY_TOOLTIP">
+			<Text>[B]Effect:[/B] +10% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CITY_PARK_NAME">
+			<Text>City Park</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CITY_PARK_DESCRIPTION">
+			<Text>+9 [icon:YIELD_HAPPINESS] Happiness. +1 [icon:YIELD_HAPPINESS] Happiness on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP]. Modern Happiness [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CITY_PARK_TOOLTIP">
+			<Text>[B]Effect:[/B] +1 [icon:YIELD_HAPPINESS] on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_DEFENSIVE_FORTIFICATIONS_NAME">
+			<Text>Defensive Fortifications</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_DEFENSIVE_FORTIFICATIONS_DESCRIPTION">
+			<Text>Modern Fortification and [TIP:LOC_PEDIA_CONCEPTS_WALL_TOOLTIP]Wall[/TIP]. Turns the District into a [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified District[/TIP], adding 100 [icon:Action_Heal] HP and giving it a defense strength when attacked.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_DEFENSIVE_FORTIFICATIONS_TOOLTIP">
+			<Text>Effect: Turns the District into a [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified District[/TIP], adding 100 [icon:Action_Heal] HP and giving it a defense strength when attacked.[N]Modern Fortification and [TIP:LOC_PEDIA_CONCEPTS_WALL_TOOLTIP]Wall[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_DEPARTMENT_STORE_NAME">
+			<Text>Department Store</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_DEPARTMENT_STORE_DESCRIPTION">
+			<Text>+12 [icon:YIELD_HAPPINESS] Happiness. +1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Modern Happiness [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_DEPARTMENT_STORE_TOOLTIP">
+			<Text>[B]Effect:[/B] +1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_FACTORY_NAME">
+			<Text>Factory</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_FACTORY_DESCRIPTION">
+			<Text>+12 [icon:YIELD_PRODUCTION] Production. Allows one type of [icon:RADIAL_RESOURCES] Factory Resource to be assigned to this Settlement. +1 [icon:RADIAL_RESOURCES] Resource Capacity in this Settlement. Modern Resource Building. Must be built in a Settlement connected to the [icon:NOTIFICATION_SELECT_CAPITAL] Capital by Railroad. Can be purchased in [icon:YIELD_TOWNS] Towns.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_FACTORY_TOOLTIP">
+			<Text>[B]Effect:[/B] Allows one type of [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_FACTORY_RESOURCES_TOOLTIP]Factory Resource[/TIP] to be assigned to this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. +1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[N]Must be built in a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] connected to the [icon:NOTIFICATION_SELECT_CAPITAL] Capital by Railroad. Can be purchased in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GROCER_NAME">
+			<Text>Grocer</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GROCER_DESCRIPTION">
+			<Text>+4 [icon:YIELD_FOOD] Food. +1 [icon:YIELD_FOOD] Food on Camps, Farms, Fishing Boats, Pastures, and Plantations. [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Food Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GROCER_TOOLTIP">
+			<Text>+1 [icon:YIELD_FOOD] Food on the following [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] from its [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] Bonus:[BLIST][LI] Camps[LI] Farms[LI] Fishing Boats[LI] Pastures[LI] Plantations[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_IRONWORKS_NAME">
+			<Text>Ironworks</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_IRONWORKS_DESCRIPTION">
+			<Text>+4 [icon:YIELD_PRODUCTION] Production. +1 [icon:YIELD_PRODUCTION] Production on Mines, Quarries, Woodcutters, Clay Pits, Oil Rigs, and Mountain Terrain. [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Production Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_IRONWORKS_TOOLTIP">
+			<Text>+1 [icon:YIELD_PRODUCTION] on the following [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] from its [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] Bonus:[BLIST][LI] Mines[LI] Quarries[LI] Woodcutters[LI] Clay Pits[LI] Oil Rigs[LI] Mountain Terrain[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LABORATORY_NAME">
+			<Text>Laboratory</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LABORATORY_DESCRIPTION">
+			<Text>+12 [icon:YIELD_SCIENCE] Science. +1 [icon:YIELD_SCIENCE] Science on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP]. +1 [icon:YIELD_SCIENCE] Happiness for each Adjacent Quinine Resource. Modern Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LABORATORY_TOOLTIP">
+			<Text>[B]Effect:[/B] +1 [icon:YIELD_SCIENCE] on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LAUNCH_PAD_NAME">
+			<Text>Launch Pad</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LAUNCH_PAD_DESCRIPTION">
+			<Text>+24 [icon:YIELD_SCIENCE] Science. Unlocks the [icon:DEFAULT_PROJECT] Launch Satellite [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]Project[/TIP]. Modern Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP]. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. Occupies a full tile and cannot be paired with another [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LAUNCH_PAD_TOOLTIP">
+			<Text>[B]Effect:[/B] Unlocks the [icon:DEFAULT_PROJECT] Launch Satellite [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]Project[/TIP].[N]Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. Occupies a full tile and cannot be paired with another [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MILITARY_ACADEMY_NAME">
+			<Text>Military Academy</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MILITARY_ACADEMY_DESCRIPTION">
+			<Text>+9[icon:YIELD_PRODUCTION] Production. [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] trained in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] will spawn at this [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building's[/TIP] location. Grants a free [icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Level[/TIP] to new [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commanders[/TIP] trained in this Settlement.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MILITARY_ACADEMY_TOOLTIP">
+			<Text>[B]Effect:[/B] [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] trained in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] will spawn at this [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building's[/TIP] location. Grants a free [icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Level[/TIP] to new [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commanders[/TIP] trained in this Settlement.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MODERN_BRIDGE_NAME">
+			<Text>Modern Bridge</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MODERN_BRIDGE_DESCRIPTION">
+			<Text>+6 [icon:YIELD_GOLD] Gold. Modern [TIP:LOC_PEDIA_CONCEPTS_BRIDGE_TOOLTIP]Bridge[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MODERN_BRIDGE_TOOLTIP">
+			<Text>[B]Effect:[/B] Modern [TIP:LOC_PEDIA_CONCEPTS_BRIDGE_TOOLTIP]Bridge[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MUSEUM_NAME">
+			<Text>Museum</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MUSEUM_DESCRIPTION">
+			<Text>+9 [icon:YIELD_CULTURE] Culture. Has 3 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP] slots. Modern Culture [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MUSEUM_TOOLTIP">
+			<Text>[B]Effect:[/B] Has 3 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP] slots.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_OPERA_HOUSE_NAME">
+			<Text>Opera House</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_BUILDING_OPERA_HOUSE_DESCRIPTION">
+			<Text>+12[icon:YIELD_CULTURE] Culture. +6[icon:YIELD_DIPLOMACY] Influence. Modern Culture and Diplomacy [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_OPERA_HOUSE_TOOLTIP">
+			<Text>Modern Culture and Diplomacy [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PORT_NAME">
+			<Text>Port</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PORT_DESCRIPTION">
+			<Text>+9[icon:YIELD_GOLD] Gold. +2 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Modern Gold Building. [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] trained in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] will spawn at this [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building's[/TIP] location. Must be placed on Coast adjacent to land. Can be purchased in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PORT_TOOLTIP">
+			<Text>[B]Effect:[/B] +2 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] trained in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] will spawn at this [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building's[/TIP] location.[N]Must be placed on Coast adjacent to land. Can be purchased in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RADIO_STATION_NAME">
+			<Text>Radio Station</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RADIO_STATION_DESCRIPTION">
+			<Text>+9[icon:YIELD_HAPPINESS] Happiness and +9[icon:YIELD_DIPLOMACY] Influence. Modern Diplomacy and Happiness [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RADIO_STATION_TOOLTIP">
+			<Text>Modern Diplomacy and Happiness [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RAIL_STATION_NAME">
+			<Text>Rail Station</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RAIL_STATION_DESCRIPTION">
+			<Text>+9 [icon:YIELD_GOLD] Gold, +9 [icon:YIELD_PRODUCTION] Production. +10% [icon:YIELD_PRODUCTION] Production towards training Units in [icon:YIELD_CITIES] Cities with a Railroad. When built, upgrades any Roads to [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] that also have a Rail Station into Railroads. Railroads allow Units to move from one [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with a Rail Station to another. +1 [icon:YIELD_GOLD] Gold for each Adjacent Quarter. Modern Gold [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP]. Occupies a full tile and cannot be paired with another [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP]. Can be purchased in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RAIL_STATION_TOOLTIP">
+			<Text>[B]Effect:[/B] +10% [icon:YIELD_PRODUCTION] Production towards training Units in [icon:YIELD_CITIES] Cities with a Railroad.[n]When built, upgrades any Roads to [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] that also have a Rail Station into Railroads. Railroads allow Units to move from one [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with a Rail Station to another. [N]Occupies a full tile and cannot be paired with another [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP]. Can be purchased in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_RAILYARD_CONNECTED_PRODUCTION_DESCRIPTION">
+			<Text>+10%[icon:YIELD_PRODUCTION] Production towards training Units in [icon:YIELD_CITIES] Cities with a Railroad.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_SCHOOLHOUSE_NAME">
+			<Text>Schoolhouse</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_SCHOOLHOUSE_DESCRIPTION">
+			<Text>+9[icon:YIELD_SCIENCE] Science. Modern Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_SCHOOLHOUSE_TOOLTIP">
+			<Text>Modern Science Building.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_STOCK_EXCHANGE_NAME">
+			<Text>Stock Exchange</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_STOCK_EXCHANGE_DESCRIPTION">
+			<Text>+12 [icon:YIELD_GOLD] Gold. +1 [icon:YIELD_GOLD] Gold on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP]. Modern Gold [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_STOCK_EXCHANGE_TOOLTIP">
+			<Text>[B]Effect:[/B] +1 [icon:YIELD_GOLD] on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_TENEMENT_NAME">
+			<Text>Tenement</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_TENEMENT_DESCRIPTION">
+			<Text>+12 [icon:YIELD_FOOD] Food. +1 [icon:YIELD_HAPPINESS] Happiness on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP]. Modern Food [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_TENEMENT_TOOLTIP">
+			<Text>[B]Effect:[/B] +1 [icon:YIELD_HAPPINESS] on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP].</Text>
+		</Row>
+		<!-- Civ Unique Buildings -->
+		<Row Tag="LOC_BUILDING_RAILYARD_NAME">
+			<Text>Railyard</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RAILYARD_DESCRIPTION">
+			<Text>American [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Production Building[/TIP]. +9[icon:YIELD_PRODUCTION] Production. +1[icon:YIELD_PRODUCTION] Production Adjacency for [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_RAILYARD_TOOLTIP">
+			<Text>American [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_STEEL_MILL_NAME">
+			<Text>Steel Mill</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_STEEL_MILL_DESCRIPTION">
+			<Text>American [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Production Building[/TIP]. +9[icon:YIELD_PRODUCTION] Production. +1[icon:YIELD_GOLD] Gold Adjacency for [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_STEEL_MILL_TOOLTIP">
+			<Text>American [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GINKO_NAME">
+			<Text>Ginkō</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GINKO_DESCRIPTION">
+			<Text>Meiji Japan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Gold Building[/TIP]. +9[icon:YIELD_GOLD] Gold. +1[icon:YIELD_GOLD] Gold Adjacency for Gold [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GINKO_TOOLTIP">
+			<Text>Meiji [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_JUKOGYO_NAME">
+			<Text>Jukogyo</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_JUKOGYO_DESCRIPTION">
+			<Text>Meiji Japan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Production Building[/TIP]. +9[icon:YIELD_PRODUCTION] Production. +1[icon:YIELD_PRODUCTION] Production Adjacency for Coastal Terrain and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_JUKOGYO_TOOLTIP">
+			<Text>Meiji [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_FORMAL_GARDEN_NAME">
+			<Text>Jardin à la Française</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_FORMAL_GARDEN_DESCRIPTION">
+			<Text>French [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Culture Building[/TIP]. +9[icon:YIELD_CULTURE] Culture. +1[icon:YIELD_HAPPINESS] Happiness Adjacency for Culture [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_FORMAL_GARDEN_TOOLTIP">
+			<Text>French [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_SALON_NAME">
+			<Text>Salon</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_SALON_DESCRIPTION">
+			<Text>French [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Happiness Building[/TIP]. +9[icon:YIELD_HAPPINESS] Happiness. +1[icon:YIELD_CULTURE] Culture Adjacency for Happiness [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_SALON_TOOLTIP">
+			<Text>French [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CATEDRAL_NAME">
+			<Text>Catedral</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CATEDRAL_DESCRIPTION">
+			<Text>Mexican [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Happiness Building[/TIP]. +9[icon:YIELD_Happiness] Happiness. +1[icon:YIELD_CULTURE] Culture Adjacency for Culture [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CATEDRAL_TOOLTIP">
+			<Text>Mexican [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PORTAL_DE_MERCADERES_NAME">
+			<Text>Portal de Mercaderes</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PORTAL_DE_MERCADERES_DESCRIPTION">
+			<Text>Mexican [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Culture Building[/TIP]. +9[icon:YIELD_CULTURE] Culture. +1[icon:YIELD_GOLD] Gold Adjacency for Gold [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_PORTAL_DE_MERCADERES_TOOLTIP">
+			<Text>Mexican [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_EXAMINATION_HALL_NAME">
+			<Text>Shiguan</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_BUILDING_EXAMINATION_HALL_DESCRIPTION">
+			<Text>Qing [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Science Building[/TIP]. +9[icon:YIELD_SCIENCE] Science. +1[icon:YIELD_HAPPINESS] Happiness Adjacency for Happiness [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_EXAMINATION_HALL_TOOLTIP">
+			<Text>Qing [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MONEY_SHOP_NAME">
+			<Text>Qianzhuang</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MONEY_SHOP_DESCRIPTION">
+			<Text>Qing [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Gold Building[/TIP]. +9[icon:YIELD_GOLD] Gold. +1[icon:YIELD_GOLD] Gold Adjacency for Gold [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_MONEY_SHOP_TOOLTIP">
+			<Text>Qing [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<!-- Civ Unique Improvements -->
+		<Row Tag="LOC_IMPROVEMENT_BANG_NAME">
+			<Text>Bang</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_BANG_DESCRIPTION">
+			<Text>Siamese [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +3 [icon:YIELD_CULTURE] Culture and [icon:YIELD_HAPPINESS] Happiness. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on a [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable River[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_BANG_TOOLTIP">
+			<Text>Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed on a [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable River[/TIP].[N]Siamese [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_KABAKAS_LAKE_NAME">
+			<Text>Kabaka's Lake</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_KABAKAS_LAKE_DESCRIPTION">
+			<Text>Bugandan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +3 [icon:YIELD_HAPPINESS] Happiness. Counts as a Lake for bonuses and adjacencies. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. One per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_KABAKAS_LAKE_TOOLTIP">
+			<Text>Effect: Counts as a Lake for bonuses and adjacencies.[n]Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. One per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]Bugandan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_OBSHCHINA_NAME">
+			<Text>Obshchina</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_OBSHCHINA_DESCRIPTION">
+			<Text>Russian Empire [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +1 [icon:YIELD_FOOD] Food on all Farms in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. +2 [icon:YIELD_CULTURE] Culture in [icon:CITY_UNIMPROVED] Tundra Terrain. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Cannot be placed adjacent to another Obshchina.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_OBSHCHINA_TOOLTIP">
+			<Text>Effect: +2 [icon:YIELD_CULTURE] Culture if placed in [icon:CITY_UNIMPROVED] Tundra Terrain.[n]+1 [icon:YIELD_FOOD] Food on all Farms in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Cannot be placed adjacent to another Obshchina.[n]Russian Empire [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_STEPWELL_NAME">
+			<Text>Stepwell</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_STEPWELL_DESCRIPTION">
+			<Text>Mughal [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +2 [icon:YIELD_FOOD] Food. +2 [icon:YIELD_FOOD] Food from adjacent Farms. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. Cannot be placed adjacent to another Stepwell.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_STEPWELL_TOOLTIP">
+			<Text>Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP]. Cannot be placed adjacent to another Stepwell.[n]Mughal [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<!-- City State Improvements -->
+		<Row Tag="LOC_IMPROVEMENT_SHORE_BATTERY_NAME">
+			<Text>Shore Battery</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_SHORE_BATTERY_DESCRIPTION">
+			<Text>Militaristic City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +5 [icon:YIELD_PRODUCTION] Production. +3 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Ranged Combat Strength[/TIP] and +1 Range for Ranged and [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Units[/TIP] in this tile. +5 [icon:Action_Heal] Healing per turn for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] in this tile. Counts as a [icon:Action_Fortify] Fortification, granting +6 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units defending on the tile. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_SHORE_BATTERY_TOOLTIP">
+			<Text>Effect: +3 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Ranged Combat Strength[/TIP] and +1 Range for Ranged and [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Units[/TIP] in this tile. +5 [icon:Action_Heal] Healing per turn for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] in this tile. Counts as a [icon:Action_Fortify] Fortification, granting +6 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units defending on the tile.[n]Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed adjacent to Coast.[n]City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_OPEN_AIR_MUSEUM_NAME">
+			<Text>Open-Air Museum</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_OPEN_AIR_MUSEUM_DESCRIPTION">
+			<Text>Cultural City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +5 [icon:YIELD_CULTURE] Culture. +2 [icon:YIELD_SCIENCE] Science for each adjacent Tropical terrain, +2 [icon:YIELD_CULTURE] Culture for each adjacent Tundra terrain, and +2 [icon:YIELD_GOLD] Gold for each adjacent Desert terrain. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. One Per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_OPEN_AIR_MUSEUM_TOOLTIP">
+			<Text>Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. One Per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_ENTREPOT_NAME">
+			<Text>Entrepôt</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_ENTREPOT_DESCRIPTION">
+			<Text>Economic City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +5 [icon:YIELD_GOLD] Gold. +1 [icon:YIELD_GOLD] Gold on every [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable River[/TIP] tile in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on a [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable River[/TIP] not adjacent to another Entrepôt</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_ENTREPOT_TOOLTIP">
+			<Text>Effect: +1 [icon:YIELD_GOLD] Gold on every [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable River[/TIP] tile in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed on a [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable River[/TIP] not adjacent to another Entrepôt.[n]City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_INSTITUTE_NAME">
+			<Text>Institute</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_INSTITUTE_DESCRIPTION">
+			<Text>Scientific City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +5 [icon:YIELD_SCIENCE] Science. +2 [icon:YIELD_SCIENCE] Science on adjacent [icon:CITY_UNIMPROVED] Wet or [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Cannot be adjacent to another Institute.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_INSTITUTE_TOOLTIP">
+			<Text>+2 [icon:YIELD_SCIENCE] Science to adjacent [icon:CITY_UNIMPROVED] Wet or [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP].[n]Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Cannot be adjacent to another Institute.[n]City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_ABATTOIR_NAME">
+			<Text>Abattoir</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_ABATTOIR_DESCRIPTION">
+			<Text>Expansionist City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +5 [icon:YIELD_FOOD] Food. +1 [icon:YIELD_FOOD] Food and -1 [icon:YIELD_HAPPINESS] Happiness on each Abattoir in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed with a [icon:YIELD_FOOD] Food yield, and cannot be adjacent to another Abattoir.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_ABATTOIR_TOOLTIP">
+			<Text>Effect: +1 [icon:YIELD_FOOD] Food and -1 [icon:YIELD_HAPPINESS] Happiness on each Abattoir in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed with a [icon:YIELD_FOOD] Food yield, and cannot be adjacent to another Abattoir.[n]City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_CIRCUS_FAIR_NAME">
+			<Text>Circus Fair</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_CIRCUS_FAIR_DESCRIPTION">
+			<Text>Diplomatic City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +6 [icon:YIELD_HAPPINESS] Happiness. +1 [icon:YIELD_DIPLOMACY] Influence when built in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with at least 15 [icon:YIELD_POPULATION] Population. One per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_CIRCUS_FAIR_TOOLTIP">
+			<Text>+1 [icon:YIELD_DIPLOMACY] Influence when built in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[n]Does not remove [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with at least 15 [icon:YIELD_POPULATION] Population. One per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]City-State [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<!-- Civ Unique Quarters -->
+		<Row Tag="LOC_QUARTER_INDUSTRIAL_PARK_NAME">
+			<Text>Industrial Park</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_QUARTER_INDUSTRIAL_PARK_DESCRIPTION">
+			<Text>American [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Railyard and Steel Mill in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +1 [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] from [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_FACTORY_RESOURCES_TOOLTIP]Factory Resources[/TIP] assigned to this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_INDUSTRIAL_PARK_TOOLTIP">
+			<Text>[B]+1 [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP][/B] from [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_FACTORY_RESOURCES_TOOLTIP]Factory Resources[/TIP] assigned to this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_AVENUE_NAME">
+			<Text>Avenue</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_QUARTER_AVENUE_DESCRIPTION">
+			<Text>French [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Jardin à la Française and Salon in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +2 [icon:YIELD_HAPPINESS] Happiness on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_AVENUE_TOOLTIP">
+			<Text>+2 [icon:YIELD_HAPPINESS] Happiness on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] in this [icon:YIELD_CITIES][TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_ZAIBATSU_NAME">
+			<Text>Zaibatsu</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_ZAIBATSU_DESCRIPTION">
+			<Text>Meiji Japan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Ginkō and Jukogyo in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +1 [icon:YIELD_GOLD] Gold and [icon:YIELD_PRODUCTION] Production on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in adjacent [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP]. +1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_ZAIBATSU_TOOLTIP">
+			<Text>+1 [icon:YIELD_GOLD] Gold and [icon:YIELD_PRODUCTION] Production on [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in adjacent [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP]. +1 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_HUIGUAN_NAME">
+			<Text>Huiguan</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_HUIGUAN_DESCRIPTION">
+			<Text>Qing [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Qianzhuang and Shiguan in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +25%[icon:YIELD_DIPLOMACY] Influence in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_HUIGUAN_TOOLTIP">
+			<Text>+25%[icon:YIELD_DIPLOMACY] Influence in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_ZOCALO_NAME">
+			<Text>Zócalo</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_ZOCALO_DESCRIPTION">
+			<Text>Mexican [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Catedral and Portal de Mercaderes in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +2 [icon:YIELD_CULTURE] Culture for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted into the [icon:GOVERNMENT] Government.</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_ZOCALO_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] Culture for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] slotted into the [icon:GOVERNMENT] Government.</Text>
+		</Row>
+		<!-- Wonders -->
+		<Row Tag="LOC_WONDER_BRANDENBURG_GATE_NAME">
+			<Text>Brandenburg Gate</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_BRANDENBURG_GATE_DESCRIPTION">
+			<Text>[B]+6 [icon:YIELD_PRODUCTION][/B]. [B]+1 [icon:WAR_SUPPORT][/B] [TIP:LOC_PEDIA_CONCEPTS_WAR_SUPPORT_TOOLTIP]War Support[/TIP] on all [icon:WAR] Wars. [B]+1 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_BRANDENBURG_GATE_TOOLTIP">
+			<Text>[B]+1 [icon:WAR_SUPPORT][/B] [TIP:LOC_PEDIA_CONCEPTS_WAR_SUPPORT_TOOLTIP]War Support[/TIP] on all [icon:WAR] Wars. [B]+1 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP].[n]Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_CHENGDE_MOUNTAIN_RESORT_NAME">
+			<Text>Chengde Mountain Resort</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_CHENGDE_MOUNTAIN_RESORT_DESCRIPTION">
+			<Text>[B]+6 [icon:YIELD_GOLD][/B]. [B]+5% [icon:YIELD_CULTURE][/B] for every other Civilization with which you have a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a Mountain.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_CHENGDE_MOUNTAIN_RESORT_TOOLTIP">
+			<Text>[B]+5% [icon:YIELD_CULTURE][/B] for every other Civilization with which you have a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].[n]Must be placed adjacent to a Mountain.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_DOGO_ONSEN_NAME">
+			<Text>Dogo Onsen</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_DOGO_ONSEN_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_HAPPINESS][/B]. This [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] gains a [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Population[/TIP] every time you enter a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_DOGO_ONSEN_TOOLTIP">
+			<Text>This [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] gains a [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Population[/TIP] every time you enter a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].[n]Must be placed adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_DOI_SUTHEP_NAME">
+			<Text>Doi Suthep</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_DOI_SUTHEP_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_DIPLOMACY][/B]. [B]+5 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_DOI_SUTHEP_TOOLTIP">
+			<Text>[B]+5 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.[n]Must be placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_EIFFEL_TOWER_NAME">
+			<Text>Eiffel Tower</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_EIFFEL_TOWER_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_CULTURE][/B]. [B]+4 [icon:YIELD_CULTURE][/B] and [B]+2 [icon:CULTURE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_EIFFEL_TOWER_TOOLTIP">
+			<Text>[B]+4 [icon:YIELD_CULTURE][/B] and [B]+2 [icon:CULTURE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].[n]Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HERMITAGE_NAME">
+			<Text>Hermitage</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HERMITAGE_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_CULTURE][/B]. [B]+5 [icon:YIELD_CULTURE][/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] that have a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] on display. Has [B]3 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP][/B] slots. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on Tundra.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HERMITAGE_TOOLTIP">
+			<Text>[B]+5 [icon:YIELD_CULTURE][/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] that have a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] on display. Has [B]3 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP][/B] slots.[n]Must be placed on Tundra.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HERMITAGE_MOD_TOOLTIP">
+			<Text>Hermitage (from slotted [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP])</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_MUZIBU_AZAALA_MPANGA_NAME">
+			<Text>Muzibu Azaala Mpanga</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_MUZIBU_AZAALA_MPANGA_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_FOOD][/B]. [B]+4 [icon:YIELD_CULTURE][/B] and [icon:YIELD_FOOD] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on Lake tiles. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a Lake. [B]+1 [icon:YIELD_POPULATION][/B] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Population[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Lakes.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_MUZIBU_AZAALA_MPANGA_TOOLTIP">
+			<Text>[B]+4 [icon:YIELD_CULTURE][/B] and [icon:YIELD_FOOD] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on Lake tiles. [B]+1 [icon:YIELD_POPULATION][/B] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Population[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Lakes.[n]Must be placed adjacent to a Lake.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_OXFORD_UNIVERSITY_NAME">
+			<Text>Oxford University</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_OXFORD_UNIVERSITY_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_SCIENCE][/B]. Grants 2 [icon:RADIAL_TECH] free [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technologies[/TIP]. [B]+1 [icon:ATTRIBUTE_WILDCARD][/B] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Wildcard Attribute[/TIP] Point. [B]+3 [icon:SCIENCE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_INNOVATION_TOOLTIP]Innovation[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_OXFORD_UNIVERSITY_TOOLTIP">
+			<Text>Grants 2 [icon:RADIAL_TECH] free [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technologies[/TIP]. [B]+1 [icon:ATTRIBUTE_WILDCARD][/B] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Wildcard Attribute[/TIP] point. [B]+3 [icon:SCIENCE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_INNOVATION_TOOLTIP]Innovation[/TIP]. [n]Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_PALACIO_DE_BELLAS_ARTES_NAME">
+			<Text>Palacio de Bellas Artes</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_PALACIO_DE_BELLAS_ARTES_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_CULTURE][/B]. Gain [B]1 [icon:NAR_REW_GREATWORK][/B] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP]. Has [B]3 [icon:NAR_REW_GREATWORK][/B] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] slots. [B]+3 [icon:YIELD_HAPPINESS][/B] on [icon:NAR_REW_GREATWORK] Great Works. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_PALACIO_DE_BELLAS_ARTES_TOOLTIP">
+			<Text>Gain [B]1 [icon:NAR_REW_GREATWORK][/B] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP]. Has [B]3 [icon:NAR_REW_GREATWORK][/B] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] slots. [B]+3 [icon:YIELD_HAPPINESS][/B] on [icon:NAR_REW_GREATWORK] Great Works.[n]Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_RED_FORT_NAME">
+			<Text>Red Fort</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_RED_FORT_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_GOLD][/B] and [icon:YIELD_PRODUCTION]. Acts as a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified District[/TIP] that must be conquered. [B]+50 [icon:Action_Heal] HP[/B] to this [icon:CITY_FORTIFIED] Fortified District and all [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] Centers. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_RED_FORT_TOOLTIP">
+			<Text>Acts as a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified District[/TIP] that must be conquered. [B]+50 [icon:Action_Heal] HP[/B] to this [icon:CITY_FORTIFIED] Fortified District and all [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] Centers.[n]Must be adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_STATUE_OF_LIBERTY_NAME">
+			<Text>Statue of Liberty</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_STATUE_OF_LIBERTY_DESCRIPTION">
+			<Text>[B]+6 [icon:YIELD_HAPPINESS][/B]. Spawns [B]4 [icon:UNIT_MIGRANT] Migrants[/B]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on Coast adjacent to land.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_STATUE_OF_LIBERTY_TOOLTIP">
+			<Text>Spawns [B]4 [icon:UNIT_MIGRANT] Migrants[/B].[n]Must be placed on Coast adjacent to land.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_TAJ_MAHAL_NAME">
+			<Text>Taj Mahal</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_TAJ_MAHAL_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_GOLD][/B]. [B]+50% [icon:CELEBRATION][/B] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] duration. [B]+1 [icon:ATTRIBUTE_WILDCARD][/B] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Wildcard Attribute[/TIP] Point. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on Plains.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_TAJ_MAHAL_TOOLTIP">
+			<Text>[B]+50% [icon:CELEBRATION][/B] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] duration. [B]+1 [icon:ATTRIBUTE_WILDCARD][/B] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Wildcard Attribute[/TIP] Point.[n]Must be placed on Plains.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_MANHATTAN_PROJECT_NAME">
+			<Text>Manhattan Project</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_MANHATTAN_PROJECT_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_SCIENCE][/B]. Grants player a Nuclear Weapon, and allows you to build additional Nuclear Weapons via a [icon:DEFAULT_PROJECT] Project. Unlocks the [icon:DEFAULT_PROJECT] Project Operation Ivy and Produce Nuclear Weapon [icon:DEFAULT_PROJECT] Projects. [B]+3 [icon:SCIENCE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_INNOVATION_TOOLTIP]Innovation[/TIP]. This [icon:WONDER] Wonder can be built by multiple Civilizations. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_MANHATTAN_PROJECT_TOOLTIP">
+			<Text>Grants player a Nuclear Weapon, and allows you to build additional Nuclear Weapons via a [icon:DEFAULT_PROJECT] Project. Unlocks the [icon:DEFAULT_PROJECT] Project Operation Ivy and Produce Nuclear Weapon [icon:DEFAULT_PROJECT] Projects. [B]+3 [icon:SCIENCE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_INNOVATION_TOOLTIP]Innovation[/TIP].[n]This [icon:WONDER] Wonder can be built by multiple Civilizations.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_WORLDS_FAIR_NAME">
+			<Text>World's Fair</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_WORLDS_FAIR_DESCRIPTION">
+			<Text>[B]+2 [icon:CULTURE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] on all [icon:WONDER] Wonders.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_WORLDS_FAIR_TOOLTIP">
+			<Text>[B]+2 [icon:CULTURE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] on all [icon:WONDER] Wonders.</Text>
+		</Row>
+		<!-- Routes -->
+		<Row Tag="LOC_ROUTE_STAATSEISENBAHN_YIELD_DESCRIPTION">
+			<Text>+2[icon:YIELD_GOLD] Gold and[icon:YIELD_PRODUCTION] Production on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_RURAL_TOOLTIP]Rural[/TIP] tiles with a Staatseisenbahn in your territory.</Text>
+		</Row>
+	</EnglishText>
+</Database>

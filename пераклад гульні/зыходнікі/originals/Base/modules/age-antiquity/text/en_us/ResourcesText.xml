@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Antiquity Resource Tooltips-->
+		<Row Tag="LOC_ANT_RESOURCE_COTTON_TOOLTIP">
+			<Text>+2[icon:YIELD_FOOD] Food, +2[icon:YIELD_PRODUCTION] Production.</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_DATES_TOOLTIP">
+			<Text>+2[icon:YIELD_FOOD] Food, +2[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_DYES_TOOLTIP">
+			<Text>+4[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_FISH_TOOLTIP">
+			<Text>+3[icon:YIELD_FOOD] Food</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GOLD_TOOLTIP">
+			<Text>+1[icon:YIELD_GOLD] Gold and [icon:YIELD_HAPPINESS] Happiness in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GOLD_DISTANT_LANDS_TOOLTIP">
+			<Text>+20% [icon:YIELD_GOLD] Gold towards purchasing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GYPSUM_TOOLTIP">
+			<Text>+2 [icon:YIELD_PRODUCTION] Production to [icon:NOTIFICATION_SELECT_CAPITAL] Capital, +4 [icon:YIELD_PRODUCTION] Production in any other [icon:YIELD_CITIES] City</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_INCENSE_TOOLTIP">
+			<Text>+10%[icon:YIELD_SCIENCE] Science</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_IVORY_TOOLTIP">
+			<Text>+10% [icon:YIELD_PRODUCTION] Production towards [icon:WONDER] Wonders placed in [icon:CITY_UNIMPROVED] Tropical, Plains, and Desert Biomes</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_JADE_TOOLTIP">
+			<Text>+10%[icon:YIELD_GOLD] Gold</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_KAOLIN_TOOLTIP">
+			<Text>+2 [icon:YIELD_FOOD] Food to [icon:NOTIFICATION_SELECT_CAPITAL] Capital, +4 [icon:YIELD_FOOD] Food in any other [icon:YIELD_CITIES] City</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_MARBLE_TOOLTIP">
+			<Text>+10% [icon:YIELD_PRODUCTION] Production towards constructing [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] placed in [icon:CITY_UNIMPROVED] Grassland, Tundra, and Marine Biomes</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_PEARLS_TOOLTIP">
+			<Text>+3 [icon:YIELD_HAPPINESS] Happiness to [icon:NOTIFICATION_SELECT_CAPITAL] Capital, +6 [icon:YIELD_HAPPINESS] Happiness in any other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILK_TOOLTIP">
+			<Text>+10%[icon:YIELD_CULTURE] Culture.</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILVER_TOOLTIP">
+			<Text>+1[icon:YIELD_GOLD] Gold and [icon:YIELD_FOOD] Food in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILVER_DISTANT_LANDS_TOOLTIP">
+			<Text>+20%[icon:YIELD_GOLD] Gold towards purchasing Units</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_WINE_TOOLTIP">
+			<Text>+2 [icon:YIELD_HAPPINESS] Happiness in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital and +5 [icon:YIELD_CULTURE] Culture when in a [icon:CELEBRATION] Celebration</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_CAMELS_TOOLTIP">
+			<Text>+2 [icon:RADIAL_RESOURCES] Resource Capacity in this [icon:YIELD_CITIES] City. Does not consume an open slot.</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_HIDES_TOOLTIP">
+			<Text>+3[icon:YIELD_PRODUCTION] Production</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_HORSES_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] Combat Strength for Cavalry Units (Max +6)</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_IRON_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] Combat Strength for Infantry Units (Max +6)</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SALT_TOOLTIP">
+			<Text>+20%[icon:YIELD_PRODUCTION] Production towards training Units</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_WOOL_TOOLTIP">
+			<Text>+2[icon:YIELD_PRODUCTION] Production, +2[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_LAPIS_LAZULI_TOOLTIP">
+			<Text>+4[icon:YIELD_PRODUCTION] Production, +5%[icon:YIELD_GOLD] Gold</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_HORSES_COMBAT_STRENGTH_PREVIEW">
+			<Text>+{1_Amount} Horses</Text>
+		</Row>
+		<!-- Exploration Resource Tooltips. Don't show spoilers for Antiquity!-->
+		<Row Tag="LOC_EXP_RESOURCE_COCOA_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_FURS_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age.</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_SPICES_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_SUGAR_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_TEA_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_TRUFFLES_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age.</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_NITER_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_WHALES_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_CLOVES_TOOLTIP">
+			<Text>This is a Distant Lands resource that will be attainable in the next age</Text>
+		</Row>
+	</EnglishText>
+</Database>

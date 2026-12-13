@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_HEIAN_ABILITY_NAME">
+			<Text>Pure Land</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_HEIAN_DESCRIPTION">
+			<Text>+2 [icon:YIELD_CULTURE] Culture on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking tiles[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HEIAN_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_CULTURE] Culture on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking tiles[/TIP].[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing the Hoo-do.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HEIAN_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]+3 [icon:YIELD_CULTURE] Culture on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking tiles[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HEIAN_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]+3 [icon:YIELD_CULTURE] Culture on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking tiles[/TIP].[LI][b]Cities[/b] receive +2 [icon:CULTURE_VP] Tourism for each [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvement[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking tiles[/TIP] when at least 7 tiles are [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_HEIAN_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Heian's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,808 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_GORYEO1" Language="ru_RU">
+      <Text>Кэгён|Кэгёна|Кэгёну|Кэгён|Кэгёном|Кэгёне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO10" Language="ru_RU">
+      <Text>Конджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO11" Language="ru_RU">
+      <Text>Чонджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO12" Language="ru_RU">
+      <Text>Наджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO13" Language="ru_RU">
+      <Text>Санджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO14" Language="ru_RU">
+      <Text>Чинджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO15" Language="ru_RU">
+      <Text>Сынджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO16" Language="ru_RU">
+      <Text>Поджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO2" Language="ru_RU">
+      <Text>Пхеньян|Пхеньяна|Пхеньяну|Пхеньян|Пхеньяном|Пхеньяне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO3" Language="ru_RU">
+      <Text>Ханьян|Ханьяна|Ханьяну|Ханьян|Ханьяном|Ханьяне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO4" Language="ru_RU">
+      <Text>Янджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO5" Language="ru_RU">
+      <Text>Хванджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO6" Language="ru_RU">
+      <Text>Хэджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO7" Language="ru_RU">
+      <Text>Кванджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO8" Language="ru_RU">
+      <Text>Чхунджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_GORYEO9" Language="ru_RU">
+      <Text>Чхонджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_1" Language="ru_RU">
+      <Text>Анна|Анны|Анне|Анну|Анной|Анне</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_10" Language="ru_RU">
+      <Text>Смилцена|Смилцены|Смилцене|Смилцену|Смилценой|Смилцене</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_2" Language="ru_RU">
+      <Text>Десислава|Десиславы|Десиславе|Десиславу|Десиславой|Десиславе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_3" Language="ru_RU">
+      <Text>Кераца|Керацы|Кераце|Керацу|Керацей|Кераце</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_4" Language="ru_RU">
+      <Text>Милица|Милицы|Милице|Милицу|Милицей|Милице</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_5" Language="ru_RU">
+      <Text>Рипсиния|Рипсинии|Рипсинии|Рипсинию|Рипсинией|Рипсинии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_6" Language="ru_RU">
+      <Text>Мирослава|Мирославы|Мирославе|Мирославу|Мирославой|Мирославе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_7" Language="ru_RU">
+      <Text>Косара|Косары|Косаре|Косару|Косарой|Косаре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_8" Language="ru_RU">
+      <Text>Мария|Марии|Марии|Марию|Марией|Марии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_FEMALE_9" Language="ru_RU">
+      <Text>Белослава|Белославы|Белославе|Белославу|Белославой|Белославе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_1" Language="ru_RU">
+      <Text>Борис|Бориса|Борису|Бориса|Борисом|Борисе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_10" Language="ru_RU">
+      <Text>Радивой|Радивоя|Радивою|Радивоя|Радивоем|Радивое</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_2" Language="ru_RU">
+      <Text>Аспарух|Аспаруха|Аспаруху|Аспаруха|Аспарухом|Аспарухе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_3" Language="ru_RU">
+      <Text>Радислав|Радислава|Радиславу|Радислава|Радиславом|Радиславе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_4" Language="ru_RU">
+      <Text>Иван|Ивана|Ивану|Ивана|Иваном|Иване</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_5" Language="ru_RU">
+      <Text>Безмер|Безмера|Безмеру|Безмера|Безмером|Безмере</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_6" Language="ru_RU">
+      <Text>Тервель|Тервеля|Тервелю|Тервеля|Тервелем|Тервеле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_7" Language="ru_RU">
+      <Text>Калоян|Калояна|Калояну|Калояна|Калояном|Калояне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_8" Language="ru_RU">
+      <Text>Ивайло|Ивайла|Ивайлу|Ивайло|Ивайлом|Ивайле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_GORYEO_MALE_9" Language="ru_RU">
+      <Text>Петр|Петра|Петру|Петра|Петром|Петре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_GORYEO_ADJECTIVE" Language="ru_RU">
+      <Text>Корёский|Корёск|корёск</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_GORYEO_FULLNAME" Language="ru_RU">
+      <Text>Государство Корё|государства Корё|государству Корё|государство Корё|государством Корё|государстве Корё</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_GORYEO_NAME" Language="ru_RU">
+      <Text>Корё</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_EXPLORATION_15_MAJOR_GORYEO_NAME" Language="ru_RU">
+      <Text>Усангук|Усангука|Усангуку|Усангук|Усангуком|Усангуке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_EXPLORATION_15_MINOR_GORYEO_NAME" Language="ru_RU">
+      <Text>Усан|Усана|Усану|Усан|Усаном|Усане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Корё было доминирующим корейским государством с X до конца XIV века, и именно ему современная Корея обязана своим названием. Оно интегрировало буддизм и конфуцианство в широкие слои корейского общества, способствовало развитию корейского искусства и науки и занимало важное место в борьбе за власть, определявшей ход истории Восточной Азии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В первом тысячелетии нашей эры «три государства» — Силла, Пэкче и Когурё — были объединены под властью Силла, но единство это было непрочным. Режим Силла делил население на жесткие категории — как по регионам, так и в рамках аристократической системы «костных рангов». По мере того как Силла все глубже погружалось в междоусобную борьбу знати, родился молодой принц, впоследствии известный как Кунъе. Его рождение сопровождалось пророчеством о том, что он принесет беду. Кунъе был приговорен к смерти, но ему тайно сохранили жизнь, и впоследствии он выступил против ослабевшего Силла и провозгласил независимость Когурё.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Однако, возможно, Кунъе сошел с ума. Он провозгласил себя новым Буддой и начал преследовать тех, кто с ним не соглашался. Хаос породил восстание, и Кунъе был свергнут собственным премьер-министром Ван Гоном. Ван Гон принял царский титул Тхэджо и назвал свое государство Корё.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Однако Силла и Пэкче по-прежнему оставались крупными державами к югу от Корё, и первой задачей Тхэджо стало заключение мира. Добился он этого, конечно, военным путем, но при этом старался проявлять великодушие к побежденным врагам, включив знать из Пэкче и Силла в государственную систему Корё. Кроме того, он брал в жены дочерей влиятельных местных правителей, тем самым укрепляя связи этих родов с Корё как в семейном, так и в политическом отношении.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Постепенно отходя от обычаев Силла, общество Корё перешло к бюрократической системе управления: для интеграции региональной знати в централизованное государство были заимствованы конфуцианские представления об образовании и экзаменах на госслужбу. Общество было стратифицированным: значительные посты занимали ученые-бюрократы, существовало узаконенное рабство, сохранялась традиция гражданского правления. Несмотря на влияние конфуцианства, буддизм по-прежнему играл важную роль в жизни Корё; были собраны и изданы ключевые буддийские тексты, такие как «Трипитака».Более того, одним из достижений Корё стало книгопечатание: корейские изобретатели внедрили систему наборного металлического шрифта (на основе китайских иероглифов — собственно корейский алфавит появился лишь в Чосоне). Наиболее известным видом искусства Корё считалась керамика. Корейский селадон отличался изяществом и красотой, часто имел нефритово-зеленый оттенок и тяготел к легким органическим формам.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>В более широком контексте Восточной Азии Корё стало государством, способным влиять на смену правителей. После победы над китайской династией Ляо, возглавляемой киданями, Корё оказалось желанным союзником в соперничестве между династиями Сун и Ляо за Небесный мандат. Оно также превратилось в мировой центр культуры и торговли и привлекло значительное количество мусульман. Однако к XII веку начали появляться первые трещины. Аристократия вступила в период внутренних распрей, и военачальники смогли захватить немалую часть власти, совершив в 1170 году переворот против знати и гражданского правления. В результате возникло военное государство — что было отходом от правления королей-философов к правлению силой.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>Внешние события привели не только к падению военного режима, но и к утрате независимости Корё. После вторжения киданей набиравшая силу Монгольская империя (и возглавляемая монголами китайская династия Юань) стремилась усилить контроль над государством. Когда в Корё выразили несогласие, произошло вторжение монголов, и кровопролитная война, не имевшая однозначного результата, завершилась напряженным миром. Военный режим, несмотря на успешную защиту границ, был ослаблен, и в 1270 году сторонникам королевской власти удалось договориться об установлении вассальных отношений, что ознаменовало конец и военного правления, и независимости Корё.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_GORYEO_CHAPTER_HISTORY_PARA_8" Language="ru_RU">
+      <Text>Связав свою судьбу с династией Юань, Корё также пострадало при ее упадке. Когда династия Юань начала раскалываться изнутри и появились первые признаки будущего возвышения Мин, правитель Корё Конмин решил воспользоваться возможностью, чтобы положить конец господству Юань в Корее. Он устранил монгольское влияние при дворе и начал войну для расширения своих владений за счет территории Юань. Однако война эта завершилась не из-за поражения от китайцев, а из-за действий одного из его собственных командиров. Генерал Ли Сонге, вскоре ставший правителем Тхэджо, положил конец эпохе Корё и начало долгому периоду Чосон в истории Кореи.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_GAMA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Из всех видов искусства Корё наибольшую известность получила керамика. Китайский селадон эпохи династии Сун с его зеленовато-голубой глазурью, напоминающей нефрит, стал популярен в китаецентричном мире, породив подражателей в Корее, Японии и других странах, которые поддерживали торговые связи с Китаем. Однако печи («кама» или «гама») в Корё объединили местные традиции производства селадона с китайскими стилями, создав поистине уникальный вид искусства. В печах Корё изготавливались полупрозрачные изделия, на вид словно созданные самой природой. Корейские мастера экспериментировали с различными видами глины, такими техниками, как удаление слоя глазури для создания узора под ней, и формами, напоминавшими растения, драконов, львов и черепах. Селадон Корё не только завоевал международную известность, но и был признан национальным достоянием Кореи.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_GORYEO_CHEONSU_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Ван Гон, основатель Корё, пришел к власти в результате переворота — что едва ли можно назвать основанием для устойчивого политического строя. Помня об этом, он положил в основу Корё принцип чхонсу — концепцию, схожую с китайским «Небесным мандатом». Суть чхонсу заключалась в том, что само мироздание даровало государству Корё право на существование и что переворот Ван Гона был не проявлением личных амбиций, а исполнением судьбы. И, возможно, в этом была доля истины: Ван Гон стал правителем нового государства Корё, положив начало династии, которая просуществовала так или иначе почти пять столетий — вплоть до прихода к власти династии Ли и начала эпохи Чосон.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_GORYEO_JIKJI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>За 78 лет до того, как Библия Гутенберга была напечатана с помощью наборного металлического шрифта, в Корё создали «Чикчи» — древнейшую из сохранившихся печатных книг такого типа. Это написанный монахом Пэгуном сборник наставлений буддийских мыслителей, предназначенный для обучения буддийских учеников, — что было особенно важно, поскольку буддизм играл ключевую роль в жизни Корё. Однако в данном случае важна была не сама книга, а то, что печатный станок позволил расширять и стандартизировать материалы, которые можно было распространять по всему государству, хотя именно в Чосоне книгопечатание стало важным инструментом государственного управления.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_GORYEO_TRIPITAKA_KOREANA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>«Трипитака» — санскритское название буддийского канона. Это слово означает «три корзины» и относится к трем видам содержащихся в нем знаний: сутрам (изречениям), правилам монашеского поведения и аналитическим комментариям. В частности, термин «Корейская Трипитака» обозначает значительно расширенную версию «Трипитаки», напечатанную с помощью деревянных форм в 1000-х годах. Каждая из более чем 80 тысяч страниц этого огромного текста была высечена вручную, что потребовало колоссальных усилий. Однако это предприятие было осуществлено дважды: оригинальные формы были уничтожены во время монгольского вторжения, и в 1200-х годах их изготовили заново.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_HWACHA_2_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Порох использовался в Восточной Азии на протяжении большей части Средневековья, но именно монголы (и китайская династия Юань) обеспечили широкое распространение раннего огнестрельного оружия, применяя зажигательные стрелы и метательные снаряды, приводимые в движение порохом. В поздний период Корё инженеры создали собственное новшество, столь же простое, сколь и смертоносное, — тележку с рядом трубок, каждая из которых была заряжена зажигательной стрелой (или, в других вариантах, снарядами с порохом). Представьте себе сотню ракет со стрелоподобными наконечниками, выстроенных на тележке и ожидающих запала, чтобы устремиться в сторону врага, — именно так выглядела хвачха. Это оружие использовалось для отражения японских пиратов в конце периода Корё, а также во время вторжений в Чосон в ходе Имджинской войны.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_HWACHA_3_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Порох использовался в Восточной Азии на протяжении большей части Средневековья, но именно монголы (и китайская династия Юань) обеспечили широкое распространение раннего огнестрельного оружия, применяя зажигательные стрелы и метательные снаряды, приводимые в движение порохом. В поздний период Корё инженеры создали собственное новшество, столь же простое, сколь и смертоносное, — тележку с рядом трубок, каждая из которых была заряжена зажигательной стрелой (или, в других вариантах, снарядами с порохом). Представьте себе сотню ракет со стрелоподобными наконечниками, выстроенных на тележке и ожидающих запала, чтобы устремиться в сторону врага, — именно так выглядела хвачха. Это оружие использовалось для отражения японских пиратов в конце периода Корё, а также во время вторжений в Чосон в ходе Имджинской войны.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_HWACHA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Порох использовался в Восточной Азии на протяжении большей части Средневековья, но именно монголы (и китайская династия Юань) обеспечили широкое распространение раннего огнестрельного оружия, применяя зажигательные стрелы и метательные снаряды, приводимые в движение порохом. В поздний период Корё инженеры создали собственное новшество, столь же простое, сколь и смертоносное, — тележку с рядом трубок, каждая из которых была заряжена зажигательной стрелой (или, в других вариантах, снарядами с порохом). Представьте себе сотню ракет со стрелоподобными наконечниками, выстроенных на тележке и ожидающих запала, чтобы устремиться в сторону врага, — именно так выглядела хвачха. Это оружие использовалось для отражения японских пиратов в конце периода Корё, а также во время вторжений в Чосон в ходе Имджинской войны.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TOBANG_2_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В поздний период Корё (после 1170 года н. э.) военные фактически взяли власть в свои руки, оставив короля лишь в качестве номинального правителя в сущности военного государства. Отчасти это стало реакцией на пренебрежительное отношение к военному сословию в обществе Корё, а также на угрозу со стороны монголов и находившегося под их властью Китая династии Юань, располагавшегося у самых корейских границ. Этот режим удерживал власть с помощью тобана — военного формирования, на которое возлагалась задача следить за гражданскими чиновниками и обеспечивать их лояльность по отношению к армии (и правящему роду Чхве). Милитаризованное общество успешно защищало Корею от вторжений как киданей, так и войск Юань. Эпоха тобана завершилась, когда придворная элита договорилась о дипломатическом решении, положившем конец угрозе китайского вторжения и приведшем к тому, что порабощенное Корё стало вассальным государством Юань.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TOBANG_3_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В поздний период Корё (после 1170 года н. э.) военные фактически взяли власть в свои руки, оставив короля лишь в качестве номинального правителя в сущности военного государства. Отчасти это стало реакцией на пренебрежительное отношение к военному сословию в обществе Корё, а также на угрозу со стороны монголов и находившегося под их властью Китая династии Юань, располагавшегося у самых корейских границ. Этот режим удерживал власть с помощью тобана — военного формирования, на которое возлагалась задача следить за гражданскими чиновниками и обеспечивать их лояльность по отношению к армии (и правящему роду Чхве). Милитаризованное общество успешно защищало Корею от вторжений как киданей, так и войск Юань. Эпоха тобана завершилась, когда придворная элита договорилась о дипломатическом решении, положившем конец угрозе китайского вторжения и приведшем к тому, что порабощенное Корё стало вассальным государством Юань.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TOBANG_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В поздний период Корё (после 1170 года н. э.) военные фактически взяли власть в свои руки, оставив короля лишь в качестве номинального правителя в сущности военного государства. Отчасти это стало реакцией на пренебрежительное отношение к военному сословию в обществе Корё, а также на угрозу со стороны монголов и находившегося под их властью Китая династии Юань, располагавшегося у самых корейских границ. Этот режим удерживал власть с помощью тобана — военного формирования, на которое возлагалась задача следить за гражданскими чиновниками и обеспечивать их лояльность по отношению к армии (и правящему роду Чхве). Милитаризованное общество успешно защищало Корею от вторжений как киданей, так и войск Юань. Эпоха тобана завершилась, когда придворная элита договорилась о дипломатическом решении, положившем конец угрозе китайского вторжения и приведшем к тому, что порабощенное Корё стало вассальным государством Юань.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_BUSEOKSA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>История храма Пусокса началась не в Корё, а в Силла, с монаха по имени Ыйсан. Путешествия монахов из других стран Восточной Азии в Китай (а иногда и из Китая в Индию) давали возможность привносить в буддизм новые школы мысли, и Ыйсан не стал исключением. В середине VII века Ыйсан изучал в Китае традицию хваом (хуаянь по-китайски) — предшественницу сон (более известной как дзен) и одну из ветвей махаянской мысли — и отправился в обратный путь в Силла, чтобы поделиться полученными знаниями с другими монахами. Однако в пути он столкнулся с опасностями и только благодаря вмешательству доброжелательного дракона благополучно завершил путешествие. Дракон разместил у ворот храма парящий камень — «пусок», от которого и происходит название Пусокса. Хваом стала основной школой мысли в Корё и ключевым фактором, узаконивавшим королевскую власть. Сам храм воплощал архитектурные принципы хваом, согласно которым нужно было гармонично вписываться в окружающий ландшафт, а не изменять его грубой силой. Храм и по сей день находится в городе Йонджу.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_GAMA_NAME" Language="ru_RU">
+      <Text>Гама|гама|гама|гама|гама|гама</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_WONDER_BUSEOKSA_NAME" Language="ru_RU">
+      <Text>Пусокса|Пусокса|Пусокса|Пусокса|Пусокса|Пусокса</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_CHEONSU_NAME" Language="ru_RU">
+      <Text>Чонсу</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_JIKJI_NAME" Language="ru_RU">
+      <Text>Чикчи</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TRIPITAKA_KOREANA_NAME" Language="ru_RU">
+      <Text>Корейская Трипитака|Корейской Трипитаки|Корейской Трипитаке|Корейскую Трипитаку|Корейской Трипитакой|Корейской Трипитаке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_JIKJI_NAME" Language="ru_RU">
+      <Text>Чикчи</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11172A_COMPLETION" Language="ru_RU">
+      <Text>По повелению двора монахи и миряне трудятся бесчисленные часы, вырезая деревянные формы, готовя чернила и упорядочивая тома. Они создают не просто мудрость, а само сердце и душу Корё.</Text>
+    </Replace>
+    <Replace Tag="LOC_11172A_STORYTITLE" Language="ru_RU">
+      <Text>Корейская Трипитака</Text>
+    </Replace>
+    <Replace Tag="LOC_11172B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11172B_NAME" Language="ru_RU">
+      <Text>Такая работа объединяет всех — и знать, и монахов, и простолюдинов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11172C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11172C_NAME" Language="ru_RU">
+      <Text>Весь мир завидует.</Text>
+    </Replace>
+    <Replace Tag="LOC_11173A_COMPLETION" Language="ru_RU">
+      <Text>Барабан и деревянная рыба в храме Пусокса призывают всех живых существ на суше и в море к поклонению. Однако, занимаясь своими духовными практиками, многие монахи чувствуют, что храм мог бы предложить им больше.</Text>
+    </Replace>
+    <Replace Tag="LOC_11173A_STORYTITLE" Language="ru_RU">
+      <Text>Все живые существа</Text>
+    </Replace>
+    <Replace Tag="LOC_11173B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от чудес.</Text>
+    </Replace>
+    <Replace Tag="LOC_11173B_NAME" Language="ru_RU">
+      <Text>Дом наставлений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11173C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от чудес.</Text>
+    </Replace>
+    <Replace Tag="LOC_11173C_NAME" Language="ru_RU">
+      <Text>Святилище основателям храма.</Text>
+    </Replace>
+    <Replace Tag="LOC_11174A_COMPLETION" Language="ru_RU">
+      <Text>Глубокой ночью воин из тобана поднимается со своей постели по настоянию другого, который занимает его место. Полководец, которому они поклялись отдать жизнь, беспокойно спит в соседней комнате: никто не занимает такую должность, не нажив множества врагов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11174A_STORYTITLE" Language="ru_RU">
+      <Text>До самой смерти</Text>
+    </Replace>
+    <Replace Tag="LOC_11174B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для юнитов тобана.</Text>
+    </Replace>
+    <Replace Tag="LOC_11174B_NAME" Language="ru_RU">
+      <Text>Люди под его началом разделяют его опасения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11174C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для юнитов тобана.</Text>
+    </Replace>
+    <Replace Tag="LOC_11174C_NAME" Language="ru_RU">
+      <Text>Их лояльность служит примером для других.</Text>
+    </Replace>
+    <Replace Tag="LOC_11175A_COMPLETION" Language="ru_RU">
+      <Text>Очарованный зеленым оттенком уникальной глины, один монах приходит в мастерскую, чтобы заказать для храма набор курильниц, выполненных в технике селадона. Он описывает желаемый образ — припавшего к земле льва, окруженного цветами лотоса, — и гончар задумчиво потирает подбородок.</Text>
+    </Replace>
+    <Replace Tag="LOC_11175A_STORYTITLE" Language="ru_RU">
+      <Text>Жгучее наследие</Text>
+    </Replace>
+    <Replace Tag="LOC_11175B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11175B_NAME" Language="ru_RU">
+      <Text>Для меня это будет честью.</Text>
+    </Replace>
+    <Replace Tag="LOC_11175C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11175C_NAME" Language="ru_RU">
+      <Text>Я делаю только кувшины и цветочные горшки.</Text>
+    </Replace>
+    <Replace Tag="LOC_11176A_COMPLETION" Language="ru_RU">
+      <Text>Когда монголы штурмуют столицу, их предводители требуют от Корё признать вторгшийся народ своим старшим братом. Полные решимости отстоять достоинство Корё, его полководцы приступают к разработке плана по возвращению города, но правительственные чиновники уже ищут убежища в других местах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11176A_STORYTITLE" Language="ru_RU">
+      <Text>Кровные узы</Text>
+    </Replace>
+    <Replace Tag="LOC_11176B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11176B_NAME" Language="ru_RU">
+      <Text>Мы должны вести переговоры.</Text>
+    </Replace>
+    <Replace Tag="LOC_11176C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к военной поддержке во всех войнах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11176C_NAME" Language="ru_RU">
+      <Text>Из могилы мы вести переговоры не сможем.</Text>
+    </Replace>
+    <Replace Tag="LOC_11177A_COMPLETION" Language="ru_RU">
+      <Text>Когда мирные переговоры подходят к концу, некоторые нойоны недовольно ворчат, но полководцы Корё остаются непреклонны. Монголы хорошенько подумают, прежде чем снова вторгнуться.</Text>
+    </Replace>
+    <Replace Tag="LOC_11177A_STORYTITLE" Language="ru_RU">
+      <Text>Скреплено кровью</Text>
+    </Replace>
+    <Replace Tag="LOC_11177B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} всем командирам.</Text>
+    </Replace>
+    <Replace Tag="LOC_11177B_NAME" Language="ru_RU">
+      <Text>Хороший полководец вступает в бой, только когда уверен в победе.</Text>
+    </Replace>
+    <Replace Tag="LOC_11177C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для военных юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11177C_NAME" Language="ru_RU">
+      <Text>В следующий раз мы нанесем ответный удар помощнее.</Text>
+    </Replace>
+    <Replace Tag="LOC_11178A_COMPLETION" Language="ru_RU">
+      <Text>Нойоны встают из-за стола переговоров, и один из них заявляет, что они пошли на уступки слишком легко. Но его тут же упрекает другой, предупреждая, что не следует недооценивать упорство чиновников Корё.</Text>
+    </Replace>
+    <Replace Tag="LOC_11178A_STORYTITLE" Language="ru_RU">
+      <Text>Скреплено чернилами</Text>
+    </Replace>
+    <Replace Tag="LOC_11178B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11178B_NAME" Language="ru_RU">
+      <Text>Бдительность имеет первостепенное значение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11178C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11178C_NAME" Language="ru_RU">
+      <Text>Теперь приступим к восстановлению.</Text>
+    </Replace>
+    <Replace Tag="LOC_11179A_COMPLETION" Language="ru_RU">
+      <Text>Сын торговца изо всех сил борется со сном, пока отец в очередной раз объясняет ему изящество метода бухгалтерского учета по четырем параметрам — тщательно охраняемого торгового секрета. «Плательщик, получатель, расход, платеж — все фиксируется, что исключает любые ошибки». Когда мальчик наконец засыпает, он успевает услышать, как отец говорит что-то о наследии.</Text>
+    </Replace>
+    <Replace Tag="LOC_11179A_STORYTITLE" Language="ru_RU">
+      <Text>Отчетность</Text>
+    </Replace>
+    <Replace Tag="LOC_11179B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11179B_NAME" Language="ru_RU">
+      <Text>Действительно великое наследие.</Text>
+    </Replace>
+    <Replace Tag="LOC_11179C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11179C_NAME" Language="ru_RU">
+      <Text>Пусть мальчик спит.</Text>
+    </Replace>
+    <Replace Tag="LOC_11180A_COMPLETION" Language="ru_RU">
+      <Text>Вдали от столичных изысков местные сонджу правят своими крошечными владениями, полагаясь на силу и проницательность. Чиновники в столице опасаются, что такая независимость угрожает стабильности центральной власти, но одними просьбами сонджу к повиновению не привести.</Text>
+    </Replace>
+    <Replace Tag="LOC_11180A_STORYTITLE" Language="ru_RU">
+      <Text>Сила против силы</Text>
+    </Replace>
+    <Replace Tag="LOC_11180B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11180B_NAME" Language="ru_RU">
+      <Text>Присвоить им титулы в рамках административной системы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11180C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11180C_NAME" Language="ru_RU">
+      <Text>Взять в заложники их родственников.</Text>
+    </Replace>
+    <Replace Tag="LOC_11181A_COMPLETION" Language="ru_RU">
+      <Text>По просьбе королевской семьи ученые Корё приступили к составлению подробной летописи династии Силла. Государственный деятель, курирующий проект, хорошо понимает, что он станет предметом пристального изучения, и тщательно следит за тем, чтобы его работа служила правильным целям.</Text>
+    </Replace>
+    <Replace Tag="LOC_11181A_STORYTITLE" Language="ru_RU">
+      <Text>Самгук саги</Text>
+    </Replace>
+    <Replace Tag="LOC_11181B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11181B_NAME" Language="ru_RU">
+      <Text>Это будет беспристрастное изложение прошлого — ни больше ни меньше.</Text>
+    </Replace>
+    <Replace Tag="LOC_11181C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11181C_NAME" Language="ru_RU">
+      <Text>Нужно показать, что без Силла не было бы и Корё.</Text>
+    </Replace>
+    <Replace Tag="LOC_11182A_COMPLETION" Language="ru_RU">
+      <Text>Все больше людей доверяют свои мысли бумаге. При свете очага священник записывает свои наставления. На рынке торговец фиксирует новую сделку. И под открытым небом мастер высекает на поверхности памятника слова о величии.</Text>
+    </Replace>
+    <Replace Tag="LOC_11182A_STORYTITLE" Language="ru_RU">
+      <Text>Линии на песке</Text>
+    </Replace>
+    <Replace Tag="LOC_11182B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11182B_NAME" Language="ru_RU">
+      <Text>Это не должно быть утрачено.</Text>
+    </Replace>
+    <Replace Tag="LOC_11182C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11182C_NAME" Language="ru_RU">
+      <Text>У Силла должен быть свой собственный алфавит.</Text>
+    </Replace>
+    <Replace Tag="LOC_11183A_COMPLETION" Language="ru_RU">
+      <Text>Монах, почитаемый за свою мудрость, скончался, и его ученики полны решимости поделиться его трудами со всем миром. К счастью, недавнее изобретение наборного металлического шрифта одним из чиновников Корё значительно облегчит эту задачу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11183A_STORYTITLE" Language="ru_RU">
+      <Text>Чикчи</Text>
+    </Replace>
+    <Replace Tag="LOC_11183B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11183B_NAME" Language="ru_RU">
+      <Text>Эти труды заслуживают того, чтобы их напечатали.</Text>
+    </Replace>
+    <Replace Tag="LOC_11183C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11183C_NAME" Language="ru_RU">
+      <Text>Требуется лишь немного практики.</Text>
+    </Replace>
+    <Replace Tag="LOC_11184A_COMPLETION" Language="ru_RU">
+      <Text>Корейские историки прочесали всю страну в поисках «Чикчи» — реликвии периода Корё, которую долгое время считали утраченной. Поиски не приносят успеха, но многие отказываются верить, что она утрачена навсегда.</Text>
+    </Replace>
+    <Replace Tag="LOC_11184A_STORYTITLE" Language="ru_RU">
+      <Text>Чикчи</Text>
+    </Replace>
+    <Replace Tag="LOC_11184C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11184C_NAME" Language="ru_RU">
+      <Text>Сосредоточимся на том, чтобы сохранить то, что у нас есть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11185B_COMPLETION" Language="ru_RU">
+      <Text>После многолетних поисков корейские историки обнаруживают «Чикчи» и выясняют, что реликвия оказалась за пределами Чосона, в руках чужеземного дипломата. Вскоре удается договориться о ее безопасном возвращении.</Text>
+    </Replace>
+    <Replace Tag="LOC_11185B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11185B_IMPERATIVE" Language="ru_RU">
+      <Text>Используйте исследователя для исследования артефактов в поселении другого игрока.</Text>
+    </Replace>
+    <Replace Tag="LOC_11185B_NAME" Language="ru_RU">
+      <Text>Ищите за рубежом — это вопрос национальной гордости.</Text>
+    </Replace>
+    <Replace Tag="LOC_11185B_STORYTITLE" Language="ru_RU">
+      <Text>Чикчи</Text>
+    </Replace>
+    <Replace Tag="LOC_11280A_COMPLETION" Language="ru_RU">
+      <Text>Незадолго до закрытия городских ворот в путь отправляется ночной дозор Когурё. Те, кто живет за крепостными стенами, могут гордиться своей утонченностью, поэтическими собраниями и чайными церемониями, но именно ночная стража оберегает их свитки от огня, а покрытую зеленовато-голубой глазурью керамику — от участи превратиться в груду черепков. Напряжение между правителями-воителями гор и городской знатью ощущается повсюду, но именно этот хрупкий баланс позволяет государству существовать.</Text>
+    </Replace>
+    <Replace Tag="LOC_11280A_STORYTITLE" Language="ru_RU">
+      <Text>Ночной дозор</Text>
+    </Replace>
+    <Replace Tag="LOC_11280B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11280B_NAME" Language="ru_RU">
+      <Text>Но Когурё не может вечно оставаться государством воинов. Поощрять развитие культуры и утонченных искусств.</Text>
+    </Replace>
+    <Replace Tag="LOC_11280C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11280C_NAME" Language="ru_RU">
+      <Text>Их отточит сама жизнь, как сталь оттачивается о сталь.</Text>
+    </Replace>
+    <Replace Tag="LOC_11281A_COMPLETION" Language="ru_RU">
+      <Text>Род Чхве издавна занимает прочные позиции в армии Корё. Его представители поколение за поколением получали генеральские и адмиральские должности, неуклонно укрепляя влияние семьи. Теперь один из Чхве выступает с новым предложением: право на политическую власть должно принадлежать лишь тем, кто прошел военную службу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11281A_STORYTITLE" Language="ru_RU">
+      <Text>Режим военных</Text>
+    </Replace>
+    <Replace Tag="LOC_11281B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11281B_NAME" Language="ru_RU">
+      <Text>Это не реформа, а переворот. Остановить их — могущество Корё основано на верности традициям.</Text>
+    </Replace>
+    <Replace Tag="LOC_11281C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11281C_NAME" Language="ru_RU">
+      <Text>Это не реформа, а переворот. Остановить их — ввести воинские звания для дипломатического корпуса.</Text>
+    </Replace>
+    <Replace Tag="LOC_12018A_COMPLETION" Language="ru_RU">
+      <Text>Заметив восхищение доктора Рисаля работой печатного станка с металлическим подвижным шрифтом, наборщица приносит ему несколько свежеотпечатанных книг. Среди них доктор обнаруживает самые разные труды по философии, истории и литературе. Большинство из них изданы по заказу правительства Корё.</Text>
+    </Replace>
+    <Replace Tag="LOC_12018A_STORYTITLE" Language="ru_RU">
+      <Text>Доктор Рисаль, окруженный книгами</Text>
+    </Replace>
+    <Replace Tag="LOC_12018B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12018B_NAME" Language="ru_RU">
+      <Text>Какое богатство идей.</Text>
+    </Replace>
+    <Replace Tag="LOC_12018C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12018C_NAME" Language="ru_RU">
+      <Text>Какой мощный инструмент власти.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_CHEONSU_AUTHOR" Language="ru_RU">
+      <Text>Ли Гюбо</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_CHEONSU_QUOTE" Language="ru_RU">
+      <Text>«Давай выпьем по чашке, а затем еще по одной и будем наблюдать за ночью, пока не наступит утро».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_JIKJI_AUTHOR" Language="ru_RU">
+      <Text>Чинуль</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_JIKJI_QUOTE" Language="ru_RU">
+      <Text>«Нет нужды искать. Нирвана изначально присуща каждому».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TRIPITAKA_KOREANA_AUTHOR" Language="ru_RU">
+      <Text>Трипитака</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TRIPITAKA_KOREANA_QUOTE" Language="ru_RU">
+      <Text>«Дождь мог бы превратиться в золото и все равно не утолил бы твою жажду. Желание неутолимо».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_GORYEO_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_CULTURE] культуре за каждую активную [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]инициативу[/TIP], которую вы запустили или поддержали.
+
+			+1 к [icon:YIELD_CULTURE] культуре от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP] в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP].
+
+			+1 к [icon:YIELD_DIPLOMACY] влиянию от [icon:CITY_RURAL] уникальных улучшений в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_GAMA_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Корё. +3 к [icon:YIELD_CULTURE] культуре. Бонус +1 за соседство к [icon:YIELD_PRODUCTION] производству от зданий [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]складов[/TIP]. Можно разместить только на клетке с [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]растительностью[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_GAMA_TOOLTIP" Language="ru_RU">
+      <Text>Можно разместить только на клетке с [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]растительностью[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_GORYEO" Language="ru_RU">
+      <Text>Несмотря на коварные замыслы соседей, Корё процветает. Мастера боевых искусств и поэзии — жители Корё — способны сразить любого как стрелой, так и словом. А обжиг изысканной керамики здесь не менее важен, чем изготовление стали. Проведите Корё сквозь бурю, и королевство возродится сильным и прекрасным.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_GORYEO" Language="ru_RU">
+      <Text>Корё получает преимущества от уникальных улучшений, и не только от собственных. Вы также можете извлекать выгоду из уникальных улучшений, полученных от города-государства или даже унаследованных из предыдущей эпохи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GORYEO_COMPLETE_BUSEOKSA_DESC" Language="ru_RU">
+      <Text>Играя за Корё, завершите Пусоксу.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GORYEO_COMPLETE_BUSEOKSA_NAME" Language="ru_RU">
+      <Text>Пусокса</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GORYEO_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих культурных или дипломатических триумфа за одну эпоху зенита, играя за Корё.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_GORYEO_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 великих триумфа Корё</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_AQ_GORYEO_FOUNDATION_NAME" Language="ru_RU">
+      <Text>Происхождение Корё</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_MO_GORYEO_MODERNIZATION_NAME" Language="ru_RU">
+      <Text>Модернизация Корё</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_BUSEOKSA" Language="ru_RU">
+      <Text>Юн Сон До</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_BUSEOKSA" Language="ru_RU">
+      <Text>Мои друзья — бамбук, сосна, вода и камень. Я радуюсь луне, когда она восходит. И к этим пятерым кого б я мог добавить?</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BONGWAN_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+25% [icon:YIELD_DIPLOMACY][/B] влияния для запуска и продвижения [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]проекта[/TIP] «Подружиться с независимыми». [B]+1 [icon:YIELD_HAPPINESS][/B] от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BONGWAN_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+25% [icon:YIELD_DIPLOMACY][/B] влияния для запуска и продвижения [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]проекта[/TIP] «Подружиться с независимыми». [B]+3 [icon:YIELD_HAPPINESS][/B] от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GORYEO_SYNCRETISM_ANTIQUITY_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+10% [icon:YIELD_PRODUCTION][/B] при строительстве [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшений[/TIP] за каждую активную [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]инициативу[/TIP], которую вы начали или поддержали. [B]+1 к [icon:YIELD_FOOD][/B] от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GORYEO_SYNCRETISM_MODERN_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+15% [icon:YIELD_PRODUCTION][/B] при строительстве [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшений[/TIP] за каждую активную [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]инициативу[/TIP], которую вы начали или поддержали. [B]+2 к [icon:YIELD_FOOD][/B] от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HOGUK_JONGGYO_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 [icon:YIELD_DIPLOMACY][/B] в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] с уровнем довольства «Счастье» или выше, либо в поселениях, исповедующих вашу [icon:NAR_REW_RELIGION] [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]религию[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HOGUK_JONGGYO_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 [icon:YIELD_DIPLOMACY][/B] в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] с уровнем довольства «Счастье» или выше.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SAGAE_CHIBUBEOP_DESCRIPTION" Language="ru_RU">
+      <Text>[icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Города[/TIP] получают [icon:YIELD_GOLD] в размере 10% от их [icon:YIELD_CULTURE].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_GORYEO_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+2 к [icon:YIELD_CULTURE] культуре за каждую активную [/B] [icon:ENDEAVOR][B]инициативу[TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP][/TIP], которую вы запустили или поддержали.[/B]
+
+			[LI][B]+1 к [icon:YIELD_CULTURE] культуре[/B] от [icon:CITY_RURAL] [B][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP][/B] в [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP].[/B]
+
+			[LI][B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [icon:CITY_RURAL] уникальных улучшений в [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].[/B][/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_GORYEO_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+3 к [icon:YIELD_CULTURE] культуре[/B] за каждую активную [icon:ENDEAVOR] [B][TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]инициативу[/TIP][/B], которую вы запустили или поддержали.
+
+			[LI][B]+1 к [icon:YIELD_CULTURE] культуре[/B] от [icon:CITY_RURAL] [B][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP][/B] в [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP].[/B]
+
+			[LI][B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [icon:CITY_RURAL] уникальных улучшений в [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].[/B]
+
+			[LI][B]+30% [icon:YIELD_PRODUCTION] производства [/B]при строительстве [B]Пусокса[/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_GORYEO_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+4 к [icon:YIELD_CULTURE] культуре[/B] за каждую активную [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]инициативу[/TIP], которую вы запустили или поддержали.
+
+			[LI][B]+1 к [icon:YIELD_CULTURE] культуре[/B] от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP] в [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP].[/B]
+
+			[LI][B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [icon:CITY_RURAL] уникальных улучшений в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].
+
+			[LI][B]+1 к [icon:CULTURE_VP] туризму[/B] от [icon:CITY_RURAL] уникальных улучшений.[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_GORYEO_ABILITY_NAME" Language="ru_RU">
+      <Text>Пёнджо</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_EX_GORYEO_NAME" Language="ru_RU">
+      <Text>Социальные институты Корё</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWACHA_2_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Осадный юнит[/TIP] Корё 2 уровня. Владеет способностью «Урон по площади», которая наносит [B]15% [icon:DAMAGED] урона[/B] юнитам на клетках рядом с целью.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWACHA_3_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Осадный юнит[/TIP] Корё 3 уровня. Владеет способностью «Урон по площади», которая наносит [B]15% [icon:DAMAGED] урона[/B] юнитам на клетках рядом с целью.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWACHA_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]осадный юнит[/TIP] Корё. Владеет способностью «Урон по площади», которая наносит [B]15% [icon:DAMAGED] урона[/B] юнитам на клетках рядом с целью.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWACHA_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Осадный юнит[/TIP] Корё 1 уровня. Владеет способностью «Урон по площади», которая наносит [B]15% [icon:DAMAGED] урона[/B] юнитам на клетках рядом с целью.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TOBANG_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Корё 2 уровня. [B]+3 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] при [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]размещении[/TIP] в [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP] или захвате его. [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] за ход за каждый центр города с размещенным тобаном.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TOBANG_3_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Корё 3 уровня. [B]+3 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] при [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]размещении[/TIP] в [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP] или захвате его. [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] за ход за каждый центр города с размещенным тобаном.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TOBANG_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Корё. [B]+3 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] при [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]размещении[/TIP] в [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP] или захвате его. [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] за ход за каждый центр города с размещенным тобаном.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TOBANG_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Корё 1 уровня. [B]+3 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] при [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]размещении[/TIP] в [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP] или захвате его. [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] за ход за каждый центр города с размещенным тобаном.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_CONFUCIUS_GORYEO_TOOLTIP" Language="ru_RU">
+      <Text>Династия [B]Корё[/B] черпала вдохновение у [B]Конфуция[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GORYEO_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Корё[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GORYEO_GORYEO_TOOLTIP" Language="ru_RU">
+      <Text>[B]Корё[/B] способна выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_MACHIAVELLI_GORYEO_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Корё[/B] стратегически сочетаются с игрой за [B]Макиавелли[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_YI_SUN_SIN_GORYEO_TOOLTIP" Language="ru_RU">
+      <Text>[B]Ли Сунсин[/B] был родом из Кореи.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_UNIQUE_IMPROVEMENTS_DESCRIPTION" Language="ru_RU">
+      <Text>Владейте 10 уникальными улучшениями.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_UNIQUE_IMPROVEMENTS_GORYEO_NARRATIVE" Language="ru_RU">
+      <Text>Цивилизации растут благодаря своей притягательности. Оседлая жизнь манит переселенцев из дальних земель обещаниями благополучия, безопасности и культурного развития. Так происходит и с племенами йемэк: народ пастухов и воинов постепенно открывает для себя ценность ремёсел. Свои новые поселения они называют «Когурё».</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_UNIQUE_IMPROVEMENTS_GORYEO_TOOLTIP" Language="ru_RU">
+      <Text>[B]Уникальные улучшения[/B] были важной частью идентичности [B]Корё[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_BUSEOKSA_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_HAPPINESS][/B]. [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Поселения[/TIP] с уровнем довольства «Радость» в радиусе 6 клеток от этого [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чуда света[/TIP] получают [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP]. Поселения с уровнем довольства «Экстаз» в радиусе 6 клеток от этого [icon:WONDER] чуда света получают [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] и [B]+2 [icon:YIELD_GOLD] к золоту[/B] от [icon:CITY_RURAL] уникальных улучшений. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Размещается в тропиках или на лугу по соседству хотя бы с одной горной клеткой.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_BUSEOKSA_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Поселения[/TIP] с уровнем довольства «Радость» в радиусе 6 клеток от этого [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чуда света[/TIP] получают [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]уникальных улучшений[/TIP]. Поселения с уровнем довольства «Экстаз» в радиусе 6 клеток от этого [icon:WONDER] чуда света получают [B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] и [B]+2 [icon:YIELD_GOLD] к золоту[/B] от [icon:CITY_RURAL] уникальных улучшений. Размещается в тропиках или на лугу по соседству хотя бы с одной горной клеткой.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TOBANG_PREVIEW" Language="ru_RU">
+      <Text>+{1_Amount} при размещении в районе или его захвате.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BONGWAN_I_NAME" Language="ru_RU">
+      <Text>Бонгван I|Бонгвана I|Бонгвану I|Бонгван I|Бонгваном I|Бонгване I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BONGWAN_II_NAME" Language="ru_RU">
+      <Text>Бонгван II|Бонгвана II|Бонгвану II|Бонгван II|Бонгваном II|Бонгване II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GORYEO_SYNCRETISM_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Самбёльчхо I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GORYEO_SYNCRETISM_MODERN_NAME" Language="ru_RU">
+      <Text>Самбёльчхо II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HOGUK_JONGGYO_I_NAME" Language="ru_RU">
+      <Text>Хогук чонгё I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HOGUK_JONGGYO_II_NAME" Language="ru_RU">
+      <Text>Хогук чонгё II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SAGAE_CHIBUBEOP_NAME" Language="ru_RU">
+      <Text>Сагэ чхибубоп|сагэ чхибубоп|сагэ чхибубоп|сагэ чхибубоп|сагэ чхибубоп|сагэ чхибубоп</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_HWACHA_NAME" Language="ru_RU">
+      <Text>Хвачха|хвачхи|хвачхе|хвачху|хвачхой|хвачхе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TOBANG_NAME" Language="ru_RU">
+      <Text>Тобан|тобана|тобану|тобана|тобаном|тобане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

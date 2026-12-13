@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_BABYLON_ABILITY_NAME">
+			<Text>City at the Center of the World</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_BABYLON_DESCRIPTION">
+			<Text>Every time you build a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Food Building[/TIP], Culture Building, or [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP], receive an additional growth event. [B]-2 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BABYLON_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Every time you build a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Food Building[/TIP], Culture Building, or [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP], receive an additional growth event.[LI][B]-2 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP] at the start of the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing the Hanging Gardens.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BABYLON_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Every time you build a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Food Building[/TIP], Culture Building, or [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP], receive an additional growth event.[LI][B]-4 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP] at the start of the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BABYLON_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]Every time you build a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Food Building[/TIP], Culture Building, or [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP], receive an additional growth event.[LI][B]-6 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP] at the start of the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].[LI] [B]+1 [icon:CULTURE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] for every [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarter[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_BABYLON_DESCRIPTION">
+			<Text>[B]+30% [icon:YIELD_PRODUCTION] Production[/B] from being Babylon's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

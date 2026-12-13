@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNIT_LINE_INFANTRY_NAME">
+			<Text>Line Infantry</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LINE_INFANTRY_DESCRIPTION">
+			<Text>Tier 1 Modern [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FIELD_CANNON_NAME">
+			<Text>Field Cannon</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FIELD_CANNON_DESCRIPTION">
+			<Text>Tier 1 Modern [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Stronger on attack than defense.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CUIRASSIER_NAME">
+			<Text>Cuirassier</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CUIRASSIER_DESCRIPTION">
+			<Text>Tier 1 Modern [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. </Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MORTAR_NAME">
+			<Text>Mortar</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MORTAR_DESCRIPTION">
+			<Text>Tier 1 Modern [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Unit[/TIP]. High Bombard strength for attacking [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_IRONCLAD_NAME">
+			<Text>Ironclad</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_UNIT_IRONCLAD_DESCRIPTION">
+			<Text>Tier 1 Modern Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FRIGATE_NAME">
+			<Text>Ship of the Line</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FRIGATE_DESCRIPTION">
+			<Text>Tier 1 Modern Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FRIGATE_ALT_DESCRIPTION">
+			<Text>Tier 1 Modern Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Cannot enter [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_RIFLEMAN_NAME">
+			<Text>Rifle Infantry</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_RIFLEMAN_DESCRIPTION">
+			<Text>Tier 2 Modern [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FIELD_GUN_NAME">
+			<Text>Field Gun</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FIELD_GUN_DESCRIPTION">
+			<Text>Tier 2 Modern [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Stronger on attack than defense.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LANDSHIP_NAME">
+			<Text>Landship</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LANDSHIP_DESCRIPTION">
+			<Text>Tier 2 Modern [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. </Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HEAVY_ARTILLERY_NAME">
+			<Text>Howitzer</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HEAVY_ARTILLERY_DESCRIPTION">
+			<Text>Tier 2 Modern [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Unit[/TIP]. High Bombard strength for attacking [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CRUISER_NAME">
+			<Text>Cruiser</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CRUISER_DESCRIPTION">
+			<Text>Tier 2 Modern Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DREADNOUGHT_NAME">
+			<Text>Dreadnought</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DREADNOUGHT_DESCRIPTION">
+			<Text>Tier 2 Modern Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DREADNOUGHT_ALT_DESCRIPTION">
+			<Text>Tier 2 Modern Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Cannot enter [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BIPLANE_NAME">
+			<Text>Biplane</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BIPLANE_DESCRIPTION">
+			<Text>Tier 2 Modern Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. Can intercept enemy [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP]. Not very effective against [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TRENCH_FIGHTER_NAME">
+			<Text>Trench Fighter</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TRENCH_FIGHTER_DESCRIPTION">
+			<Text>Tier 2 Modern Ground Attack [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. Strong against Land and [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]. Not very effective against Aircraft.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BOMBER_NAME">
+			<Text>Bomber</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BOMBER_DESCRIPTION">
+			<Text>Tier 2 Modern Siege [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. High Bombard strength for attacking [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] at long range.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_INFANTRY_COMPANY_NAME">
+			<Text>Infantry Company</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_INFANTRY_COMPANY_DESCRIPTION">
+			<Text>Tier 3 Modern [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_AT_GUN_NAME">
+			<Text>AT Gun</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_UNIT_AT_GUN_DESCRIPTION">
+			<Text>Tier 3 Modern [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Stronger on attack than defense.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TANK_NAME">
+			<Text>Tank</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TANK_DESCRIPTION">
+			<Text>Tier 3 Modern [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. </Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ASSAULT_GUN_NAME">
+			<Text>Assault Gun</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ASSAULT_GUN_DESCRIPTION">
+			<Text>Tier 3 Modern [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Unit[/TIP]. High Bombard strength for attacking [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DESTROYER_NAME">
+			<Text>Destroyer</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DESTROYER_DESCRIPTION">
+			<Text>Tier 3 Modern Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BATTLESHIP_NAME">
+			<Text>Battleship</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BATTLESHIP_DESCRIPTION">
+			<Text>Tier 3 Modern Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BATTLESHIP_ALT_DESCRIPTION">
+			<Text>Tier 3 Modern Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Cannot enter [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SUBMARINE_NAME">
+			<Text>Submarine</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SUBMARINE_DESCRIPTION">
+			<Text>Tier 3 Modern [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Stealth[/TIP] [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Can only attack Naval or Embarked Units.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FIGHTER_NAME">
+			<Text>Fighter</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FIGHTER_DESCRIPTION">
+			<Text>Tier 3 Modern Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. Can intercept enemy [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP]. Not very effective against [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DIVEBOMBER_NAME">
+			<Text>Dive bomber</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DIVEBOMBER_DESCRIPTION">
+			<Text>Tier 3 Modern Ground Attack [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. Strong against Land and [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]. Not very effective against [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HEAVY_BOMBER_NAME">
+			<Text>Heavy Bomber</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HEAVY_BOMBER_DESCRIPTION">
+			<Text>Tier 3 Modern Siege [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. High Bombard strength for attacking [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] at long range.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_EXPLORER_NAME">
+			<Text>Explorer</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_UNIT_EXPLORER_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]Support Unit[/TIP] that finds and extracts [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifacts[/TIP] buried in an earlier [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WMD_NUCLEAR_DEVICE_NAME">
+			<Text>Atomic Bomb</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<!-- Unit Abilities -->
+		<Row Tag="LOC_ABILITY_AUTHORITARIANISM">
+			<Text>Authoritarianism</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_AUTHORITARIANISM_DESCRIPTION">
+			<Text>+{1_Amount} [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] on all Units.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_AUTHORITARIANISM_PREVIEW">
+			<Text>+{1_Amount} Authoritarianism</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MO_TECH_CAVALRY_PREVIEW">
+			<Text>+{1_Amount} Combustion</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MO_TECH_INFANTRY_PREVIEW">
+			<Text>+{1_Amount} Industrialization</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MO_TECH_NAVAL_PREVIEW">
+			<Text>+{1_Amount} Mobilization</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MO_TECH_RANGED_PREVIEW">
+			<Text>+{1_Amount} Armor</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MO_TECH_SIEGE_PREVIEW">
+			<Text>+{1_Amount} Armor</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MO_TECH_AIRCRAFT_PREVIEW">
+			<Text>+{1_Amount} Aerodynamics</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SHORE_BATTERY_RANGED_PREVIEW">
+			<Text>+{1_Amount} Shore Battery</Text>
+		</Row>
+		<!-- Space Race -->
+		<Row Tag="LOC_ABILITY_BREAK_SOUND_BARRIER_NAME">
+			<Text>Break the Sound Barrier</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_BREAK_SOUND_BARRIER_DESCRIPTION">
+			<Text>Sound Barrier Broken</Text>
+		</Row>
+		<Row Tag="LOC_BREAK_SOUND_BARRIER_PREVIEW">
+			<Text>+{1_Amount} Sound Barrier Broken</Text>
+		</Row>
+		<!-- America Unique Units -->
+		<Row Tag="LOC_UNIT_MARINE_NAME">
+			<Text>Marine</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MARINE_BASE_DESCRIPTION">
+			<Text>American Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Has the Amphibious ability. Cheaper to train.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MARINE_DESCRIPTION">
+			<Text>Tier 2 American Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Has the Amphibious ability. Cheaper to train.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MARINE_2_DESCRIPTION">
+			<Text>Tier 3 American Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Has the Amphibious ability. Cheaper to train.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PROSPECTOR_NAME">
+			<Text>Prospector</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PROSPECTOR_DESCRIPTION">
+			<Text>American Unique [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]Civilian Unit[/TIP]. Activate on an unowned [icon:RADIAL_RESOURCES] Land [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] within 5 tiles of your regular [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] radius. A path of tiles is claimed back to the Settlement and the [icon:RADIAL_RESOURCES] Resource is improved immediately.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_CLAIM_RESOURCE_NAME">
+			<Text>Claim Resource</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_CLAIM_RESOURCE_DESCRIPTION">
+			<Text>Activate on an unowned [icon:RADIAL_RESOURCES] Land [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] tile within 5 tiles of one of your Settlements' Palace or City Hall. A path of tiles is claimed back to the [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] and the [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] is improved immediately.</Text>
+		</Row>
+		<!-- Buganda Unique Units -->
+		<Row Tag="LOC_UNIT_ABAMBOWA_NAME">
+			<Text>Abambowa</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<!-- DO WE WANT TO CHANGE THIS TEXT? -->
+		<Row Tag="LOC_UNIT_ABAMBOWA_BASE_DESCRIPTION">
+			<Text>Bugandan Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Heals +10 [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging any tile.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ABAMBOWA_DESCRIPTION">
+			<Text>Tier 1 Bugandan Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Heals +10 [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging any tile.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ABAMBOWA_2_DESCRIPTION">
+			<Text>Tier 2 Bugandan Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Heals +10 [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging any tile.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ABAMBOWA_3_DESCRIPTION">
+			<Text>Tier 3 Bugandan Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Heals +10 [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging any tile.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MWAMI_NAME">
+			<Text>Mwami</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MWAMI_DESCRIPTION">
+			<Text>Bugandan Unique Army [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] gain +100% Yields and [icon:Action_Heal] Healing from [icon:Action_Pillage] Pillaging within the [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]Command Radius[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_RIVER_RAIDS_NAME">
+			<Text>Omugongo</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_RIVER_RAIDS_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] gain [icon:YIELD_CULTURE] Culture equal to the [icon:Action_Pillage] Pillage Yields or [icon:Action_Heal] Healing gained. [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]Civilian[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]Support Units[/TIP] gain +3 [icon:Action_Move] Movement Speed while [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]Embarked[/TIP].</Text>
+		</Row>
+		<!-- French Empire Unique Units -->
+		<Row Tag="LOC_UNIT_GARDE_IMPERIALE_NAME">
+			<Text>Garde Impériale</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GARDE_IMPERIALE_BASE_DESCRIPTION">
+			<Text>French Imperial Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_RANGED_ATTACK_TOOLTIP]Ranged attack[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] when adjacent to a friendly [icon:UNIT_ARMY_COMMANDER] Army [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP]. More expensive to train.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GARDE_IMPERIALE_DESCRIPTION">
+			<Text>Tier 1 French Imperial Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_RANGED_ATTACK_TOOLTIP]Ranged attack[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] when adjacent to a friendly [icon:UNIT_ARMY_COMMANDER] Army [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP]. More expensive to train.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GARDE_IMPERIALE_2_DESCRIPTION">
+			<Text>Tier 2 French Imperial Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_RANGED_ATTACK_TOOLTIP]Ranged attack[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] when adjacent to a friendly [icon:UNIT_ARMY_COMMANDER] Army [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP]. More expensive to train.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GARDE_IMPERIALE_3_DESCRIPTION">
+			<Text>Tier 3 French Imperial Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_RANGED_ATTACK_TOOLTIP]Ranged attack[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] when adjacent to a friendly [icon:UNIT_ARMY_COMMANDER] Army [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP]. More expensive to train.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GARDE_IMPERIALE_PREVIEW">
+			<Text>+{1_Amount} Garde Impériale</Text>
+		</Row>
+		<!-- Meiji Unique Units -->
+		<Row Tag="LOC_UNIT_MIKASA_NAME">
+			<Text>Mikasa</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MIKASA_BASE_DESCRIPTION">
+			<Text>Meiji Japanese Unique Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. The first time this Unit is destroyed, it respawns in the closest [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own at 50% [icon:Action_Heal] HP.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MIKASA_DESCRIPTION">
+			<Text>Tier 2 Meiji Japanese Unique Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. The first time this Unit is destroyed, it respawns in the closest [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own at 50% [icon:Action_Heal] HP.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MIKASA_2_DESCRIPTION">
+			<Text>Tier 3 Meiji Japanese Unique Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. The first time this Unit is destroyed, it respawns in the closest [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own at 50% [icon:Action_Heal] HP.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ZERO_NAME">
+			<Text>Zero</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ZERO_BASE_DESCRIPTION">
+			<Text>Meiji Japanese Unique Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. Increased range. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against other Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP]. Can intercept enemy [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ZERO_DESCRIPTION">
+			<Text>Tier 2 Meiji Japanese Unique Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. Increased range. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against other Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP]. Can intercept enemy [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ZERO_2_DESCRIPTION">
+			<Text>Tier 3 Meiji Japanese Unique Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. Increased range. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against other Fighter [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP]. Can intercept enemy [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_ZERO_PREVIEW">
+			<Text>+{1_Amount} agianst Fighters</Text>
+		</Row>
+		<!-- Mexico Unique Units -->
+		<Row Tag="LOC_UNIT_SOLDADERAS_NAME">
+			<Text>Soldaderas</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SOLDADERAS_BASE_DESCRIPTION">
+			<Text>Mexican Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Adjacent Units gain +10 [icon:Action_Heal] Healing. Does not stack.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SOLDADERAS_DESCRIPTION">
+			<Text>Tier 1 Mexican Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Adjacent Units gain +10 [icon:Action_Heal] Healing. Does not stack.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SOLDADERAS_2_DESCRIPTION">
+			<Text>Tier 2 Mexican Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Adjacent Units gain +10 [icon:Action_Heal] Healing. Does not stack.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SOLDADERAS_3_DESCRIPTION">
+			<Text>Tier 3 Mexican Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Adjacent Units gain +10 [icon:Action_Heal] Healing. Does not stack.</Text>
+		</Row>
+		<!-- Mughal Unique Units -->
+		<Row Tag="LOC_UNIT_SEPOY_NAME">
+			<Text>Sepoy</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SEPOY_BASE_DESCRIPTION">
+			<Text>Mughal Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] Ranged Bombard attack.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SEPOY_DESCRIPTION">
+			<Text>Tier 1 Mughal Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] Ranged Bombard attack.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SEPOY_2_DESCRIPTION">
+			<Text>Tier 2 Mughal Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] Ranged Bombard attack.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SEPOY_3_DESCRIPTION">
+			<Text>Tier 3 Mughal Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Can make a [icon:Action_Ranged] Ranged Bombard attack.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SEPOY">
+			<Text>Rocket Barrage</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SEPOY_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_RANGED_ATTACK_TOOLTIP]Ranged attack[/TIP] with +20 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ZAMINDAR_NAME">
+			<Text>Zamindar</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ZAMINDAR_DESCRIPTION">
+			<Text>Mughal Unique Settler. [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]Civilian Unit[/TIP] capable of founding new [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. +1 [icon:YIELD_POPULATION] Population on new [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].</Text>
+		</Row>
+		<!-- Prussia Unique Units -->
+		<Row Tag="LOC_UNIT_HUSSAR_NAME">
+			<Text>Hussar</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HUSSAR_BASE_DESCRIPTION">
+			<Text>Prussian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Has +1 [icon:Action_Move] Movement. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:Action_Move] Movement it has remaining.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HUSSAR_DESCRIPTION">
+			<Text>Tier 1 Prussian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Has +1 [icon:Action_Move] Movement. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:Action_Move] Movement it has remaining.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HUSSAR_2_DESCRIPTION">
+			<Text>Tier 2 Prussian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Has +1 [icon:Action_Move] Movement. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:Action_Move] Movement it has remaining.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HUSSAR_3_DESCRIPTION">
+			<Text>Tier 3 Prussian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Has +1 [icon:Action_Move] Movement. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:Action_Move] Movement it has remaining.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_STUKA_NAME">
+			<Text>Stuka</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_STUKA_BASE_DESCRIPTION">
+			<Text>Prussian Ground Attack [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. +3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_STUKA_DESCRIPTION">
+			<Text>Tier 2 Prussian Ground Attack [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. +3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_STUKA_2_DESCRIPTION">
+			<Text>Tier 3 Prussian Ground Attack [TIP:LOC_PEDIA_CONCEPTS_AIR_UNITS_TOOLTIP]Air Unit[/TIP]. +3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_STUKA_PREVIEW">
+			<Text>+{1_Amount} against Land Units</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_IRON_CROSS_NAME">
+			<Text>Iron Cross</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_IRON_CROSS_DESCRIPTION">
+			<Text>+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units within the [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]Command Radius[/TIP] of a [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP] that has earned at least 1 [TIP:LOC_PEDIA_CONCEPTS_COMMENDATION_TOOLTIP]Commendation[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_IRON_CROSS_PREVIEW">
+			<Text>+{1_Amount} Iron Cross</Text>
+		</Row>
+		<!-- Qing Unique Units -->
+		<Row Tag="LOC_UNIT_GUSA_NAME">
+			<Text>Gusa</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GUSA_BASE_DESCRIPTION">
+			<Text>Qing Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_GUSA] Gusa.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GUSA_DESCRIPTION">
+			<Text>Tier 1 Qing Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_GUSA] Gusa.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GUSA_2_DESCRIPTION">
+			<Text>Tier 2 Qing Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_GUSA] Gusa.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GUSA_3_DESCRIPTION">
+			<Text>Tier 3 Qing Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_GUSA] Gusa.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GUSA_PREVIEW">
+			<Text>+{1_Amount} Adjacent Gusa</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HANGSHANG_NAME">
+			<Text>Hangshang</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HANGSHANG_DESCRIPTION">
+			<Text>Qing Unique Merchant. Civilian who can establish a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] to import [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] from a foreign [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Gain 50 [icon:YIELD_GOLD] Gold for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] acquired when creating a [icon:TRADE_ROUTE] Naval [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].</Text>
+		</Row>
+		<!-- Russia Unique Units -->
+		<Row Tag="LOC_UNIT_COSSACK_NAME">
+			<Text>Cossack</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_COSSACK_BASE_DESCRIPTION">
+			<Text>Russian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_COSSACK_DESCRIPTION">
+			<Text>Tier 1 Russian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_COSSACK_2_DESCRIPTION">
+			<Text>Tier 2 Russian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_COSSACK_3_DESCRIPTION">
+			<Text>Tier 3 Russian Unique Additional [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_COSSACK_PREVIEW">
+			<Text>+{1_Value} in friendly territory</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KATYUSHA_NAME">
+			<Text>Katyusha Rocket Launcher</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KATYUSHA_BASE_DESCRIPTION">
+			<Text>Russian Unique [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Unit[/TIP]. Has +1 [icon:Action_Move] Movement. Lower [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] but has the Splash ability, dealing [icon:DAMAGED] Damage to enemy Units adjacent to the target Unit.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KATYUSHA_DESCRIPTION">
+			<Text>Tier 2 Russian Unique [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Unit[/TIP]. Has +1 [icon:Action_Move] Movement. Lower [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] but has the Splash ability, dealing [icon:DAMAGED] Damage to enemy Units adjacent to the target Unit.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KATYUSHA_2_DESCRIPTION">
+			<Text>Tier 3 Russian Unique [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Unit[/TIP]. Has +1 [icon:Action_Move] Movement. Lower [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] but has the Splash ability, dealing [icon:DAMAGED] Damage to enemy Units adjacent to the target Unit.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GENERAL_MOROZ_II_NAME">
+			<Text>General Moroz</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GENERAL_MOROZ_II_DESCRIPTION">
+			<Text>+{1_Amount} [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in Tundra</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GENERAL_MOROZ_II_PREVIEW">
+			<Text>+{1_Amount} General Moroz</Text>
+		</Row>
+		<!-- Siam Unique Units -->
+		<Row Tag="LOC_UNIT_CHANG_BEUN_NAME">
+			<Text>Chang Beun</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CHANG_BEUN_BASE_DESCRIPTION">
+			<Text>Siamese Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased [icon:Action_Ranged] Ranged Strength and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CHANG_BEUN_DESCRIPTION">
+			<Text>Tier 1 Siamese Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased [icon:Action_Ranged] Ranged Strength and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CHANG_BEUN_2_DESCRIPTION">
+			<Text>Tier 2 Siamese Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased [icon:Action_Ranged] Ranged Strength and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CHANG_BEUN_3_DESCRIPTION">
+			<Text>Tier 3 Siamese Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased [icon:Action_Ranged] Ranged Strength and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<!-- City-State Unique Units -->
+		<Row Tag="LOC_UNIT_PARTISAN_NAME">
+			<Text>Partisan</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PARTISAN_2_NAME">
+			<Text>Advanced Partisan</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_UNIT_PARTISAN_3_NAME">
+			<Text>Elite Partisan</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_UNIT_PARTISAN_DESCRIPTION">
+			<Text>City-State Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Each one is slightly more expensive than the last. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against Civilizations with a different [icon:NOTIFICATION_IDEOLOGY_CHOSEN] Ideology. +10 [icon:Action_Heal] Healing in owned territory.</Text>
+		</Row>
+		<Row Tag="LOC_PARTISAN_MOD_IDEOLOGY_DESCRIPTION">
+			<Text>+{1_Amount} against different Ideologies</Text>
+		</Row>
+	</EnglishText>
+</Database>

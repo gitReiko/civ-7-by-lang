@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNLOCK_NATURAL_WONDERS_DESCRIPTION">
+			<Text>Be the first to discover a [B]Natural Wonder[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_NATURAL_WONDERS_ICELAND_TOOLTIP">
+			<Text>[B]Discovery[/B] was an important part of [B]Iceland's[/B] identity.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_NATURAL_WONDERS_ICELAND_NARRATIVE">
+			<Text>At the edge of the world, the earth gives way to a sight more beautiful than anything seen before. What other marvels await in the uncharted lands? {1_Civilization_Adj} explorers unite to witness these secrets, seeking a new path guided by adventure and the wider world.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_COASTAL_RAID_DESCRIPTION">
+			<Text>[B]Coastal Raid[/B] 5 times.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_COASTAL_RAID_ICELAND_TOOLTIP">
+			<Text>[B]Raiding[/B] was an important part of [B]Iceland's[/B] identity.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_COASTAL_RAID_ICELAND_NARRATIVE">
+			<Text>Gold-laden ships ride low in the water as raiders return to {1_Civilization_Adj} shores. Their marvelous spoils make valued gifts that unite families into clans, and clans into…something more. As the stakes of these exchanges rise, and the demand for riches grows, the raiders ready their ships once more. </Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_ICELAND_DESCRIPTION">
+			<Text>Play as [B]Iceland[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_JOSE_RIZAL_ICELAND_TOOLTIP">
+			<Text>[B]Iceland[/B] strategically complements [B]José Rizal[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_ISABELLA_ICELAND_TOOLTIP">
+			<Text>[B]Iceland[/B] strategically complements [B]Isabella[/B].</Text>
+		</Row>
+	</EnglishText>
+</Database>

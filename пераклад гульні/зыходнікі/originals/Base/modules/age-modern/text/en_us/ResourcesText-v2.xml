@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Database>
+	<EnglishText>
+		<!-- Modern Resource v2 Tooltips-->
+		<Row Tag="LOC_ANT_RESOURCE_RICE_TOOLTIP">
+			<Text>+2 [icon:YIELD_FOOD] Food in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_LIMESTONE_TOOLTIP">
+			<Text>+10% [icon:YIELD_PRODUCTION] Production towards [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_TIN_TOOLTIP">
+			<Text>+3% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_LLAMAS_TOOLTIP">
+			<Text>+1[icon:YIELD_PRODUCTION] Production, +7[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_HARDWOOD_TOOLTIP">
+			<Text>+20% [icon:YIELD_PRODUCTION] Production towards [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]Civilian Units[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_CRABS_TOOLTIP">
+			<Text>+3[icon:YIELD_FOOD] Food on [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_COWRIE_TOOLTIP">
+			<Text>+6 [icon:YIELD_GOLD] Gold in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP], +4 [icon:YIELD_SCIENCE] Science in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_PITCH_TOOLTIP">
+			<Text>+1[icon:YIELD_PRODUCTION] Production on Factories, +10%[icon:YIELD_PRODUCTION] Production towards constructing Factories in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] when slotted</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- ==================================================	-->
+		<!--	GREAT_BRITAIN							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_MO_GREAT_BRITAIN_NAME">
+			<Text>Great Britain Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PAX_BRITANNICA_NAME">
+			<Text>Pax Britannica</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PAX_BRITANNICA_QUOTE">
+			<Text>"Increased means and increased leisure are the two civilizers of man."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PAX_BRITANNICA_AUTHOR">
+			<Text>Benjamin Disraeli</Text>
+		</Row>
+
+		<Row Tag="LOC_CIVIC_SOCIETY_OF_ANTIQUARIES_NAME">
+			<Text>Society of Antiquaries</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SOCIETY_OF_ANTIQUARIES_QUOTE">
+			<Text>"As my eyes grew accustomed to the light, details of the room emerged. Strange animals, statues, and gold – everywhere the glint of gold."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SOCIETY_OF_ANTIQUARIES_AUTHOR">
+			<Text>Howard Carter</Text>
+		</Row>
+
+		<Row Tag="LOC_CIVIC_CHARTERED_COMPANIES_NAME">
+			<Text>Chartered Companies</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHARTERED_COMPANIES_QUOTE">
+			<Text>"They say that "Knowledge is Power." I used to think so; but I now know that they meant "money.""</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_CHARTERED_COMPANIES_AUTHOR">
+			<Text>Lord Byron</Text>
+		</Row>
+
+		<Row Tag="LOC_CIVIC_SPLENDID_ISOLATION_NAME">
+			<Text>Splendid Isolation</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SPLENDID_ISOLATION_QUOTE">
+			<Text>"War is righteous or unrighteous according as it is opportune or inopportune."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SPLENDID_ISOLATION_AUTHOR">
+			<Text>Lord Salisbury</Text>
+		</Row>
+
+		<Row Tag="LOC_NODE_CIVIC_AQ_GREAT_BRITAIN_ORIGINS_NAME">
+			<Text>British Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_GREAT_BRITAIN_RENAISSANCE_NAME">
+			<Text>British Renaissance</Text>
+		</Row>
+		<!--Great Britain Unique Traditions-->
+		<Row Tag="LOC_TRADITION_PROCEEDINGS_NAME">
+			<Text>Proceedings</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PROCEEDINGS_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_CULTURE][/B] and [icon:YIELD_SCIENCE] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with both a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] and a [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] slotted. [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] receive [B]+3 [icon:YIELD_PRODUCTION][/B] for each [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_FACTORY_RESOURCES_TOOLTIP]Factory Resource[/TIP] assigned to them.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EAST_INDIA_COMPANY_I_NAME">
+			<Text>East India Company I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EAST_INDIA_COMPANY_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_GOLD][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. [B]+1 [icon:YIELD_SCIENCE][/B] in [icon:YIELD_TOWNS] Towns adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EAST_INDIA_COMPANY_II_NAME">
+			<Text>East India Company II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_EAST_INDIA_COMPANY_II_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_GOLD][/B] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. [B]+3 [icon:YIELD_SCIENCE][/B] in [icon:YIELD_TOWNS] Towns adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NO_ETERNAL_ALLIES_I_NAME">
+			<Text>No Eternal Allies I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NO_ETERNAL_ALLIES_I_DESCRIPTION">
+			<Text>[B]+5% [icon:YIELD_FOOD][/B] and [icon:YIELD_GOLD] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], but [B]-5% [icon:YIELD_GOLD][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]Alliance[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NO_ETERNAL_ALLIES_II_NAME">
+			<Text>No Eternal Allies II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NO_ETERNAL_ALLIES_II_DESCRIPTION">
+			<Text>[B]+10% [icon:YIELD_FOOD][/B] and [icon:YIELD_GOLD] in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], but [B]-5% [icon:YIELD_GOLD][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:PLAYER_RELATIONSHIP_ALLIANCE] [TIP:LOC_PEDIA_CONCEPTS_ALLIANCE_TOOLTIP]Alliance[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREAT_BRITAIN_SYNCRETISM_TOOLTIP">
+			<Text>Royal Society</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREAT_BRITAIN_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Royal Society I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREAT_BRITAIN_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_SCIENCE][/B] on [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] adjacent to Coast. [B]+1 [icon:YIELD_CULTURE][/B] on Science Buildings adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREAT_BRITAIN_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Royal Society II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GREAT_BRITAIN_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_SCIENCE][/B] on [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] adjacent to Coast. [B]+2 [icon:YIELD_CULTURE][/B] on Science Buildings adjacent to Coast.</Text>
+		</Row>
+	</EnglishText>
+</Database>

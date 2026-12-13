@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Shawnee Unique Units-->
+		<Row Tag="LOC_UNIT_SLOOP_NAME">
+			<Text>Sloop</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SLOOP_BASE_DESCRIPTION">
+			<Text>Republic of Pirates Unique Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Has the [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]Pirate[/TIP] Ability. Defeating a unit with the Sloop provides [icon:YIELD_GOLD]Gold equal to 100% of that unit's [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP]. Can move after attacking and has 5 [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SLOOP_DESCRIPTION">
+			<Text>Republic of Pirates Unique Tier 1 Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Has the [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]Pirate[/TIP] Ability. Defeating a unit with the Sloop provides [icon:YIELD_GOLD]Gold equal to 100% of that unit's [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP]. Can move after attacking and has 5 [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SLOOP_2_DESCRIPTION">
+			<Text>Republic of Pirates Unique Tier 2 Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Has the [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]Pirate[/TIP] Ability. Defeating a unit with the Sloop provides [icon:YIELD_GOLD]Gold equal to 100% of that unit's [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP]. Can move after attacking and has 5 [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SLOOP_3_DESCRIPTION">
+			<Text>Republic of Pirates Unique Tier 3 Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. Has the [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]Pirate[/TIP] Ability. Defeating a unit with the Sloop provides [icon:YIELD_GOLD]Gold equal to 100% of that unit's [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP]. Can move after attacking and has 5 [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SLOOP_DESCRIPTION">
+			<Text>Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BUCCANEER_NAME">
+			<Text>Buccaneer</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BUCCANEER_DESCRIPTION">
+			<Text>Republic of Pirates Unique Fleet Commander. Gains 1 charge to use the Raiding Party Action for every 2 [icon:NAR_REW_PROMOTION] Levels it has. Raiding Party: Targets an adjacent [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]Treasure Resource[/TIP] owned by a different Civilization in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP]. This [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] instantly spawns a [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoy[/TIP] under your control. This does not reset the turns until another [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoy[/TIP] spawns.</Text>
+		</Row>
+		<Row Tag="LOC_UNITOPERATION_RAIDING_PARTY_NAME">
+			<Text>Raiding Party</Text>
+		</Row>
+		<Row Tag="LOC_UNITOPERATION_RAIDING_PARTY_DESCRIPTION">
+			<Text>Activate on an unoccupied tile adjacent to a Treasure Resource owned by a different Civilization in Distant Lands. This Settlement instantly spawns a Treasure Convoy under your Control, this does not reset the turns until another Treasure Convoy spawns.</Text>
+		</Row>
+		<Row Tag="LOC_UNITOPERATION_RAIDING_PARTY_REQUIRES_VALID_TILE">
+			<Text>Requires an adjacent and unoccupied Treasure Resource tile owned by a different Civilization in Distant Lands.</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_DAI_VIET_ABILITY_NAME">
+			<Text>Hịch Tướng Sĩ</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_DAI_VIET_DESCRIPTION">
+			<Text>When you create a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Fortification Building[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP], gain 25 [icon:YIELD_CULTURE] Culture for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Urban Population[/TIP] in the Settlement. +2 [icon:YIELD_CULTURE] Culture and [icon:YIELD_FOOD] Food on [icon:CITY_FORTIFIED] Fortification Constructibles in [icon:CITY_UNIMPROVED] Tropical Terrain.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DAI_VIET_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]When you create a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Fortification Building[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP], gain [B]15 [icon:YIELD_CULTURE] Culture[/B] for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Urban Population[/TIP] in the Settlement.[LI][B]+1 [icon:YIELD_CULTURE] Culture[/B] and [icon:YIELD_FOOD] [B]Food[/B] on [icon:CITY_FORTIFIED] Fortification Constructibles in [icon:CITY_UNIMPROVED] Tropical Terrain.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DAI_VIET_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]When you create a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Fortification Building[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP], gain [B]25 [icon:YIELD_CULTURE] Culture[/B] for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Urban Population[/TIP] in the Settlement.[LI][B]+2 [icon:YIELD_CULTURE] Culture[/B] and [icon:YIELD_FOOD] [B]Food[/B] on [icon:CITY_FORTIFIED] Fortification Constructibles in [icon:CITY_UNIMPROVED] Tropical Terrain.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the [B]Thành Huế[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_DAI_VIET_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]When you create a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Fortification Building[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP], gain [B]35 [icon:YIELD_CULTURE] Culture[/B] for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Urban Population[/TIP] in the Settlement.[LI][B]+2 [icon:YIELD_CULTURE] Culture[/B] and [icon:YIELD_FOOD] [B]Food[/B] on [icon:CITY_FORTIFIED] Fortification Constructibles in [icon:CITY_UNIMPROVED] Tropical Terrain.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_DAI_VIET_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Đại Việt's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

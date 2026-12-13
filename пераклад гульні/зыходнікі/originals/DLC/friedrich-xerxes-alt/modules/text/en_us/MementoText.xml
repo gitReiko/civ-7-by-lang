@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_FLUTE_NAME">
+			<Text>Flute</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_FLUTE_DESCRIPTION">
+			<Text>Carefree melodies.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_FLUTE_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Military Buildings[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_VOLTAIRE_EDITS_NAME">
+			<Text>Voltaire's Edits</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_VOLTAIRE_EDITS_DESCRIPTION">
+			<Text>To hold a pen is to be at war.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_VOLTAIRE_EDITS_FUNCTIONAL_DESCRIPTION">
+			<Text>Gain [B]50 [icon:YIELD_CULTURE][/B] when you spend an [icon:ATTRIBUTE] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Attribute[/TIP] Point on the [icon:ATTRIBUTE_CULTURAL] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]Cultural Attribute[/TIP] tree.(Scales by Game Speed)</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_ANTI_MACHIAVEL_NAME">
+			<Text>Anti-Machiavel</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_ANTI_MACHIAVEL_DESCRIPTION">
+			<Text>The capacity to do good.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_ANTI_MACHIAVEL_FUNCTIONAL_DESCRIPTION">
+			<Text>+2 free [icon:WAR_SUPPORT] [TIP:LOC_PEDIA_CONCEPTS_WAR_SUPPORT_TOOLTIP]War Support[/TIP] on all wars declared against you.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_INCENSE_CENSER_NAME">
+			<Text>Incense Censer</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_INCENSE_CENSER_DESCRIPTION">
+			<Text>Divine intermediary.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_INCENSE_CENSER_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] for every active [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_GOLD_FLUTED_PHIALE_NAME">
+			<Text>Gold Fluted Phiale</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_GOLD_FLUTED_PHIALE_DESCRIPTION">
+			<Text>Lobed bowl, regal gift.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_GOLD_FLUTED_PHIALE_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+1 [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Limit with all other Leaders.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_CHALCEDONY_SEAL_NAME">
+			<Text>Chalcedony Seal</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_CHALCEDONY_SEAL_DESCRIPTION">
+			<Text>Carved depiction of a great king.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_CHALCEDONY_SEAL_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] and [icon:YIELD_GOLD] on [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Buildings[/TIP] and [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP].</Text>
+		</Row>
+
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_FLUTE_UNLOCK_TITLE">
+			<Text>Unlock at Friedrich, Baroque level 2</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_VOLTAIRE_EDITS_UNLOCK_TITLE">
+			<Text>Unlock at Friedrich, Baroque level 5</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_FRIEDRICH_BAROQUE_ANTI_MACHIAVEL_UNLOCK_TITLE">
+			<Text>Unlock at Friedrich, Baroque level 9</Text>
+		</Row>
+
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_INCENSE_CENSER_UNLOCK_TITLE">
+			<Text>Unlock at Xerxes, the Achaemenid level 2</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_GOLD_FLUTED_PHIALE_UNLOCK_TITLE">
+			<Text>Unlock at Xerxes, the Achaemenid level 5</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_XERXES_ACHAEMENID_CHALCEDONY_SEAL_UNLOCK_TITLE">
+			<Text>Unlock at Xerxes, the Achaemenid level 9</Text>
+		</Row>
+	</EnglishText>
+</Database>

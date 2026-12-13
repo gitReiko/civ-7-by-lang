@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_RIVER_THJORSA_NAME">
+			<Text>Þjórsá</Text>
+		</Row>
+		<Row Tag="LOC_RIVER_JOKULSA_A_FJOLLUM_NAME">
+			<Text>Jökulsá á Fjöllum</Text>
+		</Row>
+		<Row Tag="LOC_RIVER_MARKARFLJOT_NAME">
+			<Text>Markarfljót</Text>
+		</Row>
+		<Row Tag="LOC_RIVER_OXARA_NAME">
+			<Text>Öxará</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_HEKLA_NAME">
+			<Text>Hekla</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_ELDFELL_NAME">
+			<Text>Eldfell</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_FAGRADALSFJALL_NAME">
+			<Text>Fagradalsfjall</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_BARDARBUNGA_NAME">
+			<Text>Bárðarbunga</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_LJOSUFJOLL_NAME">
+			<Text>Ljósufjöll</Text>
+		</Row>
+	</EnglishText>
+</Database>

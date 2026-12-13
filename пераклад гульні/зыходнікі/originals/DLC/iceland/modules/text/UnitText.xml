@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNIT_VIKINGR_NAME">
+			<Text>Víkingr</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VIKINGR_BASE_DESCRIPTION">
+			<Text>Iceland Unique Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] Combat Strength for each improved [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder in your empire. Grants [icon:YIELD_SCIENCE] Science equal to 25% of [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing. Has 3 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VIKINGR_DESCRIPTION">
+			<Text>Tier 1 Iceland Unique Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] Combat Strength for each improved [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder in your empire. Grants [icon:YIELD_SCIENCE] Science equal to 25% of [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing. Has 3 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VIKINGR_2_DESCRIPTION">
+			<Text>Tier 2 Iceland Unique Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] Combat Strength for each improved [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder in your empire. Grants [icon:YIELD_SCIENCE] Science equal to 25% of [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing. Has 3 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VIKINGR_3_DESCRIPTION">
+			<Text>Tier 3 Iceland Unique Heavy [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] Combat Strength for each improved [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder in your empire. Grants [icon:YIELD_SCIENCE] Science equal to 25% of [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing. Has 3 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_VIKINGR_DESCRIPTION">
+			<Text> +1 [icon:NAR_REW_COMBAT] Combat Strength for each improved [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder in your empire. Grants [icon:YIELD_SCIENCE] Science equal to 25% of [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing.</Text>
+		</Row>
+	</EnglishText>
+</Database>

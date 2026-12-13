@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_WONDER_GRAND_BAZAAR_NAME">
+			<Text>Grand Bazaar</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_GRAND_BAZAAR_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_GOLD][/B]. [B]+2 [icon:RADIAL_RESOURCES][/B] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. [B]+3 [icon:YIELD_GOLD][/B] on [icon:HOMELAND] [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP] [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]Treasure Resources[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP] in the Homelands.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_GRAND_BAZAAR_TOOLTIP">
+			<Text>[B]+2 [icon:RADIAL_RESOURCES][/B] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. [B]+3 [icon:YIELD_GOLD][/B] on [icon:HOMELAND] [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP] [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]Treasure Resources[/TIP].[N]Must be placed adjacent to a [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP] in the Homelands.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_GRAND_BAZAAR">
+			<Text>We take the golden road to Samarkand.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_GRAND_BAZAAR">
+			<Text>James Elroy Flecker</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_WAT_XIENG_THONG_NAME">
+			<Text>Wat Xieng Thong</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_WAT_XIENG_THONG_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B]. [B]+200 [icon:YIELD_GOLD][/B] (Scales by Game Speed) every time you obtain a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed adjacent to a [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]River[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_WAT_XIENG_THONG_TOOLTIP">
+			<Text>[B]+200 [icon:YIELD_GOLD][/B] (Scales by Game Speed) every time you obtain a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP].[N]Must be placed adjacent to a [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]River[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_WAT_XIENG_THONG">
+			<Text>Let the rain fall according to season, and let the frogs cry out in the fields.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_WAT_XIENG_THONG">
+			<Text>The Legend of the Toad King</Text>
+		</Row>
+	</EnglishText>
+</Database>

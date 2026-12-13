@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_NAME">
+			<Text>Jinja</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_DESCRIPTION">
+			<Text>Heian [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP] that can be placed on both Land and Sea. +2[icon:YIELD_HAPPINESS] Happiness. +2[icon:YIELD_CULTURE] Culture Adjacency for [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Charming and Breathtaking[/TIP] tiles. One Jinja (Land) and one Jinja (Sea) per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_LAND_NAME">
+			<Text>Jinja (Land)</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_LAND_DESCRIPTION">
+			<Text>Heian [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +2[icon:YIELD_HAPPINESS] Happiness. +2[icon:YIELD_CULTURE] Culture Adjacency for [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Charming and Breathtaking[/TIP] tiles. One Jinja (Land) per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_LAND_TOOLTIP">
+			<Text> One Jinja (Land) per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]Heian [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_SEA_NAME">
+			<Text>Jinja (Sea)</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_SEA_DESCRIPTION">
+			<Text>Heian [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +2[icon:YIELD_HAPPINESS] Happiness. +2[icon:YIELD_CULTURE] Culture Adjacency for [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Charming and Breathtaking[/TIP] tiles. One Jinja (Sea) per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_JINJA_SEA_TOOLTIP">
+			<Text> One Jinja (Sea) per [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].[n]Heian [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HOO_DO_HALL_NAME">
+			<Text>Hoo-do</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HOO_DO_HALL_DESCRIPTION">
+			<Text>[icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] provide +1 [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Appeal[/TIP] to adjacent tiles. [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP] tiles receive +1 [icon:YIELD_PRODUCTION], +1 [icon:YIELD_CULTURE], and +1 [icon:YIELD_HAPPINESS] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP] adjacent to a [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]River[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HOO_DO_HALL_TOOLTIP">
+			<Text>[icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] provide +1 [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Appeal[/TIP] to adjacent tiles. [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP] tiles receive +1 [icon:YIELD_PRODUCTION], +1 [icon:YIELD_CULTURE], and +1 [icon:YIELD_HAPPINESS] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. [N]Must be placed on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP] adjacent to a [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]River[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_HOO_DO_HALL">
+			<Text>In these droplets of dew, I wash off the dust of the world.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_HOO_DO_HALL">
+			<Text>Basho</Text>
+		</Row>
+	</EnglishText>
+</Database>

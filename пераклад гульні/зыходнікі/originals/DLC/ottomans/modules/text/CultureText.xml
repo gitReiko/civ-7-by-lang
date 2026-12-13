@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		
+		<!-- ==================================================	-->
+		<!--	OTTOMANS							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_MO_OTTOMANS_NAME">
+			<Text>Ottoman Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAHI_TOPU_NAME">
+			<Text>Şahi Topu</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAHI_TOPU_QUOTE">
+			<Text>"With extraordinary thunder and a flame that illuminated, then blackened, all surroundings, the rod set the stone violently in motion."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAHI_TOPU_AUTHOR">
+			<Text>Michael Kritoboulos</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HARBIYE_NEZARETI_NAME">
+			<Text>Harbiye Nezâreti</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HARBIYE_NEZARETI_QUOTE">
+			<Text>"Either I take the city or the city takes me."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HARBIYE_NEZARETI_AUTHOR">
+			<Text>Mehmed II</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LALE_DEVRI_NAME">
+			<Text>Lâle Devri</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LALE_DEVRI_QUOTE">
+			<Text>"If the tulip cups are absent, bring the wine cups instead."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LALE_DEVRI_AUTHOR">
+			<Text>Nedîm</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TANZIMAT_NAME">
+			<Text>Tanẓîmât</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TANZIMAT_QUOTE">
+			<Text>"We deem it appropriate to provide the provinces of the Ottoman Empire the benefit of a good administration through new institutions."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TANZIMAT_AUTHOR">
+			<Text>Gülhane Hatt-ı Şerifi</Text>
+		</Row>
+	
+		<Row Tag="LOC_NODE_CIVIC_AQ_OTTOMANS_ORIGINS_NAME">
+			<Text>Ottoman Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_OTTOMANS_RENAISSANCE_NAME">
+			<Text>Ottoman Renaissance</Text>
+		</Row>
+		<!--Ottomans Unique Traditions-->
+		<Row Tag="LOC_TRADITION_ERKAN_I_HARBIYE_MEKTEBI_NAME">
+			<Text>Erkân-ı Harbiye Mektebi</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ERKAN_I_HARBIYE_MEKTEBI_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_PRODUCTION][/B] towards [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP]. -2 [icon:YIELD_GOLD] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Gold Maintenance[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OSMANLI_BAROK_I_NAME">
+			<Text>Osmanlı Barok I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OSMANLI_BAROK_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] from displayed [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OSMANLI_BAROK_II_NAME">
+			<Text>Osmanlı Barok II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OSMANLI_BAROK_II_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_HAPPINESS][/B] from displayed [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP]. [B]+15% [icon:YIELD_PRODUCTION][/B] towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEDEF_KAKMA_I_NAME">
+			<Text>Sedef Kakma I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEDEF_KAKMA_I_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_CULTURE][/B] on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] with at least [B]1 [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Building[/TIP][/B]. [B]+3 [icon:YIELD_HAPPINESS][/B] on [icon:CITY_UNIQUE_QUARTER] Quarters with at least [B]1 [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Building[/TIP][/B].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEDEF_KAKMA_II_NAME">
+			<Text>Sedef Kakma II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SEDEF_KAKMA_II_DESCRIPTION">
+			<Text>[B]+5 [icon:YIELD_CULTURE][/B] on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] with at least [B]1 [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Happiness Building[/TIP][/B]. [B]+5 [icon:YIELD_HAPPINESS][/B] on [icon:CITY_UNIQUE_QUARTER] Quarters with at least [B]1 [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Building[/TIP][/B].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SIEGE_TRAIN_NAME">
+			<Text>Siege Train</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SIEGE_TRAIN_DESCRIPTION">
+			<Text>When a unit destroys a [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified District's[/TIP] defenses, all other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land[/TIP] [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP] have their [icon:Action_Move] Movement restored.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OTTOMANS_SYNCRETISM_TOOLTIP">
+			<Text>Mehterân</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OTTOMANS_SYNCRETISM_PREVIEW">
+			<Text>+{1} {LOC_TRADITION_OTTOMANS_SYNCRETISM_TOOLTIP}</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OTTOMANS_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Mehterân I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OTTOMANS_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Units[/TIP]. [B]+1 [icon:Action_Move] Movement[/B] for [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]Support Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OTTOMANS_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Mehterân II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_OTTOMANS_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Units[/TIP]. [B]+1 [icon:Action_Move] Movement[/B] for [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]Support Units[/TIP]. Training a Siege Unit grants [icon:YIELD_HAPPINESS] towards [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP] equal to 50% of the Unit’s [icon:YIELD_PRODUCTION] cost.</Text>
+		</Row>
+	</EnglishText>
+</Database>

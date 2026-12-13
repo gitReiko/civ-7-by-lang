@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- Terrains -->
+		<Row Tag="LOC_TERRAIN_MOUNTAIN_NAME">
+			<Text>Mountainous</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_HILL_NAME">
+			<Text>Rough</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_FLAT_NAME">
+			<Text>Flat</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_COAST_NAME">
+			<Text>Coastal Marine</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_OCEAN_NAME">
+			<Text>Ocean Marine</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_LAKE_NAME">
+			<Text>Lake Coastal Marine</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_NAVIGABLE_RIVER_NAME">
+			<Text>Navigable River</Text>
+		</Row>
+		<Row Tag="LOC_NAVIGABLE_RIVER_FERRY">
+			<Text>Ferry</Text>
+		</Row>
+		<!-- Biomes -->
+		<Row Tag="LOC_BIOME_DESERT_NAME">
+			<Text>Desert</Text>
+		</Row>
+		<Row Tag="LOC_BIOME_TUNDRA_NAME">
+			<Text>Tundra</Text>
+		</Row>
+		<Row Tag="LOC_BIOME_GRASSLAND_NAME">
+			<Text>Grassland</Text>
+		</Row>
+		<Row Tag="LOC_BIOME_PLAINS_NAME">
+			<Text>Plains</Text>
+		</Row>
+		<Row Tag="LOC_BIOME_TROPICAL_NAME">
+			<Text>Tropical</Text>
+		</Row>
+		<Row Tag="LOC_BIOME_MARINE_NAME">
+			<Text>Marine</Text>
+		</Row>
+		<!-- Feature Classes -->
+		<Row Tag="LOC_FEATURE_CLASS_AQUATIC_NAME">
+			<Text>Aquatic</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_AQUATIC_ADJ">
+			<Text>Aquatic</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_AQUATIC_DESC">
+			<Text>Terrain that appears in the ocean, lakes, or rivers. While usually completely submerged, some aquatic terrain breaks the surface of the water or can be visible from above.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_FLOODPLAIN_NAME">
+			<Text>Floodplain</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_FLOODPLAIN_ADJ">
+			<Text>Floodplain</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_FLOODPLAIN_DESC">
+			<Text>Terrain adjacent to major rivers that regularly flood the area, depositing silt and nutrients into the soil. Floodplains can be unstable places to settle, but the richness of the land makes them highly valuable for agriculture.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_VEGETATED_NAME">
+			<Text>Vegetation</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_VEGETATED_ADJ">
+			<Text>Vegetated</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_VEGETATED_DESC">
+			<Text>Terrain covered by thick growths of medium to large plants. Vegetated areas were prized as sources of fuel and building supplies, as well as ideal places to hide during combat.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_WET_NAME">
+			<Text>Wetlands</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_WET_ADJ">
+			<Text>Wet</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_CLASS_WET_DESC">
+			<Text>Terrain that is regularly submerged but is not deep or extensive enough to be traversable by large boats or ships. Wetlands are sources of abundant life and valuable materials such as reeds, grasses, and clay.</Text>
+		</Row>
+		<!-- Features -->
+		<Row Tag="LOC_RIVER_NAME">
+			<Text>River</Text>
+		</Row>
+		<Row Tag="LOC_MINOR_RIVER_NAME">
+			<Text>Minor River</Text>
+		</Row>
+		<Row Tag="LOC_NAVIGABLE_RIVER_NAME">
+			<Text>Navigable River</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_TAIGA_NAME">
+			<Text>Taiga (Vegetated)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_TUNDRA_BOG_NAME">
+			<Text>Tundra Bog (Wet)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_TUNDRA_FLOODPLAIN_NAME">
+			<Text>Tundra Floodplain</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_FOREST_NAME">
+			<Text>Forest (Vegetated)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MARSH_NAME">
+			<Text>Marsh (Wet)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GRASSLAND_FLOODPLAIN_NAME">
+			<Text>Grassland Floodplain</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_SAVANNA_WOODLAND_NAME">
+			<Text>Savanna Woodland (Vegetated)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_WATERING_HOLE_NAME">
+			<Text>Watering Hole (Wet)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_PLAINS_FLOODPLAIN_NAME">
+			<Text>Plains Floodplain</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_RAINFOREST_NAME">
+			<Text>Rainforest (Vegetated)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MANGROVE_NAME">
+			<Text>Mangrove (Wet)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_TROPICAL_FLOODPLAIN_NAME">
+			<Text>Tropical Floodplain</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_SAGEBRUSH_STEPPE_NAME">
+			<Text>Sagebrush Steppe (Vegetated)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_OASIS_NAME">
+			<Text>Oasis (Wet)</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_DESERT_FLOODPLAIN_NAME">
+			<Text>Desert Floodplain</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_REEF_NAME">
+			<Text>Reef</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_VOLCANO_NAME">
+			<Text>Volcano</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_VOLCANO_NAME_ACTIVE">
+			<Text>Volcano - Active</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_VOLCANO_NAME_INACTIVE">
+			<Text>Volcano - Not Active</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ICE_NAME">
+			<Text>Ice</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_LOTUS_NAME">
+			<Text>Lotus</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ATOLL_NAME">
+			<Text>Atoll</Text>
+		</Row>
+		<!-- Natural Wonders -->
+		<Row Tag="LOC_FEATURE_VALLEY_OF_FLOWERS_NAME">
+			<Text>Valley of Flowers</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_VALLEY_OF_FLOWERS_DESCRIPTION">
+			<Text>+1 [icon:YIELD_FOOD], [icon:YIELD_CULTURE], and [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_FOOD], [icon:YIELD_CULTURE], and [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +10 [icon:TRADE_ROUTE] Land [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Range to this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_VALLEY_OF_FLOWERS_TOOLTIP">
+			<Text>+10 [icon:TRADE_ROUTE] Land [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Range to this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_BARRIER_REEF_NAME">
+			<Text>Great Barrier Reef</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_BARRIER_REEF_DESCRIPTION">
+			<Text>+1 [icon:YIELD_FOOD], [icon:YIELD_SCIENCE], and [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_FOOD], [icon:YIELD_SCIENCE], and [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +2 [icon:YIELD_SCIENCE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP], [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP], and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] on adjacent Marine Biome.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_BARRIER_REEF_TOOLTIP">
+			<Text>+2 [icon:YIELD_SCIENCE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP], [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP], and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] on adjacent Marine Biome.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_BERMUDA_TRIANGLE_NAME">
+			<Text>Bermuda Triangle</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_BERMUDA_TRIANGLE_DESCRIPTION">
+			<Text>+1 [icon:YIELD_SCIENCE] and [icon:YIELD_CULTURE]. An additional +1 [icon:YIELD_SCIENCE] and [icon:YIELD_CULTURE] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +1 [icon:YIELD_SCIENCE] to all [icon:CITY_UNIMPROVED] Coastal Terrain in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Units that move onto this [TIP:LOC_PEDIA_CONCEPTS_NATURAL_WONDER_TOOLTIP]Natural Wonder[/TIP] are teleported to a random Ocean location.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_BERMUDA_TRIANGLE_TOOLTIP">
+			<Text>+1 [icon:YIELD_SCIENCE] to all [icon:CITY_UNIMPROVED] Coastal Terrain in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Units that move onto this [TIP:LOC_PEDIA_CONCEPTS_NATURAL_WONDER_TOOLTIP]Natural Wonder[/TIP] are teleported to a random Ocean location.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MOUNT_EVEREST_NAME">
+			<Text>Mount Everest</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MOUNT_EVEREST_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE], [icon:YIELD_HAPPINESS], and [icon:YIELD_DIPLOMACY]. An additional +1 [icon:YIELD_CULTURE], [icon:YIELD_HAPPINESS], and [icon:YIELD_DIPLOMACY] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. On discovery, reveals all Mountain Terrain on the same [TIP:LOC_PEDIA_CONCEPTS_CONTINENT_TOOLTIP]Continent[/TIP] as Mount Everest.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MOUNT_EVEREST_TOOLTIP">
+			<Text>On discovery, reveals all Mountain Terrain on the same [TIP:LOC_PEDIA_CONCEPTS_CONTINENT_TOOLTIP]Continent[/TIP] as Mount Everest.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_REDWOOD_FOREST_NAME">
+			<Text>Redwood Forest</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_REDWOOD_FOREST_DESCRIPTION">
+			<Text>+1 [icon:YIELD_FOOD], [icon:YIELD_PRODUCTION], and [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_FOOD], [icon:YIELD_PRODUCTION], and [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +1 [icon:YIELD_CULTURE] and [icon:YIELD_SCIENCE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_REDWOOD_FOREST_TOOLTIP">
+			<Text>+1 [icon:YIELD_CULTURE] and [icon:YIELD_SCIENCE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GRAND_CANYON_NAME">
+			<Text>Grand Canyon</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GRAND_CANYON_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] and +2 [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_CULTURE] and +2 [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +1 [icon:YIELD_SCIENCE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GRAND_CANYON_TOOLTIP">
+			<Text>+1 [icon:YIELD_SCIENCE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GULLFOSS_NAME">
+			<Text>Gullfoss</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GULLFOSS_DESCRIPTION">
+			<Text>+3 [icon:YIELD_FOOD]. An additional +3 [icon:YIELD_FOOD] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +1 [icon:YIELD_CULTURE] and [icon:YIELD_PRODUCTION] to adjacent [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP], [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP], and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]. Grants Fresh Water.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GULLFOSS_TOOLTIP">
+			<Text>+1 [icon:YIELD_CULTURE] and [icon:YIELD_PRODUCTION] to adjacent [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP], [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP], and [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]. Grants Fresh Water.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_HOERIKWAGGO_NAME">
+			<Text>Hoerikwaggo</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_HOERIKWAGGO_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] and +2 [icon:YIELD_FOOD]. An additional +1 [icon:YIELD_CULTURE] and +2 [icon:YIELD_FOOD] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +2 [icon:YIELD_HAPPINESS] on adjacent [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_HOERIKWAGGO_TOOLTIP">
+			<Text>+2 [icon:YIELD_HAPPINESS] on adjacent [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_IGUAZU_FALLS_NAME">
+			<Text>Iguazú Falls</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_IGUAZU_FALLS_DESCRIPTION">
+			<Text>+1 [icon:YIELD_HAPPINESS] and +2 [icon:YIELD_FOOD]. An additional +1 [icon:YIELD_HAPPINESS] and +2 [icon:YIELD_FOOD] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +2 [icon:YIELD_PRODUCTION] on adjacent [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP]. Grants Fresh Water.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_IGUAZU_FALLS_TOOLTIP">
+			<Text>+2 [icon:YIELD_PRODUCTION] on adjacent [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP]. Grants Fresh Water.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_KILIMANJARO_NAME">
+			<Text>Mount Kilimanjaro</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_KILIMANJARO_DESCRIPTION">
+			<Text>+1 [icon:YIELD_PRODUCTION] and +2 [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_PRODUCTION] and +2 [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. Volcano Terrain. On eruption, Mount Kilimanjaro is more likely to give yields to adjacent tiles, and in greater amounts.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_KILIMANJARO_TOOLTIP">
+			<Text>Volcano Terrain. On eruption, Mount Kilimanjaro is more likely to give yields to adjacent tiles, and in greater amounts.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ZHANGJIAJIE_NAME">
+			<Text>Zhangjiajie</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ZHANGJIAJIE_DESCRIPTION">
+			<Text>+1 [icon:YIELD_HAPPINESS] and +2 [icon:YIELD_PRODUCTION]. An additional +1 [icon:YIELD_HAPPINESS] and +2 [icon:YIELD_PRODUCTION] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +2 [icon:YIELD_CULTURE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ZHANGJIAJIE_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_THERA_NAME">
+			<Text>Thera</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_THERA_DESCRIPTION">
+			<Text>+1 [icon:YIELD_HAPPINESS] and +2 [icon:YIELD_CULTURE]. An additional +1 [icon:YIELD_HAPPINESS] and +2 [icon:YIELD_CULTURE] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. Volcano Terrain. On eruption, Thera is more likely to give yields to adjacent tiles, and in greater amounts.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_THERA_TOOLTIP">
+			<Text>Volcano Terrain. On eruption, Thera is more likely to give yields to adjacent tiles, and in greater amounts.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_TORRES_DEL_PAINE_NAME">
+			<Text>Torres del Paine</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_TORRES_DEL_PAINE_DESCRIPTION">
+			<Text>+1 [icon:YIELD_FOOD] and +2 [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_FOOD] and +2 [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +1 [icon:YIELD_FOOD] and [icon:YIELD_PRODUCTION] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on Tundra Terrain in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_TORRES_DEL_PAINE_TOOLTIP">
+			<Text>+1 [icon:YIELD_FOOD] and [icon:YIELD_PRODUCTION] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on Tundra Terrain in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ULURU_NAME">
+			<Text>Uluru</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ULURU_DESCRIPTION">
+			<Text>+3 [icon:YIELD_HAPPINESS]. An additional +3 [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +2 [icon:YIELD_CULTURE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on Desert Terrain in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_ULURU_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on Desert Terrain in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_ACTIVE">
+			<Text>Active</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_NOT_ACTIVE">
+			<Text>Not Active</Text>
+		</Row>
+		<Row Tag="LOC_VOLCANO_INACTIVE">
+			<Text>Inactive</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_COASTAL">
+			<Text>Shoreline</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_ISLAND">
+			<Text>Island</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_WATER">
+			<Text>Water</Text>
+		</Row>
+		<Row Tag="LOC_TERRAIN_IMPASSABLE">
+			<Text>Impassable</Text>
+		</Row>
+	</EnglishText>
+</Database>

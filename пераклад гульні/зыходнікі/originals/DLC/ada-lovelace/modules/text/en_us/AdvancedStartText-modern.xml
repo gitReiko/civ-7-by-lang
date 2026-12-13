@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_CARD_AT_MOD_LEGEND_ADA_LOVELACE_1_NAME">
+			<Text>Ada Lovelace Modern Dedication Scientific</Text>
+		</Row>
+		<Row Tag="LOC_CARD_AT_MOD_LEGEND_ADA_LOVELACE_1_DESCRIPTION">
+			<Text>For this Age, gain +15% [icon:YIELD_SCIENCE] Science at the cost of -10% [icon:YIELD_CULTURE] Culture</Text>
+		</Row>
+
+		<Row Tag="LOC_CARD_AT_MOD_LEGEND_ADA_LOVELACE_2_NAME">
+			<Text>Ada Lovelace Modern Dedication Cultural</Text>
+		</Row>
+		<Row Tag="LOC_CARD_AT_MOD_LEGEND_ADA_LOVELACE_2_DESCRIPTION">
+			<Text>For this Age, gain +15% [icon:YIELD_CULTURE] Culture at the cost of -10% [icon:YIELD_Science] Science</Text>
+		</Row>
+	</EnglishText>
+</Database>

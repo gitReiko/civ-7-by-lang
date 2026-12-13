@@ -1,0 +1,407 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30000A_STORYTITLE">
+            <Text>The Gnawing Tooth of Time</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30000A_COMPLETION">
+            <Text>As the Roman Empire widens its sprawl, those living at its heart grow greedy and complacent. Roads crumble as pockets sag heavier with coin skimmed from tax revenue, and many elites see no further than besting their political rivals. Administration has turned from a sacred duty to a comfortable sinecure, while the Roman people starve and the once-renowned infrastructure of the Empire’s peak rots.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30000B_NAME">
+            <Text>A restored cursus honorum can bring Rome forward into the future.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30000B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30000C_NAME">
+            <Text>In the army is Rome’s strength.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30000C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30003A_STORYTITLE">
+            <Text>Erosion</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30003A_COMPLETION">
+            <Text>Egypt is the kingdom that, like the Nile, might rise and fall but never vanishes. But every river needs a spring. The rule of god-kings grows less and less effective as empires become bureaucracies, and it is good accounting, not divine favor, that fills granaries and funds irrigation teams.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30003B_NAME">
+            <Text>Egypt will pass through the night-lands and fear not the Apophis-serpent. The pharaoh will have their functionaries.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30003B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30003C_NAME">
+            <Text>Egypt is the land of the sun. One does not assign an administrative assistant to the sun.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30003C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30006A_STORYTITLE">
+            <Text>The Closing of Abyssinia</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30006A_COMPLETION">
+            <Text>The sons and daughters of the merchant class parade through the Aksumite square, dressed in silk shamma and fine linen kemis - finer than any noble-born child could afford. In the court, the nobility clamors for sumptuary laws, prohibiting commoners from parading in such finery.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30006B_NAME">
+            <Text>Money runs Aksum, not the carvings on stelae. Back the merchants.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30006B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30006C_NAME">
+            <Text>Aksum is nothing without its soul. Back the nobles.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30006C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30007A_STORYTITLE">
+            <Text>Hellenistic Descent</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30007A_COMPLETION">
+            <Text>The philosophers of Greece have their works translated, analyzed, elaborated upon, and often plagiarized. Greek words enter foreign vocabularies, Greek concepts are taken up as the foundations of thought in places far from Greek soil. But the thinkers remembered are thinkers from the past – present-day Greece remains an afterthought. Even as its past glories are remembered, its influence wanes.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30007B_NAME">
+            <Text>Greek thinkers continue to think. Greek ideas continue to develop. The Hellenistic world still lives.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30007B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30007C_NAME">
+            <Text>The ancient world of logios and hoplite is a distant land for present-day Greeks as well.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30007C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30008A_STORYTITLE">
+            <Text>Celestial Bureaucracy of the Seas</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30008A_COMPLETION">
+            <Text>Han expands outward into the world: not to explore and catalog newness, but to bring the world under a common rationality. A common set of standards, a universal listing of names and terms - these further scientific inquiry, but risk conflict with those who think differently.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30008B_NAME">
+            <Text>Standardization, metrics, centralization. This is the only way forward</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30008B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30008C_NAME">
+            <Text>Han must relax its terms to achieve its goals.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30008C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30009A_STORYTITLE">
+            <Text>Silt in the Baray</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30009A_COMPLETION">
+            <Text>Each year, the rains bring fresh life to the Khmer. Each year, the population drinks the reservoirs dry. One bad drought could spell disaster. The tasks of dredging old baray and cutting new, reinforced canals must be done, but they are hardly glorious jobs.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30009B_NAME">
+            <Text>No one’s name will be inscribed on stelae. No king’s face will grace a stupa. Workers will dig, and water will flow.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30009B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30009C_NAME">
+            <Text>Perhaps baray should adapt, too.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30009C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30010A_STORYTITLE">
+            <Text>The Chhatra</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30010A_COMPLETION">
+            <Text>In the Maurya street, one hears hundreds of languages; there are shrines to scores of gods; a thousand different styles of dress. But the umbrella of Maurya rule - the chhatra - can only extend so far, and the world now seems almost incomprehensibly vast. Bureaucrats balancing the demands of groups against groups develop headaches.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30010B_NAME">
+            <Text>Organize a hierarchy of authority.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30010B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30010C_NAME">
+            <Text>Expand the chhatra. All are Maurya.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30010C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30011A_STORYTITLE">
+            <Text>Distant Stars and Distant Suns</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30011A_COMPLETION">
+            <Text>Maya travelers have moved far from their former homeland, and have seen many strange sights. For instance, the length of day, the track of ‘K’iinich Ahau in the sky, and the rising of Kukulkan seem different when one is far from home. Maya settlements wonder what might it mean to live under different stars and different suns.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30011B_NAME">
+            <Text>It means different people and different rites. Bring forth the poet-priests.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30011B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30011C_NAME">
+            <Text>It means different futures and fortunes. Bring forth the mathematician-astrologers.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30011C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30012A_STORYTITLE">
+            <Text>Sacrifices</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30012A_COMPLETION">
+            <Text>When a noble of the Mississippians dies, they are buried with beads, weapons, and all the symbols of status – including scores of servants, strangled and laid in graves. As new technologies and connections make for more prosperous nobles, the size of these graves have increased – as have the numbers of furious commoners who have lost a relative to serve the nobles in the next world.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30012B_NAME">
+            <Text>Nobles need to be served in the next life as in this one. But perhaps one can sacrifice a name and title, not a body.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30012B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30012C_NAME">
+            <Text>Times change. So do the Mississippian noble privileges.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30012C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30013A_STORYTITLE">
+            <Text>The Widening Gyre</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30013A_COMPLETION">
+            <Text>Achamaenid rule is fractal – the power of the glorious center is repeated in miniature form on its fringes. But as the center grows, a problem arises: local rulers are caught between enacting their own shah-dom and petitioning for a role in the glorious court at {1_Capital}. Local rulers return after years in the capital to find lands that no longer recognize their authority. Assassinations become fashionable.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30013B_NAME">
+            <Text>Keep rule as it is – each lesser fire a reflection of the central fire. Persia will adapt, but remain Achamaenid.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30013B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30013C_NAME">
+            <Text>Such happenings purge the unworthy.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30013C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30044A_STORYTITLE">
+            <Text>The Mountain Men</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30044A_COMPLETION">
+            <Text>Just beyond the edges of America, there are strange figures that live beyond settled lands. They are called “mountain men,” though not all of them live in the mountains, and not all of them are men. But they are Americans who have decided that they will not be constrained by borders or convention.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30044B_NAME">
+            <Text>They might be a source of information on matters abroad.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30044B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30044C_NAME">
+            <Text>They might be a source of income (so long as customs agents do not ask questions).</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30044C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30047A_STORYTITLE">
+            <Text>Ganda Diplomacy</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30047A_COMPLETION">
+            <Text>Pride and prestige are the currency on which feudal kingdoms grow. Ganda have cultivated a reputation for courtesy and civility… so much that Ganda emissaries are allowed to travel wherever they see fit.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30047B_NAME">
+            <Text>Courtesy is a two-way street. Ganda emissaries are worthy of trust.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30047B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30047C_NAME">
+            <Text>Ganda wanderers can also scout for new opportunities. In their off-hours, of course.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30047C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30048A_STORYTITLE">
+            <Text>Nobility of Merit</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30048A_COMPLETION">
+            <Text>The maior palatii - the chief steward - of {1_Capital} has been too generous. Nobility have the right to hand out titles as they see fit, but upon naming his personal chef a barony (and seeing the cook parade about in noble colors), people have begun to talk.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30048B_NAME">
+            <Text>Nobility should be tied to land, not favor.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30048B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30048C_NAME">
+            <Text>Blue looks good on him.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30048C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30075A_STORYTITLE">
+            <Text>Centralization and Flexibility</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30075A_COMPLETION">
+            <Text>The messenger rides as swiftly as he can carrying orders: provincial engineers and construction crews are needed to fortify embankments. Upon arriving, though, everyone has gone: the local daimyo already issued orders.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30075B_NAME">
+            <Text>This is the kind of flexibility Meiji needs; local leaders know best.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30075B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30075C_NAME">
+            <Text>The Meiji center holds the larger picture, and can act with greater foresight than some local lord.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30075C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30076A_STORYTITLE">
+            <Text>Los Cabildos</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30076A_COMPLETION">
+            <Text>A Mexican municipal organization - a calbido - has attracted attention: all may serve in high positions regardless of their birth status. Foreigners, indigenous, and even former servants vie for high office on the basis of their words and deeds. Not all are pleased.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30076B_NAME">
+            <Text>Mexican rule should be standardized.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30076B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30076C_NAME">
+            <Text>Let them have their experiment.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30076C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30077A_STORYTITLE">
+            <Text>The Goat Army</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30077A_COMPLETION">
+            <Text>Farmers’ taxes are paid as a share of whatever they have produced. But this year’s yield has just been awkward: goats, goats, and more goats, and the empire needed iron.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30077B_NAME">
+            <Text>This sounds like a problem of distribution. Get those goats where they can be of use.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30077B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30077C_NAME">
+            <Text>Reform taxes - all taxes are to be paid in silver. Please, no more goats.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30077C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30078A_STORYTITLE">
+            <Text>Parzival and Sigfried</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30078A_COMPLETION">
+            <Text>If there is one hero that Prussians love to hear about, it is the knight. Two stories circulate, seemingly endlessly: the pious and chivalric Parzival, who quests for holiness and flees sin; and Sigfried and the winning of a dragon’s hoard.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30078B_NAME">
+            <Text>Commission an illustrated Parzival tale.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30078B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30078C_NAME">
+            <Text>That dragon sounds like it would make for a good illustration.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30078C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30079A_STORYTITLE">
+            <Text>Empire of Integration</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30079A_COMPLETION">
+            <Text>Qing society is a carefully orchestrated structure - cohong govern trade, banners govern war. When a new society is conquered, it is not repressed, but brought within this system. Provided that the newcomers know their place.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30079B_NAME">
+            <Text>The cohong are key here to ensure that goods and money circulate.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30079B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30079C_NAME">
+            <Text>The banners are key here to ensure peace.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30079C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30080A_STORYTITLE">
+            <Text>Lechebniki</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30080A_COMPLETION">
+            <Text>The herbalist’s donkey gives a grunt of annoyance as the herbalist loads her lechebniki - her books of herb-lore - onto its back. The books are heavy, yes, but they are valuable not only for the hours of work put into inscribing them, but also for their potential.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30080B_NAME">
+            <Text>Supplement these traveling collections with stories of the saints.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30080B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30080C_NAME">
+            <Text>Perhaps she should have a set place where she might practice her art.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30080C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30081A_STORYTITLE">
+            <Text>The Mountain People</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30081A_COMPLETION">
+            <Text>The dwellers in the hills and mountains have always been just outside of Siamese society. But their people are not strangers: silver and cowrie-adorned women carry forest goods to market before dawn each morning. Now, their fierce, tiger-hunting chief seeks an agreement of peace between the mountain people and the Siamese.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30081B_NAME">
+            <Text>Sign it on palm-leaf, with a stylus. Like civilized people do.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30081B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30081C_NAME">
+            <Text>Break a buffalo skull in two, that each side might keep a horn to remember the promise, as his people do.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30081C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10184A_STORYTITLE">
+            <Text>Dr Rizal and the {1_SUBJECT_CIVILIZATION_ADJ} People</Text>
+        </Row>
+        <Row Tag="LOC_10184A_COMPLETION">
+            <Text>After extensive travel, Dr Rizal seeks a quiet moment to himself. He reflects on all he has observed in {1_SUBJECT_CIVILIZATION_ADJ} lands, opening his notebook to a blank page. What he writes, he will remember of this place for all time.</Text>
+        </Row>
+        <Row Tag="LOC_10184B_NAME">
+            <Text>Such fervent beliefs.</Text>
+        </Row>
+        <Row Tag="LOC_10184B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10184C_NAME">
+            <Text>What charismatic leadership.</Text>
+        </Row>
+        <Row Tag="LOC_10184C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10184D_NAME">
+            <Text>So much wealth.</Text>
+        </Row>
+        <Row Tag="LOC_10184D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10184E_NAME">
+            <Text>How great the land's potential.</Text>
+        </Row>
+        <Row Tag="LOC_10184E_DESCRIPTION">
+            <Text>{1_reward} in {2_capital}.</Text>
+        </Row>
+        <Row Tag="LOC_10184F_NAME">
+            <Text>How imposing their armies.</Text>
+        </Row>
+        <Row Tag="LOC_10184F_DESCRIPTION">
+            <Text>{1_reward} on Swordsmen.</Text>
+        </Row>
+        <Row Tag="LOC_10184G_NAME">
+            <Text>What wondrous inventions.</Text>
+        </Row>
+        <Row Tag="LOC_10184G_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

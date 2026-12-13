@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LEADER_TOYOTOMI_HIDEYOSHI_NAME">
+			<Text>Toyotomi Hideyoshi</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_TOYOTOMI_HIDEYOSHI_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] deal [b][icon:DAMAGED] Double Damage[/b] attacking opposing Units but all of your Units take [icon:DAMAGED] Double Damage when defending. Your Units [b][icon:Action_Heal] Heal[/b] an additional 5 HP, this is doubled if on a [b][icon:YIELD_CULTURE] Culture [/b][TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP] or [B][icon:WONDER] Wonder[/B]. [b]+25% [icon:YIELD_PRODUCTION] Production[/b] towards [b][icon:YIELD_CULTURE] Culture Buildings[/b]. This is [b]doubled[/b] in [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Captured Cities[/TIP] from any Age. </Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_TOYOTOMI_HIDEYOSHI_ABILITY_NAME">
+			<Text>Great Unifier</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_TOYOTOMI_HIDEYOSHI_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] deal [b][icon:DAMAGED] Double Damage[/b] attacking opposing Units but all of your Units take [b][icon:DAMAGED] Double Damage[/b] when defending.[LI]Your Units [b][icon:Action_Heal] Heal[/b] an additional 5 HP, this is doubled if on a [b][icon:YIELD_CULTURE] Culture [/b][TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP] or [B][icon:WONDER] Wonder[/B]. [LI][b]+25% [icon:YIELD_PRODUCTION] Production[/b] towards [b][icon:YIELD_CULTURE] Culture Buildings[/b]. This is [b]doubled[/b] in [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Captured Cities[/TIP] from any Age.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_TOYOTOMI_HIDEYOSHI_NAME">
+			<Text>Kampaku</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_TOYOTOMI_HIDEYOSHI_DESC">
+			<Text>Likes Leaders with the most [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] and [icon:YIELD_CULTURE] Culture. Dislikes the Leader with the fewest Land Units or least [icon:YIELD_CULTURE] Culture.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_TOYOTOMI_HIDEYOSHI_DESC_LIKES">
+			<Text>Toyotomi Hideyoshi likes Leaders with the most [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] and [icon:YIELD_CULTURE] Culture</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_TOYOTOMI_HIDEYOSHI_DESC_DISLIKES">
+			<Text>Toyotomi Hideyoshi dislikes the Leader with the fewest Land Units or least [icon:YIELD_CULTURE] Culture.</Text>
+		</Row>
+	</EnglishText>
+</Database>

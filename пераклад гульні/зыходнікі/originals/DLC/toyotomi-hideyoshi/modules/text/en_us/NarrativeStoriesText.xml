@@ -1,0 +1,509 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_LEADER_CHAIN_1310A_STORYTITLE">
+            <Text>Go Master Nikkai</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310A_COMPLETION">
+            <Text>Toyotomi Hideyoshi sits across the go table from the monk, a legendary master. One by one, click by clack, the stones fall across the board. When the game is done, Toyotomi is defeated. Again.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310B_STORYTITLE">
+            <Text>Go Master Nikkai</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310B_NAME">
+            <Text>Focus on mass construction – the perception of strength is strength.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310B_COMPLETION">
+            <Text>What is significant about the construction of a wonder? It is not the artistry, the skill of the craftspeople, the aesthetic of the final form. No – it is the determined effort, the organization and sense of purpose that led to this. The same dedication that led masons to lay bricks with regular precision could lead archers to aim and soldiers to strike.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310B_IMPERATIVE">
+            <Text>Found a Settlement within 5 tiles of another Player's Settlement's City-Center.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310C_STORYTITLE">
+            <Text>Go Master Nikkai</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310C_NAME">
+            <Text>Focus on aggression – boldness is strength.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310C_COMPLETION">
+            <Text>A messenger unfurls the battle map atop Toyotomi’s go board. Toyotomi surveys his troop positions, and the enemy defenses. “Atari,” he mutters, pleased.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310C_IMPERATIVE">
+            <Text>Build a Wonder.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310D_NAME">
+            <Text>Toyotomi takes his sword and neatly slices the board in two. Game over.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1310D_DESCRIPTION">
+            <Text>{1_reward} in {2_capital}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311A_STORYTITLE">
+            <Text>The Conquest of Culture</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311A_COMPLETION">
+            <Text>The theater performance begins. A crash and laughter as Hyottoko puts his foot in a pail and falls face-first. A blur of motion and color as jugglers obscure the scene. A blare of festive music. The audience is enthralled. Toyotomi is not. It is all rather shallow.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311B_STORYTITLE">
+            <Text>The Conquest of Culture</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311B_NAME">
+            <Text>Seek out something with more substance.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311B_COMPLETION">
+            <Text>A new art form, Noh, takes shape, under Toyotomi’s patronage. It embraces the weird, the strange, the otherworldly – the sublime.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311B_IMPERATIVE">
+            <Text>Have a Wonder in 3 different Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311C_NAME">
+            <Text>But the masses seem to like it.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1311C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312A_STORYTITLE">
+            <Text>Against the Tide</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312A_COMPLETION">
+            <Text>Toyotomi sits in the military camp, watching soldiers come and go, without saying a word. He raises a finger to silence any questions, and goes back to watching. People – even soldiers at war – do not see the world as it is. Rather, they see things as they expect to see them. As such, they are predictable.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312B_STORYTITLE">
+            <Text>Against the Tide</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312B_NAME">
+            <Text>Victory, then, comes from breaking the pattern.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312B_COMPLETION">
+            <Text>Soldiers unprepared are not soldiers; they are men. And then they are corpses.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312B_IMPERATIVE">
+            <Text>Defeat 3 Units in a single Turn.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312C_NAME">
+            <Text>Search the ancient archives for insights.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1312C_DESCRIPTION">
+            <Text>+1 [icon:YIELD_CULTURE] Culture on all Great Works.</Text>
+        </Row>
+        <Row Tag="LOC_10164A_STORYTITLE">
+            <Text>Noh Exit</Text>
+        </Row>
+        <Row Tag="LOC_10164A_COMPLETION">
+            <Text>Slow percussion. Strangely drawn-out sung dialogue. Masks. The Noh theater is in session. Toyotomi sits rapt, transported by its otherworldly aesthetic. Next to him, a high-ranking minister snores softly.</Text>
+        </Row>
+        <Row Tag="LOC_10164B_NAME">
+            <Text>More appreciation is needed.</Text>
+        </Row>
+        <Row Tag="LOC_10164B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10164C_NAME">
+            <Text>Perhaps the commoners would like something more… common.</Text>
+        </Row>
+        <Row Tag="LOC_10164C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10164D_NAME">
+            <Text>More! Fund the theaters! Write new performances!</Text>
+        </Row>
+        <Row Tag="LOC_10164D_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10167A_STORYTITLE">
+            <Text>The Theater of War</Text>
+        </Row>
+        <Row Tag="LOC_10167A_COMPLETION">
+            <Text>Diplomats for Toyotomi have great hopes for his alliance with Friedrich the Great – each man is a military master, and each professes a great love for theater. But, too, there is difference: the refined and nobly-born Friedrich, and the self-made warrior Hideyoshi. The court waits as Hideyoshi’s eyes scan Friedrich’s latest letter.</Text>
+        </Row>
+        <Row Tag="LOC_10167B_NAME">
+            <Text>“Baka!” Hideyoshi exclaims as he tosses the letter aside.</Text>
+        </Row>
+        <Row Tag="LOC_10167B_DESCRIPTION">
+            <Text>When you start an Endeavor with Friedrich, Oblique, +5 Relationship.</Text>
+        </Row>
+        <Row Tag="LOC_10167C_NAME">
+            <Text>“Omoshiroi!” Hideyoshi smiles as he carefully folds the letter.</Text>
+        </Row>
+        <Row Tag="LOC_10167C_DESCRIPTION">
+            <Text>When you start a Sanction with Friedrich, Oblique, -5 Relationship.</Text>
+        </Row>
+        <Row Tag="LOC_10167_ALTA_STORYTITLE">
+            <Text>The Theater of War</Text>
+        </Row>
+        <Row Tag="LOC_10167_ALTA_COMPLETION">
+            <Text>Diplomats for Toyotomi have great hopes for his alliance with Friedrich the Great – each man is a military master, and each professes a great love for theater. But, too, there is difference: the refined and nobly-born Friedrich, and the self-made warrior Hideyoshi. The court waits as Hideyoshi’s eyes scan Friedrich’s latest letter.</Text>
+        </Row>
+        <Row Tag="LOC_10167_ALTB_NAME">
+            <Text>“Baka!” Hideyoshi exclaims as he tosses the letter aside.</Text>
+        </Row>
+        <Row Tag="LOC_10167_ALTB_DESCRIPTION">
+            <Text>When you start an Endeavor with Friedrich, Baroque, +5 Relationship.</Text>
+        </Row>
+        <Row Tag="LOC_10167_ALTC_NAME">
+            <Text>“Omoshiroi!” Hideyoshi smiles as he carefully folds the letter.</Text>
+        </Row>
+        <Row Tag="LOC_10167_ALTC_DESCRIPTION">
+            <Text>When you start a Sanction with Friedrich, Baroque, -5 Relationship.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1313A_STORYTITLE">
+            <Text>The Dance</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1313A_COMPLETION">
+            <Text>Toyotomi watches his soldiers spar. Each moves with the other, a blend of apprehension, waiting, evaluation, and movement. They are, he thinks, dancing more than fighting.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1313B_NAME">
+            <Text>Drama is war.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1313B_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1313C_NAME">
+            <Text>War is drama.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1313C_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314A_STORYTITLE">
+            <Text>The War of Drama, the Drama of War</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314A_COMPLETION">
+            <Text>To conquer, one needs to do more than seize strategic fortresses or establish lines of control. Ways of thought, of imagination, of dreaming can also be conquered. Toyotomi muses on how to wage war with minds as well as bodies.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314B_STORYTITLE">
+            <Text>The War of Drama, the Drama of War</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314B_NAME">
+            <Text>The first step is to remove the enemy’s resources.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314B_COMPLETION">
+            <Text>A people, lacking a cultural output, may better welcome foreign rule.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314B_IMPERATIVE">
+            <Text>Pillage a Kiln, Pavilion, Unique Building, or Unique Improvement.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314C_NAME">
+            <Text>The first step is to improve our own imaginations.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1314C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1315A_STORYTITLE">
+            <Text>Props Department</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1315A_COMPLETION">
+            <Text>Securing supplies for the theater is constantly a struggle in wartime. Nonethless, Toyotomi’s theater is always the best arrayed. The important things matter.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1315B_STORYTITLE">
+            <Text>Props Department</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1315B_NAME">
+            <Text>The theater will shimmer.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1315B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1315B_COMPLETION">
+            <Text>Fire flickers on stone lamps; its reflection shimmers on dancers’ costumes. Watching the theater, Toyotomi thinks on cities he has seen burning.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1315B_IMPERATIVE">
+            <Text>Improve 3 more Resources in Distant Lands.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316A_STORYTITLE">
+            <Text>The Sheathed Blade</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316A_COMPLETION">
+            <Text>Toyotomi reviews his troops – too few, especially considering the threat that lies beyond his borders. But the opportune time may not wait for him to be prepared. Perhaps strategy and sheer boldness will overcome numbers.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316B_STORYTITLE">
+            <Text>The Sheathed Blade</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316B_NAME">
+            <Text>Seize the moment.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316B_COMPLETION">
+            <Text>The blade is unsheathed. Strike!</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316B_IMPERATIVE">
+            <Text>Declare a Surprise War within {1_turn_timer}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316C_NAME">
+            <Text>Build up forces first.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1316C_DESCRIPTION">
+            <Text>{1_reward} Infantry Units.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1317A_STORYTITLE">
+            <Text>Imjin Revisited</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1317A_COMPLETION">
+            <Text>Toyotomi’s overseas adventures have been successful. His ships cross the ocean and – for the most part – reach their destinations. This time.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1317B_STORYTITLE">
+            <Text>Imjin Revisited</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1317B_NAME">
+            <Text>Now, make these cities shine.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1317B_DESCRIPTION">
+            <Text>Army Commander with Infantry, Ranged, Cavalry, and Siege Unit.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1317B_COMPLETION">
+            <Text>Each conquest is a mirror of the glory of Toyotomi’s capital. A dim mirror, but with the shadow of an image of beauty.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1317B_IMPERATIVE">
+            <Text>Build a Wonder in a Settlement Captured this Age in Distant Lands.</Text>
+        </Row>
+        <Row Tag="LOC_10160A_STORYTITLE">
+            <Text>Red Streets</Text>
+        </Row>
+        <Row Tag="LOC_10160A_COMPLETION">
+            <Text>{1_CIVILIZATION_ADJ} society is an armed society. Carrying a weapon is a marker of status, especially for veterans. When tempers flare, swords are unsheathed, and disagreements become murders. Or, Hideyoshi thinks, they may become revolutions.</Text>
+        </Row>
+        <Row Tag="LOC_10160B_NAME">
+            <Text>Let them keep the swords. An armed society needs less training.</Text>
+        </Row>
+        <Row Tag="LOC_10160B_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10160C_NAME">
+            <Text>Collect the population’s swords.</Text>
+        </Row>
+        <Row Tag="LOC_10160C_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10161A_STORYTITLE">
+            <Text>Katanagari</Text>
+        </Row>
+        <Row Tag="LOC_10161A_COMPLETION">
+            <Text>The katanagari begins: the sword-hunt. Farmers’ houses are ransacked, granaries searched, and piles upon piles of blades accumulate. Thus far, the noble families have been successful in bribing, pleading, or challenging their way out of the hunt, but they, especially, might pose a threat to Hideyoshi.</Text>
+        </Row>
+        <Row Tag="LOC_10161B_NAME">
+            <Text>Nobles can bear swords. Commoners cannot. That is the edict.</Text>
+        </Row>
+        <Row Tag="LOC_10161B_DESCRIPTION">
+            <Text>{1_reward} to all Commanders.</Text>
+        </Row>
+        <Row Tag="LOC_10161C_NAME">
+            <Text>The nobles had better sharpen their tongues instead. Grab their swords.</Text>
+        </Row>
+        <Row Tag="LOC_10161C_DESCRIPTION">
+            <Text>{1_reward} in Cities.</Text>
+        </Row>
+        <Row Tag="LOC_10162A_STORYTITLE">
+            <Text>Twenty-Six Holy Men</Text>
+        </Row>
+        <Row Tag="LOC_10162A_COMPLETION">
+            <Text>Toyotomi looks over the foreign missionaries, his gaze flickering from one face to the other. They claim a mission of peace and love and say that they follow no authority but the divine. But words of peace can hide daggers as well as the sleeve of a kamishimo. What master do they really serve?</Text>
+        </Row>
+        <Row Tag="LOC_10162B_NAME">
+            <Text>They are who they say they are.</Text>
+        </Row>
+        <Row Tag="LOC_10162B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10162C_NAME">
+            <Text>They seek to undermine Toyotomi’s rule.</Text>
+        </Row>
+        <Row Tag="LOC_10162C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10163A_STORYTITLE">
+            <Text>Twenty-Six Martyrs</Text>
+        </Row>
+        <Row Tag="LOC_10163A_COMPLETION">
+            <Text>The missionaries have been sent to confer with their purported master – in heaven. This will cause a diplomatic incident. But within the palace, Toyotomi Hideyoshi sleeps securely. But his diplomats wonder what to tell the foreign powers.</Text>
+        </Row>
+        <Row Tag="LOC_10163B_NAME">
+            <Text>Blame bandits.</Text>
+        </Row>
+        <Row Tag="LOC_10163B_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10163C_NAME">
+            <Text>Say nothing.</Text>
+        </Row>
+        <Row Tag="LOC_10163C_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10169A_STORYTITLE">
+            <Text>Hard and Soft Power</Text>
+        </Row>
+        <Row Tag="LOC_10169A_COMPLETION">
+            <Text>Toyotomi’s ambition has cost him – outside of his lands, he is thought of as best as a ruthless opportunist, at worst, a tyrant. But these are stories, and like stories, they can be written, revised, and acted anew. Toyotomi sets brush to paper – he will author the story of his own life. He writes…</Text>
+        </Row>
+        <Row Tag="LOC_10169B_NAME">
+            <Text>His struggles as Hiyoshimaru, the peasant.</Text>
+        </Row>
+        <Row Tag="LOC_10169B_DESCRIPTION">
+            <Text>{1_reward} on Culture Buildings.</Text>
+        </Row>
+        <Row Tag="LOC_10169C_NAME">
+            <Text>His conquests in battle, as kanpaku.</Text>
+        </Row>
+        <Row Tag="LOC_10169C_DESCRIPTION">
+            <Text>{1_reward} on Culture Buildings.</Text>
+        </Row>
+        <Row Tag="LOC_10170A_STORYTITLE">
+            <Text>The Swift Blade</Text>
+        </Row>
+        <Row Tag="LOC_10170A_COMPLETION">
+            <Text>More deadly than arbalests and arquebuses is fear. As the clash of weapons rises, the enemy collapses – Hideyoshi’s boldness has become in itself a weapon.</Text>
+        </Row>
+        <Row Tag="LOC_10170B_NAME">
+            <Text>Like an avalanche, fear builds upon fear.</Text>
+        </Row>
+        <Row Tag="LOC_10170B_DESCRIPTION">
+            <Text>{1_reward} on Infantry Units.</Text>
+        </Row>
+        <Row Tag="LOC_10170C_NAME">
+            <Text>Some caution is needed.</Text>
+        </Row>
+        <Row Tag="LOC_10170C_DESCRIPTION">
+            <Text>{1_reward} on Infantry Units.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318A_STORYTITLE">
+            <Text>Political Kabuki</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318A_COMPLETION">
+            <Text>“If you do not sing, I will convince you.” So goes the popular anecdote about Toyotomi’s rule – with persuasion or coercion, he will get his way. But there are still those who are not convinced.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318B_STORYTITLE">
+            <Text>Political Kabuki</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318B_NAME">
+            <Text>Make an example – all will sing for Toyotomi.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318B_DESCRIPTION">
+            <Text>{1_child_reward}</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318B_COMPLETION">
+            <Text>The actors sing. They smile. They dance. Soldiers march in the street.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318B_IMPERATIVE">
+            <Text>Build 3 Wonders in Settlements Captured this Age.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318C_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318D_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1318D_DESCRIPTION">
+            <Text>{1_reward} and enter a Celebration.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319A_STORYTITLE">
+            <Text>The Darkened Sky</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319A_COMPLETION">
+            <Text>Toyotomi has never fled from the possibilities of a new age. Now, the world is broken and made anew each passing year. He has learned to conquer the land and sea – he casts his gaze skyward.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319B_STORYTITLE">
+            <Text>The Darkened Sky</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319B_NAME">
+            <Text>The sword is intimate. But bombs are more effective.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319B_DESCRIPTION">
+            <Text>{1_child_reward}</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319B_COMPLETION">
+            <Text>As Toyotomi’s bombers lift off from the airfield, he realizes: this is the new face of war. He grips the radio receiver as his fingers ache for the katana. He speaks commands to level cities into a telephone; his throat wants to shout orders across the battlefield.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319B_IMPERATIVE">
+            <Text>Have 10 Bombers and/or Heavy Bombers.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319C_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319D_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1319D_DESCRIPTION">
+            <Text>{1_reward} and enter a Celebration.</Text>
+        </Row>
+        <Row Tag="LOC_10166A_STORYTITLE">
+            <Text>Culture and Conquest</Text>
+        </Row>
+        <Row Tag="LOC_10166A_COMPLETION">
+            <Text>The Noh actor wears a mask like the soldier wears a helmet: each seeks to overpower, each seeks to impose their own reality upon a resistant world. Toyotomi is as at home in the theater as he is on the battlefield. Theaters in cities Toyotomi has conquered compete to honor his legacy.</Text>
+        </Row>
+        <Row Tag="LOC_10166B_NAME">
+            <Text>They will show the richness gained in conquest.</Text>
+        </Row>
+        <Row Tag="LOC_10166B_DESCRIPTION">
+            <Text>+1 Resource Slot in Settlements with an Opera House and which were Captured this Age.</Text>
+        </Row>
+        <Row Tag="LOC_10166C_NAME">
+            <Text>They will be places where foreign ways are better understood.</Text>
+        </Row>
+        <Row Tag="LOC_10166C_DESCRIPTION">
+            <Text>{1_reward} in Settlements Captured this Age.</Text>
+        </Row>
+        <Row Tag="LOC_10168A_STORYTITLE">
+            <Text>Kanpaku</Text>
+        </Row>
+        <Row Tag="LOC_10168A_COMPLETION">
+            <Text>Like the moon, Japan waxes and wanes, but remains a constant force: the inward pull of Heian, the chaotic frenzy of Sengoku, and now the Meiji rush towards the future. Over all of it, Hideyoshi’s vision. His quest…</Text>
+        </Row>
+        <Row Tag="LOC_10168B_NAME">
+            <Text>For military supremacy.</Text>
+        </Row>
+        <Row Tag="LOC_10168B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10168C_NAME">
+            <Text>For truth and beauty.</Text>
+        </Row>
+        <Row Tag="LOC_10168C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10168D_NAME">
+            <Text>For peace.</Text>
+        </Row>
+        <Row Tag="LOC_10168D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10186A_STORYTITLE">
+            <Text>Himiko and Hideyoshi Go to Himeji</Text>
+        </Row>
+        <Row Tag="LOC_10186A_COMPLETION">
+            <Text>The courtyard of Himeji castle hosts a matsuri each new year: colorful umbrellas splashing the white castle walls with yellows, reds, greens and blues. In the center are carts full of food: onigiri stuffed with radish, steaming bowls of fried-tofu soba, dango dumplings roasting on skewers. This year, Toyotomi has brought his ally, Himiko.</Text>
+        </Row>
+        <Row Tag="LOC_10186B_NAME">
+            <Text>Let Himiko take charge of the matsuri food vendors.</Text>
+        </Row>
+        <Row Tag="LOC_10186B_DESCRIPTION">
+            <Text>{1_reward} on Food Buildings.</Text>
+        </Row>
+        <Row Tag="LOC_10186C_NAME">
+            <Text>Let Himiko take charge of the matsuri amusements.</Text>
+        </Row>
+        <Row Tag="LOC_10186C_DESCRIPTION">
+            <Text>{1_reward} on Happiness Buildings.</Text>
+        </Row>
+    </EnglishText>
+</Database>

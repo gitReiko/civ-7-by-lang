@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Adjectives-->
+		<Row Tag="LOC_CIVILIZATION_AMSTERDAM_ADJECTIVE">
+			<Text>City-Stater</Text>
+		</Row>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_AKSUM_ABILITY_NAME">
+			<Text>Kingdom of Natural Wealth</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_AKSUM_DESCRIPTION">
+			<Text>+3 [icon:YIELD_GOLD] Gold on [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast. +1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Limit with other Civilizations, and all Civilizations have +1 [icon:TRADE_ROUTE] Trade Route Limit with you. [icon:TRADE_ROUTE] Trade Routes to or from your Settlements have unlimited [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]Range[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_AKSUM_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+3 [icon:YIELD_GOLD] Gold on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast.[LI]+1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Limit with other Civilizations, and all Civilizations have +1 [icon:TRADE_ROUTE] Trade Route Limit with you.[LI][icon:TRADE_ROUTE] Trade Routes to or from your Settlements have unlimited [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]Range[/TIP].[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing the Great Stele.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_AKSUM_ABILITY_EX_DESCRIPTION">
+		<Text>[BLIST][LI]+3 [icon:YIELD_GOLD] Gold on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast.[LI]+1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Limit with other Civilizations, and all Civilizations have +1 [icon:TRADE_ROUTE] Trade Route Limit with you.[LI][icon:TRADE_ROUTE] Trade Routes to or from your Settlements have unlimited [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]Range[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_AKSUM_ABILITY_MO_DESCRIPTION">
+		<Text>[BLIST][LI]+4 [icon:YIELD_GOLD] Gold on [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast.[LI]+1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Limit with other Civilizations, and all Civilizations have +1 [icon:TRADE_ROUTE] Trade Route Limit with you.[LI][icon:TRADE_ROUTE] Trade Routes to or from your Settlements have unlimited [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]Range[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_AKSUM_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Aksum's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_EGYPT_ABILITY_NAME">
+			<Text>Gifts of Osiris</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_EGYPT_DESCRIPTION">
+			<Text>+2 [icon:YIELD_PRODUCTION] Production on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP]. Minor Rivers do not end  Unit [icon:Action_Move] Movement . </Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_EGYPT_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_PRODUCTION] Production on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].[LI][B]Minor Rivers[/B] do not end [B]Unit [icon:Action_Move] Movement[/B].[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing the Pyramids.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_EGYPT_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_PRODUCTION] Production on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].[LI][B]Minor Rivers[/B] do not end [B]Unit [icon:Action_Move] Movement[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_EGYPT_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_PRODUCTION] Production on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].[LI][B]Minor Rivers[/B] do not end [B]Unit [icon:Action_Move] Movement[/B].[LI]+1 [icon:CULTURE_VP]  [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] from [B][icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].[/B][/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_EGYPT_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Egypt's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_GREECE_ABILITY_NAME">
+			<Text>Demokratia</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_GREECE_DESCRIPTION">
+			<Text>+3 [icon:YIELD_DIPLOMACY] Influence on the Palace. +2 [icon:YIELD_CULTURE] Culture for active [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP], [icon:SANCTIONS] [TIP:LOC_PEDIA_CONCEPTS_SANCTION_TOOLTIP]Sanctions[/TIP], and [icon:PROJECT] [TIP:LOC_PEDIA_CONCEPTS_DIPLOMATIC_PROJECTS_TOOLTIP]Diplomatic Projects[/TIP] you started or supported. +3 [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_GREECE_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+3 [icon:YIELD_DIPLOMACY] Influence[/B] on the [B]Palace[/B].[LI][B]+2 [icon:YIELD_CULTURE] Culture[/B] for active [icon:ENDEAVOR] [B][TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP][/B], [icon:SANCTIONS] [B][TIP:LOC_PEDIA_CONCEPTS_SANCTION_TOOLTIP]Sanctions[/TIP][/B], and [icon:PROJECT] [B][TIP:LOC_PEDIA_CONCEPTS_DIPLOMATIC_PROJECTS_TOOLTIP]Diplomatic Projects[/TIP][/B] you started or supported.[LI]+3 [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.[LI][B]+30% [icon:YIELD_PRODUCTION] Production [/B]towards constructing the [B]Oracle[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_GREECE_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+4 [icon:YIELD_DIPLOMACY] Influence[/B] on the [B]Palace[/B].[LI][B]+2 [icon:YIELD_CULTURE] Culture[/B] for active [icon:ENDEAVOR] [B][TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP][/B], [icon:SANCTIONS] [B][TIP:LOC_PEDIA_CONCEPTS_SANCTION_TOOLTIP]Sanctions[/TIP][/B], [icon:PROJECT] [B][TIP:LOC_PEDIA_CONCEPTS_DIPLOMATIC_PROJECTS_TOOLTIP]Diplomatic Projects[/TIP][/B], and [icon:ESPIONAGE] [B][TIP:LOC_PEDIA_CONCEPTS_ESPIONAGE_TOOLTIP]Espionage[/TIP] Actions[/B] you started or supported.[LI]+3 [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_GREECE_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+5 [icon:YIELD_DIPLOMACY] Influence[/B] on the [B]Palace[/B].[LI][B]+3 [icon:YIELD_CULTURE] Culture[/B] for active [icon:ENDEAVOR] [B][TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP][/B], [icon:SANCTIONS] [B][TIP:LOC_PEDIA_CONCEPTS_SANCTION_TOOLTIP]Sanctions[/TIP][/B], [icon:PROJECT] [B][TIP:LOC_PEDIA_CONCEPTS_DIPLOMATIC_PROJECTS_TOOLTIP]Diplomatic Projects[/TIP][/B], and [icon:ESPIONAGE] [B][TIP:LOC_PEDIA_CONCEPTS_ESPIONAGE_TOOLTIP]Espionage[/TIP] Actions[/B] you started or supported.[LI]+3 [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] for every [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_GREECE_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Greece's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAN_ABILITY_NAME">
+			<Text>Nine Provinces</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_HAN_DESCRIPTION">
+			<Text>The [icon:NOTIFICATION_SELECT_CAPITAL] Capital and new [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] gain an additional [icon:YIELD_POPULATION] Population with their first growth event.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAN_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]The [icon:NOTIFICATION_SELECT_CAPITAL] Capital[/B] gains [B]a [icon:YIELD_POPULATION] Population[/B] when it completes [B][icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B].[LI][B]The [icon:NOTIFICATION_SELECT_CAPITAL] Capital[/B] and new [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] gain an [B]additional [icon:YIELD_POPULATION] Population[/B] with their first growth event.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B]Weiyang Palace[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAN_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP][/B] gain [B]a [icon:YIELD_POPULATION] Population[/B] when they complete [B][icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B].[LI]New [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] gain an [B]additional [icon:YIELD_POPULATION] Population[/B] with their first growth event.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAN_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]All [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP][/B] gain [B]a [icon:YIELD_POPULATION] Population[/B] when they complete [B][icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B].[LI]New [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] gain an [B]additional [icon:YIELD_POPULATION] Population[/B] with their first growth event.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_HAN_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Han's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_KHMER_ABILITY_NAME">
+			<Text>Ksekam Chamnon</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_KHMER_DESCRIPTION">
+			<Text>[icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on Rivers do not remove the natural yield of the tile.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_KHMER_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B][TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP][/B] on [B][TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]Rivers[/TIP][/B] do not remove the natural yield of the tile.[LI][B]+50% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP][/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP][/B], but [B]-5 [icon:YIELD_HAPPINESS] Happiness[/B] for [B]every other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP][/B].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B]Angkor Wat[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_KHMER_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B][TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP][/B] on [B][TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]Rivers[/TIP][/B] do not remove the natural yield of the tile.[LI][B]+50% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP][/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP][/B], but [B]-10 [icon:YIELD_HAPPINESS] Happiness[/B] for [B]every other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP][/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_KHMER_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B][TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP][/B] on [B][TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]Rivers[/TIP][/B] do not remove the natural yield of the tile.[LI][B]+50% [icon:GROWTH_RATE] [TIP:LOC_PEDIA_CONCEPTS_GROWTH_RATE_TOOLTIP]Growth Rate[/TIP][/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP][/B], but [B]-15 [icon:YIELD_HAPPINESS] Happiness[/B] for [B]every other [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP][/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_KHMER_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Khmer's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAURYA_ABILITY_NAME">
+			<Text>Dhamma Thambhā</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MAURYA_DESCRIPTION">
+			<Text>+2 [icon:YIELD_HAPPINESS] Happiness on [icon:YIELD_HAPPINESS] Happiness, [icon:MILITARY] Military, and [icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP]. Land Units are fully [icon:Action_Heal] Healed when you enter a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAURYA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_HAPPINESS] Happiness on [icon:YIELD_HAPPINESS] Happiness, [icon:MILITARY] Military, and [icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP].[LI]Land Units are fully [icon:Action_Heal] Healed when you enter a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Sanchi Stupa.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAURYA_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [icon:YIELD_HAPPINESS] Happiness on [icon:YIELD_HAPPINESS] Happiness, [icon:MILITARY] Military, and [icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP].[LI]Land Units are fully [icon:Action_Heal] Healed when you enter a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAURYA_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]+3 [icon:YIELD_HAPPINESS] Happiness on [icon:YIELD_HAPPINESS] Happiness, [icon:MILITARY] Military, and [icon:YIELD_SCIENCE] Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP].[LI]Land Units are fully [icon:Action_Heal] Healed when you enter a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MAURYA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Maurya's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAYA_ABILITY_NAME">
+			<Text>Skies of Itzamna</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MAYA_DESCRIPTION">
+			<Text>After researching a [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP], gain [icon:YIELD_CULTURE] Culture equal to 10% of its cost. After studying a [icon:RADIAL_CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 10% of its cost.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAYA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]After researching a [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP], gain [icon:YIELD_CULTURE] Culture equal to 10% of its cost.[LI]After studying a [icon:RADIAL_CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 10% of its cost.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Mundo Perdido.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAYA_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]After researching a [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP], gain [icon:YIELD_CULTURE] Culture equal to 10% of its cost.[LI]After studying a [icon:RADIAL_CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 10% of its cost.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAYA_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]After researching a [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]Technology[/TIP], gain [icon:YIELD_CULTURE] Culture equal to 10% of its cost.[LI]After studying a [icon:RADIAL_CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 10% of its cost.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MAYA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Maya's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MISSISSIPPIAN_ABILITY_NAME">
+			<Text>Goose Societies</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MISSISSIPPIAN_DESCRIPTION">
+			<Text>All [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a +1 [icon:YIELD_FOOD] Food adjacency for [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP]. +10% [icon:YIELD_PRODUCTION] Production towards constructing [icon:CITY_BUILDING_LIST] Buildings.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MISSISSIPPIAN_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]All [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] receive a [B]+1 [icon:YIELD_FOOD] Food Adjacency[/B] for [B][icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP][/B].[LI][B]+10% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B][icon:CITY_BUILDING_LIST] Buildings[/B].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the [B]Monks Mound[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MISSISSIPPIAN_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]All [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] receive a [B]+1 [icon:YIELD_FOOD] Food Adjacency[/B] for [B][icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP][/B].[LI][B]+10% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B][icon:CITY_BUILDING_LIST] Buildings[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MISSISSIPPIAN_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]All [B][icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP][/B] receive a [B]+1 [icon:YIELD_FOOD] Food Adjacency[/B] for [B][icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP][/B].[LI][B]+10% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B][icon:CITY_BUILDING_LIST] Buildings[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MISSISSIPPIAN_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Mississippians' associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PERSIA_ABILITY_NAME">
+			<Text>Hamarana Council</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_PERSIA_DESCRIPTION">
+			<Text>+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP] when attacking. Army Commanders start with a free Promotion.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PERSIA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP][/B] when attacking.[LI][B][icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commanders[/TIP][/B] start with a free [B][icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP][/B].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the [B]Gate of All Nations[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PERSIA_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP][/B] when attacking.[LI][B][icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commanders[/TIP][/B] start with a free [B][icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP][/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PERSIA_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP][/B] when attacking.[LI][B][icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commanders[/TIP][/B] start with a free [B][icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP][/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_PERSIA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Persia's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ROME_ABILITY_NAME">
+			<Text>Twelve Tables</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_ROME_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] Culture on [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital and City Centers in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. Gain a free Infantry Unit in new [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] that you found.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ROME_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:YIELD_CULTURE] Culture on [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital and City Centers in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP].[LI]Gain a free [B]Infantry Unit[/B] in new [icon:YIELD_TOWNS] [B][TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] that you found.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing the Colosseum.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ROME_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:YIELD_CULTURE] Culture[/B] on [icon:CITY_URBAN] [B]Districts[/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [B]Capital[/B] and [B]City Centers[/B] in [icon:YIELD_TOWNS] [B]Towns[/B].[LI]Gain a free [B]Infantry Unit[/B] in new [icon:YIELD_TOWNS] [B][TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] that you found.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ROME_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+2 [icon:YIELD_CULTURE] Culture[/B] on [icon:CITY_URBAN] [B]Districts[/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [B]Capital[/B] and [B]City Centers[/B] in [icon:YIELD_TOWNS] [B]Towns[/B].[LI]Gain a free [B]Infantry Unit[/B] in new [icon:YIELD_TOWNS] [B][TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B] that you found.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_ROME_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Rome's associated [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

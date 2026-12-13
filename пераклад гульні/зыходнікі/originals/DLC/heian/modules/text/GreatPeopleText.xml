@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNIT_SHIJIN_NAME">
+			<Text>Shijin</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SHIJIN_DESCRIPTION">
+			<Text>A Great Person with one charge. Receive one when you build a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP] or [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] with a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] Slot in a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] or when you complete a [icon:CITY_BUILDING_LIST] Happiness Building in a [icon:YIELD_CITIES] City. The specific Shijin received is random. Each Shijin can only be received once.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_NAKAYAMA_TADACHIKA_NAME">
+			<Text>Nakayama Tadachika</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_NAKAYAMA_TADACHIKA_DESCRIPTION">
+			<Text>Activate on the Palace to add +3 [icon:YIELD_DIPLOMACY] Influence to the building.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MURASAKI_SHIKIBU_NAME">
+			<Text>Murasaki Shikibu</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MURASAKI_SHIKIBU_DESCIPTION">
+			<Text>Activate on a Building or Wonder with a Great Work Slot to receive The Tale of Genji, which grants +2 [icon:YIELD_CULTURE] Culture.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_LADY_SARASHINA_NAME">
+			<Text>Lady Sarashina</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_LADY_SARASHINA_DESCRIPTION">
+			<Text>Activate on a Great Work Building or Wonder to receive +1 [icon:YIELD_CULTURE] Culture to this settlement for each slotted Great Work.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_SEI_SHONAGON_NAME">
+			<Text>Sei Shonagon</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_SEI_SHONAGON_DESCRIPTION">
+			<Text>Activate on a Building or Wonder with a Great Work Slot to receive The Pillow Book, which grants +2 [icon:YIELD_HAPPINESS] Happiness.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_IZUMI_SHIKIBUTIR_NAME">
+			<Text>Izumi Shikibu</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_IZUMI_SHIKIBUTIR_DESCRIPTION">
+			<Text>Activate on an Altar to add +3 [icon:YIELD_CULTURE] Culture to the building.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MICHITSUNA_S_MOTHER_NAME">
+			<Text>Michitsuna's Mother</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MICHITSUNA_S_MOTHER_DESCRIPTION">
+			<Text>Activate on a Jinja to add +2 [icon:YIELD_HAPPINESS] Happiness to all Jinja in this Settlement.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_OSHIKOCHI_NO_MITSUNE_NAME">
+			<Text>Oshikochi no Mitsune</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_OSHIKOCHI_NO_MITSUNE_DESCRIPTION">
+			<Text>Activate on a [icon:YIELD_CULTURE] Culture building to grant +2 [icon:YIELD_CULTURE] Culture to all [icon:YIELD_CULTURE] Culture buildings in this Settlement.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TOMONORI_NAME">
+			<Text>Ki no Tomonori</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TOMONORI_DESCRIPTION">
+			<Text>Activate on the Palace to add +3 [icon:YIELD_HAPPINESS] Happiness to the building.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TSURAYUKI_NAME">
+			<Text>Ki no Tsurayuki</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TSURAYUKI_DESCRIPTION">
+			<Text>Activate on a Great Work Building or Wonder  to grant +1 Slot to all Buildings in this Settlement with a Great Work slot.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MIBU_NO_TADAMINE_NAME">
+			<Text>Mibu no Tadamine</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MIBU_NO_TADAMINE_DESCRIPTION">
+			<Text>Activate on a [icon:YIELD_CULTURE] Culture building in a City. Its Specialists grant +1 [icon:YIELD_CULTURE] Culture.</Text>
+		</Row>
+	</EnglishText>
+</Database>

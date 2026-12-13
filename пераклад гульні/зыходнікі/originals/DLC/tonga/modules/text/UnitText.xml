@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Carthage Unique Units-->
+		<Row Tag="LOC_UNIT_KALIA_NAME">
+			<Text>Kalia</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KALIA_BASE_DESCRIPTION">
+			<Text>Tongan Unique [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KALIA_DESCRIPTION">
+			<Text>Tier 2 Tongan Unique [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KALIA_2_DESCRIPTION">
+			<Text>Tier 3 Tongan Unique [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_KALIA_DESCRIPTION">
+			<Text>+{1_amount} [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_KALIA_PREVIEW">
+			<Text>+{1_Amount} against [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TEHINA_NAME">
+			<Text>Tehina</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TEHINA_DESCRIPTION">
+			<Text>Tongan Unique Scout.  Can enter Ocean (does not take damage). Cannot [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]disembark[/TIP] in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP]. Can use [icon:Action_Pillage] Coastal Raid on adjacent Discoveries and [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]embark[/TIP] at the start of the [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]age[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

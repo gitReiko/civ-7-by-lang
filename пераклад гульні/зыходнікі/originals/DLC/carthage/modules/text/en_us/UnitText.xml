@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Carthage Unique Units -->
+		<Row Tag="LOC_UNIT_NUMIDIAN_CAVALRY_NAME">
+			<Text>Numidian Cavalry</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NUMIDIAN_CAVALRY_BASE_DESCRIPTION">
+			<Text>Carthaginian Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Can only be purchased and are more expensive. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for each [icon:RADIAL_RESOURCES] Unique [TIP:LOC_PEDIA_CONCEPTS_CITY_RESOURCES_TOOLTIP]City Resource[/TIP] assigned to your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NUMIDIAN_CAVALRY_DESCRIPTION">
+			<Text>Tier 2 Carthaginian Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Can only be purchased and are more expensive. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for each [icon:RADIAL_RESOURCES] Unique [TIP:LOC_PEDIA_CONCEPTS_CITY_RESOURCES_TOOLTIP]City Resource[/TIP] assigned to your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NUMIDIAN_CAVALRY_2_DESCRIPTION">
+			<Text>Tier 3 Carthaginian Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Can only be purchased and are more expensive. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for each [icon:RADIAL_RESOURCES] Unique [TIP:LOC_PEDIA_CONCEPTS_CITY_RESOURCES_TOOLTIP]City Resource[/TIP] assigned to your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_NUMIDIAN_CAVALRY_DESCRIPTION">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for each [icon:RADIAL_RESOURCES] Unique [TIP:LOC_PEDIA_CONCEPTS_CITY_RESOURCES_TOOLTIP]City Resource[/TIP] assigned to your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_COLONIST_NAME">
+			<Text>Colonist</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_COLONIST_DESCRIPTION">
+			<Text>Carthaginian Unique Settler. +1 [icon:Action_Move] [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]Embarked[/TIP] Movement and +1 [icon:YIELD_POPULATION] Population if Settled adjacent to a [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_COLONIST_DESCRIPTION">
+			<Text>+1 [icon:Action_Move] [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]Embarked[/TIP] Movement and +1 [icon:YIELD_POPULATION] Population if Settled adjacent to a [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

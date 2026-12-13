@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNIT_SLINGER_NAME">
+			<Text>Slinger</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SLINGER_DESCRIPTION">
+			<Text>Tier 1 Antiquity [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Stronger on attack than defense.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_WARRIOR_NAME">
+			<Text>Warrior</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_WARRIOR_DESCRIPTION">
+			<Text>Tier 1 Antiquity [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SPEARMAN_NAME">
+			<Text>Spearman</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SPEARMAN_DESCRIPTION">
+			<Text>Tier 2 Antiquity [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_ARCHER_NAME">
+			<Text>Archer</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_UNIT_ARCHER_DESCRIPTION">
+			<Text>Tier 2 Antiquity [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Stronger on attack than defense.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CHARIOT_NAME">
+			<Text>Chariot</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_CHARIOT_DESCRIPTION">
+			<Text>Tier 2 Antiquity [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BALLISTA_NAME">
+			<Text>Ballista</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BALLISTA_DESCRIPTION">
+			<Text>Tier 2 Antiquity [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Unit[/TIP]. High Bombard strength for attacking [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GALLEY_NAME">
+			<Text>Galley</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GALLEY_DESCRIPTION">
+			<Text>Tier 2 Antiquity [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Heavy Naval Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PHALANX_NAME">
+			<Text>Phalanx</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PHALANX_DESCRIPTION">
+			<Text>Tier 3 Antiquity [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HORSEMAN_NAME">
+			<Text>Horseman</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HORSEMAN_DESCRIPTION">
+			<Text>Tier 3 Antiquity [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_QUADRIREME_NAME">
+			<Text>Quadrireme</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_QUADRIREME_DESCRIPTION">
+			<Text>Tier 3 Antiquity [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Heavy Naval Unit[/TIP].</Text>
+		</Row>
+		<!-- Unit Abilities -->
+		<Row Tag="LOC_ABILITY_SIEGE_RANGED_RESISTANCE_PREVIEW">
+			<Text>+{1_Amount} against Ranged Attacks</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_AQ_TECH_INFANTRY_PREVIEW">
+			<Text>+{1_Amount} Bronze Working</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_AQ_TECH_NAVAL_PREVIEW">
+			<Text>+{1_Amount} Navigation</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_AQ_TECH_RANGED_PREVIEW">
+			<Text>+{1_Amount} Military Training</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_AQ_TECH_SIEGE_PREVIEW">
+			<Text>+{1_Amount} Military Training</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_CAVALRY_CHARGE_DESCRIPTION">
+			<Text>Combat bonus when making an unobstructed attack from more than one tile away.</Text>
+		</Row>
+		<!-- Aksum Unique Units -->
+		<Row Tag="LOC_UNIT_DHOW_NAME">
+			<Text>Dhow</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DHOW_BASE_DESCRIPTION">
+			<Text>Aksumite Unique [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Heavy Naval Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] on Coast. Can cross borders of other Civilizations, and has 1 charge to create a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DHOW_DESCRIPTION">
+			<Text>Tier 2 Aksumite Unique [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Heavy Naval Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] on Coast. Can cross borders of other Civilizations, and has 1 charge to create a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DHOW_2_DESCRIPTION">
+			<Text>Tier 3 Aksumite Unique [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Heavy Naval Unit[/TIP]. +4 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] on Coast. Can cross borders of other Civilizations, and has 1 charge to create a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_DHOW_DESCRIPTION">
+			<Text>+{1_Amount} [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] on Coast.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_DHOW_PREVIEW">
+			<Text>+{1_Amount} on Coast</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TANKWA_NAME">
+			<Text>Tankwa</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_TANKWA_DESCRIPTION">
+			<Text>Aksumite Unique Trade Ship. Cannot be [icon:Action_Pillage] Pillaged. +2 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP].</Text>
+		</Row>
+		<!-- Egypt Unique Units -->
+		<Row Tag="LOC_UNIT_MEDJAY_NAME">
+			<Text>Medjay</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MEDJAY_BASE_DESCRIPTION">
+			<Text>Egyptian Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Has no [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP]. +3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory, doubled when [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MEDJAY_DESCRIPTION">
+			<Text>Tier 1 Egyptian Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Has no [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP]. +3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory, doubled when [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MEDJAY_2_DESCRIPTION">
+			<Text>Tier 2 Egyptian Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Has no [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP]. +3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory, doubled when [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_MEDJAY_3_DESCRIPTION">
+			<Text>Tier 3 Egyptian Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Has no [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP]. +3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory, doubled when [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MEDJAY_DESCRIPTION">
+			<Text>+{1_Amount} [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] in friendly territory, doubled when [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]stationed[/TIP] in a [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] you own.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MEDJAY_FRIENDLY_TERRITORY_PREVIEW">
+			<Text>+{1_Amount} in friendly territory</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_MEDJAY_URBAN_PREVIEW">
+			<Text>+{1_Amount} Stationed</Text>
+		</Row>
+		<!-- Greece Unique Units -->
+		<Row Tag="LOC_UNIT_HOPLITE_NAME">
+			<Text>Hoplite</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HOPLITE_BASE_DESCRIPTION">
+			<Text>Greek Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_HOPLITE] Hoplite.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HOPLITE_DESCRIPTION">
+			<Text>Tier 1 Greek Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_HOPLITE] Hoplite.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HOPLITE_2_DESCRIPTION">
+			<Text>Tier 2 Greek Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_HOPLITE] Hoplite.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HOPLITE_3_DESCRIPTION">
+			<Text>Tier 3 Greek Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_HOPLITE] Hoplite.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HOPLITE_DESCRIPTION">
+			<Text>+2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] if adjacent to another [icon:UNIT_HOPLITE] Hoplite.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HOPLITE_PREVIEW">
+			<Text>+{1_Amount} Adjacent Hoplite</Text>
+		</Row>
+		<!-- Han Unique Units -->
+		<Row Tag="LOC_UNIT_NU_NAME">
+			<Text>Chu-Ko-Nu</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NU_BASE_DESCRIPTION">
+			<Text>Han Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has [TIP:LOC_PEDIA_CONCEPTS_ZONE_OF_CONTROL_TOOLTIP]Zone of Control[/TIP] and a higher Defense Strength. +5 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] when attacking adjacent Units.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NU_DESCRIPTION">
+			<Text>Tier 1 Han Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has [TIP:LOC_PEDIA_CONCEPTS_ZONE_OF_CONTROL_TOOLTIP]Zone of Control[/TIP] and a higher Defense Strength. +5 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] when attacking adjacent Units.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NU_2_DESCRIPTION">
+			<Text>Tier 2 Han Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has [TIP:LOC_PEDIA_CONCEPTS_ZONE_OF_CONTROL_TOOLTIP]Zone of Control[/TIP] and a higher Defense Strength. +5 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] when attacking adjacent Units.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_NU_PREVIEW">
+			<Text>+{1_Amount} Against adjacent Units</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HAN_YI_PREVIEW">
+			<Text>+{1_Amount} When defending</Text>
+		</Row>
+		<!-- Khmer Unique Units -->
+		<Row Tag="LOC_UNIT_DANTINAS_TATHA_NAME">
+			<Text>Yuthahathi</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DANTINAS_TATHA_BASE_DESCRIPTION">
+			<Text>Khmer Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Higher [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP], but slower [icon:Action_Move] Movement. Immune to flood damage.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DANTINAS_TATHA_DESCRIPTION">
+			<Text>Tier 2 Khmer Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Higher [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP], but slower [icon:Action_Move] Movement. Immune to flood damage.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_DANTINAS_TATHA_2_DESCRIPTION">
+			<Text>Tier 3 Khmer Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. Higher [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP], but slower [icon:Action_Move] Movement. Immune to flood damage.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_DANTINAS_TATHA_DESCRIPTION">
+			<Text>Immune to flood damage.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VAISHYA_NAME">
+			<Text>Vaishya</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VAISHYA_DESCRIPTION">
+			<Text>Khmer Unique Merchant. Civilian who can establish a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] to import [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] from a foreign [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Immune to flood damage. Ignores [icon:Action_Move] Movement penalties from Wet Terrain.</Text>
+		</Row>
+		<!-- Maurya Unique Units -->
+		<Row Tag="LOC_UNIT_PURABHETTARAH_NAME">
+			<Text>Purabhettarah</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PURABHETTARAH_BASE_DESCRIPTION">
+			<Text>Maurya Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PURABHETTARAH_DESCRIPTION">
+			<Text>Tier 2 Maurya Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_PURABHETTARAH_2_DESCRIPTION">
+			<Text>Tier 3 Maurya Unique [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_PURABHETTARAH_DESCRIPTION">
+			<Text>+{1_amount} [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_PURABHETTARAH_PREVIEW">
+			<Text>+{1_Amount} against Fortified Districts</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NAGARIKA_NAME">
+			<Text>Nagarika</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NAGARIKA_DESCRIPTION">
+			<Text>Maurya Unique Settler. Civilian Unit capable of founding new [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. Grants a free purchase of an [icon:CITY_BUILDING_LIST] Altar [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP] in the new Town.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_VYUHAM_NAME">
+			<Text>Vyuham</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_VYUHAM_CAVALRY_PREVIEW">
+			<Text>+{1_Amount} Adjacent to friendly Infantry</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_VYUHAM_INFANTRY_PREVIEW">
+			<Text>+{1_Amount} Adjacent to friendly Cavalry</Text>
+		</Row>
+		<!-- Maya Unique Units -->
+		<Row Tag="LOC_UNIT_HULCHE_NAME">
+			<Text>Hul'che</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HULCHE_BASE_DESCRIPTION">
+			<Text>Maya Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Can see through Vegetation, and [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] does not end their [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HULCHE_DESCRIPTION">
+			<Text>Tier 1 Maya Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Can see through Vegetation, and [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] does not end their [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HULCHE_2_DESCRIPTION">
+			<Text>Tier 2 Maya Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Can see through Vegetation, and [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP] does not end their [icon:Action_Move] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_JAGUAR_SLAYER_NAME">
+			<Text>Jaguar Slayer</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_JAGUAR_SLAYER_DESCRIPTION">
+			<Text>Maya Unique Scout. Can initiate combat. Has 1 charge to place Jaguar Traps on [icon:CITY_UNIMPROVED] Flat or [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP]. Traps are invisible to enemy Units, deal 25 [icon:DAMAGED] Damage, and end [icon:Action_Move] Movement. This ability recharges 5 turns after placing a trap.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_STONE_TRAP_NAME">
+			<Text>Jaguar Trap</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_STONE_TRAP_DESCRIPTION">
+			<Text>Deals 25 [icon:DAMAGED] damage to enemy Units that enter the tile and ends their [icon:Action_Move] Movement. This removes the trap. Traps are invisible to all other Civilizations until triggered. Can be placed in unowned territory. Must be placed on Flat or [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated Terrain[/TIP].</Text>
+		</Row>
+		<!-- Mississippian Unique Units -->
+		<Row Tag="LOC_UNIT_BURNING_ARROW_NAME">
+			<Text>Burning Arrow</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BURNING_ARROW_BASE_DESCRIPTION">
+			<Text>Mississippian Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Increased Bombard Strength. +3 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Units[/TIP]. Applies the [icon:PLOT_BURNING] [TIP:LOC_PEDIA_CONCEPTS_BURNING_TOOLTIP]Burning[/TIP] status to tiles for 2 turns.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BURNING_ARROW_DESCRIPTION">
+			<Text>Tier 1 Mississippian Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Increased Bombard Strength. +3 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Units[/TIP]. Applies the [icon:PLOT_BURNING] [TIP:LOC_PEDIA_CONCEPTS_BURNING_TOOLTIP]Burning[/TIP] status to tiles for 2 turns.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_BURNING_ARROW_2_DESCRIPTION">
+			<Text>Tier 2 Mississippian Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Increased Bombard Strength. +3 [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] against [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege Units[/TIP]. Applies the [icon:PLOT_BURNING] [TIP:LOC_PEDIA_CONCEPTS_BURNING_TOOLTIP]Burning[/TIP] status to tiles for 2 turns.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_BURNING_ARROW_PREVIEW">
+			<Text>+{1_Amount} against Siege</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_WATONATHI_NAME">
+			<Text>Watonathi</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_WATONATHI_DESCRIPTION">
+			<Text>Mississippian Unique Merchant. Civilian who can establish a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] to import [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] from a foreign [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. Gain 25[icon:YIELD_GOLD] Gold per [icon:RADIAL_RESOURCES] Resource acquired when creating a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].</Text>
+		</Row>
+		<!-- Persia Unique Units -->
+		<Row Tag="LOC_UNIT_IMMORTAL_NAME">
+			<Text>Immortal</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+		<Row Tag="LOC_UNIT_IMMORTAL_BASE_DESCRIPTION">
+			<Text>Achaemenid Persian Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Heals 15 [icon:Action_Heal] HP after defeating an enemy Unit.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_IMMORTAL_DESCRIPTION">
+			<Text>Tier 2 Achaemenid Persian Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Heals 15 [icon:Action_Heal] HP after defeating an enemy Unit.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_IMMORTAL_2_DESCRIPTION">
+			<Text>Tier 3 Achaemenid Persian Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Heals 15 [icon:Action_Heal] HP after defeating an enemy Unit.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_IMMORTAL_DESCRIPTION">
+			<Text>Heals 15 [icon:Action_Heal] HP after defeating an enemy Unit.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HAZARAPATIS_NAME">
+			<Text>Hazarapatis</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HAZARAPATIS_DESCRIPTION">
+			<Text>Achaemenid Persian Unique Army Commander. Starts with the [icon:NAR_REW_PROMOTION] Initiative [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HAZARAPATIS_DESCRIPTION">
+			<Text>Gains the [icon:NAR_REW_PROMOTION] Initiative [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HAMARANA_COUNCIL_NAME">
+			<Text>Hamarana Council</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HAMARANA_COUNCIL_DESCRIPTION">
+			<Text>+{1_Amount} when attacking</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_HAMARANA_COUNCIL_PREVIEW">
+			<Text>+{1_Amount} Hamarana Council</Text>
+		</Row>
+		<!-- Rome Unique Units -->
+		<Row Tag="LOC_UNIT_LEGION_NAME">
+			<Text>Legion</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LEGION_BASE_DESCRIPTION">
+			<Text>Roman Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] in the [icon:GOVERNMENT] Government.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LEGION_DESCRIPTION">
+			<Text>Tier 2 Roman Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] in the [icon:GOVERNMENT] Government.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LEGION_2_DESCRIPTION">
+			<Text>Tier 3 Roman Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] in the [icon:GOVERNMENT] Government.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_LEGION_DESCRIPTION">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP] in the [icon:GOVERNMENT] Government.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_LEGION_PREVIEW">
+			<Text>+{1_Amount} from Traditions</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LEGATUS_NAME">
+			<Text>Legatus</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_LEGATUS_DESCRIPTION">
+			<Text>Roman Unique Army Commander. Gains 1 charge to create a new [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP] for every 3 [icon:NAR_REW_PROMOTION] Levels it has.</Text>
+		</Row>
+		<!-- City-State Unique Units -->
+		<Row Tag="LOC_UNIT_FOEDERATI_NAME">
+			<Text>Foederati</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FOEDERATI_BASE_DESCRIPTION">
+			<Text>City-State Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Up to 20% cheaper to purchase. Each one is slightly more expensive than the last. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for each adjacent [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_FOEDERATI_DESCRIPTION">
+			<Text>Tier 1 City-State Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. Up to 20% cheaper to purchase. Each one is slightly more expensive than the last. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for each adjacent [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Unit[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_FOEDERATI_PREVIEW">
+			<Text>+{1_Amount} Adjacent Military Units</Text>
+		</Row>
+	</EnglishText>
+</Database>

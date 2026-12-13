@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	SENGOKU							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_EX_SENGOKU_NAME">
+			<Text>Sengoku Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TENKA_BITO_NAME">
+			<Text>Tenka Bito</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TENKA_BITO_QUOTE">
+			<Text>"Fifty years of a human's life – these are but a dream, an illusion."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TENKA_BITO_AUTHOR">
+			<Text>Oda Nobunaga</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_IKKI_NAME">
+			<Text>Ikki</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_IKKI_QUOTE">
+			<Text>"They look strong; they are weak. Their power only comes from your submission."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_IKKI_AUTHOR">
+			<Text>Osugi Sakae</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RAKUICHI_RAKUZA_NAME">
+			<Text>Rakuichi-Rakuza</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RAKUICHI_RAKUZA_QUOTE">
+			<Text>"People are castles. People are walls. People are moats."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RAKUICHI_RAKUZA_AUTHOR">
+			<Text>Takeda Shingen</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_KINSEI_NAME">
+			<Text>Kinsei</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_KINSEI_QUOTE">
+			<Text>"On all the islands, glittering lights appear, in the spring sea."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_KINSEI_AUTHOR">
+			<Text>Shiki</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_AQ_SENGOKU_FOUNDATION_NAME">
+			<Text>Sengoku Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_SENGOKU_MODERNIZATION_NAME">
+			<Text>Sengoku Modernization</Text>
+		</Row>
+		<!--Sengoku Civic Description-->
+		<Row Tag="LOC_RAKUICH_RAKUZA_MOD_SAMURAI_2_DESCRIPTION">
+			<Text>Newly trained Samurai are Tier 2.</Text>
+		</Row>
+		<!--Sengoku Traditions-->
+		<Row Tag="LOC_TRADITION_DAIMYO_NAME">
+			<Text>Bushido</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DAIMYO_DESCRIPTION">
+			<Text>Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] fight as though they were at full [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] even when [icon:DAMAGED] Damaged.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GEKOKUJO_I_NAME">
+			<Text>Gekokujo I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GEKOKUJO_II_NAME">
+			<Text>Gekokujo II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GEKOKUJO_DESCRIPTION">
+			<Text>[B]+100% [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commander[/TIP][/B] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]XP[/TIP]. But all [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] have an additional [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GEKOKUJO_I_DESCRIPTION">
+			<Text>[B]+50% [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commander[/TIP][/B] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]XP[/TIP]. But all [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] have an additional [icon:YIELD_HAPPINESS] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KABUNAKAMA_I_NAME">
+			<Text>Kabunakama I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KABUNAKAMA_II_NAME">
+			<Text>Kabunakama II</Text>
+		</Row>
+		<Row Tag="LOC_KABUNAKAMA_PREVIEW">
+			<Text>+{1_Amount} from the Kabunakama [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KABUNAKAMA_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_PRODUCTION][/B] in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] for each [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] it has active. [B]+3[/B] [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] to all [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP]. [B]-25 [icon:YIELD_GOLD][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] without a [TIP:LOC_PEDIA_CONCEPTS_GARRISONED_TOOLTIP]Garrisoned[/TIP] unit.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_KABUNAKAMA_II_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_PRODUCTION][/B] in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] for each [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] it has active. [B]+3[/B] [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] to all [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP]. [B]-25 [icon:YIELD_GOLD][/B] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] without a [TIP:LOC_PEDIA_CONCEPTS_GARRISONED_TOOLTIP]Garrisoned[/TIP] unit.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Daimyo I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] for every [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP] Level. [icon:UNIT_ARMY_COMMANDER] Army Commanders gain the Old Guard [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP] for free.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_MODERN_NAME">
+			<Text>Daimyo II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SENGOKU_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] and [icon:YIELD_SCIENCE] for every [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Commander[/TIP] Level. [icon:UNIT_ARMY_COMMANDER] Army Commanders gain the Old Guard [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP] for free.</Text>
+		</Row>
+	</EnglishText>
+</Database>

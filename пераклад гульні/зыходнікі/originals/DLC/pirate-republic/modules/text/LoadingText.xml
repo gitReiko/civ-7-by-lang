@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LOADING_CIV_INTRO_TEXT_PIRATE_REPUBLIC">
+			<Text>Ahoy, bucko! Ye’ve gone on account with those who ken no lord but the sea and the salt. Weigh anchor, then, an see if it be gold or Jack Ketch at the end of yer gangway. The writ’s been signed, an the devil’s afoot.</Text>
+		</Row>
+		<Row Tag="LOC_LOADING_CIV_TIPS_TEXT_PIRATE_REPUBLIC">
+			<Text>Since the Republic of Pirates is unable to train Settlers, use the Buccaneer Unique Commander in plenty of naval battles to gain experience for a Settlement charge and their Raiding Party action!</Text>
+		</Row>
+	</EnglishText>
+</Database>

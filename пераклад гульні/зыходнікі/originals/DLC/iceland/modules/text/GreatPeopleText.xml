@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNIT_SAGA_HERO_NAME">
+			<Text>Saga Hero</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_SAGA_HERO_DESCRIPTION">
+			<Text>A Great Person with one charge. Receive one when you discover a [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] [TIP:LOC_PEDIA_CONCEPTS_NATURAL_WONDER_TOOLTIP]Natural Wonder[/TIP] or the first time you construct a [icon:CITY_RURAL] Þingstaðr in each [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP], and the specific Saga Hero received is random. Each Saga Hero can only be received once.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_EGILL_SKALLAGRIMSSON_NAME">
+			<Text>Egill Skallagrímsson</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_EGILL_SKALLAGRIMSSON_DESCRIPTION">
+			<Text>Activate on an Fleet Commander. When you defeat an enemy Unit in its Command Radius receive [icon:YIELD_CULTURE] Culture equal to 25% of the defeated Unit's strength. </Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GISLI_SURSSON_NAME">
+			<Text>Gísli Sursson</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GISLI_SURSSON_DESCIPTION">
+			<Text>Activate on a Military Unit. This Unit gains the Stealth Ability, becoming invisible to Units that are not in an adjacent tile.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GRETTIR_ASMUNDARSON_NAME">
+			<Text>Grettir Ásmundarson</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GRETTIR_ASMUNDARSON_DESCRIPTION">
+			<Text>Activate on an Army Commander. Nearby Infantry Units gain the Splash ability, enemy units in tiles adjacent to the target take 25% damage.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_KJARTAN_OLAFSSON_NAME">
+			<Text>Kjartan Óláfsson</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_KJARTAN_OLAFSSON_DESCRIPTION">
+			<Text>Activate on a foreign Pillaged tile. Gain 1 [icon:NAR_REW_GREATWORK] Relic.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GUDRUN_OSVIFRSDOTTIR_NAME">
+			<Text>Guðrún Ósvífrsdóttir</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GUDRUN_OSVIFRSDOTTIR_DESCRIPTION">
+			<Text>Activate on a Commander. All Units of its domain in the Command Radius are [icon:Action_Heal] Healed fully. </Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_HRAFNKELL_HALLFREDSSON_NAME">
+			<Text>Hrafnkell Hallfreðsson</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_HRAFNKELL_HALLFREDSSON_DESCRIPTION">
+			<Text>Activate on a Temple. Whenever you Coastal Raid it spreads [icon:NAR_REW_RELIGION] Religion to the Settlement that has been Coastal Raided. If the tile Raided is an Improvement the Rural Religion changes, if the tile is an Urban tile the Urban Religion changes.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_NJALL_THORGEIRSSON_NAME">
+			<Text>Njáll Þorgeirsson</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_NJALL_THORGEIRSSON_DESCRIPTION">
+			<Text>Activate on a þingstaðr. +2 [icon:YIELD_CULTURE] Culture on þingstaðr in this Settlement for each Celebration.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GUNNAR_HAMUNDARSON_NAME">
+			<Text>Gunnarr Hámundarson</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GUNNAR_HAMUNDARSON_DESCRIPTION">
+			<Text>Activate on an Army or Fleet Commander with a Military Unit in the same tile. This Commander gains the Order Commendation.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GUDRIDR_THORBJARNARDOTTIR_NAME">
+			<Text>Guðríðr Þorbjarnardóttir</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_GUDRIDR_THORBJARNARDOTTIR_DESCRIPTION">
+			<Text>Activate on a Naval Unit. This Unit gains +1 [icon:Action_Move] Movement and +1 [icon:Action_Showall] Sight.</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_FREYDIS_EIRIKSDOTTIR_NAME">
+			<Text>Freydís Eiríksdóttir</Text>
+		</Row>
+		<Row Tag="LOC_GREAT_PERSON_INDIVIDUAL_SAGA_HERO_FREYDIS_EIRIKSDOTTIR_DESCRIPTION">
+			<Text>Activate on a Naval Unit. This turn, Naval Units can [icon:Action_Pillage] Coastal Raid for no [icon:Action_Move] Movement cost.</Text>
+		</Row>
+	</EnglishText>
+</Database>

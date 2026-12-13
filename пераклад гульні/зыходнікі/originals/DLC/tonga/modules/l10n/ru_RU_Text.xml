@@ -1,0 +1,890 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_TONGA1" Language="ru_RU">
+      <Text>Лапаха|Лапахи|Лапахе|Лапаху|Лапахой|Лапахе </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA10" Language="ru_RU">
+      <Text>Тонголелека|Тонголелеки|Тонголелеке|Тонголелеку|Тонголелекой|Тонголелеке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA11" Language="ru_RU">
+      <Text>Фалелоа|Фалелоа|Фалелоа|Фалелоа|Фалелоа|Фалелоа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA12" Language="ru_RU">
+      <Text>Пукотала|Пукоталы|Пукотале|Пукоталу|Пукоталой|Пукотале</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA13" Language="ru_RU">
+      <Text>Фалеваи|Фалеваи|Фалеваи|Фалеваи|Фалеваи|Фалеваи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA14" Language="ru_RU">
+      <Text>Хаатейхо|Хаатейхо|Хаатейхо|Хаатейхо|Хаатейхо|Хаатейхо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA15" Language="ru_RU">
+      <Text>Холопека|Холопеки|Холопеке|Холопеку|Холопекой|Холопеке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA16" Language="ru_RU">
+      <Text>Ателе|Ателе|Ателе|Ателе|Ателе|Ателе </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA17" Language="ru_RU">
+      <Text>Фотуа|Фотуа|Фотуа|Фотуа|Фотуа|Фотуа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA18" Language="ru_RU">
+      <Text>Лотофоа|Лотофоа|Лотофоа|Лотофоа|Лотофоа|Лотофоа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA19" Language="ru_RU">
+      <Text>Коуло|Коуло|Коуло|Коуло|Коуло|Коуло</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA2" Language="ru_RU">
+      <Text>Толоа|Толоа|Толоа|Толоа|Толоа|Толоа </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA20" Language="ru_RU">
+      <Text>Фелемеа|Фелемеа|Фелемеа|Фелемеа|Фелемеа|Фелемеа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA21" Language="ru_RU">
+      <Text>Колонга|Колонги|Колонге|Колонгу|Колонгой|Колонге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA22" Language="ru_RU">
+      <Text>Фуаамоту|Фуаамоту|Фуаамоту|Фуаамоту|Фуаамоту|Фуаамоту</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA23" Language="ru_RU">
+      <Text>Фолаха|Фолахи|Фолахе|Фолаху|Фолахой|Фолахе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA24" Language="ru_RU">
+      <Text>Малапо|Малапо|Малапо|Малапо|Малапо|Малапо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA25" Language="ru_RU">
+      <Text>Холонга|Холонги|Холонге|Холонгу|Холонгой|Холонге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA26" Language="ru_RU">
+      <Text>Хаамеа|Хаамеа|Хаамеа|Хаамеа|Хаамеа|Хаамеа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA27" Language="ru_RU">
+      <Text>Пангаи|Пангаи|Пангаи|Пангаи|Пангаи|Пангаи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA28" Language="ru_RU">
+      <Text>Ваотуу|Ваотуу|Ваотуу|Ваотуу|Ваотуу|Ваотуу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA29" Language="ru_RU">
+      <Text>Хаулото|Хаулото|Хаулото|Хаулото|Хаулото|Хаулото</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA3" Language="ru_RU">
+      <Text>Хекета|Хекеты|Хекете|Хекету|Хекетой|Хекете</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA30" Language="ru_RU">
+      <Text>Токомололо|Токомололо|Токомололо|Токомололо|Токомололо|Токомололо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA4" Language="ru_RU">
+      <Text>Муа|Муа|Муа|Муа|Муа|Муа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA5" Language="ru_RU">
+      <Text>Татакамотонга|Татакамотонги|Татакамотонге|Татакамотонгу|Татакамотонгой|Татакамотонге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA6" Language="ru_RU">
+      <Text>Нукулека|Нукулеки|Нукулеке|Нукулеку|Нукулекой|Нукулеке </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA7" Language="ru_RU">
+      <Text>Факатефенга|Факатефенги|Факатефенге|Факатефенгу|Факатефенгой|Факатефенге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA8" Language="ru_RU">
+      <Text>Меле-Хавеа|Меле-Хавеа|Меле-Хавеа|Меле-Хавеа|Меле-Хавеа|Меле-Хавеа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_TONGA9" Language="ru_RU">
+      <Text>Ваипуна|Ваипуны|Ваипуне|Ваипуну|Ваипуной|Ваипуне</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_1" Language="ru_RU">
+      <Text>Нуа|Нуа|Нуа|Нуа|Нуа|Нуа</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_10" Language="ru_RU">
+      <Text>Фефафа|Фефафы|Фефафе|Фефафу|Фефафой|Фефафе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_2" Language="ru_RU">
+      <Text>Калоафутонга|Калоафутонги|Калоафутонге|Калоафутонгу|Калоафутонгой|Калоафутонге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_3" Language="ru_RU">
+      <Text>Латутама|Латутамы|Латутаме|Латутаму|Латутамой|Латутаме </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_4" Language="ru_RU">
+      <Text>Фатафехи|Фатафехи|Фатафехи|Фатафехи|Фатафехи|Фатафехи </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_5" Language="ru_RU">
+      <Text>Талафаива|Талафаивы|Талафаиве|Талафаиву|Талафаивой|Талафаиве</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_6" Language="ru_RU">
+      <Text>Матаукипа|Матаукипы|Матаукипе|Матаукипу|Матаукипой|Матаукипе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_7" Language="ru_RU">
+      <Text>Сангоне|Сангоне|Сангоне|Сангоне|Сангоне|Сангоне </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_8" Language="ru_RU">
+      <Text>Ваэлавеамата|Ваэлавеаматы|Ваэлавеамате|Ваэлавеамату|Ваэлавеаматой|Ваэлавеамате</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_FEMALE_9" Language="ru_RU">
+      <Text>Туутанга|Туутанги|Туутанге|Туутангу|Туутангой|Туутанге </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_1" Language="ru_RU">
+      <Text>Такалауа|Такалауа|Такалауа|Такалауа|Такалауа|Такалауа </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_10" Language="ru_RU">
+      <Text>Апуанеа|Апуанеа|Апуанеа|Апуанеа|Апуанеа|Апуанеа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_2" Language="ru_RU">
+      <Text>Кауулуфонуа|Кауулуфонуа|Кауулуфонуа|Кауулуфонуа|Кауулуфонуа|Кауулуфонуа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_3" Language="ru_RU">
+      <Text>Хавеа|Хавеа|Хавеа|Хавеа|Хавеа|Хавеа </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_4" Language="ru_RU">
+      <Text>Лоау|Лоау|Лоау|Лоау|Лоау|Лоау</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_5" Language="ru_RU">
+      <Text>Калоа|Калоа|Калоа|Калоа|Калоа|Калоа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_6" Language="ru_RU">
+      <Text>Кофуту|Кофуту|Кофуту|Кофуту|Кофуту|Кофуту</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_7" Language="ru_RU">
+      <Text>Маухау|Маухау|Маухау|Маухау|Маухау|Маухау</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_8" Language="ru_RU">
+      <Text>Туитатуи|Туитатуи|Туитатуи|Туитатуи|Туитатуи|Туитатуи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_TONGA_MALE_9" Language="ru_RU">
+      <Text>Момо|Момо|Момо|Момо|Момо|Момо</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_TONGA_ADJECTIVE" Language="ru_RU">
+      <Text>Тонганский|Тонганск|тонганск</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_TONGA_FULLNAME" Language="ru_RU">
+      <Text>Тонганская империя|Тонганской империи|Тонганской империи|Тонганскую империю|Тонганской империей|Тонганской империи</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_TONGA_NAME" Language="ru_RU">
+      <Text>Тонга|Тонги|Тонге|Тонгу|Тонгой|Тонге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_63_MAJOR_TONGA_NAME" Language="ru_RU">
+      <Text>Теоума|Теоумы|Теоуме|Теоуму|Теоумой|Теоуме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_63_MINOR_TONGA_NAME" Language="ru_RU">
+      <Text>Ни-вануату|ни-вануату|ни-вануату|ни-вануату|ни-вануату|ни-вануату</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_LANGI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В окрестностях древней столицы Тонганской империи Лапахи было обнаружено по меньшей мере 22 погребальных кургана, или ланги, хотя, согласно устным свидетельствам, по всему королевству насчитывается 45 подобных сооружений. Каждая из этих огромных гробниц служила усыпальницей для одного из тонганских королей или членов его семьи. Обычай захоронений в ланги существовал с середины XIV и до конца XVIII века, и по сей день местные тонганские семьи хранят память о том, кто покоится в каждом из курганов, и продолжают ухаживать за священными местами.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_LANGI_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Сегодня ланги представляют собой крупные курганы, по форме напоминающие прямоугольники и обрамленные ступенчатыми блоками известняка. Чтобы построить ланги, рабочим приходилось добывать известняк и кораллы в карьерах на берегу или на соседних островах. Согласно легендам, огромные камни доставляли к месту строительства на больших каноэ. Каменные плиты плотно примыкали друг к другу, соединялись в углах и формировали замкнутое основание, которое наполняли землей. Из нескольких ступенчатых ярусов получалось своего рода основание земляной пирамиды, облицованной камнем.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_VAI_KAUKAU_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Тиу-тонга и его вожди считались священными фигурами. Чтобы избежать осквернения, которое могло возникнуть, если простолюдин прикоснется к вождю или взглянет на него неподобающим образом, знатным людям и вождям полагались отдельные места для омовения — ваикаукау. Вожди и сам туи-тонга совершали омовения в специально выкопанных для них подданными колодцах или цистернах. Иногда вожди позволяли своим слугам мыться в этих купальнях, однако если простолюдин осмеливался коснуться священной воды вождя (табу), он мог заболеть или даже умереть.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_VAI_KAUKAU_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Многие из таких колодцев сохранились на тонганских землях до наших дней, и известно, что некоторые из них принадлежали лично туи-тонга. Иногда он и его вожди купались вместе, а рядом с купальней для их увеселения устраивались смертельные поединки между двумя бойцами. Один из сохранившихся водоемов носит название Хоахеу, что можно перевести как «пара, отбивающая удары» — отсылка к этим поединкам. Другие купальни получили имена по расположенным поблизости курганам для охоты на голубей, где слуги туи-тонга ловили птиц для застолья. Добычу потрошили и тушили в кокосовом молоке — из нее готовили пищу для всей общины, после чего вождь и его свита оставались одни, чтобы совершить омовение и отправиться спать.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Королевство Тонга может похвастаться долгой и удивительной историей, однако значительная ее часть сегодня утеряна во времени. Большая доля тонганского прошлого доступна лишь через археологию и устные предания; письменные источники появляются здесь очень поздно — с приходом европейцев в XVII веке.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Первые обитатели островов Тонга прибыли на эти берега около 3200 лет назад, примерно в 1000 г. до н. э. Это были племена лапита родом из Юго‑Восточной Азии, искусные мореплаватели, быстро расселившиеся по всей Полинезии. Об их деятельности свидетельствуют, главным образом, обломки характерной керамики — в основном посуды для приготовления пищи и хранения, украшенной сложными геометрическими узорами. Однако спустя два столетия они внезапно перестали украшать свою посуду — причина этой резкой перемены нам неизвестна.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Затем наступил так называемый «период простой керамики» (ок. 700 до н. э. — 400 н. э.), ознаменовавший переход к устойчивому полинезийскому обществу на Тонга. Если первые поколения поселенцев лапита жили исключительно на побережье и почти полностью зависели от моря, то их потомки продвинулись вглубь островов, основали фермы и плантации и начали разводить домашний скот. Однако около 400 года н. э. произошел новый необъяснимый поворот — производство керамики в Тонга прекратилось полностью, и вновь причины этого нам неизвестны. Отсутствие глиняной посуды и других археологических следов прослеживается в течение нескольких веков, и о событиях этого «темного периода» известно крайне мало. Тем не менее общество не исчезло — оно продолжало развиваться, и примерно к 950 году н. э. клан Туи-Тонга начал постепенно консолидировать власть на острове Тонгатапу.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Согласно легенде, туи-тонга («короли Тонга») вели свой род от полубога по имени Ахоэиту, сына божества Эитуматупуа и смертной женщины Илахевы. Это божественное происхождение возвышало их над предшественниками, и в последующие века туи-тонга превратили свое королевство в морскую империю. Мужчины из королевской семьи отправлялись на соседние острова, чтобы установить там власть туи-тонга — будь то посредством завоевания или заключения браков.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Для удержания власти над целым архипелагом требовалось переосмыслить саму идею империи. Прямое централизованное управление тут было невозможно, однако флот туи-тонга обеспечивал постоянное сообщение между островами, что позволяло им не терять связь друг с другом. Это способствовало развитию масштабной торговли как внутри владений туи-тонга, так и с другими островными королевствами Полинезии. Божественное происхождение туи-тонга и связанные с этим верования играли ключевую роль в поддержании власти. Считалось, что правитель имеет особую связь с землей и именно от него зависит ее плодородие. Чтобы заслужить его благосклонность, все острова подносили первый урожай (инаси) в качестве дани, а взамен король даровал им благоприятную погоду и богатый урожай в будущем.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>Сакральная природа короля распространялась и на его тело. Все, что касалось его — включая пищу, — становилось священным (табу), и контактировать с ним могли лишь немногие. Ему нельзя было стричь волосы, а наносить татуировку разрешалось лишь в Самоа — жители Самоа считались неподвластными тонганским табу (хотя, согласно одному из преданий, даже они могли погибнуть, приблизившись к королю). Короля сопровождали матапуле, выполнявшие роль посредников между ним и остальным миром. В ранние века матапуле часто были иностранцами — именно потому, что не-тонганцы были менее подвержены табу вокруг божественной фигуры короля. Матапуле не являлись советниками в политических вопросах. Они управляли придворной жизнью и церемониями, например, организовывали и проводили ритуалы кава. Кроме того, они были личными спутниками короля, жившего в изоляции от обычных людей. Так, матапуле мог, в отличие от остальных, есть с королем за одним столом.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>В XIII веке власть туи-тонга достигла своего апогея — началась эпоха строительства монументов. Население росло, и ресурсы позволяли возводить монументальные сооружения, многие из которых сохранились до наших дней. Земляные насыпи строились для различных целей: на некоторых (эси) восседали вожди, другие служили погребальными курганами (ланги), а третьи — аренами для королевской охоты на голубей (сиа хеу лупе). Рядом выкапывались искусственные конические колодцы — ваикаукау, предназначенные для священного омовения короля. В этот же период, при одиннадцатом туи-тонга по имени Туитатуи, были возведены знаменитая арка Хаамонга-a-Мауи и расположенный рядом королевский трон Мака Фаакинанга. Строительство этих сооружений требовало развития инфраструктуры — как для организации труда, так и с точки зрения социальной иерархии, в рамках которой они играли важную роль, особенно для знати и короля.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_TONGA_CHAPTER_HISTORY_PARA_8" Language="ru_RU">
+      <Text>К XV веку внутренние и внешние конфликты начали подтачивать власть туи-тонга. После убийства двадцать третьего правителя династии, Такалауа, его преемник Кауулуфонуа I учредил двоевластие. При этом духовную власть сохранял за собой туи-тонга, а политическая перешла к новому роду — туи-хаатакалауа, возглавленному его братом Моунгамотуа. С течением времени влияние Самоа на Тонга возросло: представители самоанской знати заключали браки с родом туи-тонга, а также создали новую придворную должность — фалефа, политического советника при правителях. еще одно административное разделение произошло два века спустя: туи-хаатакалауа подчинились младшей династии туи-канокуполу. Первые европейцы прибыли на острова Тонга в 1616 году, а правящий род туи-тонга оборвался в 1865 году.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_TONGA_ESI_MAKA_FAAKINANGA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Рядом с Хаамонга-а-Мауи высится широкий камень из коралла и известняка, известный как «эси мака фаакинанга», что можно перевести как «камень, на который опираются». Он относится к той же эпохе, что и сама арка Хаамонга-а-Мауи, и был установлен одиннадцатым туи-тонга в XIII веке. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_TONGA_ESI_MAKA_FAAKINANGA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Считается, что этот камень служил троном короля, хотя он установлен строго вертикально, и монарх сидел перед ним, а не на нем. Говорят, что Туитатуи — правитель, которому приписывают возведение этих монументов — был необычайно высок (выше двух метров) и мог встать к камню спиной в полный рост, тем самым защищая себя от нападения. С этой точки открывается великолепный вид на остров, что позволяло королю издалека видеть всех, кто к нему приближался.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_TONGA_KAVA_CEREMONY_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Кава — опьяняющий напиток, который готовят из корней растения кава. Он играл важную роль в тонганском обществе прошлого и до сих пор является важной частью тонганской культуры. Когда туи-тонга возвращался из путешествия, приобретал новые земли и подданных или умирал, в его честь устраивалась торжественная церемония таумафа кава («королевская церемония кавы»). Во время церемонии строго соблюдался иерархический порядок: в центре сидели представители высшей знати во главе с королем, а за ними, по внешнему кругу, располагались простолюдины, наблюдавшие за происходящим. Эта церемония символизировала взаимные обязательства знати и народа: король и вожди обязаны защищать народ, а народ — обеспечивать их пищей и служить им. Менее грандиозные церемонии кавы также играли важную роль в повседневной жизни тонганского общества. В условиях отсутствия формализованной судебной системы король или вождь проводили ежедневные аудиенции с кавой, во время которых его слуги и главы семей из числа подданных могли озвучивать свои заботы и просьбы. И сегодня таумафа кава остается важной частью церемонии передачи власти новому монарху, а тонганские мужчины с удовольствием распивают каву.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_TONGA_KAVA_CEREMONY_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Кава также занимает центральное место в мифе о происхождении королей Тонга и их священной природе. Согласно преданию, юноша по имени Ахоэиту, сын смертной женщины и божества, отправился на поиски своего отца. Он вскарабкался по гигантскому дереву в небесное царство богов, где встретил отца и множество старших братьев. Они устроили состязания в различных играх, и вскоре Ахоэиту стал любимцем своего отца. Охваченные завистью, братья убили его, выбросили голову в кусты, а тело сварили и съели. Когда отец попросил их привести Ахоэиту, он сразу понял, что произошло. Тогда бог велел принести большую чашу для кавы, заставил братьев исторгнуть тело Ахоэиту и положить туда же голову. Чашу накрыли и оставили на ночь. Наутро Ахоэиту чудесным образом ожил — его воскресила кава. После этого отец отправил его обратно на землю, и с тех пор островами правят полубоги туи-тонга, вечно стоящие между жизнью и смертью.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_TONGA_LAPITA_ORIGINS_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Археологические находки свидетельствуют о том, что острова Тонга были заселены не позднее 1000 года до н. э. Первые поселенцы входили в так называемый культурный комплекс лапита — группу неолитических австронезийских народов, освоивших земли Океании. Лапита создали развитую систему морской торговли по всей Полинезии и распространили свою узнаваемую керамику с уникальными геометрическими узорами. Изначально они селились на побережье, но со временем поселения начали сдвигаться вглубь островов, а роль земледелия возросла.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_TONGA_LAPITA_ORIGINS_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Спустя несколько сотен лет уникальная керамика лапита исчезла. Несмотря на то, что острова оставались заселенными, производство керамики по неизвестной причине полностью прекратилось к 400 году н. э. и никогда не возобновлялось. Позже, уже в эпоху морской империи Тонга, на смену глиняной посуде пришло новое ремесло — изготовление нгату, расписной ткани из коры шелковицы, известной также как «тапа». Кору отбивают деревянным молотком, расплющивают и сшивают в полотно. В прошлом нгату использовали как для изготовления одежды, так и для ритуальных нужд — в последнем случае ткань украшали прекрасными изображениями растений и животных. Сегодня нгату остается неотъемлемой частью жизни тонганского общества и используется во время свадеб, похорон и других значимых событий.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_TOFI_A_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Тонганское общество было организовано на основе сложной иерархии и системы рангов. Пахотная и пригодная для обработки земля принадлежала королю, который даровал ее части своим вождям. Те же, в свою очередь, жаловали эти участки своим родственникам и верноподданным. Поместье вождя (тофиа) часто имело собственные зоны для купания, охоты на голубей, приготовления пищи, а также прилегающую территорию для прислуги и их семей. Простолюдины, жившие на остальной земле вождя и обрабатывавшие ее, обязаны были предоставлять ему часть продовольствия и других продуктов с земли. В свою очередь, вождь отправлял дары представителям туи-тонга. Такая сеть взаимоотношений и сбора дани создавала стабильную систему правления на обширной территории, контролируемой тонганцами.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_TOFI_A_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В наше время право собственности на землю определяется конституцией, а титулы передаются только по наследству или напрямую от короля. Эти титулы предоставляют тофиа, который знатный человек может разделить между людьми без титулов, обязанными затем платить аренду за землю. Вместо сложной системы родства и взаимного обмена современное тонганское общество превращается в систему, где определяющими факторами являются скорее классовая принадлежностью и образование.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_KALIA_2_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Калия — это двухкорпусное каноэ с большими треугольными парусами, похожее на друа у других полинезийских народов. Она произошла от тонгиаки — более раннего двухкорпусного судна, напоминавшего катамаран. Калия выполняла в тонганском обществе две основные функции — участие в военных действиях и перевозку товаров. Она могла вместить десятки человек, а также перевозить продовольствие и предметы престижа из окраин в центр, играя таким образом важную роль в символизации власти короля. Тонганские мореплаватели были особым классом людей, ценимых за свое мастерство и нанимаемых непосредственно королем или его вождями.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_KALIA_2_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Строительство калии могло занимать до семи лет, и потребность в древесине для их изготовления побудила тонганцев развивать торговлю с островами Фиджи, где этот материал был более доступным. Тонганские кораблестроители основывали на Фиджи форпосты, которые впоследствии превращались в полноценные поселения. Хотя изначально тонганцы, по всей видимости, приобрели калии, отвоевав их у Фиджи в ходе боев, со временем они установили монополию на их строительство и использование. Ни одна калия не отправлялась в плавание без тонганского штурмана, и ни один житель Фиджи не мог посетить Тонгу иначе, чем на калии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_KALIA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Калия — это двухкорпусное каноэ с большими треугольными парусами, похожее на друа у других полинезийских народов. Она произошла от тонгиаки — более раннего двухкорпусного судна, напоминавшего катамаран. Калия выполняла в тонганском обществе две основные функции — участие в военных действиях и перевозку товаров. Она могла вместить десятки человек, а также перевозить продовольствие и предметы престижа из окраин в центр, играя таким образом важную роль в символизации власти короля. Тонганские мореплаватели были особым классом людей, ценимых за свое мастерство и нанимаемых непосредственно королем или его вождями.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_KALIA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Строительство калии могло занимать до семи лет, и потребность в древесине для их изготовления побудила тонганцев развивать торговлю с островами Фиджи, где этот материал был более доступным. Тонганские кораблестроители основывали на Фиджи форпосты, которые впоследствии превращались в полноценные поселения. Хотя изначально тонганцы, по всей видимости, приобрели калии, отвоевав их у Фиджи в ходе боев, со временем они установили монополию на их строительство и использование. Ни одна калия не отправлялась в плавание без тонганского штурмана, и ни один житель Фиджи не мог посетить Тонгу иначе, чем на калии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TEHINA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Тонганское общество представляло собой сложную систему рангов и статусов, основанную на отношениях между братьями и сестрами, а также на браках. Полигамия и разводы были обычным явлением, поэтому родственные связи нередко приводили к ожесточенной борьбе за землю и влияние. Таким мужчиной часто был «техина» (младший брат) — возможно, действительно родной брат, но порой и двоюродный, а то и другой близкий родственник. Туи-тонга отправляли таких мужчин на другие острова с задачей найти жену, породниться с местной правящей элитой и тем самым включить территорию в более широкую сферу власти туи-тонга. Вождь снабжал техину кораблями и воинами, которые могли понадобиться в походе, но обзавестись женой высокого ранга и заручиться поддержкой влиятельных людей на новом месте предстояло уже самому техине.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TEHINA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Успешный техина включал свои новые владения в систему «инаси» (дани), которая связывала тонганскую морскую державу воедино. Становясь новым фактическим вождем, он получал от подданных часть производимого ими на земле продукта и передавал его далее туи-тонга. Таким образом, периферия постоянно расширялась, а система родственных связей и обмена связывала центр с островами на окраинах, создавая устойчивый и долговечный порядок.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_LANGI_NAME" Language="ru_RU">
+      <Text>Ланги|ланги|ланги|ланги|ланги|ланги</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_VAI_KAUKAU_NAME" Language="ru_RU">
+      <Text>Ваикаукау|Ваикаукау|Ваикаукау|Ваикаукау|Ваикаукау|Ваикаукау</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_TOFI_A_NAME" Language="ru_RU">
+      <Text>Тофиа|тофиа|тофиа|тофиа|тофиа|тофиа</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_AFULILO_RIVER_NAME" Language="ru_RU">
+      <Text>Афулило|Афулило|Афулило|Афулило|Афулило|Афулило</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_BA_RIVER_NAME" Language="ru_RU">
+      <Text>Ба|Ба|Ба|Ба|Ба|Ба</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_DREKETI_RIVER_NAME" Language="ru_RU">
+      <Text>Дрекети|Дрекети|Дрекети|Дрекети|Дрекети|Дрекети</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_LATA_RIVER_NAME" Language="ru_RU">
+      <Text>Лата|Латы|Лате|Лату|Латой|Лате</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_PAPENO_O_RIVER_NAME" Language="ru_RU">
+      <Text>Папеноо|Папеноо|Папеноо|Папеноо|Папеноо|Папеноо</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_CURACOA_NAME" Language="ru_RU">
+      <Text>Куракоа|Куракоа|Куракоа|Куракоа|Куракоа|Куракоа </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_FONUAFO_OU_NAME" Language="ru_RU">
+      <Text>Фонуафооу|Фонуафооу|Фонуафооу|Фонуафооу|Фонуафооу|Фонуафооу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_HUNGA_TONGA_HUNGA_HA_APAI_NAME" Language="ru_RU">
+      <Text>Хунга-Тонга-Хунга-Хаапай|Хунга-Тонга-Хунга-Хаапая|Хунга-Тонга-Хунга-Хаапаю|Хунга-Тонга-Хунга-Хаапай|Хунга-Тонга-Хунга-Хаапаем|Хунга-Тонга-Хунга-Хаапае</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_NIUAFO_OU_NAME" Language="ru_RU">
+      <Text>Ниуафооу|Ниуафооу|Ниуафооу|Ниуафооу|Ниуафооу|Ниуафооу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_NIUATAHI_NAME" Language="ru_RU">
+      <Text>Ниуатахи|Ниуатахи|Ниуатахи|Ниуатахи|Ниуатахи|Ниуатахи </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ESI_MAKA_FAAKINANGA_NAME" Language="ru_RU">
+      <Text>Эси мака фаакинанга|Эси мака фаакинанга|Эси мака фаакинанга|Эси мака фаакинанга|Эси мака фаакинанга|Эси мака фаакинанга</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KAVA_CEREMONY_NAME" Language="ru_RU">
+      <Text>Церемония кавы|церемонии кавы|церемонии кавы|церемонию кавы|церемонией кавы|церемонии кавы</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_LAPITA_ORIGINS_NAME" Language="ru_RU">
+      <Text>Происхождение Лапиты|происхождения Лапиты|происхождению Лапиты|происхождение Лапиты|происхождением Лапиты|происхождении Лапиты</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11091A_COMPLETION" Language="ru_RU">
+      <Text>Вождь и его матапуле купаются в ваи каукау, а их предки покоятся неподалеку в величественных гробницах, усыпанных гирляндами из цветов гибискуса. В неподвижности воды, в постоянстве земли — мана.</Text>
+    </Replace>
+    <Replace Tag="LOC_11091A_STORYTITLE" Language="ru_RU">
+      <Text>Фонуа</Text>
+    </Replace>
+    <Replace Tag="LOC_11091B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11091B_NAME" Language="ru_RU">
+      <Text>Мана объединяет Тонгу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11091C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11091C_NAME" Language="ru_RU">
+      <Text>Мана дает силу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11092A_COMPLETION" Language="ru_RU">
+      <Text>Лидеры Тонги собираются, чтобы приветствовать нового вождя в своих рядах. Выпивая каву, они закрепляют космическую связь между собой и тонганскими владениями. Все должно пройти так, как делали предки, чтобы церемония была «тапу» — священной.</Text>
+    </Replace>
+    <Replace Tag="LOC_11092A_STORYTITLE" Language="ru_RU">
+      <Text>Таумафа кава</Text>
+    </Replace>
+    <Replace Tag="LOC_11092B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11092B_NAME" Language="ru_RU">
+      <Text>Сначала положить подношения в круг.</Text>
+    </Replace>
+    <Replace Tag="LOC_11092C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11092C_NAME" Language="ru_RU">
+      <Text>Сначала убедиться в том, что все сидят на своих местах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11093A_COMPLETION" Language="ru_RU">
+      <Text>При приготовлении чая все должно происходить по плану: стол накрыт, чай имеет нужную температуру, сахар добавлен до молока. Бесчисленное множество {1_Civilization_Adj} граждан совершают этот ритуал ежедневно, и все же очень немногие помнят те времена, когда чаша, которую они подносили ко рту, была наполнена кавой.</Text>
+    </Replace>
+    <Replace Tag="LOC_11093A_STORYTITLE" Language="ru_RU">
+      <Text>Церемонии</Text>
+    </Replace>
+    <Replace Tag="LOC_11093B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для уникального квартала тофиа.</Text>
+    </Replace>
+    <Replace Tag="LOC_11093B_NAME" Language="ru_RU">
+      <Text>Никогда не поздно вспомнить.</Text>
+    </Replace>
+    <Replace Tag="LOC_11093C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11093C_NAME" Language="ru_RU">
+      <Text>Это лишь одно из многих воспоминаний.</Text>
+    </Replace>
+    <Replace Tag="LOC_11094A_COMPLETION" Language="ru_RU">
+      <Text>Посетители Хаамонга а Мауи с широко раскрытыми глазами смотрят на расположение огромных камней, полагая, что только сам Мауи мог совершить такой подвиг. Тонганские рыбаки в ошеломлении наблюдают за туристами со своих лодок.</Text>
+    </Replace>
+    <Replace Tag="LOC_11094A_STORYTITLE" Language="ru_RU">
+      <Text>Бремя Мауи</Text>
+    </Replace>
+    <Replace Tag="LOC_11094B_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к населению в {1_STORY_CITY[6]}</Text>
+    </Replace>
+    <Replace Tag="LOC_11094B_NAME" Language="ru_RU">
+      <Text>Бремя Мауи — благо для {1_STORY_CITY[2]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11094C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11094C_NAME" Language="ru_RU">
+      <Text>Бремя Мауи — это благо для всей Тонги.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095A_COMPLETION" Language="ru_RU">
+      <Text>Как и его предшественники, младший сын знатной семьи принимает на себя роль техины и все сопутствующие обязанности — прославлять имя семьи на далеких берегах и поддерживать ее морские традиции.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095A_STORYTITLE" Language="ru_RU">
+      <Text>Благородная задача</Text>
+    </Replace>
+    <Replace Tag="LOC_11095B_COMPLETION" Language="ru_RU">
+      <Text>Появление в небе стаи незнакомых птиц предвещает двойной успех: земля близка, а навыки техины безупречны и верны.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095B_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095B_IMPERATIVE" Language="ru_RU">
+      <Text>Познакомьтесь с цивилизацией или независимой силой в далеких землях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095B_NAME" Language="ru_RU">
+      <Text>Это имя будет известно повсюду.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095B_STORYTITLE" Language="ru_RU">
+      <Text>Благородная задача</Text>
+    </Replace>
+    <Replace Tag="LOC_11095C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095C_NAME" Language="ru_RU">
+      <Text>Традиции сильнее всего рядом с домом.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для техины.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095D_NAME" Language="ru_RU">
+      <Text>Попутные ветры ускоряют его путь.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095E_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11095E_NAME" Language="ru_RU">
+      <Text>Далекие чужаки узнают о Тонге.</Text>
+    </Replace>
+    <Replace Tag="LOC_11096A_COMPLETION" Language="ru_RU">
+      <Text>Страсть к путешествиям, которая часто охватывает исследователей, побуждает их открывать чудеса далеких мест. Но этот тонганец делает гораздо более важное открытие: если проплыть достаточно далеко, то можно снова оказаться дома.</Text>
+    </Replace>
+    <Replace Tag="LOC_11096A_STORYTITLE" Language="ru_RU">
+      <Text>Снова дома</Text>
+    </Replace>
+    <Replace Tag="LOC_11096B_DESCRIPTION" Language="ru_RU">
+      <Text>+5 к дальности морских торговых путей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11096B_NAME" Language="ru_RU">
+      <Text>Побудить скитальцев возвращаться с данью.</Text>
+    </Replace>
+    <Replace Tag="LOC_11096C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11096C_NAME" Language="ru_RU">
+      <Text>Напомнить им, где находится их дом.</Text>
+    </Replace>
+    <Replace Tag="LOC_11097A_COMPLETION" Language="ru_RU">
+      <Text>Когда приходит весть, подтверждающая верность {1_Independent_CS[2]}, многие представители мелкой знати начинают бороться за главенство в этих землях. Один из вождей, молодой и дерзкий, обещает отстаивать господство Тонги, в то время как старейшина гарантирует бесконечный поток дани от вассала.</Text>
+    </Replace>
+    <Replace Tag="LOC_11097A_STORYTITLE" Language="ru_RU">
+      <Text>Жажда власти</Text>
+    </Replace>
+    <Replace Tag="LOC_11097B_DESCRIPTION" Language="ru_RU">
+      <Text>Бесплатный монумент.</Text>
+    </Replace>
+    <Replace Tag="LOC_11097B_NAME" Language="ru_RU">
+      <Text>Установить военное господство.</Text>
+    </Replace>
+    <Replace Tag="LOC_11097C_DESCRIPTION" Language="ru_RU">
+      <Text>Покупка на свободном рынке.</Text>
+    </Replace>
+    <Replace Tag="LOC_11097C_NAME" Language="ru_RU">
+      <Text>Обещать здоровые торговые отношения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11098A_COMPLETION" Language="ru_RU">
+      <Text>После извержения {1_Volcano[2]} живущие в {2_STORY_CITY[6]} задаются вопросом: что же заставило первых поселенцев искать убежища в тени вулкана? Разрушенные дома и потерянные близкие свидетельствуют о глупости, а богатство окружающих земель — о мудрости.</Text>
+    </Replace>
+    <Replace Tag="LOC_11098A_STORYTITLE" Language="ru_RU">
+      <Text>Земля дает</Text>
+    </Replace>
+    <Replace Tag="LOC_11098B_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре в городских районах по соседству с вулканами.</Text>
+    </Replace>
+    <Replace Tag="LOC_11098B_NAME" Language="ru_RU">
+      <Text>В глупости есть доля мудрости.</Text>
+    </Replace>
+    <Replace Tag="LOC_11098C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_HAPPINESS] довольству в городских районах по соседству с вулканами.</Text>
+    </Replace>
+    <Replace Tag="LOC_11098C_NAME" Language="ru_RU">
+      <Text>В мудрости есть доля глупости.</Text>
+    </Replace>
+    <Replace Tag="LOC_11099A_COMPLETION" Language="ru_RU">
+      <Text>Семья из трех человек находит в луже, оставшейся после отлива, детеныша акулы и решает, что это подарок богов. Ведь такие существа могут явиться только из рая — Пулоту. Однако, прежде чем они успевают поймать акулу, прилив возвращается и уносит ее прочь.</Text>
+    </Replace>
+    <Replace Tag="LOC_11099A_STORYTITLE" Language="ru_RU">
+      <Text>Подарок из Пулоту</Text>
+    </Replace>
+    <Replace Tag="LOC_11099B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11099B_NAME" Language="ru_RU">
+      <Text>Призвать к охоте на акул.</Text>
+    </Replace>
+    <Replace Tag="LOC_11099C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11099C_NAME" Language="ru_RU">
+      <Text>Поблагодарить богов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11100A_COMPLETION" Language="ru_RU">
+      <Text>Пока увозят тела погибших, тонганские вожди осматривают последствия своей военной кампании. {1_dispersed_independent} — это те, кто могли бы стать торговым партнером или союзником против общих врагов. Однако вместо этого здесь остался лишь кровавый клочок земли.</Text>
+    </Replace>
+    <Replace Tag="LOC_11100A_STORYTITLE" Language="ru_RU">
+      <Text>Пятно</Text>
+    </Replace>
+    <Replace Tag="LOC_11100B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехоты.</Text>
+    </Replace>
+    <Replace Tag="LOC_11100B_NAME" Language="ru_RU">
+      <Text>Воины никогда не избавятся от этой боли.</Text>
+    </Replace>
+    <Replace Tag="LOC_11100C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} для городков.</Text>
+    </Replace>
+    <Replace Tag="LOC_11100C_NAME" Language="ru_RU">
+      <Text>Выжившие никогда не позволят Тонге забыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_12015A_COMPLETION" Language="ru_RU">
+      <Text>Первый урожай всегда идет в дом вождя. Доктор Рисаль спрашивает у фермера, почему тот должен отдавать свою еду в самое голодное время, и слышит простой ответ: «Королевская власть позволяет все».</Text>
+    </Replace>
+    <Replace Tag="LOC_12015A_STORYTITLE" Language="ru_RU">
+      <Text>Доктор Рисаль в Тонге</Text>
+    </Replace>
+    <Replace Tag="LOC_12015B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12015B_NAME" Language="ru_RU">
+      <Text>Маленькая часть более крупной экономической системы в действии.</Text>
+    </Replace>
+    <Replace Tag="LOC_12015C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12015C_NAME" Language="ru_RU">
+      <Text>Доктор Рисаль должен встретиться с этим вождем.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30016A_COMPLETION" Language="ru_RU">
+      <Text>Мана — это сила, заключенная в вождях; она заставляет ветер — дуть, бурю — бушевать или утихать, землю — приносить урожай... а людей — любить их. Но новая эпоха приводит к власти новую династию королей, и туи-хаатакалауа изо всех сил пытаются утвердить свою власть над недоверчивым народом.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30016A_STORYTITLE" Language="ru_RU">
+      <Text>Сеть маны</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30016B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30016B_NAME" Language="ru_RU">
+      <Text>Власть — это процветание. Все будет совершаться в соответствии с тапу.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30016C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30016C_NAME" Language="ru_RU">
+      <Text>Процветание — это власть. Нужно применять новые подходы в новую эпоху.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30059A_COMPLETION" Language="ru_RU">
+      <Text>Прежде чем судно отправится в долгое плавание, талуа освящает его песней моря. Но совет талуа не знает, как поступить с самолетами: если спеть песнь моря, не устремится ли самолет в воду, а не в небеса? Нужен ли для самолетов особый небесный жрец, талуа ланги?</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30059A_STORYTITLE" Language="ru_RU">
+      <Text>Талуа ланги</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30059B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30059B_NAME" Language="ru_RU">
+      <Text>Ввести должность талуа ланги.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30059C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30059C_NAME" Language="ru_RU">
+      <Text>Талуа отлично справляются сами.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTR_ADJUST_CITY_YIELD_PER_CITY_STATE_TRADE_ROUTES" Language="ru_RU">
+      <Text>Прибыль от торговых путей с городами-государствами</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTR_NUM_CITY_STATE_TRADE_ROUTES" Language="ru_RU">
+      <Text>Количество торговых путей с городами-государствами</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_LANGI_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное культурное здание[/TIP] Тонги. +3 к [icon:YIELD_CULTURE] культуре. Бонус за соседство +1 к [icon:YIELD_FOOD] пище от [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсов[/TIP] и [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_LANGI_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Тонги.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_VAI_KAUKAU_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание довольства[/TIP] Тонги. +3 к [icon:YIELD_HAPPINESS] довольству. Бонус за соседство +1 к [icon:YIELD_CULTURE] культуре от побережья и [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_VAI_KAUKAU_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Тонги.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ESI_MAKA_FAAKINANGA_AUTHOR" Language="ru_RU">
+      <Text>Джордж Вэйсон</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ESI_MAKA_FAAKINANGA_QUOTE" Language="ru_RU">
+      <Text>«Весь остров покорился ему. Оттуда он отправился к другой группе островов. Они с готовностью подчинились его власти».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KAVA_CEREMONY_AUTHOR" Language="ru_RU">
+      <Text>Тупоу I</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_KAVA_CEREMONY_QUOTE" Language="ru_RU">
+      <Text>«Они по-прежнему такие же, как их дети, и едины с ними».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_LAPITA_ORIGINS_AUTHOR" Language="ru_RU">
+      <Text>Тонганская пословица</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_LAPITA_ORIGINS_QUOTE" Language="ru_RU">
+      <Text>«Стойте твердо, и волны разойдутся».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_TONGA_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_DIPLOMACY] влиянию от дворца и ратуш в поселениях по соседству с побережьем. Становятся недоступными [icon:PROJECT] действия «Город-государство: присоединение» и «Мобилизация юнитов».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_TONGA_EX_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_DIPLOMACY] влиянию от дворца и ратуш в поселениях по соседству с побережьем. Получите бесплатный [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] от нового [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP], став его [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]сюзереном[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_TONGA_MO_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_DIPLOMACY] влиянию от дворца и ратуш в поселениях по соседству с побережьем. Получите бесплатный [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] от нового [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP], став его [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]сюзереном[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_TONGA" Language="ru_RU">
+      <Text>По бескрайним просторам морей тонганцы плывут на двухкорпусных каноэ, ориентируясь только по звездам. Песня запевалы ведет их вперед — на поиски каменных гаваней, атоллов и рыбацких угодий. Звуки щелевого барабана и бьющих о корпус волн зовут вас к новым берегам.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_TONGA" Language="ru_RU">
+      <Text>Уникальный разведчик техина может войти на глубоководье даже в эпоху античности. Используйте его, чтобы исследовать далекие побережья и находить новые независимые силы, с которыми можно подружиться.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_TONGA_COMPLETE_WONDER_HA_AMONGA_A_MAUI_DESC" Language="ru_RU">
+      <Text>Отстройте Хаамонга а Мауи, играя за Тонгу.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_TONGA_COMPLETE_WONDER_HA_AMONGA_A_MAUI_NAME" Language="ru_RU">
+      <Text>Хаамонга а Мауи</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_TONGA_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих дипломатических или экономических триумфа за одну эпоху зенита, играя за Тонгу.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_TONGA_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 великих триумфа Тонги</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_TONGA_DESCRIPTION" Language="ru_RU">
+      <Text>+30% [icon:YIELD_PRODUCTION] производства за [icon:WONDER] чудо света, связанное с Тонга.</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_EX_TONGA_RENAISSANCE_NAME" Language="ru_RU">
+      <Text>Возрождение Тонги</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_MO_TONGA_MODERNIZATION_NAME" Language="ru_RU">
+      <Text>Модернизация Тонги</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_TOFI_A_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Уникальный квартал[/TIP] Тонги. Чтобы создать его, постройте ланги и ваи каукау в одном [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP]. +2 к [icon:YIELD_CULTURE] культуре за каждый ваш [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP], ведущий к [icon:CITYSTATE] городу-государству.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_TOFI_A_TOOLTIP" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_CULTURE] культуре за каждый ваш [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP], ведущий к [icon:CITYSTATE] городу-государству.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_NGATU_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+100% к [icon:YIELD_DIPLOMACY][/B] для запуска и поддержки [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]проекта[/TIP] [icon:PROJECT] «Подружиться с независимыми», если [icon:INDEPENDENT_POWER] [TIP:LOC_PEDIA_CONCEPTS_INDEPENDENT_POWER_TOOLTIP]независимая сила[/TIP] находится в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_NGATU_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+100% к [icon:YIELD_DIPLOMACY][/B] для запуска и поддержки [icon:DEFAULT_PROJECT] [TIP:LOC_PEDIA_CONCEPTS_PROJECTS_TOOLTIP]проекта[/TIP] [icon:PROJECT] «Подружиться с независимыми», если [icon:INDEPENDENT_POWER] [TIP:LOC_PEDIA_CONCEPTS_INDEPENDENT_POWER_TOOLTIP]независимая сила[/TIP] находится в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP].[B] +100% [icon:YIELD_DIPLOMACY][/B] на все действия [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP], если [icon:CITYSTATE] город-государство находится в далеких землях.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TAKUAKA_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_PRODUCTION][/B] на рыбацких судах в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP]. [B]+2 к [icon:YIELD_SCIENCE][/B] за рыбацкие суда на рифах во всех [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGA_SYNCRETISM_EXPLORATION_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+3 к [icon:YIELD_CULTURE][/B] и [icon:YIELD_GOLD] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] за каждый [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] с [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]городом-государством[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGA_SYNCRETISM_MODERN_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+4 к [icon:YIELD_CULTURE][/B] и [icon:YIELD_GOLD] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] за каждый [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] с [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]городом-государством[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGA_SYNCRETISM_TOOLTIP" Language="ru_RU">
+      <Text>Туи-хаатакалауа</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGIAKI_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+10 к [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]дальности морских торговых путей[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGIAKI_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+10 к [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]дальности морских торговых путей[/TIP]. [B]+3 к [icon:YIELD_GOLD][/B] и [icon:YIELD_SCIENCE] от морских [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговых путей[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_TONGA_ABILITY_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+1 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [B]дворца[/B] и [B]ратуш[/B] в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] по соседству с [B]побережьем[/B].[LI]Получите бесплатный [B][icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP][/B] от нового [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP][/B], став его [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]сюзереном[/TIP][/B].[LI]Нельзя использовать действие [icon:PROJECT] [B]«Город-государство: присоединение»[/B] или [B]«Мобилизация юнитов»[/B] в далеких землях[LI][B]+30% [icon:YIELD_PRODUCTION] производства[/B] при строительстве [B]Хаамонга а Мауи[/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_TONGA_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+2 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [B]дворца[/B] и [B]ратуш[/B] в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] по соседству с [B]побережьем[/B].[LI]Получите бесплатный [B][icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP][/B] от нового [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP][/B], став его [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]сюзереном[/TIP].[/B][LI][B][icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Торговые пути[/TIP][/B] могут пересекать океан без урона.[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_TONGA_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+3 к [icon:YIELD_DIPLOMACY] влиянию[/B] от [B]дворца[/B] и [B]ратуш[/B] в поселениях по соседству с [B]побережьем[/B].[LI] Получите бесплатный [B][icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP][/B] от нового [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP][/B], став его [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]сюзереном[/TIP][/B].[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_TONGA_ABILITY_NAME" Language="ru_RU">
+      <Text>Владыки юга</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_AQ_TONGA_NAME" Language="ru_RU">
+      <Text>Социальные институты Тонга</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_KALIA_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морской юнит[/TIP] Тонги 3-го уровня. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] против [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_KALIA_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морской юнит[/TIP] Тонги. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] против [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_KALIA_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морской юнит[/TIP] Тонги 2-го уровня. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] против [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TEHINA_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный разведчик Тонги. Может входить в океан (не получает урона). Не может [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]сойти с корабля[/TIP] в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP]. Может использовать [icon:Action_Pillage] береговой рейд в отношении открытий на соседних клетках и [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]грузиться на борт[/TIP] в начале [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпохи[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_HIMIKO_ALT_TONGA_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Тонги[/B] стратегически сочетаются с игрой за [B]Химико[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_HIMIKO_TONGA_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Тонги[/B] стратегически сочетаются с игрой за [B]Химико[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_JOSE_RIZAL_TONGA_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Тонги[/B] стратегически сочетаются с игрой за [B]Хосе Рисаля[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_TONGA_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Тонга[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_TONGA_HAWAII_TOOLTIP" Language="ru_RU">
+      <Text>[B]Тонга[/B] и [B]Гавайи[/B] являются тихоокеанскими державами.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_TONGA_TONGA_TOOLTIP" Language="ru_RU">
+      <Text>[B]Тонга[/B] способна выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_KALIA_DESCRIPTION" Language="ru_RU">
+      <Text>+{1_amount} к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] против [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_KALIA_PREVIEW" Language="ru_RU">
+      <Text>Против [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP]: +{1_Amount}</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_NGATU_I_NAME" Language="ru_RU">
+      <Text>Нгату I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_NGATU_II_NAME" Language="ru_RU">
+      <Text>Нгату II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TAKUAKA_NAME" Language="ru_RU">
+      <Text>Такуака|Такуаки|Такуаке|Такуаку|Такуакой|Такуаке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGA_SYNCRETISM_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Туи-хаатакалауа I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGA_SYNCRETISM_MODERN_NAME" Language="ru_RU">
+      <Text>Туи-хаатакалауа II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGIAKI_I_NAME" Language="ru_RU">
+      <Text>Тонгиаки I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_TONGIAKI_II_NAME" Language="ru_RU">
+      <Text>Тонгиаки II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_KALIA_NAME" Language="ru_RU">
+      <Text>Калия|калии|калии|калию|калией|калии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TEHINA_NAME" Language="ru_RU">
+      <Text>Техина|техины|техине|техину|техиной|техине</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

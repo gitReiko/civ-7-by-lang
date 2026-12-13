@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_PEDIA_PAGE_FEATURE_NACHI_FALLS_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Нати — один из самых высоких водопадов Японии — является одновременно местом природной красоты и объектом религиозного паломничества. Вода беспрепятственно падает с высоты более 130 метров на фоне синтоистского святилища и буддистского храма. В контексте японской религии это неудивительно: места природной красоты и чудес считаются обителями ками, синтоистских божеств, поскольку красота видимого мира отражает красоту мира невидимого. Водопад находится на юге Японии, на полуострове Кии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_FEATURE_SEONGSAN_ILCHULBONG_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Если считать остров Чеджу вершиной природной красоты Кореи, то немалую роль в этом играет вулканический кратер Сонсан Ильчульбон. Эта округлая чаша, возвышающаяся на 90 метров над уровнем моря, напоминает корейцам крепость — и действительно, во время японской оккупации Кореи на горе располагались оборонительные укрепления, сохранившиеся до наших дней. Сонсан Ильчульбон остается популярным местом для наблюдения за восходом солнца на острове и включен в список Всемирного наследия ЮНЕСКО.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_MIREUKSA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Древняя Корея была разделена на три царства: Когурё на севере, Силла на юге и Пэкче на западе (рядом с современным Сеулом). В более поздние времена на полуострове будет господствовать самое маленькое из этих царств — царство Силла. Однако в интересующий нас период царство Пэкче вело активные военные завоевания, развивало дипломатию (например, наладило связи с Китаем и Японией) и культуру. Здесь в истории и появляется Мирыкса.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_MIREUKSA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Буддизм пришел в Пэкче в 385 году н. э. и, как и во всем остальном регионе, оказался тесно связан с властью монархии. Во время посещения озера на юге Пэкче царя Му посетило видение от Будды Майтреи (будды будущего). Му приказал осушить озеро и построить на этом месте храмовый комплекс из двух каменных пагод и огромного деревянного здания, связанных покрытым коридором. В храме также были установлены золотые таблички, провозглашавшие приверженность монарха буддизму. Таблички сохранились, несмотря на то, что деревянные постройки давным-давно исчезли.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_NIRAYAMA_REVERBERATORY_FURNACE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Курофунэ — «черные корабли» Европы и Америки — шокировали Японию эпохи Эдо. Несмотря на политическую стабильность и экономическое процветание, Япония того времени отставала в индустриализации, и японские лидеры поняли, что единственный способ сохранить независимость — модернизация страны. Именно этот импульс позднее приведет к реставрации Мэйдзи. А отражательная печь Нираяма стала одним из центров японской индустриализации.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_NIRAYAMA_REVERBERATORY_FURNACE_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Построенная по образцу голландских моделей печь была завершена в 1855-1857 гг. н. э. Ее конструкция предусматривала отделение самой топки, расположенной под двумя характерными дымовыми трубами, от железа, благодаря чему металл можно было плавить без попадания в него побочных продуктов горения из кузницы. Затем расплавленный металл заливали в формы в центральной литейной яме — прежде всего формы для пушек. Японии, готовившейся защищаться от курофунэ, требовалось собственное морское вооружение.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_MIREUKSA_NAME" Language="ru_RU">
+      <Text>Мирыкса|Мирыксы|Мирыксе|Мирыксу|Мирыксой|Мирыксе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_WONDER_NIRAYAMA_REVERBERATORY_FURNACE_NAME" Language="ru_RU">
+      <Text>Отражательная печь Нираяма|отражательной печи Нираяма|отражательной печи Нираяма|отражательную печь Нираяма|отражательной печью Нираяма|отражательной печи Нираяма</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_FEATURE_NACHI_FALLS_NAME" Language="ru_RU">
+      <Text>Нати|Нати|Нати|Нати|Нати|Нати</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_FEATURE_SEONGSAN_ILCHULBONG_NAME" Language="ru_RU">
+      <Text>Пик Сонсан Ильчульбон|пика Сонсан Ильчульбон|пику Сонсан Ильчульбон|пик Сонсан Ильчульбон|пиком Сонсан Ильчульбон|пике Сонсан Ильчульбон</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_FEATURE_NACHI_FALLS_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_CULTURE]. Дополнительно +3 к [icon:YIELD_CULTURE] за [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху[/TIP]. Можно приобрести 2 [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания довольства[/TIP] бесплатно в каждой эпохе, если на территории хотя бы одного вашего [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP] находится водопад Нати.</Text>
+    </Replace>
+    <Replace Tag="LOC_FEATURE_NACHI_FALLS_TOOLTIP" Language="ru_RU">
+      <Text>Можно приобрести 2 [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания довольства[/TIP] бесплатно в каждой [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпохе[/TIP], если на территории хотя бы одного вашего [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP] находится водопад Нати.</Text>
+    </Replace>
+    <Replace Tag="LOC_FEATURE_SEONGSAN_ILCHULBONG_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_HAPPINESS]. Дополнительно +3 к [icon:YIELD_HAPPINESS] за [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху[/TIP]. +20% [icon:YIELD_PRODUCTION] при создании юнитов [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерии[/TIP], если на территории хотя бы одного вашего [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP] находится пик Сонсан Ильчхульбон.</Text>
+    </Replace>
+    <Replace Tag="LOC_FEATURE_SEONGSAN_ILCHULBONG_TOOLTIP" Language="ru_RU">
+      <Text>+20% [icon:YIELD_PRODUCTION] при создании юнитов [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерии[/TIP], если на территории хотя бы одного вашего [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP] находится пик Сонсан Ильчхульбон.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_FEATURE_NACHI_FALLS" Language="ru_RU">
+      <Text>Фудзивара-но Кинто</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_FEATURE_SEONGSAN_ILCHULBONG" Language="ru_RU">
+      <Text>Тамна-чжи</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_MIREUKSA" Language="ru_RU">
+      <Text>Дао дэ цзин</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_NIRAYAMA_REVERBERATORY_FURNACE" Language="ru_RU">
+      <Text>Император Мэйдзи</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_FEATURE_NACHI_FALLS" Language="ru_RU">
+      <Text>Шум водопада оборвался давно, унесен времени током. Но плещет, как прежде, слава, молвой разливаясь по свету.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_FEATURE_SEONGSAN_ILCHULBONG" Language="ru_RU">
+      <Text>Ветер всегда теплый, а звери кроткие.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_MIREUKSA" Language="ru_RU">
+      <Text>Знать достаточно не унизительно; знать, когда остановиться, не опасно.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_NIRAYAMA_REVERBERATORY_FURNACE" Language="ru_RU">
+      <Text>Необходимо искать знания по всему миру, чтобы укрепить основу имперского правления.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_MIREUKSA_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_HAPPINESS]. +2 к [icon:YIELD_CULTURE] и +1 к [icon:YIELD_PRODUCTION] для всех [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районов[/TIP], где есть античное [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здание[/TIP] и как минимум 1 [icon:YIELD_HAPPINESS] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Размещается по соседству с горой.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_MIREUKSA_TOOLTIP" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_CULTURE] и +1 к [icon:YIELD_PRODUCTION] для всех [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районов[/TIP], где есть античное [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здание[/TIP] и как минимум 1 [icon:YIELD_HAPPINESS] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP].[N]Размещается по соседству с горой.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_NIRAYAMA_REVERBERATORY_FURNACE_DESCRIPTION" Language="ru_RU">
+      <Text>+4 к [icon:YIELD_HAPPINESS] довольству. +4 к [icon:YIELD_PRODUCTION] производству в рудниках, добывающих [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсы[/TIP] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. +2 к [icon:YIELD_SCIENCE] науке для всех рудников в этом поселении. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Размещается по соседству с рудником ресурсов.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_NIRAYAMA_REVERBERATORY_FURNACE_TOOLTIP" Language="ru_RU">
+      <Text>+4 к [icon:YIELD_PRODUCTION] производству в рудниках, добывающих [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсы[/TIP] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. +2 к [icon:YIELD_SCIENCE] науке для всех рудников в этом поселении.[N]Размещается по соседству с рудником ресурсов.</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

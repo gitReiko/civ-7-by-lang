@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	ICELAND							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_EX_ICELAND_NAME">
+			<Text>Iceland Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LANDNAMABOK_NAME">
+			<Text>Landnámabók</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LANDNAMABOK_QUOTE">
+			<Text>"With law our land will rise and with lawlessness it will perish."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_LANDNAMABOK_AUTHOR">
+			<Text>Njáls saga</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HUGINS_DREKKA_NAME">
+			<Text>Hugins Drekka</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HUGINS_DREKKA_QUOTE">
+			<Text>"Eagerly I accepted your sword, Njǫrðr of battle, and I will find no fault with it later. This is my wish – it is a praiseworthy pursuit."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_HUGINS_DREKKA_AUTHOR">
+			<Text>Sigvatr Þórðarson</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_VAERINGJAR_NAME">
+			<Text>Væringjar</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_VAERINGJAR_QUOTE">
+			<Text>"The ship was covered in gold above the water, with marvelous dragon heads and a double-sided sail of the most precious cloth."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_VAERINGJAR_AUTHOR">
+			<Text>Flateyjarbók</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THJODVELDID_NAME">
+			<Text>Þjóðveldið</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THJODVELDID_QUOTE">
+			<Text>"The battle-hardened enemy of the wolf gave to me the craft of poetry devoid of fault."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_THJODVELDID_AUTHOR">
+			<Text>Egill Skallagrímsson</Text>
+		</Row>
+		<!--Iceland Civic Description-->
+		<Row Tag="LOC_MOD_THJODVELDID_RELIC_DESCRIPTION">
+			<Text>Gain [B]2 [icon:NAR_REW_GREATWORK][/B] [TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]Relics[/TIP].</Text>
+		</Row>
+		<!--Iceland Unique Traditions-->
+		<Row Tag="LOC_TRADITION_STRANDHOGG_NAME">
+			<Text>Strandhögg</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRANDHOGG_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] can [icon:Action_Pillage] Pillage and Coastal Raid tiles within 2 tiles. Naval Units can disperse [icon:INDEPENDENT_POWER] [TIP:LOC_PEDIA_CONCEPTS_INDEPENDENT_POWER_TOOLTIP]Independent Powers[/TIP] or [icon:Action_Pillage] Coastal Raid for [B]1 [icon:Action_Move] Movement[/B] when in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP]. Does not apply to Discoveries.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_REIDI_GUDANNA_NAME">
+			<Text>Reiði Guðanna</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_REIDI_GUDANNA_DESCRIPTION">
+			<Text>All [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] gain a [B]+1 [icon:YIELD_CULTURE][/B] Cultural and [icon:YIELD_PRODUCTION] Adjacency from Volcanoes and [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] [TIP:LOC_PEDIA_CONCEPTS_NATURAL_WONDER_TOOLTIP]Natural Wonders[/TIP]. ( [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder Volcanoes do not count twice.) [B]+25% [icon:YIELD_GOLD][/B] towards purchasing [icon:ACTION_IMPROVE] Repairs.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DROTTKVAETT_II_NAME">
+			<Text>Dróttkvætt II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DROTTKVAETT_II_DESCRIPTION">
+			<Text>Coastal Raiding and Pillaging with [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] grants [icon:YIELD_CULTURE] equal to 50% of [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LYFSTEINN_I_NAME">
+			<Text>Lyfsteinn I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LYFSTEINN_I_DESCRIPTION">
+			<Text>+10 [icon:Action_Heal] Healing for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] outside friendly territory.</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	CARTHAGE ToT								-->
+		<!-- ==================================================	-->
+		<!-- Civilization Ability-->
+		<!-- Civics-->
+		<Row Tag="LOC_NODE_CIVIC_AQ_ICELAND_ORIGINS_NAME">
+			<Text>Icelandic Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_ICELAND_MODERNIZATION_NAME">
+			<Text>Icelandic Modernization</Text>
+		</Row>
+		<!-- Tradition Names and Effects -->
+		<Row Tag="LOC_TRADITION_DROTTKVAETT_I_NAME">
+			<Text>Dróttkvætt I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_DROTTKVAETT_I_DESCRIPTION">
+			<Text>Coastal Raiding and Pillaging with [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] grants [icon:YIELD_CULTURE] equal to 25% of [icon:Action_Pillage] Pillage Yields and [icon:Action_Heal] Healing.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LYFSTEINN_II_NAME">
+			<Text>Lyfsteinn II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_LYFSTEINN_II_DESCRIPTION">
+			<Text>+20 [icon:Action_Heal] Healing for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] outside friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICELAND_SYNCRETISM_TOOLTIP">
+			<Text>Drekahöfuð</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICELAND_SYNCRETISM_PREVIEW">
+			<Text>+{1} {LOC_TRADITION_ICELAND_SYNCRETISM_TOOLTIP}</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICELAND_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Drekahöfuð I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICELAND_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>Producing a [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP] grants [icon:YIELD_CULTURE] equal to 50% of the Unit's [icon:YIELD_PRODUCTION] cost.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICELAND_SYNCRETISM_MODERN_NAME">
+			<Text>Drekahöfuð II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICELAND_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>Producing a [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP] grants [icon:YIELD_CULTURE] equal to 50% of the Unit's [icon:YIELD_PRODUCTION] cost. [B]+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] for each improved [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] [TIP:LOC_PEDIA_CONCEPTS_NATURAL_WONDER_TOOLTIP]Natural Wonder[/TIP] in your empire.</Text>
+		</Row>
+		<!-- -->
+		<Row Tag="LOC_UNLOCK_PLAY_AS_ICELAND_ICELAND_TOOLTIP">
+			<Text>[B]Iceland[/B] is able to endure throughout the Ages.</Text>
+		</Row>
+	</EnglishText>
+</Database>

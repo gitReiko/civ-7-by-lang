@@ -1,0 +1,912 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_QAJAR1" Language="ru_RU">
+      <Text>Тегеран|Тегерана|Тегерану|Тегеран|Тегераном|Тегеране</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR10" Language="ru_RU">
+      <Text>Эрак|Эрака|Эраку|Эрак|Эраком|Эраке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR11" Language="ru_RU">
+      <Text>Казвин|Казвина|Казвину|Казвин|Казвином|Казвине</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR12" Language="ru_RU">
+      <Text>Кум|Кума|Куму|Кум|Кумом|Куме</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR13" Language="ru_RU">
+      <Text>Ардебиль|Ардебиля|Ардебилю|Ардебиль|Ардебилем|Ардебиле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR14" Language="ru_RU">
+      <Text>Семнан|Семнана|Семнану|Семнан|Семнаном|Семнане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR15" Language="ru_RU">
+      <Text>Астарабад|Астарабада|Астарабаду|Астарабад|Астарабадом|Астарабаде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR16" Language="ru_RU">
+      <Text>Керманшах|Керманшаха|Керманшаху|Керманшах|Керманшахом|Керманшахе </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR17" Language="ru_RU">
+      <Text>Сенне|Сенне|Сенне|Сенне|Сенне|Сенне </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR18" Language="ru_RU">
+      <Text>Ахваз|Ахваза|Ахвазу|Ахваз|Ахвазом|Ахвазе </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR19" Language="ru_RU">
+      <Text>Сенендедж|Сенендеджа|Сенендеджу|Сенендедж|Сенендеджем|Сенендедже </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR2" Language="ru_RU">
+      <Text>Исфахан|Исфахана|Исфахану|Исфахан|Исфаханом|Исфахане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR20" Language="ru_RU">
+      <Text>Бушир|Бушира|Буширу|Бушир|Буширом|Бушире </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR21" Language="ru_RU">
+      <Text>Мохаммера|Мохаммеры|Мохаммере|Мохаммеру|Мохаммерой|Мохаммере </Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR22" Language="ru_RU">
+      <Text>Захедан|Захедана|Захедану|Захедан|Захеданом|Захедане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR23" Language="ru_RU">
+      <Text>Бендер-Аббас|Бендер-Аббаса|Бендер-Аббасу|Бендер-Аббас|Бендер-Аббасом|Бендер-Аббасе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR24" Language="ru_RU">
+      <Text>Нишапур|Нишапура|Нишапуру|Нишапур|Нишапуром|Нишапуре </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR25" Language="ru_RU">
+      <Text>Керман|Кермана|Керману|Керман|Керманом|Кермане </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR26" Language="ru_RU">
+      <Text>Сари|Сари|Сари|Сари|Сари|Сари</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR27" Language="ru_RU">
+      <Text>Хамадан|Хамадана|Хамадану|Хамадан|Хамаданом|Хамадане </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR28" Language="ru_RU">
+      <Text>Тебес|Тебеса|Тебесу|Тебес|Тебесом|Тебесе </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR29" Language="ru_RU">
+      <Text>Амоль|Амоля|Амолю|Амоль|Амолем|Амоле </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR3" Language="ru_RU">
+      <Text>Шираз|Шираза|Ширазу|Шираз|Ширазом|Ширазе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR30" Language="ru_RU">
+      <Text>Дамган|Дамгана|Дамгану|Дамган|Дамганом|Дамгане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR4" Language="ru_RU">
+      <Text>Тебриз|Тебриза|Тебризу|Тебриз|Тебризом|Тебризе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR5" Language="ru_RU">
+      <Text>Мешхед|Мешхеда|Мешхеду|Мешхед|Мешхедом|Мешхеде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR6" Language="ru_RU">
+      <Text>Кередж|Кереджа|Кереджу|Кередж|Кереджом|Кередже </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR7" Language="ru_RU">
+      <Text>Герат|Герата|Герату|Герат|Гератом|Герате </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR8" Language="ru_RU">
+      <Text>Йезд|Йезда|Йезду|Йезд|Йездом|Йезде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_QAJAR9" Language="ru_RU">
+      <Text>Решт|Решта|Решту|Решт|Рештом|Реште</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_1" Language="ru_RU">
+      <Text>Зейнаб|Зейнаб|Зейнаб|Зейнаб|Зейнаб</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_10" Language="ru_RU">
+      <Text>Азаде|Азаде|Азаде|Азаде|Азаде|Азаде</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_2" Language="ru_RU">
+      <Text>Фарах|Фарах|Фарах|Фарах|Фарах|Фарах</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_3" Language="ru_RU">
+      <Text>Афсар|Афсар|Афсар|Афсар|Афсар|Афсар</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_4" Language="ru_RU">
+      <Text>Мариам|Мариам|Мариам|Мариам|Мариам|Мариам</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_5" Language="ru_RU">
+      <Text>Захра|Захры|Захре|Захру|Захрой|Захре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_6" Language="ru_RU">
+      <Text>Шука|Шуки|Шуке|Шуку|Шукой|Шуке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_7" Language="ru_RU">
+      <Text>Хатидже|Хатидже|Хатидже|Хатидже|Хатидже|Хатидже</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_8" Language="ru_RU">
+      <Text>Иззат|Иззат|Иззат|Иззат|Иззат|Иззат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_FEMALE_9" Language="ru_RU">
+      <Text>Фатима|Фатимы|Фатиме|Фатиму|Фатимой|Фатиме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_1" Language="ru_RU">
+      <Text>Аббас|Аббаса|Аббасу|Аббаса|Аббасом|Аббасе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_10" Language="ru_RU">
+      <Text>Яхья|Яхьи|Яхье|Яхью|Яхьей|Яхье</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_2" Language="ru_RU">
+      <Text>Хамза|Хамзы|Хамзе|Хамзу|Хамзой|Хамзе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_3" Language="ru_RU">
+      <Text>Махмуд|Махмуда|Махмуду|Махмуда|Махмудом|Махмуде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_4" Language="ru_RU">
+      <Text>Азиз|Азиза|Азизу|Азиза|Азизом|Азизе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_5" Language="ru_RU">
+      <Text>Ростам|Ростама|Ростаму|Ростама|Ростамом|Ростаме</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_6" Language="ru_RU">
+      <Text>Парвиз|Парвиза|Парвизу|Парвиза|Парвизом|Парвизе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_7" Language="ru_RU">
+      <Text>Хоссейн|Хоссейна|Хоссейну|Хоссейна|Хоссейном|Хоссейне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_8" Language="ru_RU">
+      <Text>Джафар|Джафара|Джафару|Джафара|Джафаром|Джафаре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_QAJAR_MALE_9" Language="ru_RU">
+      <Text>Асадолла|Асадоллы|Асадоллу|Асадоллу|Асадоллой|Асадолле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_QAJAR_ADJECTIVE" Language="ru_RU">
+      <Text>Каджарский|Каджарск|каджарск</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_QAJAR_FULLNAME" Language="ru_RU">
+      <Text>Каджарская империя|Каджарской империи|Каджарской империи|Каджарскую империю|Каджарской империей|Каджарской империи</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_QAJAR_NAME" Language="ru_RU">
+      <Text>Каджары|Каджаров|Каджарам|Каджаров|Каджарами|Каджарах</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_MODERN_25_MAJOR_QAJAR_NAME" Language="ru_RU">
+      <Text>Калаи-Хумб|Калаи-Хумба|Калаи-Хумбу|Калаи-Хумб|Калаи-Хумбом|Калаи-Хумбе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_MODERN_25_MINOR_QAJAR_NAME" Language="ru_RU">
+      <Text>Дарваз|Дарваза|Дарвазу|Дарваз|Дарвазом|Дарвазе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_GHAHVE_KHANE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Кофе появился в Иране в XVI веке, а вместе с ним — и кофейни (кахве-хане). Эти заведения пользовались популярностью среди высших слоев общества в эпоху Сефевидов, а при Каджарах пережили новый всплеск и реформацию. Традиционные кахве-хане впитали в себя черты европейской культуры кафе, превратившись в новый тип пространства, благоприятного для обмена идеями. Здесь можно было вести беседы, играть в настольные игры, наслаждаться музыкой, слушать традиционные рассказы — и даже участвовать в развитии нового художественного стиля. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_TAKYEH_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Текья — это место траура, где мусульмане-шииты чтят память Хусейна ибн Али, внука пророка Мухаммеда, во время Мухаррама — первого месяца исламского календаря. Это также театральная сцена для та'зие — традиционного иранского драматического представления, в котором с помощью музыки, пения, поэзии и хореографии рассказываются религиозные, исторические и фольклорные сюжеты. Та'зие расцвела при Каджарах, и в эту эпоху было возведено множество такье с характерной вычурной архитектурой. Только в Тегеране их насчитывалось до 50. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>XVIII век был временем жестокого хаоса в Иране. После более чем двухсот лет правления династия Сефевидов пришла в упадок, и каждый шах все хуже справлялся с властью, пока они наконец не были свергнуты в результате восстания. Старый мир исчез, но на его месте взошла новая звезда в лице честолюбивого и беспощадного Надир-шаха. Он реформировал армию и вторгся в Индию, разграбив Дели и забрав богатства Моголов себе. Он также расширил иранскую власть в Узбекистане, на Кавказе и в некоторых частях аравийского побережья. На пике правления Надир-шаха его империя была одной из самых мощных в мире, и он создал армию, размер которой не имел себе равных до конца XX века.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_10" Language="ru_RU">
+      <Text>Однако перемены уже маячили на горизонте. В 1848 году к власти пришел Насреддин-шах, которому суждено было стать самым выдающимся правителем из династии Каджаров за время своего 51-летнего правления. Он несколько раз путешествовал по Европе (став первым иранским монархом нового времени, сделавшим это), ведя скрупулезные записи о чудесах и технологиях, которые он там видел. Благодаря его личным интересам западное искусство начало завоевывать популярность в Иране — особенно стили живописи и фотография.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_11" Language="ru_RU">
+      <Text>Насреддин провел по всему Ирану ряд реформ, вдохновленных его опытом общения и контактами с Западом. Он открыл первую иранскую газету, провел реформу налоговой системы, расширил армию, а также создал почтовую и телеграфную службы. Кроме того, он заключал сделки с западными инвесторами. Эти преобразования изменили облик Ирана времен Каджаров, но не пользовались популярностью среди народа; более того, такое развитие событий способствовало еще большей интеграции Британии и России в иранское общество.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_12" Language="ru_RU">
+      <Text>Общественное недовольство не исчезло после убийства Насреддина. Испытывая финансовые трудности, Иран начал активно брать займы у России и продавать концессии другим европейским державам. Население все больше тревожилось из-за вмешательства иностранных государств в свои дела, теряя доверие к династии Каджаров. В 1906 году Мозафереддин-шах подписал конституцию, ограничившую его власть и учредившую меджлис (выборный парламент), однако вскоре после этого он умер. Его сын Мохаммед-Али-шах попытался распустить меджлис, приказав даже обстрелять здание парламента при поддержке России и Британии. Но этот шаг лишь подстегнул конституционное движение, и по всей стране стали появляться революционеры. Они свергли Мохаммед-Али-шаха, провозгласив правителем его юного сына Ахмада, и восстановили меджлис в Тегеране.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_13" Language="ru_RU">
+      <Text>Однако, хотя Конституционная революция стала важнейшей вехой в современной истории Ирана, ее результаты оказались недолговечными. В 1907 году Британия и Россия разделили Иран между собой и распустили второй меджлис. Последний шах из династии Каджаров теперь был лишь номинальной фигурой. В последующие годы Иран стал невольным полем битвы во время Первой мировой войны между Россией и Османской империей, а в 1921 году Ахмад-шах Каджар был свергнут в результате переворота Реза-шаха Пехлеви; официально его отстранили от власти в 1925 году. Эпоха Каджаров завершилась — начиналась эпоха Пехлеви.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Последствия смерти Надир-шаха обернулись катастрофой. Сам он, опасаясь свержения, ослепил своего наиболее многообещающего наследника, а после его гибели большая часть семьи была казнена. Бывшие генералы Надир-шаха вступили в борьбу за власть, а пограничные провинции откололись, образовав собственные царства. Из всех претендентов на власть над остатками империи Надир-шаха наиболее заметными стали два рода — Зенды и Каджары. На короткие двадцать лет власть удалось удержать Карим-хану Зенду, правившему в Ширазе, Тегеране и Исфахане. Однако после его смерти гражданская война вспыхнула с новой силой и продолжалась до 1796 года, когда победителем вышли Каджары. Они оставались у власти до 1925 года.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Царская семья Каджаров произошла от каджарского племени тюрок-огузов. Изначально они жили в армянском регионе, но были переселены в эпоху Сефевидов на юго-восточное побережье Каспийского моря. Несколько представителей каджарского рода стали видными военачальниками во время и после правления Надир-шаха, но именно Ага Мохаммед-хан после смерти Карим-хана сумел утвердить род Каджаров в качестве новой шахской династии Ирана.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Мохаммед-хан провел детство в заложниках и был оскоплен в возрасте шести лет. Он был умным и упорным человеком, сосредоточенным сначала на объединении племени каджаров и утверждении себя в качестве главы династии. Затем он занялся покорением остального Ирана, захватив ключевые города, находившиеся под контролем Зендов, и перенеся столицу в Тегеран, где она и остается с тех пор. Также были подчинены и возвращены в состав государства части Кавказа.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Благодаря своим усилиям Ага Мохаммед не только предотвратил полный крах Ирана, но и восстановил его изначальные границы, открыв период стабильности. Но какой ценой? Наряду со своими амбициями, Ага Мохаммед имел и склонность к насилию — в ходе его походов погибли тысячи. После захвата города Кермана он приказал ослепить 20 тысяч мужчин; в последующие годы таких людей можно было встретить по всему Ирану — это были нищие, рассказывавшие о бедствии, постигшем их родину.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>Ага Мохаммед был убит в 1797 году, но, в отличие от Надир-шаха и Карим-хана, он заранее подготовился к передаче власти, назначив своим наследником племянника — Фетх Али-шаха. Тому пришлось действовать в имевшихся условиях — хотя он вновь потерял Кавказ, уступив его России, ему удалось сохранить мир на большей части территории Ирана и даже добиться небольшого экономического подъема. Учитывая хаос, царивший в предыдущем столетии, это было немалое достижение. Иран по-прежнему представлял собой скорее конфедерацию союзных царств и племен, чем единое государство, и власть правительства за пределами крупных городов оставалась слабой. Около половины населения по-прежнему вели кочевой или полукочевой образ жизни и подчинялись собственным законам — за исключением обязанности платить налоги.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>Фетх Али работал над стабилизацией этих внутренних союзов, но также преобразовал центральную монархию, отойдя от модели племенного ханства турок к более классической концепции царской власти. Он восстановил древний титул «шахиншах» (царь царей) и назначил своих сыновей наместниками провинций, чтобы расширить свою личную власть. Возрожденный интерес к истории Ирана в сочетании с восхищением Фетх Али искусствами способствовал культурному и литературному возрождению по всей стране. Особенно он любил портретную живопись, и многие картины с его узнаваемым образом (узкая талия и выдающаяся борода) сохранились до наших дней. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_8" Language="ru_RU">
+      <Text>Однако нахождение Фетх Али у власти также ознаменовалось усилением контактов с Европой, что определило будущий период Каджаров. Его долгое правление (1797–1834) совпало с Наполеоновскими войнами, во время которых европейские страны искали дополнительных союзников, которые могли бы помочь им в этом цикле конфликтов. Они с нетерпением смотрели на восток, но изменчивые союзы антинаполеоновских коалиций часто приводили к тому, что Иран игнорировали, когда он больше всего нуждался в помощи.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_QAJAR_CHAPTER_HISTORY_PARA_9" Language="ru_RU">
+      <Text>С переходом престола от Фетх Али-шаха к его сыну Мохаммед-шаху европейское вмешательство стало более прямым. Победа России на Кавказе привела к заключению договора, который предоставил российским торговцам свободный доступ к иранским рынкам, и вскоре страну заполонили дешевые европейские товары, что подорвало прибыль местных ремесленников и нанесло ущерб экономике. «Большая игра», война за влияние между Британией и Россией в Центральной Азии, была в полном разгаре, и обе нации начали вмешиваться в дела Ирана. При этом они препятствовали модернизации Ирана — например, долго откладывали строительство железных дорог в регионе, опасаясь, что поезда смогут перевозить армии к их границам. Однако отсутствие железных дорог также блокировало развитие транспортной и коммуникационной инфраструктуры, которая приводила к быстрым реформам в других странах по всему миру.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_QAJAR_NEZAM_E_JADID_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Низам-и Джедид («новый порядок») — серия военных реформ, инициированных наследным принцем Аббасом-Мирзой после Русско-персидской войны (1804–1813). Конфликт лишил Иран большинства его территорий на Кавказе и выявил серьезные слабости в иранских вооруженных силах. Аббас-Мирза приступил к модернизации армии, отправив солдат для обучения в Англию и пригласив европейских советников для подготовки войск по западной тактике. Был осуществлен перевод военных руководств, а в Тебризе началось производство артиллерии и пороха. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_QAJAR_NEZAM_E_JADID_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Реформы оказались успешными на поле боя как против Османской империи, так и против России, хотя другие факторы также способствовали полному поражению Ирана в следующей Русско-персидской войне (1826–1828) и утрате им территорий на Кавказе. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_QAJAR_THE_SUN_THRONE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Фетх Али-шах заказал в 1801 году трон Солнца как символ власти династии Каджаров. Созданный в Исфахане и украшенный золотом и драгоценными камнями, он получил свое название от солнечного диска на спинке, который вращался с помощью часового механизма. Когда трон был отремонтирован во время правления Насреддин-шаха, к нему были добавлены поэтические строки, посвященные его восстановлению. Трон иногда называют Павлиньим троном, но не в честь трона Моголов с тем же названием, который также оказался в Иране после его захвата Надир-шахом в XVIII веке. Говорят, что Фетх Али-шах переименовал трон Солнца в честь своей любимой жены. Сегодня он выставлен в Центральном банке Ирана.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_QAJAR_TWELVE_GATES_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Когда Ага Мохаммед-хан утвердился в качестве первого правителя Ирана из династии Каджаров, он перенес столицу страны в Тегеран. В то время городские центры не имели большого влияния на преимущественно сельское население страны. Чтобы номинально взять под контроль Иран, нужно было захватить его крупнейшие города, но для реального управления страной требовались постоянные переговоры с самоуправляющимися провинциями и общинами. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_QAJAR_TWELVE_GATES_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В течение XIX века города начали расти как в размерах, так и во влиянии, что изменило соотношение между городской и сельской местностью. Особенно сильно преобразился Тегеран — сначала из-за своей новой роли столицы, что вызвало немедленный рост населения, а затем благодаря модернизации. Среди многочисленных строительных проектов, непрерывно расширявших город, была инициатива Насреддин-шаха по возведению новой городской стены с двенадцатью воротами. Они простояли более полувека как символ власти Каджаров, пока не были снесены в 1930-х годах во время очередного этапа расширения Тегерана.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_BAQ_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Баг («сад» на фарси) — это развитие ахеменидского сада пайридаэза, задуманный как земной рай с геометрической планировкой, архитектурными элементами и тщательно подобранными растениями. Баг может быть как частным, так и общественным — от дворцовых садов до городских парков. В любом виде он дарит отдых и пространство для созерцания, а в городской среде — глоток свежего воздуха. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_GHILMAN_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Гулямы, возникшие из традиции мамлюков в Аббасидском халифате, первоначально были турецкими рабами-солдатами, впервые упоминавшимися в записях в период династии Саффаридов в IX веке. Рабство было отменено в эпоху Каджаров несколько веков спустя, однако гулямы продолжали оставаться важной, уважаемой и внушающей страх частью иранской армии XIX века, особенно в качестве царских телохранителей. Было два подразделения. Гулям-шахи были исключительно кавалеристами; это были самые высокооплачиваемые солдаты в армии Каджаров, зарабатывавшие более чем в шесть раз больше, чем средний солдат. Гулям-тофанджи были ниже рангом, чем гулям-шахи, и сражались как верхом, так и пешком, используя длинные ружья. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_GHILMAN_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Гулямы оставались самыми элитными солдатами Ирана, пока в 1879 году их не сменила Персидская казачья бригада. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SOLTAN_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Ранняя армия Каджаров не была постоянной, а состояла из нерегулярных войск, собираемых в случае войны. Когда начинался конфликт, хан инициировал фарман — призыв к наместникам и другим правителям, которые собирали собственных солдат в назначенное место перед началом похода. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SOLTAN_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Хан являлся главнокомандующим, а ниже по иерархии стояли командиры, назначенные руководить отдельными армиями, — они получали титул «сардар». Это было высшее воинское звание при Каджарах, которое присваивалось принцам и видным представителям двора, включая Фетх Али, второго каджарского правителя, который носил титул сардар, будучи наследным принцем. После военных реформ Аббаса-Мирзы титул сардар был переименован в «сартип».</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_ERAM_GARDEN_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Сад Эрам, расположенный в городе Ширазе, существует уже много веков, однако его нынешний облик в значительной степени сформировался в эпоху Каджаров. Это яркий пример персидского райского сада («эрам» означает «рай»), разбитого по строго выверенной геометрической структуре и украшенного множеством цветов, деревьев, газонов и водных объектов. Трехэтажный павильон, завершенный в 1893 году, украшен изображениями исторических и мифологических персонажей, а плитка на первом этаже покрыта стихами средневекового поэта Хафиза. С 1980 года сад открыт для широкой публики. </Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_GHAHVE_KHANE_NAME" Language="ru_RU">
+      <Text>Кахве-хане|кахве-хане|кахве-хане|кахве-хане|кахве-хане|кахве-хане</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_TAKYEH_NAME" Language="ru_RU">
+      <Text>Текья|текьи|текье|текью|текьей|текье</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_BAQ_NAME" Language="ru_RU">
+      <Text>Баг|бага|багу|баг|багом|баге</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_WONDER_ERAM_GARDEN_NAME" Language="ru_RU">
+      <Text>Сад Эрам|сада Эрам|саду Эрам|сад Эрам|садом Эрам|саде Эрам</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_ATREK_RIVER_NAME" Language="ru_RU">
+      <Text>Атрек|Атрека|Атреку|Атрек|Атреком|Атреке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_DEZ_RIVER_NAME" Language="ru_RU">
+      <Text>Дез|Дез|Дез|Дез|Дез|Дез</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_LOWER_ZAB_RIVER_NAME" Language="ru_RU">
+      <Text>Малый Заб|Малого Заба|Малому Забу|Малый Заб|Малым Забом|Малом Забе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_SIRWAN_RIVER_NAME" Language="ru_RU">
+      <Text>Сирван|Сирвана|Сирвану|Сирван|Сирваном|Сирване</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_ZAYANDERUD_RIVER_NAME" Language="ru_RU">
+      <Text>Зайендеруд|Зайендеруд|Зайендеруд|Зайендеруд|Зайендеруд|Зайендеруд</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_BAZMAN_NAME" Language="ru_RU">
+      <Text>Базмэн|Базмэна|Базмэну|Базмэн|Базмэном|Базмэне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_QAL_EH_HASAN_ALI_NAME" Language="ru_RU">
+      <Text>Калех Хасан Али|Калеха Хасана Али|Калеху Хасану Али|Калеха Хасана Али|Калехом Хасаном Али|Калехе Хасане Али</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_SABALAN_NAME" Language="ru_RU">
+      <Text>Себелан|Себелана|Себелану|Себелан|Себеланом|Себелане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_SHAHSAVARAN_NAME" Language="ru_RU">
+      <Text>Шасаваран|Шасаварана|Шасаварану|Шасаваран|Шасавараном|Шасаваране</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_TAFTAN_NAME" Language="ru_RU">
+      <Text>Тефтан|Тефтана|Тефтану|Тефтан|Тефтаном|Тефтане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_NEZAM_E_JADID_NAME" Language="ru_RU">
+      <Text>Низам-и Джедид|Низам-и Джедида|Низам-и Джедиду|Низам-и Джедида|Низам-и Джедидом|Низам-и Джедиде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_THE_SUN_THRONE_NAME" Language="ru_RU">
+      <Text>Трон Солнца|Трона Солнца|Трону Солнца|Трон Солнца|Троном Солнца|Троне Солнца</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TWELVE_GATES_NAME" Language="ru_RU">
+      <Text>Ворота Национального сада|ворот Национального сада|воротам Национального сада|ворота Национального сада|воротами Национального сада|воротах Национального сада</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11081A_COMPLETION" Language="ru_RU">
+      <Text>Каджарский чиновник возвращается из путешествия по другим государствам и публикует путеводитель, чтобы поделиться своими записями с народом. Однако внимательные читатели жалуются, что он избегал дипломатических бесед в пользу личных увлечений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11081A_STORYTITLE" Language="ru_RU">
+      <Text>Дневник о поездке</Text>
+    </Replace>
+    <Replace Tag="LOC_11081B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11081B_NAME" Language="ru_RU">
+      <Text>Международные отношения должны быть достоянием общественности.</Text>
+    </Replace>
+    <Replace Tag="LOC_11081C_DESCRIPTION" Language="ru_RU">
+      <Text>Начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_11081C_NAME" Language="ru_RU">
+      <Text>Следует рассказать подробнее о привычках ленивцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_11082A_COMPLETION" Language="ru_RU">
+      <Text>Недавно изобретенная камера приглашает народ Каджаров увидеть себя и свой мир с новой точки зрения. Семьи собираются в студиях, чтобы официально увековечить свои лица, а фотографы-любители берут свои камеры в мир, чтобы запечатлеть более откровенные моменты.</Text>
+    </Replace>
+    <Replace Tag="LOC_11082A_STORYTITLE" Language="ru_RU">
+      <Text>Новый взгляд</Text>
+    </Replace>
+    <Replace Tag="LOC_11082B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11082B_NAME" Language="ru_RU">
+      <Text>Благодаря технологиям человек видит себя по-новому.</Text>
+    </Replace>
+    <Replace Tag="LOC_11082C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11082C_NAME" Language="ru_RU">
+      <Text>Кошки удивительно фотогеничны...</Text>
+    </Replace>
+    <Replace Tag="LOC_11083A_COMPLETION" Language="ru_RU">
+      <Text>Наследие Ахеменидов возрождается по всей империи Каджаров. Художники, вдохновленные величественными произведениями своих предков, начинают интересоваться древними наскальными рисунками, традиционно изображающими власть. Вот наследие правления, говорят они, которое можно использовать даже сегодня.</Text>
+    </Replace>
+    <Replace Tag="LOC_11083A_STORYTITLE" Language="ru_RU">
+      <Text>Скалы древних</Text>
+    </Replace>
+    <Replace Tag="LOC_11083B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11083B_NAME" Language="ru_RU">
+      <Text>К старым царским рисункам будут добавлены новые.</Text>
+    </Replace>
+    <Replace Tag="LOC_11083C_DESCRIPTION" Language="ru_RU">
+      <Text>+6 к [icon:YIELD_CULTURE] культуре от всех шедевров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11083C_NAME" Language="ru_RU">
+      <Text>Копии оригиналов будут выставлены во дворце.</Text>
+    </Replace>
+    <Replace Tag="LOC_11083D_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_DIPLOMACY] влиянию от всех шедевров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11083D_NAME" Language="ru_RU">
+      <Text>Чем больше хвалебного искусства, тем лучше!</Text>
+    </Replace>
+    <Replace Tag="LOC_11084A_COMPLETION" Language="ru_RU">
+      <Text>В залах дворца Каджаров портреты монархов в полный рост следят за проходящими мимо посетителями. Глубокие оттенки масляных красок и символы власти говорят об их наследии громче, чем слова, которые когда-то звучали с их уст.</Text>
+    </Replace>
+    <Replace Tag="LOC_11084A_STORYTITLE" Language="ru_RU">
+      <Text>Глаза империи</Text>
+    </Replace>
+    <Replace Tag="LOC_11084B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11084B_NAME" Language="ru_RU">
+      <Text>Портретная живопись — важная форма искусства, процветающая благодаря покровительству.</Text>
+    </Replace>
+    <Replace Tag="LOC_11084C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11084C_NAME" Language="ru_RU">
+      <Text>Эти выразительные работы сами по себе являются дипломатами.</Text>
+    </Replace>
+    <Replace Tag="LOC_11085A_COMPLETION" Language="ru_RU">
+      <Text>Современные времена требуют современной армии, и видный наместник выдвигает новые идеи о будущем вооруженных сил Каджаров. Он приглашает советников из других империй для обучения своих войск и заказывает переводы военных руководств из-за рубежа.</Text>
+    </Replace>
+    <Replace Tag="LOC_11085A_STORYTITLE" Language="ru_RU">
+      <Text>Достижения в военном деле</Text>
+    </Replace>
+    <Replace Tag="LOC_11085B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11085B_NAME" Language="ru_RU">
+      <Text>Благодаря этим реформам Каджары завоюют мир.</Text>
+    </Replace>
+    <Replace Tag="LOC_11085C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11085C_NAME" Language="ru_RU">
+      <Text>Модернизация стабилизирует империю.</Text>
+    </Replace>
+    <Replace Tag="LOC_11086A_COMPLETION" Language="ru_RU">
+      <Text>Сквозь густой запах кофе посетители кахве-хане оживленно обсуждают игры в нарды и шахматы. Но когда начинается та'зие, лавки умолкают. Все собираются, чтобы посмотреть древние истории и связанные с ними песни, движения, наставления.</Text>
+    </Replace>
+    <Replace Tag="LOC_11086A_STORYTITLE" Language="ru_RU">
+      <Text>Старые и новые традиции</Text>
+    </Replace>
+    <Replace Tag="LOC_11086B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11086B_NAME" Language="ru_RU">
+      <Text>Текья сохраняет знания, которые невозможно забыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11086C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11086C_NAME" Language="ru_RU">
+      <Text>Эти аргументы, подкрепленные кофе, стимулируют будущие изменения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11086D_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_DIPLOMACY] влиянию на уникальный квартал с багом.</Text>
+    </Replace>
+    <Replace Tag="LOC_11086D_NAME" Language="ru_RU">
+      <Text>Старый и новый миры вместе ведут империю вперед.</Text>
+    </Replace>
+    <Replace Tag="LOC_11087A_COMPLETION" Language="ru_RU">
+      <Text>Потери территории преследовали империю Каджаров в прошлом — но теперь нет. Население, когда-то вырванное из ее объятий, теперь восстановлено. Однако восстановление былой славы — это лишь первый шаг к величию.</Text>
+    </Replace>
+    <Replace Tag="LOC_11087A_STORYTITLE" Language="ru_RU">
+      <Text>Продвижение по землям</Text>
+    </Replace>
+    <Replace Tag="LOC_11087B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11087B_NAME" Language="ru_RU">
+      <Text>Растущее население нужно поддерживать, чтобы оно было продуктивным.</Text>
+    </Replace>
+    <Replace Tag="LOC_11087C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от всех текущих сардаров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11087C_NAME" Language="ru_RU">
+      <Text>Эти победы свидетельствуют об изобретательности полководцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_11087D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для гулямов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11087D_NAME" Language="ru_RU">
+      <Text>Все города падут перед могуществом Ксеркса.</Text>
+    </Replace>
+    <Replace Tag="LOC_11088A_COMPLETION" Language="ru_RU">
+      <Text>Русский генерал осторожно приближается к местному хану, готовый принять свое поражение. Внезапно раздаются выстрелы. Все затаивают дыхание. Затем генерал оседает на седле и медленно падает на землю.</Text>
+    </Replace>
+    <Replace Tag="LOC_11088A_STORYTITLE" Language="ru_RU">
+      <Text>Ложное подчинение</Text>
+    </Replace>
+    <Replace Tag="LOC_11088B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от гулямов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11088B_NAME" Language="ru_RU">
+      <Text>Пришло время перейти в наступление.</Text>
+    </Replace>
+    <Replace Tag="LOC_11088C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от всех текущих сардаров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11088C_NAME" Language="ru_RU">
+      <Text>Генералы Каджара никогда бы не поддались на такую уловку.</Text>
+    </Replace>
+    <Replace Tag="LOC_11089A_COMPLETION" Language="ru_RU">
+      <Text>В саду Эрам шум города затихает. Деревья шепчутся на ветру. Вода покачивается под полуденным зноем. Цветы источают небесные ароматы. На плитках павильона слова поэта напоминают о вдохновении, которое можно найти здесь, если только посидеть спокойно и послушать.</Text>
+    </Replace>
+    <Replace Tag="LOC_11089A_STORYTITLE" Language="ru_RU">
+      <Text>Райский сад</Text>
+    </Replace>
+    <Replace Tag="LOC_11089B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от чудес света.</Text>
+    </Replace>
+    <Replace Tag="LOC_11089B_NAME" Language="ru_RU">
+      <Text>Моменты покоя заряжают душу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11089C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11089C_NAME" Language="ru_RU">
+      <Text>Великолепие сада восхищает всех, кто его посещает.</Text>
+    </Replace>
+    <Replace Tag="LOC_11090A_COMPLETION" Language="ru_RU">
+      <Text>По всей империи Каджаров железные дороги никогда не бывают тихими. Паровые машины ревут, свистки пронзают воздух — это какофония прибыли, звучащая день и ночь, позволяющая сократить расстояния при перевозке товаров и людей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11090A_STORYTITLE" Language="ru_RU">
+      <Text>Прогретые двигатели</Text>
+    </Replace>
+    <Replace Tag="LOC_11090B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11090B_NAME" Language="ru_RU">
+      <Text>Будущее столь же ярко, как и золото, на котором оно построено.</Text>
+    </Replace>
+    <Replace Tag="LOC_11090C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11090C_NAME" Language="ru_RU">
+      <Text>Современный мир построен на рельсах.</Text>
+    </Replace>
+    <Replace Tag="LOC_12011A_COMPLETION" Language="ru_RU">
+      <Text>Доктор Рисаль получает приглашение выпить кофе с каджарским принцем, недавно вернувшимся из своего путешествия по дальним странам. Они охотно делятся друг с другом своими рассказами.</Text>
+    </Replace>
+    <Replace Tag="LOC_12011A_STORYTITLE" Language="ru_RU">
+      <Text>Добрый доктор и турист</Text>
+    </Replace>
+    <Replace Tag="LOC_12011B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12011B_NAME" Language="ru_RU">
+      <Text>Спросить об операх, на которых он побывал.</Text>
+    </Replace>
+    <Replace Tag="LOC_12011C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_12011C_NAME" Language="ru_RU">
+      <Text>Спросить о великих пирах, на которых он бывал.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30042A_COMPLETION" Language="ru_RU">
+      <Text>Каджарский командир преклоняет колени перед черепом своего отца в святилище, молча прося совета. Зенды и другие претенденты на иранский престол замышляют восстания, а великие державы мира постоянно плетут интриги из-за богатств Ирана. Как же ему, чей род восходит не к великим персидским шахам, а к племенам на окраине цивилизации, удержать власть Каджаров над Ираном?</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30042A_STORYTITLE" Language="ru_RU">
+      <Text>Ответ от реликвии</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30042B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30042B_NAME" Language="ru_RU">
+      <Text>Череп молчит, но его глазницы несут в себе послание: уступить значит умереть.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30042C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30042C_NAME" Language="ru_RU">
+      <Text>Череп молча ждет. Такими же терпеливыми должны быть и Каджары.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30085A_COMPLETION" Language="ru_RU">
+      <Text>Каджарский принц не слезает с седла и иногда пропадает неделями. Возвращается он порой с чужеземной речью на устах и рассказами о дальних странах. При дворе его истории очень популярны, но вполне может настать день, когда принц не вернется вовсе.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30085A_STORYTITLE" Language="ru_RU">
+      <Text>Длинная тропа</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30085B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30085B_NAME" Language="ru_RU">
+      <Text>Империи Каджаров повезло, что у нее есть такой благородный эмиссар.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30085C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30085C_NAME" Language="ru_RU">
+      <Text>Хватит странствовать. Пусть принимает иностранцев в городе.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_GHILMAN_DESCRIPTION" Language="ru_RU">
+      <Text>+5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] и +10 к [icon:Action_Heal] лечению в [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]зоне командования[/TIP] [icon:UNIT_SOLTAN] сардара.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_SOLTAN_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:Action_Move] перемещению. При разрушении поселения в два раза больше [icon:CITY_URBAN] районов разрушается за ход в поселениях с этим командиром в [icon:CITY_URBAN] районе.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTR_ADJUST_CITY_YIELD_PER_UNDER_THE_SETTLEMENT_CAP" Language="ru_RU">
+      <Text>Прибыль за поселение ниже лимита</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTR_SETTLEMENTS_UNDER_CAP" Language="ru_RU">
+      <Text>Поселение ниже лимита</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_GHAHVE_KHANE_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное продуктовое здание[/TIP] Каджаров. +9 к [icon:YIELD_FOOD] пище. Бонус за соседство +1 к [icon:YIELD_HAPPINESS] довольству от [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP] золота и [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_GHAHVE_KHANE_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Каджаров.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_TAKYEH_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание довольства[/TIP] Каджаров. +9 к [icon:YIELD_HAPPINESS] довольству. Бонус за соседство +1 к [icon:YIELD_DIPLOMACY] влиянию от культурных [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP] и [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_TAKYEH_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Каджаров.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_NEZAM_E_JADID_AUTHOR" Language="ru_RU">
+      <Text>Надир-шах</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_NEZAM_E_JADID_QUOTE" Language="ru_RU">
+      <Text>«Если в раю нет войн, то какие там вообще могут быть наслаждения?»</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_THE_SUN_THRONE_AUTHOR" Language="ru_RU">
+      <Text>Насреддин-шах Каджар</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_THE_SUN_THRONE_QUOTE" Language="ru_RU">
+      <Text>«Мы сели рядом и началась беседа. Затем мы встали и двинулись дальше».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TWELVE_GATES_AUTHOR" Language="ru_RU">
+      <Text>Генри Баллантайн</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_TWELVE_GATES_QUOTE" Language="ru_RU">
+      <Text>«Здесь работа откладывается, и весь день посвящается удовольствию».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_QAJAR_DESCRIPTION" Language="ru_RU">
+      <Text>+50% [icon:YIELD_DIPLOMACY] влияния для поддержки [icon:DIPLOMATIC_ACTION] дипломатических процессов.</Text>
+    </Replace>
+    <Replace Tag="LOC_INTRO_QAJAR" Language="ru_RU">
+      <Text>Новое слово шепчут на улицах, в кофейнях и в мечетях. Настал век славы Каджаров.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_QAJAR" Language="ru_RU">
+      <Text>Охраняемые владения Ирана прославила его правящая династия — Каджары. Каджарский Иран дает отпор великим державам, а его искусство и архитектура помогают сохранить наследие персов вплоть до наших дней. Используйте силу красоты или винтовок, но Каджары должны обрести место в этом мире.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_QAJAR" Language="ru_RU">
+      <Text>Каджарам выгодно, чтобы количество их поселений было ниже лимита. Используйте сардара, уникального командира армии, чтобы быстро разрушить завоеванные поселения, не превышая лимит, и следите за тем, сколько у вас поселений, чтобы максимально использовать их бонусы!</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_QAJAR_COMPLETE_ERAM_GARDEN_DESC" Language="ru_RU">
+      <Text>Отстройте сад Эрам, играя за каджаров.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_QAJAR_COMPLETE_ERAM_GARDEN_NAME" Language="ru_RU">
+      <Text>Сад Эрам|сада Эрам|саду Эрам|сад Эрам|садом Эрам|саде Эрам</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_QAJAR_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 малых дипломатических или экспансионистских триумфа за одну эпоху зенита, играя за Каджаров.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_QAJAR_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 малых триумфа Каджаров</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_QAJAR_DESCRIPTION" Language="ru_RU">
+      <Text>+30% к [icon:YIELD_PRODUCTION] производству за [icon:WONDER] чудо света, связанное с Каджарами.</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_AQ_QAJAR_ORIGINS_NAME" Language="ru_RU">
+      <Text>Происхождение Каджаров</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_EX_QAJAR_RENAISSANCE_NAME" Language="ru_RU">
+      <Text>Возрождение Каджаров</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_BAQ_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Уникальный квартал[/TIP] Каджаров. Чтобы создать его, постройте кахве-хане и текью в одном [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP]. +10% [icon:YIELD_CULTURE] культуры и [icon:YIELD_DIPLOMACY] влияния в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP] во время [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]празднества[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_BAQ_TOOLTIP" Language="ru_RU">
+      <Text> +10% [icon:YIELD_CULTURE] культуры и [icon:YIELD_DIPLOMACY] влияния в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP] во время [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]празднества[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_ERAM_GARDEN" Language="ru_RU">
+      <Text>Фирдоуси</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_ERAM_GARDEN" Language="ru_RU">
+      <Text>Сад облачился в весенние одежды, и воздух наполнился сладкозвучными песнями и музыкой.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_DAR_AL_FONUN_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+3 к [icon:YIELD_CULTURE][/B] и [B]+3 к [icon:YIELD_SCIENCE][/B] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] за каждое [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] ниже [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_DAR_AL_FONUN_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+10 к [icon:YIELD_SCIENCE][/B] и к [icon:YIELD_CULTURE] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] за каждое [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] ниже [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_DAR_AL_FONUN_TOOLTIP" Language="ru_RU">
+      <Text>Дар ул-Фунун</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_QAJAR_SYNCRETISM_ANTIQUITY_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_DIPLOMACY][/B] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] за каждое [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] ниже [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_QAJAR_SYNCRETISM_EXPLORATION_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_HAPPINESS][/B] и к [icon:YIELD_DIPLOMACY] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] за каждое [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] ниже [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_QAJAR_SYNCRETISM_TOOLTIP" Language="ru_RU">
+      <Text>Вакае-е Эттефагие</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_QULLARAQASI_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]сухопутных[/TIP] [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]военных юнитов[/TIP] за каждые [B]2[/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP] ниже [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SOLEYMANIYEH_PALACE_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+0,25 к [icon:YIELD_DIPLOMACY][/B] за каждую единицу [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населения[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SOLEYMANIYEH_PALACE_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+0,5 к [icon:YIELD_DIPLOMACY][/B] за каждую единицу [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населения[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_QAJAR_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+50% [icon:YIELD_DIPLOMACY] влияния[/B] для поддержки [icon:DIPLOMATIC_ACTION] [B]дипломатических процессов[/B].[LI][B]+2 к [icon:YIELD_FOOD] пище[/B] и [B][icon:YIELD_PRODUCTION] производству[/B] в [B][icon:NOTIFICATION_SELECT_CAPITAL] столице[/B] для каждого [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP][/B] ниже [B][icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP][/B].[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_QAJAR_ABILITY_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+50% [icon:YIELD_DIPLOMACY] влияния[/B] для поддержки [icon:DIPLOMATIC_ACTION] [B]дипломатических процессов[/B].[LI][B]+10 к [icon:YIELD_FOOD] пище[/B] и [B][icon:YIELD_PRODUCTION] производству[/B] в [B][icon:NOTIFICATION_SELECT_CAPITAL] столице[/B] для каждого [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP][/B] ниже [B][icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP][/B].[LI][B]+30%[icon:YIELD_PRODUCTION] производства [/B]при строительстве [B]сада Эрам[/B].[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_QAJAR_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+50% [icon:YIELD_DIPLOMACY] влияния[/B] для поддержки [icon:DIPLOMATIC_ACTION] [B]дипломатических процессов[/B].[LI][B]+6 к [icon:YIELD_FOOD] пище[/B] и [B][icon:YIELD_PRODUCTION] производству[/B] в [B][icon:NOTIFICATION_SELECT_CAPITAL] столице[/B] для каждого [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP][/B] ниже [B][icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP][/B].[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_QAJAR_ABILITY_NAME" Language="ru_RU">
+      <Text>Корона Киани</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_MO_QAJAR_NAME" Language="ru_RU">
+      <Text>Социальные институты Каджаров</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_GHILMAN_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Каджаров 2 уровня. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] и +10 к [icon:Action_Heal] лечению в [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]зоне командования[/TIP] [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_GHILMAN_3_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Каджаров 3 уровня. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] и +10 к [icon:Action_Heal] лечению в [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]зоне командования[/TIP] [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_GHILMAN_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Каджаров. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] и +10 к [icon:Action_Heal] лечению в [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]зоне командования[/TIP] [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_GHILMAN_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерийский юнит[/TIP] Каджаров 1 уровня. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] и +10 к [icon:Action_Heal] лечению в [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]зоне командования[/TIP] [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SOLTAN_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный командир армии Каджаров. +1 к [icon:Action_Move] перемещению. При разрушении [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP] вдвое больше [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районов[/TIP] разрушаются за ход в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] с этим [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командиром[/TIP] в [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_5_CITY_WORKERS_DESCRIPTION" Language="ru_RU">
+      <Text>Владейте 1 поселением как минимум с пятью [B]специалистами[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_CITY_WORKERS_QAJAR_TOOLTIP" Language="ru_RU">
+      <Text>[B]Специалисты[/B] были важной частью идентичности [B]Каджаров[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_QAJAR_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Каджаров[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_QAJAR_QAJAR_TOOLTIP" Language="ru_RU">
+      <Text>[B]Каджары[/B] способны выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_XERXES_QAJAR_TOOLTIP" Language="ru_RU">
+      <Text>[B]Ксеркс[/B] правил регионом, который позднее станет [B]Ираном Каджаров[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_ERAM_GARDEN_DESCRIPTION" Language="ru_RU">
+      <Text>+4 к [icon:YIELD_FOOD]. +1 к [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Можно построить только в пустыне.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_ERAM_GARDEN_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP].[N]Можно построить только в пустыне.</Text>
+    </Replace>
+    <Replace Tag="LOC_COMBAT_PREVIEW_NUMBER_UNDER_SETTLEMENT_CAP_BONUS_DESC" Language="ru_RU">
+      <Text>+{1_CombatStrength} от {2_NumberUnderSettlementCap} ед. поселений ниже лимита</Text>
+    </Replace>
+    <Replace Tag="LOC_GHILMAN_COMBAT_PREVIEW" Language="ru_RU">
+      <Text>+{1_Amount} в [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]зоне командования[/TIP] сардара</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_CITY_WORKERS_QAJAR_NARRATIVE" Language="ru_RU">
+      <Text>За века правления {1_Civilization_Adj} кочевники из ближних земель находили службу — а впоследствии и богатство — прежде всего в {1_Civilization_Adj} армии. Они образовали свой охраняемый клан уже не в шатрах на равнинах, а в салонах и университетах.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_DAR_AL_FONUN_I_NAME" Language="ru_RU">
+      <Text>Дар ул-Фунун I|Дар ул-Фунуна I|Дар ул-Фунуну I|Дар ул-Фунун I|Дар ул-Фунуном I|Дар ул-Фунуне I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_DAR_AL_FONUN_II_NAME" Language="ru_RU">
+      <Text>Дар ул-Фунун II|Дар ул-Фунуна II|Дар ул-Фунуну II|Дар ул-Фунун II|Дар ул-Фунуном II|Дар ул-Фунуне II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_QAJAR_SYNCRETISM_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вакае-е Эттефагие I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_QAJAR_SYNCRETISM_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Вакае-е Эттефагие II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_QULLARAQASI_NAME" Language="ru_RU">
+      <Text>Куллар-агасы|Куллар-агасы|Куллар-агасы|Куллар-агасы|Куллар-агасы|Куллар-агасы</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SOLEYMANIYEH_PALACE_I_NAME" Language="ru_RU">
+      <Text>Дворец Сулеймание I|Дворца Сулеймание I|Дворцу Сулеймание I|Дворец Сулеймание I|Дворцом Сулеймание I|Дворце Сулеймание I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SOLEYMANIYEH_PALACE_II_NAME" Language="ru_RU">
+      <Text>Дворец Сулеймание II|Дворца Сулеймание II|Дворцу Сулеймание II|Дворец Сулеймание II|Дворцом Сулеймание II|Дворце Сулеймание II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_GHILMAN_NAME" Language="ru_RU">
+      <Text>Гулям|гуляма|гуляму|гуляма|гулямом|гуляме</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SOLTAN_NAME" Language="ru_RU">
+      <Text>Сардар|сардара|сардару|сардара|сардаром|сардаре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

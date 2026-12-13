@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_NEPAL_ABILITY_NAME">
+			<Text>Roof of the World</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NEPAL_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Can work [B][icon:CITY_UNIMPROVED] Mountain Terrain[/B].[LI]All [icon:YIELD_WAREHOUSE] [B]Warehouse Buildings[/B] apply to [icon:CITY_UNIMPROVED] [B]Mountain Terrain[/B], but they cost [B]+1 [icon:YIELD_GOLD] Gold and[icon:YIELD_HAPPINESS] Happiness Maintenance[/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NEPAL_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Can work [B][icon:CITY_UNIMPROVED] Mountain Terrain[/B].[LI]All [icon:YIELD_WAREHOUSE] [B]Warehouse Buildings[/B] apply to [icon:CITY_UNIMPROVED] [B]Mountain Terrain[/B], but they cost [B]+1 [icon:YIELD_GOLD] Gold and[icon:YIELD_HAPPINESS] Happiness Maintenance[/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NEPAL_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]All [icon:YIELD_WAREHOUSE] [B]Warehouse Buildings[/B] apply to [icon:CITY_UNIMPROVED] [B]Mountain Terrain[/B], but they cost [B]+1 [icon:YIELD_GOLD] Gold and[icon:YIELD_HAPPINESS] Happiness Maintenance[/B].[LI]+1 [icon:CULTURE_VP]  [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] from [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvements[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_MOUNTAIN_TOOLTIP]Mountains[/TIP].[LI][B]+30% [icon:YIELD_PRODUCTION] Production [/B]towards constructing the [B]Boudhanath[/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_NEPAL_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Nepal's associated [icon:WONDER] Wonder.</Text>
+		</Row>
+		<!--Civilization Descriptions-->
+		<Row Tag="LOC_CIVILIZATION_NEPAL_DESCRIPTION">
+			<Text>All [icon:YIELD_WAREHOUSE] Warehouse Buildings apply to [icon:CITY_UNIMPROVED] Mountain Terrain, but they cost +1 [icon:YIELD_GOLD] Gold and [icon:YIELD_HAPPINESS] Happiness Maintenance.</Text>
+		</Row>
+	</EnglishText>
+</Database>
