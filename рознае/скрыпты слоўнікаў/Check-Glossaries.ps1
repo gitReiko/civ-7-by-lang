@@ -11,7 +11,12 @@ $labelsByFile = @{}
 $englishRowCount = 0
 $xmlCount = 0
 $vttCount = 0
-$techCivicNames = @{}
+$techCivicNames = @{
+    'Government' = $true; 'Celebration' = $true
+    'Great Work' = $true; 'Great Works' = $true
+    'Codex' = $true; 'Codices' = $true; 'Relic' = $true; 'Artifact' = $true
+    'Memento' = $true; 'Mementos' = $true
+}
 $techCivicEntries = @{}
 
 # These are terminology catalogues, not dialogue or narrative title collections.
@@ -34,7 +39,10 @@ foreach ($file in Get-ChildItem -LiteralPath $sourceRoot -Recurse -Filter '*.xml
         $tag = [string]$row.Tag
         $text = [string]$row.Text
         if (($tag -match '^LOC_(TECH|TREE_TECHS|CIVIC|NODE_CIVIC|TREE_CIVICS|INNOVATION)_.+_NAME$' -or
-             $tag -match '^LOC_(AQ|EX|MO)_FUTURE_CIVIC_NAME$') -and $text -notmatch '[{}]') {
+             $tag -match '^LOC_(AQ|EX|MO)_FUTURE_CIVIC_NAME$' -or
+             $tag -match '^LOC_(TRADITION|GOVERNMENT|GREAT_?WORK)_.+_(NAME|TITLE)$' -or
+             ($file.Name -eq 'MementoText.xml' -and $tag -match '(_NAME|_TITLE)$' -and
+              $text -notmatch '^Unlock at ')) -and $text -notmatch '[{}]') {
             $techCivicNames[$text.Trim()] = $true
         }
         if (-not $sourceByTag.ContainsKey($tag)) {
@@ -60,7 +68,7 @@ foreach ($file in Get-ChildItem -LiteralPath $sourceRoot -Recurse -Filter '*.vtt
 
 $dictionary = @{}
 $errors = [Collections.Generic.List[string]]::new()
-foreach ($name in @('слоўнік тэрміналогіі.csv', 'слоўнік уласных назваў.csv', 'слоўнік тэхналогіяў і цывікаў.csv')) {
+foreach ($name in @('слоўнік тэрміналогіі.csv', 'слоўнік уласных назваў.csv', 'слоўнік тэхналогіяў і цывікаў.csv', 'слоўнік будынкаў і адзінак.csv')) {
     $path = Join-Path $glossaryRoot $name
     # Throw on invalid UTF-8 rather than silently accepting replacement characters.
     $utf8 = [Text.UTF8Encoding]::new($false, $true)
@@ -81,10 +89,19 @@ foreach ($name in @('слоўнік тэрміналогіі.csv', 'слоўні
         }
         if ($dictionary.ContainsKey($en)) { $errors.Add("Duplicate English entry: $en") }
         $dictionary[$en] = $true
+        if (($notes -match '^Прыметнікі цывілізацыяў і супольнасьцяў\.' -or
+             $notes -match 'Крыніца: LOC_INDEPENDENT_.*_(MINOR(_[A-Z0-9_]+)?_NAME|ADJECTIVE(_NAME)?)\.$') -and
+            $name -ne 'слоўнік уласных назваў.csv') {
+            $errors.Add("State name or adjective in another glossary: $en / $name")
+        }
         if ($name -eq 'слоўнік тэхналогіяў і цывікаў.csv') {
             $techCivicEntries[$en] = $true
-        } elseif ($techCivicNames.ContainsKey($en)) {
-            $errors.Add("Technology or civic in another glossary: $en / $name")
+        } elseif ($techCivicNames.ContainsKey($en) -or
+                  $notes -match '^Ступеневыя традыцыі\.' -or
+                  $notes -match '^Вялікія творы( і археалягічныя знаходкі|: назвы)\.' -or
+                  $notes -match '^Памятныя рэчы\.' -or
+                  $notes -match 'Крыніца: LOC_(TRADITION|GOVERNMENT|GREAT_?WORK|MEMENTO)_.+_(NAME|TITLE)\.$') {
+            $errors.Add("Development/culture term in another glossary: $en / $name")
         }
         if ($be -match '[\u0000-\u001f\u007f\ufffd\u00ad]') {
             $errors.Add("Control or invalid character: $en")
@@ -126,7 +143,7 @@ foreach ($name in @('слоўнік тэрміналогіі.csv', 'слоўні
 
 foreach ($label in $techCivicNames.Keys) {
     if (-not $techCivicEntries.ContainsKey($label)) {
-        $errors.Add("Missing technology or civic in dedicated glossary: $label")
+        $errors.Add("Missing development/culture term in dedicated glossary: $label")
     }
 }
 $coverage = foreach ($file in $catalogues) {
