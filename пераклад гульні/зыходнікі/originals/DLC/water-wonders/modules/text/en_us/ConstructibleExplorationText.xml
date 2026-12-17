@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_WONDER_NAN_MADOL_NAME">
+			<Text>Nan Madol</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_NAN_MADOL_DESCRIPTION">
+			<Text>+3[icon:YIELD_CULTURE], [icon:YIELD_HAPPINESS], and [icon:YIELD_PRODUCTION] on the Palace and City Hall on [TIP:LOC_PEDIA_CONCEPTS_ISLAND_TOOLTIP]Islands[/TIP]. Ageless. Must be placed on Coast adjacent to land, this land must be an Island.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_NAN_MADOL_TOOLTIP">
+			<Text>+3[icon:YIELD_CULTURE], [icon:YIELD_HAPPINESS], and [icon:YIELD_PRODUCTION] on the Palace and City Hall on [TIP:LOC_PEDIA_CONCEPTS_ISLAND_TOOLTIP]Islands[/TIP].[N]Must be placed on Coast adjacent to land, this land must be an Island.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_NAN_MADOL">
+			<Text>Mother of my house, don't you stir. You shall wait for the setting of sunset glow, when gone to sleep is the surface of the sea.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_NAN_MADOL">
+			<Text>Chuuk Chant</Text>
+		</Row>   
+	</EnglishText>
+</Database>

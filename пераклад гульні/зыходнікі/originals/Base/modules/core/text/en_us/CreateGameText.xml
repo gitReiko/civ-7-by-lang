@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UI_CREATE_GAME_START_GAME">
+			<Text>Launch Game</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_START_GAME_CONFIRM">
+			<Text>Launch Game?</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_GAME_SETUP">
+			<Text>Game Setup</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MEMENTOS">
+			<Text>Mementos</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AGE">
+			<Text>Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_TRADITIONS">
+			<Text>Traditions</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CIVILIZATION_ABILITY">
+			<Text>Civilization Ability</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_NEXT_LEADER_UNLOCK">
+			<Text>Next Leader Unlock</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_LEADER_ABILITY">
+			<Text>Leader Ability</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_EXIT_TO_MENU">
+			<Text>Exit to Menu</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_ANACHRONISTIC_AGE_IS_ENABLED">
+			<Text>Time-Tested Selection</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_OVERVIEW">
+			<Text>Overview</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AGE_SELECT">
+			<Text>Age Select</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_EDIT_VARIOUS_GAME_SETTINGS">
+			<Text>Edit various game settings</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_ADVANCED_SETTINGS">
+			<Text>Advanced Settings</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_GAME_SETUP_MAP_TYPE">
+			<Text>Map Type</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MAP_TYPES_NUMBER">
+			<Text>Map Types ({1_NumMap})</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CIVILIZATION_SELECT">
+			<Text>Civilization Select</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CIVILIZATION_SELECT_DESCRIPTION">
+			<Text>Choose any Civilization from any Age. Selection can be changed at Age Transition, if desired.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_RANDOM_CIV">
+			<Text>Random Civ</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_SELECTED_AGE">
+			<Text>Selected Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_ENTERING_AGE">
+			<Text>Entering The[n]{1_Age} Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CIVILIZATIONS_NUMBER">
+			<Text>Civilizations ({1_NumCivs})</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_HYSTORICAL_CIVILIZATIONS_FOR">
+			<Text>Highlighted Civilizations for {1_Leader}</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_INFLUENTIAL_CIVILIZATIONS_FOR">
+			<Text>Suggested Civilizations for {1_Leader}</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AGE_CIVILIZATION">
+			<Text>Age Civilization</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AVAILABLE_IN_THE_AGE">
+			<Text>Available In The {1_AgeName} Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AVAILABLE_IN_THE_EXPLORATION_AGE">
+			<Text>Available In The Exploration Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_UNIQUE_BUILDINGS">
+			<Text>Unique Buildings</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_UNIQUE_UNITS">
+			<Text>Unique Units</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AVAILABLE_IN_THE_ANTIQUITY_AGE">
+			<Text>Available In The Antiquity Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CIVILIZATION_DETAILS">
+			<Text>Civilization Details</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CHOSING_A_CIVILIZATION">
+			<Text>Choosing a Civilization from the {1_AgeName} Age will enable Test of Time.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_THROUGH_THE_AGES">
+			<Text>Through[n]The Ages</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_UNLOCKED_WITH">
+			<Text>Unlocked With {1_Civic}</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_NAME_AGE_CIVILIZATION">
+			<Text>{1_CivAgeName} Age Civilization</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MAP_OPTIONS_DESCRIPTION">
+			<Text>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_LEADER_SELECT">
+			<Text>Leader Select</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_FILTER_ITEM">
+			<Text>Filter: {1_Item}</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_FILTER_ALL_AGES">
+			<Text>All Ages</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_HISTORICAL_LEADERS">
+			<Text>Historical Leaders for the [style: {1_Style}]{2_CivName}[/style] Civilization</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_INFLUENTIAL_LEADERS">
+			<Text>Influential Leaders for the [style: {1_Style}]{2_CivName}[/style] Civilization</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MEMENTOS_DESCRIPTION">
+			<Text>Mementos are special items earned from your Legends progression, which can be equipped before each game to provide unique in-game bonuses. They function like gear for your leader, giving effects ranging from basic stat boosts to situational advantages. Every leader can equip up to two Mementos, offering powerful strategic flexibility. Mementos can be swapped between Ages.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MEMENTOS_INFO">
+			<Text>Mementos can be swapped between ages</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_NEW">
+			<Text>New</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MEMENTO_SELECT">
+			<Text>Memento Select</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CONFIRM_SELECTIONS">
+			<Text>Confirm</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MEMENTOS_NUM">
+			<Text>Mementos ({1_NumMementos})</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_HEIGHT_OF_POWER_DESCRIPTION">
+			<Text>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_WHAT_IS_TEST_OF_TIME_DESCRIPTION">
+			<Text>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_HOWWHEN_IS_TEST_OF_TIME_ACTIVATED_DESCRIPTION">
+			<Text>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_SELECT_YOUR_LEADER">
+			<Text>Select Your Leader</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CHANGE_AGE">
+			<Text>Change[n]Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_RANDOM_CIVILIZATION">
+			<Text>Random Civilization</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_HISTORICAL_RANDOM">
+			<Text>Historical Random</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_HISTORICAL_RANDOM_DESCRIPTION">
+			<Text>Civilizations will be selected which have a historical, geographic or strategic relationship with the leader.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_TRUE_RANDOM">
+			<Text>True Random</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_TRUE_RANDOM_DESCRIPTION">
+			<Text>Civilizations will be selected entirely at random.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_ADJUST_GAME_SETTINGS">
+			<Text>Adjust Game Settings</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_STEP_NUM_OF_TOT">
+			<Text>Step {1_CurrentStep} of {2_NumStep}</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_GAME_START_CIV_SELECTION">
+			<Text>Game Start Civilization Selection</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_ASSOCIATED_CIV_SELECTION">
+			<Text>Associated Civilization Selection</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_CURRENT_CIV_SELECTION">
+			<Text>Continue with your currently selected civilization</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_APEX_CIV_INFO">
+			<Text>This Civilization will be at its Apex in the next Age.</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_RECOMMENDED_CIVILIZATIONS">
+			<Text>Recommended Civilizations</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_FOR_LEADER">
+			<Text>For {1_Leader}</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_NEW_CIV_SELECTION">
+			<Text>Choose a New Civilization</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_OTHER_CIVS_COUNT">
+			<Text>View all other Civilizations (1_CivCount)</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_VIEW_CIVS">
+			<Text>View Civilizations</Text>
+		</Row>
+		<Row Tag="LOC_UI_AGE_TRANSITION_VIEW_MAP">
+			<Text>View Map</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_CHOOSE_A_STARTING_AGE">
+			<Text>Choose A Starting Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AGE_PREVIEW">
+			<Text>Age Preview</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_STARTING_AGE">
+			<Text>Starting Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AVAILABLE_APEX_AGE">
+			<Text>Available - Apex Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AVAILABLE_IN_APEX_AGE">
+			<Text>Available In Apex Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_AVAILABLE">
+			<Text>Available</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_UNLOCKED_BY">
+			<Text>Unlock Requirements</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_UNLOCKED_BY_DESCRIPTION">
+			<Text>Complete any requirement to unlock this civilization.</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_UNLOCKED_BY_SUBTITLE">
+			<Text>Play as:</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_EMPTY">
+			<Text>Empty</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_ANTIQUITY_AGE_CIVILIZATIONS">
+			<Text>Antiquity Age Civilizations</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_EXPLORATION_AGE_CIVILIZATIONS">
+			<Text>Exploration Age Civilizations</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MODERN_AGE_CIVILIZATIONS">
+			<Text>Modern Age Civilizations</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_ANTIQUITY">
+			<Text>Antiquity</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_EXPLORATION">
+			<Text>Exploration</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MODERN">
+			<Text>Modern</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_ANTIQUITY_APEX">
+			<Text>Antiquity - Apex Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_EXPLORATION_APEX">
+			<Text>Exploration - Apex Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_MODERN_APEX">
+			<Text>Modern - Apex Age</Text>
+		</Row>
+		<Row Tag="LOC_UI_CREATE_GAME_RANDOM">
+			<Text>Random</Text>
+		</Row>
+	</EnglishText>
+</Database>

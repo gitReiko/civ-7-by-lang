@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_HIMIKO_TONGA_TOOLTIP">
+			<Text>[B]Tonga[/B] strategically complements [B]Himiko[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_HIMIKO_ALT_TONGA_TOOLTIP">
+			<Text>[B]Tonga[/B] strategically complements [B]Himiko[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_JOSE_RIZAL_TONGA_TOOLTIP">
+			<Text>[B]Tonga[/B] strategically complements [B]José Rizal[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_TONGA_DESCRIPTION">
+			<Text>Play as [B]Tonga[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_TONGA_HAWAII_TOOLTIP">
+			<Text>[B]Tonga[/B] and [B]Hawai'i[/B] are both Pacific powers.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_TONGA_TONGA_TOOLTIP">
+			<Text>[B]Tonga[/B] is able to endure throughout the Ages.</Text>
+		</Row>
+	</EnglishText>
+</Database>

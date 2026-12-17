@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Sayyida al Hurra Main Menu Char Select Text-->
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_SAYYIDA_AL_HURRA_ANY">
+			<Text>I have sailed through treacherous waters and always emerged victorious. </Text>
+		</Row>
+
+		<!--  Sayyida al Hurra Statement Text-->
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_SAYYIDA_AL_HURRA_ANY">
+			<Text>Witness me, and see why my people accept me as leader. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_SAYYIDA_AL_HURRA_ANY">
+			<Text>Witness me, and see why my people accept me as leader. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_SAYYIDA_AL_HURRA_ANY">
+			<Text>Witness me, and see why my people accept me as leader. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_SAYYIDA_AL_HURRA_ANY">
+			<Text>Your mistakes brought you here. No second chance awaits. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_SAYYIDA_AL_HURRA_ANY">
+			<Text>I will not be trapped between an unforgiving sea and a tyrant. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_AI_LEADER_SAYYIDA_AL_HURRA_ANY">
+			<Text>Leave me with my citizens. I follow their fate. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_SAYYIDA_AL_HURRA">
+			<Text>I am pleased to see where your loyalties lie. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_SAYYIDA_AL_HURRA">
+			<Text>What factions favor you? Take this insult to them. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_SAYYIDA_AL_HURRA">
+			<Text>You are safe from the corsairs — for now.</Text>
+		</Row>		
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_SAYYIDA_AL_HURRA">
+			<Text>You are better off walking into the sea.</Text>
+		</Row>			
+		<!-- Sayyida al Hurra Victory Flythrough Text -->
+		<Row Tag="LOC_VICTORY_LEADER_SAYYIDA_AL_HURRA">
+			<Text>Hope carries us to our next venture.</Text>
+		</Row>
+	</EnglishText>
+</Database>

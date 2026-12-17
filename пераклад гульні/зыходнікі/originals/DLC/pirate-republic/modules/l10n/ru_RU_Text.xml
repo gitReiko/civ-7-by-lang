@@ -1,0 +1,987 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC1" Language="ru_RU">
+      <Text>Нассау|Нассау|Нассау|Нассау|Нассау|Нассау</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC10" Language="ru_RU">
+      <Text>Санто-Доминго|Санто-Доминго|Санто-Доминго|Санто-Доминго|Санто-Доминго|Санто-Доминго</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC11" Language="ru_RU">
+      <Text>Род-Таун|Род-Тауна|Род-Тауну|Род-Таун|Род-Тауном|Род-Тауне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC12" Language="ru_RU">
+      <Text>Нью-Хейвен|Нью-Хейвена|Нью-Хейвену|Нью-Хейвен|Нью-Хейвеном|Нью-Хейвене</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC13" Language="ru_RU">
+      <Text>Пти-Гоав|Пти-Гоава|Пти-Гоаву|Пти-Гоав|Пти-Гоавом|Пти-Гоаве</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC14" Language="ru_RU">
+      <Text>Сент-Мари|Сент-Мари|Сент-Мари|Сент-Мари|Сент-Мари|Сент-Мари</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC15" Language="ru_RU">
+      <Text>Умалл|Умалла|Умаллу|Умалл|Умаллом|Умалле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC16" Language="ru_RU">
+      <Text>Форт Сен-Луи|Форта Сен-Луи|Форту Сен-Луи|Форт Сен-Луи|Фортом Сен-Луи|Форте Сен-Луи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC17" Language="ru_RU">
+      <Text>Бриджтаун|Бриджтауна|Бриджтауну|Бриджтаун|Бриджтауном|Бриджтауне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC18" Language="ru_RU">
+      <Text>Ваш|Ваша|Вашу|Ваш|Вашем|Ваше</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC19" Language="ru_RU">
+      <Text>Окракок|Окракока|Окракоку|Окракок|Окракоком|Окракоке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC2" Language="ru_RU">
+      <Text>Порт-Ройал|Порт-Ройала|Порт-Ройалу|Порт-Ройал|Порт-Ройалом|Порт-Ройале</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC20" Language="ru_RU">
+      <Text>Эльютера|Эльютеры|Эльютере|Эльютеру|Эльютерой|Эльютере</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC21" Language="ru_RU">
+      <Text>Сент-Джонс|Сент-Джонса|Сент-Джонсу|Сент-Джонс|Сент-Джонсом|Сент-Джонсе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC22" Language="ru_RU">
+      <Text>Портобело|Портобело|Портобело|Портобело|Портобело|Портобело</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC23" Language="ru_RU">
+      <Text>Кампече|Кампече|Кампече|Кампече|Кампече|Кампече</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC24" Language="ru_RU">
+      <Text>Сент-Джорджес|Сент-Джорджеса|Сент-Джорджесу|Сент-Джорджес|Сент-Джорджесом|Сент-Джорджесе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC25" Language="ru_RU">
+      <Text>Чарльз-Таун|Чарльз-Тауна|Чарльз-Тауну|Чарльз-Таун|Чарльз-Тауном|Чарльз-Тауне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC26" Language="ru_RU">
+      <Text>Картахена|Картахены|Картахене|Картахену|Картахеной|Картахене</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC27" Language="ru_RU">
+      <Text>Кристианстед|Кристианстеда|Кристианстеду|Кристианстед|Кристианстедом|Кристианстеде </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC28" Language="ru_RU">
+      <Text>Акапулько|Акапулько|Акапулько|Акапулько|Акапулько|Акапулько</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC29" Language="ru_RU">
+      <Text>Веракрус|Веракруса|Веракрусу|Веракрус|Веракрусом|Веракрусе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC3" Language="ru_RU">
+      <Text>Тортуга|Тортуги|Тортуге|Тортугу|Тортугой|Тортуге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC30" Language="ru_RU">
+      <Text>Негрил|Негрила|Негрилу|Негрил|Негрилом|Негриле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC4" Language="ru_RU">
+      <Text>Провиденс|Провиденса|Провиденсу|Провиденс|Провиденсом|Провиденсе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC5" Language="ru_RU">
+      <Text>Порт-о-Пренс|Порт-о-Пренса|Порт-о-Пренсу|Порт-о-Пренс|Порт-о-Пренсом|Порт-о-Пренсе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC6" Language="ru_RU">
+      <Text>Шарлотта-Амалия|Шарлотты-Амалии|Шарлотте-Амалии|Шарлотту-Амалию|Шарлоттой-Амалией|Шарлотте-Амалии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC7" Language="ru_RU">
+      <Text>Ньюпорт|Ньюпорта|Ньюпорту|Ньюпорт|Ньюпортом|Ньюпорте</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC8" Language="ru_RU">
+      <Text>Гавана|Гаваны|Гаване|Гавану|Гаваной|Гаване</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_PIRATE_REPUBLIC9" Language="ru_RU">
+      <Text>Сан-Хуан|Сан-Хуана|Сан-Хуану|Сан-Хуан|Сан-Хуаном|Сан-Хуане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_1" Language="ru_RU">
+      <Text>Грейс|Грейс|Грейс|Грейс|Грейс|Грейс</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_10" Language="ru_RU">
+      <Text>Христина|Христины|Христине|Христину|Христиной|Христине</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_2" Language="ru_RU">
+      <Text>Мэри|Мэри|Мэри|Мэри|Мэри|Мэри</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_3" Language="ru_RU">
+      <Text>Энн|Энн|Энн|Энн|Энн|Энн</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_4" Language="ru_RU">
+      <Text>Шарлотта|Шарлотты|Шарлотте|Шарлотту|Шарлоттой|Шарлотте</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_5" Language="ru_RU">
+      <Text>Рэйчел|Рэйчел|Рэйчел|Рэйчел|Рэйчел|Рэйчел</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_6" Language="ru_RU">
+      <Text>Жакотта|Жакотты|Жакотте|Жакотту|Жакоттой|Жакотте</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_7" Language="ru_RU">
+      <Text>Флора|Флоры|Флоре|Флору|Флорой|Флоре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_8" Language="ru_RU">
+      <Text>Марта|Марты|Марте|Марту|Мартой|Марте</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_FEMALE_9" Language="ru_RU">
+      <Text>Сара|Сары|Саре|Сару|Сарой|Саре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_1" Language="ru_RU">
+      <Text>Эдвард|Эдварда|Эдварду|Эдварда|Эдвардом|Эдварде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_10" Language="ru_RU">
+      <Text>Фрэнсис|Фрэнсиса|Фрэнсису|Фрэнсиса|Фрэнсисом|Фрэнсисе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_2" Language="ru_RU">
+      <Text>Бартоломью|Бартоломью|Бартоломью|Бартоломью|Бартоломью|Бартоломью</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_3" Language="ru_RU">
+      <Text>Уильям|Уильяма|Уильяму|Уильяма|Уильямом|Уильяме</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_4" Language="ru_RU">
+      <Text>Генри|Генри|Генри|Генри|Генри|Генри</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_5" Language="ru_RU">
+      <Text>Чарльз|Чарльза|Чарльзу|Чарльза|Чарльзом|Чарльзе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_6" Language="ru_RU">
+      <Text>Стид|Стида|Стиду|Стида|Стидом|Стиде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_7" Language="ru_RU">
+      <Text>Джон|Джона|Джону|Джона|Джоном|Джоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_8" Language="ru_RU">
+      <Text>Сэмюэл|Сэмюэла|Сэмюэлу|Сэмюэла|Сэмюэлом|Сэмюэле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_PIRATE_REPUBLIC_MALE_9" Language="ru_RU">
+      <Text>Бенджамин|Бенджамина|Бенджамину|Бенджамина|Бенджамином|Бенджамине</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_PIRATE_REPUBLIC_ADJECTIVE" Language="ru_RU">
+      <Text>Пиратский|Пиратск|пиратск</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_PIRATE_REPUBLIC_FULLNAME" Language="ru_RU">
+      <Text>Республика Пиратов|Республики Пиратов|Республике Пиратов|Республику Пиратов|Республикой Пиратов|Республике Пиратов</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_PIRATE_REPUBLIC_NAME" Language="ru_RU">
+      <Text>Республика Пиратов|Республики Пиратов|Республике Пиратов|Республику Пиратов|Республикой Пиратов|Республике Пиратов</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_EXPLORATION_47_MAJOR_PIRATES_NAME" Language="ru_RU">
+      <Text>Гиппон-Регий|Гиппона-Регия|Гиппону-Регию|Гиппон-Регий|Гиппоном-Регием|Гиппоне-Регии</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_EXPLORATION_47_MINOR_PIRATES_NAME" Language="ru_RU">
+      <Text>Вандалы|вандалов|вандалам|вандалов|вандалами|вандалах</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_NAVAL_ARSENAL_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Морской арсенал — сооружение для ремонта и строительства морских судов. Для мореходных держав это важнейший аванпост, укрепляющий их позиции на море. Однако Республику Пиратов трудно было назвать державой. С исторической точки зрения Республика по сути была лишь кратковременным захватом небольшого колониального аванпоста. Ее флот — если это слово вообще можно применить к такой неорганизованной группе независимых игроков — состоял из краденных кораблей с матросами из десятка разных стран. Поэтому как такового морского арсенала у Республики не было — строить корабли на Нью-Провиденс было не принято (ведь можно просто украсть), а ремонт производили на мелководье. Однако, если бы Республика продолжила расти и расширяться, ей пришлось бы построить собственный арсенал, чтобы бросить вызов морским державам. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_NAVAL_STATION_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Если арсенал предназначен для строительства кораблей, то морская база позволяет кораблям пополнить припасы. Это могли быть как огромные базы, так и небольшие аванпосты, но задача у них была одна — помочь кораблю в пути. Даже полностью оснащенному кораблю с сухими пороховыми бочками нужно иногда заходить в порт ради команды — морскую воду пить нельзя и матросам нужно чем-то питаться. Кроме того, до 1747 года на всех, кто слишком долго оставался в море и не ступал на сушу, нападала цинга (что, разумеется, было связано с дефицитом витамина C, так как диета моряка состояла из вяленого мяса и сухарей, и свежих фруктов и овощей в ней не было). Поэтому морские базы с полными складами были необходимы для поддержания любого флота.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Торговые корабли XVII — начала XVIII века ходили через опасные и плохо контролируемые регионы и при этом перевозили колоссальные богатства. Галеоны, какими бы грозными они ни были, оставались на милости ветра, волн... А также всех, кому хватало храбрости взять их на абордаж. Уже этим можно объяснить возникновение пиратства, но могущественные державы сами создали каперов— лицензированных грабителей, которые должны были подрывать торговлю соперников. Однако каперы легко переходили на путь пиратства, если соблазн был слишком велик. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В 1694 году в испанском порту Ла-Корунья на якоре стоял корабль «Карл II», и команда роптала. Испанская корона обещала выдать им каперскую грамоту, позволявшую нападать на суда врагов, но документ так и не прибыл. Зарплата морякам тоже задерживалась, и тогда они подняли мятеж. Во главе с бывшим старшим помощником Генри Эвери они захватили судно и отплыли на поиски добычи — не дожидаясь грамоты. Так они встали на путь пиратства. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Кораблю дали новое имя «Причуда» (Fancy) и он отправился в Индийский океан, где захватил богатую добычу: «Ганг-и-Саваи» и «Фат-Махмамади» — суда Великих Моголов, перевозившие несметные сокровища. С этим богатством Эвери направился на Нассау (ныне Багамские острова), где подкупил английского губернатора, чтобы тот закрывал глаза на действия пиратов. У губернатора, впрочем, не было выбора — он был всего лишь представителем удаленной колонии второстепенной (на тот момент) державы, а перед ним стояла закаленная в боях вооруженная команда, предлагавшая баснословное вознаграждение за бездействие.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Но после заключения этой сделки в Нассау хлынули пираты, и по мере сокращения гражданского населения город (чаще называемый Провиденс) превратился в пиратскую столицу. Бывший английский капер Бенджамин Хорниголд основал «Летучую шайку» — банду пиратов, базировавшихся в Нассау и ходивших под флагом с черепом. Среди них были Эдвард «Черная Борода» Тич, «Калико» Джек Рэкхем, Энн Бонни, Генри Дженнингс, Мэри Рид и самопровозглашенный губернатор республики Томас Барроу.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>«Республика» (название предложено историком Колином Вудардом в книге 2007 года, сами пираты называли свой город Провиденс, а флот — «Летучей шайкой») придерживалась определенного кодекса, общего для многих моряков того времени. Это была модель согласованной автократии: капитан обладал абсолютной властью на борту, но матросы при вступлении в команду соглашались на определенные условия — дележ всей добычи, страховка на случай ранения, голосование по важным вопросам, равный доступ к еде и питью. Были и ограничения: огни на корабле гасились в восемь вечера, запрещались азартные игры и женщины на борту (хотя примеры Бонни и Рид говорят о том, что это правило соблюдалось не всегда), а также запрещалась музыка по воскресеньям.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>Большинство пиратов Республики ранее служило на британских кораблях, и отказ Хорниголда нападать на английские суда частенько вызывал у его подчиненных недовольство. Тем не менее, помимо англичан (и нескольких англичанок) в рядах пиратов было немало американцев, жителей Карибского бассейна, европейцев и даже выходцев из Ост-Индии. Пиратские команды отличались этническим разнообразием. Так, по приблизительным оценкам историков, от 25 до 30 процентов пиратов были африканского происхождения. Хотя рабов, найденных в трюмах, пираты зачастую считали обычным товаром, к свободным темнокожим членам команды они, видимо, относились как к равным. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>Провиденс стал головной болью и позором для Англии и угрозой для всей законной торговли в регионе. Король Георг I нанес Республике удар сразу с двух сторон: объявил амнистию для тех, кто сдастся, и развязал безжалостную охоту на тех, кто продолжит пиратство. Услышав об этом, примерно половина пиратов капитулировала, включая Хорниголда, который тут же получил приказ поймать и уничтожить своих бывших учеников.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_PIRATE_REPUBLIC_CHAPTER_HISTORY_PARA_8" Language="ru_RU">
+      <Text>Распад Республики положил начало «золотому веку» пиратства в Карибском море — рассеянные пиратские корабли отправились искать удачу по всему океану.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_PIRATE_REPUBLIC_ARTICLES_OF_AGREEMENT_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Выражение «перейти на счет» на пиратском жаргоне начала XVIII века означало записаться в пираты. При этом подпись ставилась под Статьями соглашения, часто также называемыми «пиратским кодексом». Это был список правил, которые связывали команду и капитана рамками ограниченной автократии, пока корабль находился в море; такой вот «пузырь» с альтернативной системой управления, не привязанной ни к нации, ни к земле. Подписание Статей также означало, что человек признается пиратом в глазах имперских держав того времени.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_PIRATE_REPUBLIC_ARTICLES_OF_AGREEMENT_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Статьи часто различались от корабля к кораблю, но обычно включали определенный объем прав. Пираты, подписавшие Статьи, могли голосовать по важным вопросам и гарантированно получать долю добычи, но также были обязаны соблюдать правила на борту: не курить трубку без крышки в подпалубных помещениях, не играть музыку по воскресеньям, не брать женщин на борт, не устраивать перебранки. Порой демократические положения Статей были гораздо свободнее, чем в имперских флотах того времени, и эта идея независимости и гарантированных прав привлекала многих, кто сталкивался с жестоким обращением со стороны британских или французских капитанов. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_PIRATE_REPUBLIC_ENEMY_OF_ALL_NATIONS_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Колониализм нуждался в морских путях. Богатства, добытые, выращенные или награбленные в колониях, концентрировались, грузились на корабли и отправлялись за тысячи миль в метрополию (или, в случае с манильскими галеонами, для торговли с Китаем). В отличие от соперничающих держав, стремившихся к доминированию в колониальной системе, и движений за независимость, пытавшихся построить собственные системы, пиратство подрывало само ее существование. Поэтому еще с древних времен государства называли пиратов латинским выражением hostis humani generis — «врагами рода человеческого», что давало возможность любым державам нападать на них и карать. Сами же пираты видели себя иначе — иногда как любителей свободы, а иногда (как выразился Генри Эвери) как «людей удачи, которые должны искать свою удачу».</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_PIRATE_REPUBLIC_PORTS_OF_CALL_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Море может быть опасным местом. Кораблям, поврежденным в бою или во время шторма либо испытывающим нехватку продовольствия, требовались места для безопасного отдыха, пополнения запасов и ремонта. Для пиратов риски возрастали, поскольку такие места должны были быть скрыты от морских патрулей и удалены от бюрократической власти имперских держав. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_EX_PIRATE_REPUBLIC_PORTS_OF_CALL_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Но такие места существовали. Пиратские воды возникали в местах с трудными географическими условиями — среди лабиринтов узких проливов и коварных островов, рядом с крупными морскими путями. Например, архипелаг Сулу на территории современной Индонезии; Мадагаскар, недалеко от того места, где корабли огибали мыс Доброй Надежды и направлялись на север, в Азию; и, конечно же, Карибское море. В некоторых местах, таких как Порт-Ройал или Нью-Провиденс, пираты могли платить колониальным властям, чтобы те закрывали глаза на их деятельность; в других — местные власти, сопротивлявшиеся вхождению в крупные европейские торговые сети, могли и сами поощрять пиратов. Каждое из них становилось ценным портом захода для грабителей, нуждавшихся в отдыхе и пополнении запасов. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_HAVEN_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Губернаторы колониальных городов сталкивались с трудностями. Они зависели от защиты держав, расположенных за океаном, нередко находились посреди территории, частично контролируемой соперничающими государствами и коренными жителями, недовольными их присутствием, — и при этом обладали огромными потенциальными богатствами. Стоит ли удивляться, что многие заключали сделки с пиратами ради защиты, поставок или просто ради богатства? </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_HAVEN_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В Карибском море известными гаванями были Тортуга, Нью-Провиденс и Порт-Ройал. В Африке остров Святой Марии снабжал пиратов, занимавшихся торговлей в Индийском океане, а в Индонезии острова Сулавеси и Сулу были такими же пиратскими гаванями. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_BUCCANEER_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Буканьер — это общий термин для обозначения пиратов, но само слово имеет этимологию, выходящую за рамки данного понятия. В XVII веке, когда скот из колониальных поселений разбегался и дичал, на Эспаньоле появилась популяция диких свиней — и некоторые поселенцы тоже сбегали и дичали. Этих преступников называли «буканьерами» — от аравакского слова «букан», обозначавшего раму для жарки мяса. К тому времени, как в эти края стало прибывать все больше европейцев, данное слово обозначало любого, кто жил разбоем и пиратством, особенно в то время, когда колониальные власти пытались избавиться от этих нарушителей закона и их одичавшей добычи, а многие из них искали работу и наживу за счет грабежа. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SLOOP_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>На горизонте шлюп узнается почти сразу по треугольнику парусов, почти заслоняющих тонкий, словно лезвие ножа, корпус. Шлюп, определяющей чертой которого был, прежде всего, такелаж — одна мачта с гротом парусом и один или несколько парусов на носу, — создавался для скорости. Малая осадка позволяла ему преодолевать коварные воды, где более тяжелые корабли могли сесть на мель, а обширные паруса обеспечивали чрезвычайную скорость. Возможно, ему не хватало вместительных трюмов или огневой мощи крупных судов, но шлюп идеально подходил для стремительного набега — и столь же стремительного отхода. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HAVANA_HARBOR_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Гавана была одним из важнейших поселений колониального Карибского бассейна и одним из центров испанской власти в регионе. Благодаря превосходной гавани, расположенной прямо у истоков Гольфстрима — теплого течения, служившего своеобразной магистралью обратно в Европу (не говоря уже о том, что он являлся причиной теплого климата Европы по сравнению с другими местами на той же широте), — Гавана имела географически выгодное положение, позволявшее распространить власть на крупные и мелкие острова в регионе и за его пределами. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HAVANA_HARBOR_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Таким образом, именно здесь собирались серебряные флоты перед опасным плаванием обратно в Испанию. Корона считала, что укрепленный флот будет лучше защищен от пиратов, которые уже в XVI веке начали досаждать в этом регионе. Расчет оказался верным... но также сделал флот заманчивой добычей для любого, кто решался его захватить. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HAVANA_HARBOR_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Строительство укреплений в гавани началось в 1553 г. и продолжалось по мере усиления присутствия в регионе англичан, французов и голландцев. Крепость пала под осадой англичан в 1762 г., но оставалась внушительной на протяжении всей эпохи парусного флота и даже позже. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HAVANA_HARBOR_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>В 1902 г. Гавана стала столицей независимой Кубы, хотя польза от морских крепостей в эпоху крылатых ракет и бомбардировщиков-невидимок сошла на нет. </Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_NAVAL_ARSENAL_NAME" Language="ru_RU">
+      <Text>Морской арсенал|морского арсенала|морскому арсеналу|морской арсенал|морским арсеналом|морском арсенале</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_NAVAL_STATION_NAME" Language="ru_RU">
+      <Text>Морская база|морской базы|морской базе|морскую базу|морской базой|морской базе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_HAVEN_NAME" Language="ru_RU">
+      <Text>Гавань|гавани|гавани|гавань|гаванью|гавани</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HAVANA_HARBOR_NAME" Language="ru_RU">
+      <Text>Порт Гаваны|порта Гаваны|порту Гаваны|порт Гаваны|портом Гаваны|порту Гаваны</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_CAUTO_RIVER_NAME" Language="ru_RU">
+      <Text>Кауто|Кауто|Кауто|Кауто|Кауто|Кауто</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_GOOSE_RIVER_NAME" Language="ru_RU">
+      <Text>Гуз|Гуза|Гузу|Гуз|Гузом|Гузе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_OZAMA_RIVER_NAME" Language="ru_RU">
+      <Text>Осама|Осамы|Осаме|Осаму|Осамой|Осаме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_RIO_GRANDE_DE_LOIZA_NAME" Language="ru_RU">
+      <Text>Рио-Гранде-де-Лоиса|Рио-Гранде-де-Лоиса|Рио-Гранде-де-Лоиса|Рио-Гранде-де-Лоиса|Рио-Гранде-де-Лоиса|Рио-Гранде-де-Лоиса</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_SALT_RIVER_NAME" Language="ru_RU">
+      <Text>Солт|Солта|Солту|Солт|Солтом|Солте</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_CITERNE_NAME" Language="ru_RU">
+      <Text>Ситерн|Ситерна|Ситерну|Ситерн|Ситерном|Ситерне </Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_KICK_EM_JENNY_NAME" Language="ru_RU">
+      <Text>Кик-эм-Дженни|Кик-эм-Дженни|Кик-эм-Дженни|Кик-эм-Дженни|Кик-эм-Дженни|Кик-эм-Дженни</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_MORNE_AUX_DIABLES_NAME" Language="ru_RU">
+      <Text>Морн-о-Дьябль|Морн-о-Дьябля|Морн-о-Дьяблю|Морн-о-Дьябль|Морн-о-Дьяблем|Морн-о-Дьябле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_MOUNT_LIAMUIGA_NAME" Language="ru_RU">
+      <Text>Лиамуига|Лиамуигы|Лиамуиге|Лиамуигу|Лиамуигой|Лиамуиге</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_THE_QUILL_NAME" Language="ru_RU">
+      <Text>Квилл|Квилла|Квиллу|Квилл|Квиллом|Квилле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ARTICLES_OF_AGREEMENT_NAME" Language="ru_RU">
+      <Text>Статьи соглашения|Статей соглашения|Статьям соглашения|Статьи соглашения|Статьями соглашения|Статьях соглашения</Text>
+      <Gender>feminine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ENEMY_OF_ALL_NATIONS_NAME" Language="ru_RU">
+      <Text>Враг всех народов|Врага всех народов|Врагу всех народов|Врага всех народов|Врагом всех народов|Враге всех народов</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_PORTS_OF_CALL_NAME" Language="ru_RU">
+      <Text>Порты захода|портов захода|портам захода|порты захода|портами захода|портах захода</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_ARTIFACT_ILLGOTTEN_BOOTY_NAME" Language="ru_RU">
+      <Text>Нечестно нажитая добыча|нечестно нажитой добычи|нечестно нажитой добыче|нечестно нажитую добычу|нечестно нажитой добычей|нечестно нажитой добыче</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_ARTIFACT_PIRATE_BOOTY_NAME" Language="ru_RU">
+      <Text>Пиратская добыча|пиратской добычи|пиратской добыче|пиратскую добычу|пиратской добычей|пиратской добыче</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11111A_COMPLETION" Language="ru_RU">
+      <Text>Фраза «пиратский кодекс поведения» кажется противоречием, но вот его черновик составлен и готов к ратификации советом пиратов. «Тонковат», — замечает один старый изможденный моряк. «Не помешало бы добавить примечаний», — говорит другой.</Text>
+    </Replace>
+    <Replace Tag="LOC_11111A_STORYTITLE" Language="ru_RU">
+      <Text>Статьи</Text>
+    </Replace>
+    <Replace Tag="LOC_11111B_COMPLETION" Language="ru_RU">
+      <Text>Писцы трудились много лет, оттачивая кодекс. И вот он написан на помятом пергаменте — памятник пиратской солидарности. «Толстоват», — замечает старый моряк. «Такое долго читать», — говорит другой.</Text>
+    </Replace>
+    <Replace Tag="LOC_11111B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11111B_IMPERATIVE" Language="ru_RU">
+      <Text>Разблокируйте еще 2 ячейки политического курса.</Text>
+    </Replace>
+    <Replace Tag="LOC_11111B_NAME" Language="ru_RU">
+      <Text>Сделать его посолиднее.</Text>
+    </Replace>
+    <Replace Tag="LOC_11111B_STORYTITLE" Language="ru_RU">
+      <Text>Статьи</Text>
+    </Replace>
+    <Replace Tag="LOC_11111C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11111C_NAME" Language="ru_RU">
+      <Text>И так хорошо.</Text>
+    </Replace>
+    <Replace Tag="LOC_11112A_COMPLETION" Language="ru_RU">
+      <Text>Норманнские моряки считают себя морскими псами, карой морей. Пираты терпеть не могут, когда кто-то претендует на их владения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11112A_STORYTITLE" Language="ru_RU">
+      <Text>Морские псы</Text>
+    </Replace>
+    <Replace Tag="LOC_11112B_COMPLETION" Language="ru_RU">
+      <Text>Морские псы могут лаять сколько угодно, но они остаются на суше.</Text>
+    </Replace>
+    <Replace Tag="LOC_11112B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11112B_IMPERATIVE" Language="ru_RU">
+      <Text>Разграбьте 3 прибрежные клетки норманнов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11112B_NAME" Language="ru_RU">
+      <Text>Проследить за тем, чтобы моря оставались под черным флагом.</Text>
+    </Replace>
+    <Replace Tag="LOC_11112B_STORYTITLE" Language="ru_RU">
+      <Text>Морские псы</Text>
+    </Replace>
+    <Replace Tag="LOC_11112C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11112C_NAME" Language="ru_RU">
+      <Text>Пусть собаки лают.</Text>
+    </Replace>
+    <Replace Tag="LOC_11113A_COMPLETION" Language="ru_RU">
+      <Text>Пятьсот лордов государства Чола — торговые короли, увешанные золотом и драгоценностями, а их имена — синоним богатства и роскоши. Сегодня один из них прогулялся по доске. Сколько лордов осталось?</Text>
+    </Replace>
+    <Replace Tag="LOC_11113A_STORYTITLE" Language="ru_RU">
+      <Text>Пиратская математика</Text>
+    </Replace>
+    <Replace Tag="LOC_11113B_COMPLETION" Language="ru_RU">
+      <Text>Четыреста девяносто девять лордов встречаются с четырьмястами девяноста девятью мечами.</Text>
+    </Replace>
+    <Replace Tag="LOC_11113B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} стоит 1 груз.</Text>
+    </Replace>
+    <Replace Tag="LOC_11113B_IMPERATIVE" Language="ru_RU">
+      <Text>Используйте действие буканьера «Рейдовый отряд» против Чола.</Text>
+    </Replace>
+    <Replace Tag="LOC_11113B_NAME" Language="ru_RU">
+      <Text>«Четыреста ни-одного-ста девять».</Text>
+    </Replace>
+    <Replace Tag="LOC_11113B_STORYTITLE" Language="ru_RU">
+      <Text>Пиратская математика</Text>
+    </Replace>
+    <Replace Tag="LOC_11113C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11113C_NAME" Language="ru_RU">
+      <Text>«Мы должны поделить на ар-р!»</Text>
+    </Replace>
+    <Replace Tag="LOC_11114A_COMPLETION" Language="ru_RU">
+      <Text>Казначей ходит взад-вперед по палубе захваченного судна Мин. После многократной проверки цифр она приходит к выводу: значительная часть сокровищ пропала.</Text>
+    </Replace>
+    <Replace Tag="LOC_11114A_STORYTITLE" Language="ru_RU">
+      <Text>Потерянные сокровища Мин</Text>
+    </Replace>
+    <Replace Tag="LOC_11114B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11114B_NAME" Language="ru_RU">
+      <Text>Это вычтется из доли капитана.</Text>
+    </Replace>
+    <Replace Tag="LOC_11114C_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_11114C_NAME" Language="ru_RU">
+      <Text>Такие вещи случаются.</Text>
+    </Replace>
+    <Replace Tag="LOC_11115A_COMPLETION" Language="ru_RU">
+      <Text>Когда работники разбирают остатки старого пиратского трактира, под половицами они обнаруживают целый клад с похищенными ценностями Мин.</Text>
+    </Replace>
+    <Replace Tag="LOC_11115A_STORYTITLE" Language="ru_RU">
+      <Text>Найденные сокровища Мин</Text>
+    </Replace>
+    <Replace Tag="LOC_11115B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11115B_NAME" Language="ru_RU">
+      <Text>Сокровища украсят музей пиратской эпохи.</Text>
+    </Replace>
+    <Replace Tag="LOC_11115C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11115C_NAME" Language="ru_RU">
+      <Text>Сокровища становятся иконами моды.</Text>
+    </Replace>
+    <Replace Tag="LOC_11116A_COMPLETION" Language="ru_RU">
+      <Text>Поступают первые сообщения: корабль, нагруженный богатствами, направляется в пиратские гавани. Но недели сменяются месяцами, а корабля все нет, и планы потратить эти богатства превращаются в ропот. В конце концов возвращается капитан — корабль, по его словам, находится в чужих руках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11116A_STORYTITLE" Language="ru_RU">
+      <Text>Добыча потеряна</Text>
+    </Replace>
+    <Replace Tag="LOC_11116B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11116B_NAME" Language="ru_RU">
+      <Text>Вернуть корабль.</Text>
+    </Replace>
+    <Replace Tag="LOC_11116C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11116C_NAME" Language="ru_RU">
+      <Text>Забрать средства капитана.</Text>
+    </Replace>
+    <Replace Tag="LOC_11117A_COMPLETION" Language="ru_RU">
+      <Text>Боцман серебряного флота сдается вместе с остальной командой. Со вздохом отчаяния он подает сигнал, чтобы на мачте был поднят пиратский флаг. Снова.</Text>
+    </Replace>
+    <Replace Tag="LOC_11117A_STORYTITLE" Language="ru_RU">
+      <Text>Добыча возвращена</Text>
+    </Replace>
+    <Replace Tag="LOC_11117B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11117B_NAME" Language="ru_RU">
+      <Text>Все прощено.</Text>
+    </Replace>
+    <Replace Tag="LOC_11117C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11117C_NAME" Language="ru_RU">
+      <Text>Хорошая порка поможет избежать этого впредь.</Text>
+    </Replace>
+    <Replace Tag="LOC_11118A_COMPLETION" Language="ru_RU">
+      <Text>Еще один серебряный флот пропал, еще один ворох оправданий раздается в штабе Адмиралтейства. Адмирал с подозрением смотрит на капитана. «Обманешь меня раз — позор тебе. Обманешь меня дважды...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11118A_STORYTITLE" Language="ru_RU">
+      <Text>Обманешь меня раз...</Text>
+    </Replace>
+    <Replace Tag="LOC_11118B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11118B_NAME" Language="ru_RU">
+      <Text>«Позор мне». Конфисковать имущество капитана.</Text>
+    </Replace>
+    <Replace Tag="LOC_11118C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11118C_NAME" Language="ru_RU">
+      <Text>«Больше никакого обмана!» Захватить еще один.</Text>
+    </Replace>
+    <Replace Tag="LOC_11119A_COMPLETION" Language="ru_RU">
+      <Text>Под старой пристанью строители находят огромный тайник с золотом — сокровищами, похищенными из старой Республики Пиратов. Добыча имеет историческую ценность, но в то же время это чистые слитки, способные пополнить {1_Civilization_Adj} казну.</Text>
+    </Replace>
+    <Replace Tag="LOC_11119A_STORYTITLE" Language="ru_RU">
+      <Text>Пиратские пираты</Text>
+    </Replace>
+    <Replace Tag="LOC_11119B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11119B_NAME" Language="ru_RU">
+      <Text>Продать и направить доход в казну.</Text>
+    </Replace>
+    <Replace Tag="LOC_11119C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11119C_NAME" Language="ru_RU">
+      <Text>Это окно в золотую эпоху пиратов!</Text>
+    </Replace>
+    <Replace Tag="LOC_11120A_COMPLETION" Language="ru_RU">
+      <Text>На морях властвуют пираты. Они являются из всех стран мира, говорят на всех языках, известных человечеству, и все они преследуют одну главную цель:</Text>
+    </Replace>
+    <Replace Tag="LOC_11120A_STORYTITLE" Language="ru_RU">
+      <Text>Черные паруса в открытом море</Text>
+    </Replace>
+    <Replace Tag="LOC_11120B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11120B_NAME" Language="ru_RU">
+      <Text>Золото.</Text>
+    </Replace>
+    <Replace Tag="LOC_11120C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11120C_NAME" Language="ru_RU">
+      <Text>Свобода.</Text>
+    </Replace>
+    <Replace Tag="LOC_11121A_COMPLETION" Language="ru_RU">
+      <Text>Работники на отдаленных участках неустанно трудятся под солнцем, извлекая из земли сокровища, которые отбираются и грузятся на корабли, идущие на родину. В свою очередь, эти корабли с сокровищами останавливают, берут на абордаж, а товары с них захватывают и отправляют в Республику Пиратов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11121A_STORYTITLE" Language="ru_RU">
+      <Text>Цикл эксплуатируемого богатства</Text>
+    </Replace>
+    <Replace Tag="LOC_11121B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11121B_NAME" Language="ru_RU">
+      <Text>Прибыль вдохновляет новые команды.</Text>
+    </Replace>
+    <Replace Tag="LOC_11121C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11121C_NAME" Language="ru_RU">
+      <Text>Рабочие, как и моряки, заслуживают своей доли.</Text>
+    </Replace>
+    <Replace Tag="LOC_11122A_COMPLETION" Language="ru_RU">
+      <Text>Те пираты, которые помнят древнюю Республику, создали новый центр власти в новой, далекой колонии. Они заявляют, что это будет город, не похожий на все остальные, — место, полностью свободное от цепей и оков — как духовных, так и телесных.</Text>
+    </Replace>
+    <Replace Tag="LOC_11122A_STORYTITLE" Language="ru_RU">
+      <Text>Либерталия</Text>
+    </Replace>
+    <Replace Tag="LOC_11122B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11122B_NAME" Language="ru_RU">
+      <Text>Провозгласить его островом свободных!</Text>
+    </Replace>
+    <Replace Tag="LOC_11122C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11122C_NAME" Language="ru_RU">
+      <Text>Арестовать их.</Text>
+    </Replace>
+    <Replace Tag="LOC_11123A_COMPLETION" Language="ru_RU">
+      <Text>Оранг-лауты — племена, некогда обитавшие в империи Маджапахит, а теперь в Республике Пиратов, — всю свою жизнь проводят на море. Дома качаются на волнах, жители ловят рыбу с причалов, а дети, похоже, чувствуют себя в море так же свободно, как и на суше.</Text>
+    </Replace>
+    <Replace Tag="LOC_11123A_STORYTITLE" Language="ru_RU">
+      <Text>Оранг-лауты</Text>
+    </Replace>
+    <Replace Tag="LOC_11123B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11123B_NAME" Language="ru_RU">
+      <Text>Из них могут получиться прекрасные шпионы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11123C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11123C_NAME" Language="ru_RU">
+      <Text>Они будут управлять рыболовным флотом.</Text>
+    </Replace>
+    <Replace Tag="LOC_12012A_COMPLETION" Language="ru_RU">
+      <Text>Хотя доктора Рисаля нельзя назвать неопытным морским путешественником, он чувствует себя неуютно на палубе пиратского шлюпа. Под кажущимся внешним спокойствием чувствуется ежесекундная готовность к насилию, и каждого из этих моряков ждет виселица в каком-нибудь чужеземном порту.</Text>
+    </Replace>
+    <Replace Tag="LOC_12012A_STORYTITLE" Language="ru_RU">
+      <Text>Доктор Рисаль в открытом море</Text>
+    </Replace>
+    <Replace Tag="LOC_12012B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12012B_NAME" Language="ru_RU">
+      <Text>Подружитесь с одним из них. Возможно, с доктором поделятся добычей.</Text>
+    </Replace>
+    <Replace Tag="LOC_12012C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для коггов.</Text>
+    </Replace>
+    <Replace Tag="LOC_12012C_NAME" Language="ru_RU">
+      <Text>Редкий шанс увидеть их в действии!</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30030A_COMPLETION" Language="ru_RU">
+      <Text>Пасти кошек. Ловить дождь. Учить козу играть на тромбоне. Командовать пиратами. Все это непросто. Бродяги, встающие под черный флаг, приходят такие, какие они есть: потрепанные, изнуренные, сломанные... но с жаждой грабежа.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30030A_STORYTITLE" Language="ru_RU">
+      <Text>Злодейская банда</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30030B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30030B_NAME" Language="ru_RU">
+      <Text>Принимайте всех желающих и заставляйте их учить кодекс — пиратам нужно не их снаряжение, а жажда наживы.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30030C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30030C_NAME" Language="ru_RU">
+      <Text>Отказывайте наименее подходящим. У Республики должны быть стандарты.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30073A_COMPLETION" Language="ru_RU">
+      <Text>Из всех пиратских корпораций в Республике «Кровавая сабля» — самая беспощадная. Но установка доски для казней на 32-м этаже штаба корпорации вызвала всеобщее возмущение. Борцы за права трудящихся утверждают, что недавно выброшенный из окна разоблачитель не заслуживал такого наказания. Директор «Кровавой сабли» ответил, что данный сотрудник «был подлым псом» и «пусть разоблачает рыб».</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30073A_STORYTITLE" Language="ru_RU">
+      <Text>Корпорация грабителей</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30073B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30073B_NAME" Language="ru_RU">
+      <Text>В пиратской корпорации, как и на пиратском корабле, слово капитана — закон.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30073C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOT_30073C_NAME" Language="ru_RU">
+      <Text>Пиратское правосудие действует только на военных пиратских кораблях.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_SLOOP_DESCRIPTION" Language="ru_RU">
+      <Text>Может перемещаться после атаки.</Text>
+    </Replace>
+    <Replace Tag="LOC_BLACK_FLAG_STEALTH_PREVIEW" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Скрытность[/TIP] от «Черного флага».</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_NAVAL_ARSENAL_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание золота[/TIP] Республики Пиратов. +4 к [icon:YIELD_GOLD] золоту. Бонус за соседство +1 к [icon:YIELD_GOLD] золоту от [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсов[/TIP] и [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP]. Размещается только на побережье.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_NAVAL_ARSENAL_TOOLTIP" Language="ru_RU">
+      <Text>Размещается только на побережье.[n][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Республики Пиратов.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_NAVAL_STATION_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное производственное здание[/TIP] Республики Пиратов. +5 к [icon:YIELD_PRODUCTION] производству. Бонус за соседство +1 к [icon:YIELD_PRODUCTION] производству от военных [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP], [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP] золота и [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP]. Размещается только на побережье. Не требует [icon:YIELD_GOLD] золота на [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]содержание[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_NAVAL_STATION_TOOLTIP" Language="ru_RU">
+      <Text>Размещается только на побережье.[n][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Республики Пиратов.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ARTICLES_OF_AGREEMENT_AUTHOR" Language="ru_RU">
+      <Text>Неизвестный пират</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ARTICLES_OF_AGREEMENT_QUOTE" Language="ru_RU">
+      <Text>«Да, я искренне раскаиваюсь. Раскаиваюсь в том, что не причинил еще больше бед».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ENEMY_OF_ALL_NATIONS_AUTHOR" Language="ru_RU">
+      <Text>Генри Эвери</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ENEMY_OF_ALL_NATIONS_QUOTE" Language="ru_RU">
+      <Text>«Я человек с состоянием и должен попытать счастья».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_PORTS_OF_CALL_AUTHOR" Language="ru_RU">
+      <Text>Пират из команды Черного Барта</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_PORTS_OF_CALL_QUOTE" Language="ru_RU">
+      <Text>«Небеса, глупец? Тебе известно, чтобы туда попал хоть один пират? Отправьте меня ад, там хоть веселее».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_PIRATE_REPUBLIC_DESCRIPTION" Language="ru_RU">
+      <Text>Морские юниты получают [B] +100% к прибыли от [icon:Action_Pillage] разграбления и [icon:Action_Heal] лечению[/B]. [icon:UNIT_SETTLER]Поселенцев нельзя создать или купить, но вы можете захватывать [icon:UNIT_SETTLER] поселенцев других цивилизаций. Морские юниты, серебряные караваны и буканьеры могут пересекать границы других цивилизаций без объявления [icon:WAR] войны или права прохода. +5% к [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]ВВП[/TIP] за победу ваших [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP] над другими [B]юнитами[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_CS_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+15 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] всех [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]военных юнитов[/TIP] против [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряных караванов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_EXTRA_VP_DESCRIPTION" Language="ru_RU">
+      <Text>+2 ед. груза от захваченных [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряных караванов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_EXTRA_VP_DESCRIPTION_ALT" Language="ru_RU">
+      <Text>+100% к грузу от захваченных [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряных караванов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_PIRATE_REPUBLIC" Language="ru_RU">
+      <Text>Ахой, дружище! Ты встретил тех, кто не признает ничьей власти, кроме моря и соли. Поднимай якорь и узнай, что ждет тебя в конце плавания: золото или виселица. Приказ подписан, а дьявол идет по пятам.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_PIRATE_REPUBLIC" Language="ru_RU">
+      <Text>Поскольку Республика Пиратов не может подготовить поселенцев, используйте уникального командира буканьера в многочисленных морских боях, чтобы он набрался опыта для мощный атаки поселения и действия «Рейдовый отряд».</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_PIRATE_REPUBLIC_COMPLETE_HAVANA_HARBOR_DESC" Language="ru_RU">
+      <Text>Отстройте порт Гаваны, играя за Республику Пиратов.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_PIRATE_REPUBLIC_COMPLETE_HAVANA_HARBOR_NAME" Language="ru_RU">
+      <Text>Порт Гаваны</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_PIRATE_REPUBLIC_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих экономических или военных триумфа за одну эпоху зенита, играя за Республику Пиратов.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_PIRATE_REPUBLIC_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 великих триумфа Республики Пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_PIRATE_REPUBLIC_DESCRIPTION" Language="ru_RU">
+      <Text>+30% [icon:YIELD_PRODUCTION] производства за [icon:WONDER] чудо света, связанное с Республикой Пиратов.</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_AQ_PIRATE_REPUBLIC_ORIGINS_NAME" Language="ru_RU">
+      <Text>Происхождение пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_MO_PIRATE_REPUBLIC_MODERNIZATION_NAME" Language="ru_RU">
+      <Text>Модернизация пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_PIRATE_AQ_MOD_FREE_SETTLER_DESCRIPTION" Language="ru_RU">
+      <Text>Получите [B]1 [icon:UNIT_SETTLER] поселенца[/B] бесплатно.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_HAVEN_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Уникальный квартал[/TIP] Республики Пиратов. Чтобы создать его, постройте морскую базу и морской арсенал в одном [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP]. +1 к [icon:YIELD_GOLD] золоту за каждое [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]сокровище[/TIP] у вас в активе. Дружественные [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP] получают +50 к [icon:Action_Heal] лечению на этой клетке.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_HAVEN_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту за каждое [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]сокровище[/TIP] у вас в активе. Дружественные [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP] получают +50 к [icon:Action_Heal] лечению на этой клетке.</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_HAVANA_HARBOR" Language="ru_RU">
+      <Text>Роберт Льюис Стивенсон</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_HAVANA_HARBOR" Language="ru_RU">
+      <Text>В непосредственной близости от золота все остальное было забыто.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BLACK_FLAG_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+50 к [icon:YIELD_GOLD][/B] (изменяется в соответствии со скоростью игры) от [icon:Action_Pillage] разграбления [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговых путей[/TIP]. +50% прибыли и [icon:Action_Heal] лечения от [icon:Action_Pillage] береговых рейдов с [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морскими юнитами[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BLACK_FLAG_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+100 к [icon:YIELD_GOLD][/B] (изменяется в соответствии со скоростью игры) от [icon:Action_Pillage] разграбления [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговых путей[/TIP]. +100% прибыли и [icon:Action_Heal] лечения от [icon:Action_Pillage] береговых рейдов с [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морскими юнитами[/TIP]. [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Командиры флота[/TIP] и морские юниты получают [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]скрытность[/TIP] от атоллов.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MERRY_LIFE_AND_A_SHORT_ONE_DESCRIPTION" Language="ru_RU">
+      <Text>При каждой победе над [TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]юнитом поддержки[/TIP] получите [icon:YIELD_GOLD] в размере стоимости [icon:YIELD_PRODUCTION] юнита. При каждой победе над [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морским юнитом[/TIP] получите [icon:YIELD_GOLD] в размере 25% стоимости [icon:YIELD_PRODUCTION] юнита.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_ANTIQUITY_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_PRODUCTION][/B] от [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районов[/TIP] на побережье или по соседству с ним. [B]-1 от [icon:YIELD_HAPPINESS][/B] от [icon:CITY_URBAN] районов на побережье или по соседству с ним.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_MODERN_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+3 к [icon:YIELD_PRODUCTION][/B] от [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районов[/TIP] на побережье или по соседству с ним. [B]-2 от [icon:YIELD_HAPPINESS][/B] от [icon:CITY_URBAN] районов на побережье или по соседству с ним.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_TOOLTIP" Language="ru_RU">
+      <Text>Береговое братство</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PRESS_GANGS_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+100% [icon:YIELD_PRODUCTION][/B] и [icon:YIELD_GOLD] при подготовке легких [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP]. [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Командиры флота[/TIP] получают [icon:NAR_REW_PROMOTION] [TIP:LOC_PROMOTION_FLEET_LOOTING_DESCRIPTION]повышение за мародерство[/TIP] бесплатно.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PRESS_GANGS_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+150% [icon:YIELD_PRODUCTION][/B] и [icon:YIELD_GOLD] при подготовке легких [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP]. [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Командиры флота[/TIP] получают [icon:NAR_REW_PROMOTION] [TIP:LOC_PROMOTION_FLEET_LOOTING_DESCRIPTION]повышение за мародерство[/TIP] бесплатно.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]Морские юниты[/B] могут пересекать границы других [B]цивилизаций[/B] без объявления [icon:WAR] [B]войны[/B] и без [B]права прохода[/B].[LI][icon:UNIT_SETTLER] [B]Поселенцев[/B] нельзя создать или купить, но можно захватывать [icon:UNIT_SETTLER] [B]поселенцев[/B] других цивилизаций. Вы получаете бесплатного [icon:UNIT_SETTLER] [B]поселенца[/B] за завершение технологий[icon:RADIAL_TECH] «Мореходство» и «Навигация», а также социального института [icon:RADIAL_CIVICS] «Происхождение пиратов».[LI]+5% к [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]ВВП[/TIP] за победу ваших [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP] над другими [B]юнитами[/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]Морские юниты, [icon:UNIT_TREASURE_FLEET] серебряные караваны и [icon:UNIT_BUCCANEER] буканьеры[/B] могут пересекать границы других [B]цивилизаций[/B] без объявления [icon:WAR] [B]войны[/B] или [B]права прохода[/B].[LI][B][icon:UNIT_BUCCANEER]Буканьеры[/B] получают [B]1 заряд для создания нового [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP][/B] после получения своего [B]первого [icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]повышения[/TIP][/B].[LI][icon:UNIT_SETTLER] [B]Поселенцев[/B] нельзя подготовить или купить, но вы можете захватывать [icon:UNIT_SETTLER] [B]поселенцев[/B] других цивилизаций.[LI]+5 к [icon:ECONOMIC_VP][TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]ВВП[/TIP] за победу ваших [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP] над другими [B]юнитами[/B].[LI][B]+30%[icon:YIELD_PRODUCTION] производства[/B] при строительстве [B]порта Гавана[/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]Морские юниты и [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командиры флота[/TIP][/B] могут пересекать границы других [B]цивилизаций[/B] без объявления [icon:WAR] [B]войны[/B] или [B]права прохода[/B].[LI][B][icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Командиры флота[/TIP][/B] получают [B]1 заряд для создания нового [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP][/B] после получения своего [B]первого [icon:NAR_REW_PROMOTION] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]повышения[/TIP][/B].[LI][icon:UNIT_SETTLER] [B]Поселенцев[/B] нельзя подготовить или купить, но вы можете захватывать [icon:UNIT_SETTLER] [B]поселенцев[/B] других цивилизаций.[LI]+5 к [icon:ECONOMIC_VP][TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]ВВП[/TIP] за победу ваших [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP] над другими [B]юнитами[/B].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_PIRATE_REPUBLIC_ABILITY_NAME" Language="ru_RU">
+      <Text>Летающие бандиты</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_EX_PIRATE_REPUBLIC_NAME" Language="ru_RU">
+      <Text>Социальные институты пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_BUCCANEER_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный командир флота Республики Пиратов. Получает 1 заряд способности для использования действия «Рейдовый отряд» за каждые 2 [icon:NAR_REW_PROMOTION] своих уровня. Рейдовый отряд: выбирает целью [icon:TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_RESOURCES_TOOLTIP]ресурс-сокровище[/TIP] по соседству, принадлежащий другой цивилизации в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP]. Это [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] мгновенно создает [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряный караван[/TIP] под вашим контролем, и ходы не сбрасываются до создания следующего [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряного каравана[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SLOOP_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный легкий [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морской юнит[/TIP] Республики Пиратов 2 уровня. Обладает способностью [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]«Пиратство»[/TIP]. Когда шлюп побеждает кого-либо, он получает [icon:YIELD_GOLD] золото в размере 100% [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] этого юнита. Может двигаться после атаки, имеет 5 [icon:Action_Move] ОП.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SLOOP_3_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный легкий [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морской юнит[/TIP] Республики Пиратов 3 уровня. Обладает способностью [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]«Пиратство»[/TIP]. Когда шлюп побеждает кого-либо, он получает [icon:YIELD_GOLD] золото в размере 100% [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] этого юнита. Может двигаться после атаки, имеет 5 [icon:Action_Move] ОП.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SLOOP_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный легкий [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морской юнит[/TIP] Республики Пиратов. Обладает способностью [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]«Пиратство»[/TIP]. Когда шлюп побеждает кого-либо, он получает [icon:YIELD_GOLD] золото в размере 100% [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] этого юнита. Может двигаться после атаки, имеет 5 [icon:Action_Move] ОП.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SLOOP_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный легкий [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морской юнит[/TIP] Республики Пиратов 1 уровня. Обладает способностью [icon:UNIT_CAUTION] [TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]«Пиратство»[/TIP]. Когда шлюп побеждает кого-либо, он получает [icon:YIELD_GOLD] золото в размере 100% [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] этого юнита. Может двигаться после атаки, имеет 5 [icon:Action_Move] ОП.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNITOPERATION_RAIDING_PARTY_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на незанятой клетке по соседству с ресурсом-сокровищем, принадлежащим другой цивилизации в далеких землях. Это поселение мгновенно создает серебряный караван под вашим контролем, и при этом не сбрасываются ходы до появления следующего серебряного каравана.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNITOPERATION_RAIDING_PARTY_NAME" Language="ru_RU">
+      <Text>Рейдовый отряд</Text>
+    </Replace>
+    <Replace Tag="LOC_UNITOPERATION_RAIDING_PARTY_REQUIRES_VALID_TILE" Language="ru_RU">
+      <Text>По соседству должна находится незанятая клетка с ресурсом-сокровищем, который принадлежит другой цивилизации в далеких землях.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_AMINA_PIRATE_REPUBLIC_TOOLTIP" Language="ru_RU">
+      <Text>И [B]Амина[/B], и [B]Республика Пиратов[/B] любят золото и ресурсы.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_PIRATE_REPUBLIC_TOOLTIP" Language="ru_RU">
+      <Text>[B]Эдвард Тич[/B] был самым опасным пиратом [B]Республики Пиратов[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_PIRATE_REPUBLIC_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Республику Пиратов[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_PIRATE_REPUBLIC_PIRATE_REPUBLIC_TOOLTIP" Language="ru_RU">
+      <Text>[B]Республика Пиратов[/B] способна выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLUNDERS_DESCRIPTION" Language="ru_RU">
+      <Text>Разграбьте два [B]торговых пути[/B]</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLUNDERS_PIRATE_REPUBLIC_NARRATIVE" Language="ru_RU">
+      <Text>Никто не может следить за всем морем сразу. По мере роста торговли растут и возможности для грабежа. Пираты становятся все более организованными и все более дерзкими. Это лишь вопрос времени, прежде чем они попытаются добиться чего-то большего.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLUNDERS_PIRATE_REPUBLIC_TOOLTIP" Language="ru_RU">
+      <Text>[B]Грабеж[/B] был важной частью идентичности [B]Республики Пиратов[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HAVANA_HARBOR_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_GOLD]. Это [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] создает [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряные караваны[/TIP], дающие 3 единицы груза, в [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху исследований[/TIP]. +1 очко [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]характеристик[/TIP] в области [icon:ATTRIBUTE_ECONOMIC] экономики. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Можно построить только на побережье в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP] по соседству с поверхностью, которая не является озером.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HAVANA_HARBOR_TOOLTIP" Language="ru_RU">
+      <Text>Это [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] создает [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряные караваны[/TIP], дающие 3 единицы груза, в [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху исследований[/TIP]. +1 очко [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]характеристик[/TIP] в области [icon:ATTRIBUTE_ECONOMIC] экономики.[N]Можно построить только на побережье в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP] по соседству с поверхностью, которая не является озером.</Text>
+    </Replace>
+    <Replace Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_CS_PREVIEW" Language="ru_RU">
+      <Text>Враг всех народов: +{1_Amount}</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BLACK_FLAG_I_NAME" Language="ru_RU">
+      <Text>Черный флаг I|Черного флага I|Черному флагу I|Черный флаг I|Черным флагом I|Черном флаге I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BLACK_FLAG_II_NAME" Language="ru_RU">
+      <Text>Черный флаг II|Черного флага II|Черному флагу II|Черный флаг II|Черным флагом II|Черном флаге II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MERRY_LIFE_AND_A_SHORT_ONE_NAME" Language="ru_RU">
+      <Text>Жизнь веселая и короткая|Жизни веселой и короткой|Жизни веселой и короткой|Жизнь веселую и короткую|Жизнью веселой и короткой|Жизни веселой и короткой</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Береговое братство I|Берегового братства I|Береговому братству I|Береговое братство I|Береговым братством I|Береговом братстве I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_MODERN_NAME" Language="ru_RU">
+      <Text>Береговое братство II|Берегового братства II|Береговому братству II|Береговое братство II|Береговым братством II|Береговом братстве II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PRESS_GANGS_I_NAME" Language="ru_RU">
+      <Text>Принудительная вербовка I|Принудительной вербовки I|Принудительной вербовке I|Принудительную вербовку I|Принудительной вербовкой I|Принудительной вербовке I</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_PRESS_GANGS_II_NAME" Language="ru_RU">
+      <Text>Принудительная вербовка II|Принудительной вербовки II|Принудительной вербовке II|Принудительную вербовку II|Принудительной вербовкой II|Принудительной вербовке II</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_BUCCANEER_NAME" Language="ru_RU">
+      <Text>Буканьер|буканьера|буканьеру|буканьера|буканьером|буканьере</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SLOOP_NAME" Language="ru_RU">
+      <Text>Шлюп|шлюпа|шлюпу|шлюп|шлюпом|шлюпе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

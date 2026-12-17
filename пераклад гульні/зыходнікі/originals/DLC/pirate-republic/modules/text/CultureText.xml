@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	PIRATE_REPUBLIC							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_EX_PIRATE_REPUBLIC_NAME">
+			<Text>Pirate Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ARTICLES_OF_AGREEMENT_NAME">
+			<Text>Articles of Agreement</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ARTICLES_OF_AGREEMENT_QUOTE">
+			<Text>"Yes, I do heartily repent. I repent I had not done more mischief."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ARTICLES_OF_AGREEMENT_AUTHOR">
+			<Text>Anonymous Pirate</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PORTS_OF_CALL_NAME">
+			<Text>Ports of Call</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PORTS_OF_CALL_QUOTE">
+			<Text>"Heaven, you fool? Did you ever hear of any pirate going thither? Give me hell, it's a merrier place."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_PORTS_OF_CALL_AUTHOR">
+			<Text>Pirate, Black Bart's crew</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENEMY_OF_ALL_NATIONS_NAME">
+			<Text>Enemy of All Nations</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENEMY_OF_ALL_NATIONS_QUOTE">
+			<Text>"I am a man of fortune, and must seek my fortune."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_ENEMY_OF_ALL_NATIONS_AUTHOR">
+			<Text>Henry Avery</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_AQ_PIRATE_REPUBLIC_ORIGINS_NAME">
+			<Text>Pirate Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_PIRATE_REPUBLIC_MODERNIZATION_NAME">
+			<Text>Pirate Modernization</Text>
+		</Row>
+		<!--Pirates Civic Description-->
+		<Row Tag="LOC_PIRATE_AQ_MOD_FREE_SETTLER_DESCRIPTION">
+			<Text>Gain [B]1 [icon:UNIT_SETTLER] Settler[/B] for free.</Text>
+		</Row>
+		<Row Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_CS_DESCRIPTION">
+			<Text>[B]+15 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for all [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] against [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_CS_PREVIEW">
+			<Text>+{1_Amount} Enemy of All Nations</Text>
+		</Row>
+		<Row Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_EXTRA_VP_DESCRIPTION">
+			<Text>+2 Cargo from captured [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ENEMY_OF_ALL_NATIONS_MOD_TREASURE_FLEET_EXTRA_VP_DESCRIPTION_ALT">
+			<Text>+100% Cargo from captured [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP].</Text>
+		</Row>
+		<!--Pirates Unique Traditions-->
+		<Row Tag="LOC_TRADITION_PRESS_GANGS_I_NAME">
+			<Text>Press Gangs I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRESS_GANGS_I_DESCRIPTION">
+			<Text>[B]+100% [icon:YIELD_PRODUCTION][/B] and [icon:YIELD_GOLD] towards training Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]. [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Fleet Commander[/TIP] gain the [icon:NAR_REW_PROMOTION] [TIP:LOC_PROMOTION_FLEET_LOOTING_DESCRIPTION]Looting Promotion[/TIP] for free.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRESS_GANGS_II_NAME">
+			<Text>Press Gangs II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PRESS_GANGS_II_DESCRIPTION">
+			<Text>[B]+150% [icon:YIELD_PRODUCTION][/B] and [icon:YIELD_GOLD] towards training Light [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]. [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Fleet Commander[/TIP] gain the [icon:NAR_REW_PROMOTION] [TIP:LOC_PROMOTION_FLEET_LOOTING_DESCRIPTION]Looting Promotion[/TIP] for free.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MERRY_LIFE_AND_A_SHORT_ONE_NAME">
+			<Text>Merry Life and a Short One</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MERRY_LIFE_AND_A_SHORT_ONE_DESCRIPTION">
+			<Text>When you defeat a [TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]Support Unit[/TIP], gain [icon:YIELD_GOLD] equal to the Unit’s [icon:YIELD_PRODUCTION] cost. When you defeat a [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Unit[/TIP], gain [icon:YIELD_GOLD] equal to 25% of the Unit’s [icon:YIELD_PRODUCTION] cost.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BLACK_FLAG_I_NAME">
+			<Text>Black Flag I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BLACK_FLAG_I_DESCRIPTION">
+			<Text>[B]+50 [icon:YIELD_GOLD][/B] (Scales with Game Speed) from [icon:Action_Pillage] Plundering [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP]. +50% Yields and [icon:Action_Heal] Healing from [icon:Action_Pillage] Coastal Raiding with [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BLACK_FLAG_II_NAME">
+			<Text>Black Flag II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BLACK_FLAG_II_DESCRIPTION">
+			<Text>[B]+100 [icon:YIELD_GOLD][/B] (Scales with Game Speed) from [icon:Action_Pillage] Plundering [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP]. +100% Yields and [icon:Action_Heal] Healing from [icon:Action_Pillage] Coastal Raiding with [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]. [icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Fleet Commanders[/TIP] and Naval Units gain [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Stealth[/TIP] on Atolls.</Text>
+		</Row>
+		<Row Tag="LOC_BLACK_FLAG_STEALTH_PREVIEW">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Stealth[/TIP] from Black Flag.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_TOOLTIP">
+			<Text>Brethren of the Coast</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Brethren of the Coast I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_PRODUCTION][/B] on [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on or adjacent to Coast. [B]-1 [icon:YIELD_HAPPINESS][/B] on [icon:CITY_URBAN] Districts not on or adjacent to Coast.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_MODERN_NAME">
+			<Text>Brethren of the Coast II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_PIRATE_REPUBLIC_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_PRODUCTION][/B] on [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on or adjacent to Coast. [B]-2 [icon:YIELD_HAPPINESS][/B] on [icon:CITY_URBAN] Districts not on or adjacent to Coast.</Text>
+		</Row>
+	</EnglishText>
+</Database>

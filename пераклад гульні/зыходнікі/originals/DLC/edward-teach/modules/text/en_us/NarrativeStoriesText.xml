@@ -1,0 +1,680 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_10082A_STORYTITLE">
+            <Text>Sea Shanties</Text>
+        </Row>
+        <Row Tag="LOC_10082A_COMPLETION">
+            <Text>The wind off the water carries the sting of salt and the voices of sea-birds as the singer steps into the square. He gazes at Blackbeard’s captains, where they wait to hear what will be sung. Cutlasses are sharp, and fingers are itchy.</Text>
+        </Row>
+        <Row Tag="LOC_10083A_STORYTITLE">
+            <Text>Sea Shanties</Text>
+        </Row>
+        <Row Tag="LOC_10083A_NAME">
+            <Text>“What do ye do with a drunken sailor?”</Text>
+        </Row>
+        <Row Tag="LOC_10083A_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10083A_COMPLETION">
+            <Text>The grog seems to have slaked their thirst for other, redder things.</Text>
+        </Row>
+        <Row Tag="LOC_10083A_IMPERATIVE">
+            <Text>Achieve a Celebration.</Text>
+        </Row>
+        <Row Tag="LOC_10084A_STORYTITLE">
+            <Text>Sea Shanties</Text>
+        </Row>
+        <Row Tag="LOC_10084A_NAME">
+            <Text>“Blow the man down.”</Text>
+        </Row>
+        <Row Tag="LOC_10084A_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10084A_COMPLETION">
+            <Text>A fell light shines in Teach’s captains’ eyes.</Text>
+        </Row>
+        <Row Tag="LOC_10084A_IMPERATIVE">
+            <Text>Defeat 2 Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10085A_STORYTITLE">
+            <Text>Sea Shanties</Text>
+        </Row>
+        <Row Tag="LOC_10085A_NAME">
+            <Text>“Soon may the wellerman come.”</Text>
+        </Row>
+        <Row Tag="LOC_10085A_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10085A_COMPLETION">
+            <Text>The captains head to the docks, awaiting their profits.</Text>
+        </Row>
+        <Row Tag="LOC_10085A_IMPERATIVE">
+            <Text>Improve a Coastal Resource.</Text>
+        </Row>
+        <Row Tag="LOC_10086A_STORYTITLE">
+            <Text>The Sea-Trophies</Text>
+        </Row>
+        <Row Tag="LOC_10086A_COMPLETION">
+            <Text>Dhows slide through Aksumite waters, even when they are laden with riches, and they slide equally well past the grasp of Blackbeard’s corsairs. Surely this can be corrected.</Text>
+        </Row>
+        <Row Tag="LOC_10087B_STORYTITLE">
+            <Text>The Sea-Trophies</Text>
+        </Row>
+        <Row Tag="LOC_10087B_NAME">
+            <Text>Dull that water-knife.</Text>
+        </Row>
+        <Row Tag="LOC_10087B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10087B_COMPLETION">
+            <Text>“Masters of the sea,” Aksum is not. Not anymore.</Text>
+        </Row>
+        <Row Tag="LOC_10087B_IMPERATIVE">
+            <Text>Defeat a Dhow.</Text>
+        </Row>
+        <Row Tag="LOC_10086B_NAME">
+            <Text>The Admiral of the Black is gracious. Aksum may go where it will.</Text>
+        </Row>
+        <Row Tag="LOC_10086B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10088A_STORYTITLE">
+            <Text>Unfamiliar Shores</Text>
+        </Row>
+        <Row Tag="LOC_10088A_COMPLETION">
+            <Text>Sailing near home ports, where one can find a sheltered cove if the sky turns black and the water steely, all but the most incompetent captain is assured of reaching safe harbor. But on long voyages, there is more uncertainty – a storm and a hostile coast have wrecked many a vessel.</Text>
+        </Row>
+        <Row Tag="LOC_10088B_NAME">
+            <Text>Provide captains with funds to bribe local harbormasters.</Text>
+        </Row>
+        <Row Tag="LOC_10088B_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10088C_NAME">
+            <Text>Direct weather-workers to tie the winds into knots.</Text>
+        </Row>
+        <Row Tag="LOC_10088C_DESCRIPTION">
+            <Text>{1_reward} on Naval Units, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10088D_NAME">
+            <Text>Start a betting pool on who will sink.</Text>
+        </Row>
+        <Row Tag="LOC_10088D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10089A_STORYTITLE">
+            <Text>The Roman Captive</Text>
+        </Row>
+        <Row Tag="LOC_10089A_COMPLETION">
+            <Text>Blackbeard’s pirates have made a friend – a young nobleman claiming to be of Venus’ line, captured in battle. His compatriots have offered a small sum of money for his release – the man convinces them to double it. “When you next see me,” he says with a smile, “I’ll kill you all.”</Text>
+        </Row>
+        <Row Tag="LOC_10089B_NAME">
+            <Text>A good joke! Take the money.</Text>
+        </Row>
+        <Row Tag="LOC_10089B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10089C_NAME">
+            <Text>A good joke! Throw him to the sea.</Text>
+        </Row>
+        <Row Tag="LOC_10089C_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward} with Rome.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260A_STORYTITLE">
+            <Text>Behind the Beard</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260A_COMPLETION">
+            <Text>Sailors whisper as Edward Teach passes: “Hark ye to yon beard. What’s ‘e got under thar, ye wot?”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260B_STORYTITLE">
+            <Text>Behind the Beard</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260B_NAME">
+            <Text>“Daggers.” The other replies.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260B_COMPLETION">
+            <Text>“I told ye,” says the first sailor, “they galleys be for bullion an’ blood.”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260B_IMPERATIVE">
+            <Text>Train 4 more Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260C_STORYTITLE">
+            <Text>Behind the Beard</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260C_NAME">
+            <Text>“A chin o’ gold, says me.”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260C_COMPLETION">
+            <Text>“See now,” says the second sailor, “he rubs his chin an’ gold falls out.”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260C_IMPERATIVE">
+            <Text>Have 2 Trade Routes.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260D_NAME">
+            <Text>“Another, smaller beard.”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1260D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261A_STORYTITLE">
+            <Text>The Door in the Sea</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261A_COMPLETION">
+            <Text>“Land-lubbers,” Blackbeard observes to a captain, “hark to the sea nowt. They see a wall, an’ we see a door in the sea, see? An’ here,” he gestures to the ship, “be the key to yon door.”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261B_STORYTITLE">
+            <Text>The Door in the Sea</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261B_NAME">
+            <Text>Unlock the door.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261B_COMPLETION">
+            <Text>The sea is an open door, as Blackbeard predicted. Through that door come blades and fire.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261B_IMPERATIVE">
+            <Text>Pillage 3 Tiles with Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261C_NAME">
+            <Text>Focus on land forces.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1261C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262A_STORYTITLE">
+            <Text>The Outlines of a Plan</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262A_COMPLETION">
+            <Text>Aboard the merchant ship, just having returned from a long voyage, an argument breaks out between the first mate and captain. “I’ll be scuppered!” the mutineer gasps, “ye bilge-rat! To serve years now on this boat and this be my share?” Edward Teach steps in.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262B_STORYTITLE">
+            <Text>The Outlines of a Plan</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262B_NAME">
+            <Text>“Aye, bucko. Ye’ll get what ye deserve.” The captain backs down.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262B_COMPLETION">
+            <Text>Living standards are better now, but the question of sailors and their wages remains. A code, perhaps, is in order.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262B_IMPERATIVE">
+            <Text>Achieve a Celebration.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262C_NAME">
+            <Text>“Aye, bucko. Ye’ll get what ye deserve.” A splash.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1262C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10090A_STORYTITLE">
+            <Text>Davey Jones’ Locker</Text>
+        </Row>
+        <Row Tag="LOC_10090A_COMPLETION">
+            <Text>With a shuddering crunch, the enemy ship lurches. Water rushes into the hold, and Blackbeard’s sailors leap aboard to salvage what they can before it all goes to the deep. Not everything can be saved.</Text>
+        </Row>
+        <Row Tag="LOC_10090B_NAME">
+            <Text>Supplies!</Text>
+        </Row>
+        <Row Tag="LOC_10090B_DESCRIPTION">
+            <Text>{1_reward} Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10090C_NAME">
+            <Text>Gold!</Text>
+        </Row>
+        <Row Tag="LOC_10090C_DESCRIPTION">
+            <Text>{1_reward} Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10090D_NAME">
+            <Text>Let its fate be a lesson.</Text>
+        </Row>
+        <Row Tag="LOC_10090D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10091A_STORYTITLE">
+            <Text>The Dread Pirate</Text>
+        </Row>
+        <Row Tag="LOC_10091A_COMPLETION">
+            <Text>Among Blackbeard’s captains, one has risen to prominence. It is said that they can command the waves and fish, that the skies darken above their ship, and that they can shatter masts and timbers with a glance.</Text>
+        </Row>
+        <Row Tag="LOC_10091B_NAME">
+            <Text>This is a monarch of the seas. Give them all that they desire.</Text>
+        </Row>
+        <Row Tag="LOC_10091B_DESCRIPTION">
+            <Text>{1_reward} on current Fleet Commanders, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10091C_NAME">
+            <Text>Commanders are commanders, equal under the black flag.</Text>
+        </Row>
+        <Row Tag="LOC_10091C_DESCRIPTION">
+            <Text>{1_reward} Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10091D_NAME">
+            <Text>Blackbeard is captain, not some upstart.</Text>
+        </Row>
+        <Row Tag="LOC_10091D_DESCRIPTION">
+            <Text>{1_reward} and all current Fleet Commanders gain a Level, but lose highest Level Fleet Commander.</Text>
+        </Row>
+        <Row Tag="LOC_10092A_STORYTITLE">
+            <Text>Possession is Ownership</Text>
+        </Row>
+        <Row Tag="LOC_10092A_COMPLETION">
+            <Text>The defeated captain kneels on the deck of his former ship. Gunsmoke hangs heavy in the sea air. “Release us!” he pleads, “there will be something in it for you…” His gaze moves upward, “personally…”</Text>
+        </Row>
+        <Row Tag="LOC_10092B_NAME">
+            <Text>“Ye’ll take the oath.”</Text>
+        </Row>
+        <Row Tag="LOC_10092B_DESCRIPTION">
+            <Text>Steal {1_SUBJECT_CIVILIZATION_ADJ} Map (explore all tiles they have explored).</Text>
+        </Row>
+        <Row Tag="LOC_10092C_NAME">
+            <Text>“Ye’ll tell us where to find more of ye.”</Text>
+        </Row>
+        <Row Tag="LOC_10092C_DESCRIPTION">
+            <Text>{1_reward} worth 1 Cargo.</Text>
+        </Row>
+        <Row Tag="LOC_10092D_NAME">
+            <Text>“Take it up with the devil.” There is a splash.</Text>
+        </Row>
+        <Row Tag="LOC_10092D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10093A_STORYTITLE">
+            <Text>The Sea-Trophies</Text>
+        </Row>
+        <Row Tag="LOC_10093A_COMPLETION">
+            <Text>Majapahit navies have perfected the swivel-gun, a deck-mounted cannon that does not require captains to line up broadside to their foes. A nice prize, should one capture it.</Text>
+        </Row>
+        <Row Tag="LOC_10094B_STORYTITLE">
+            <Text>The Sea-Trophies</Text>
+        </Row>
+        <Row Tag="LOC_10094B_NAME">
+            <Text>So capture it.</Text>
+        </Row>
+        <Row Tag="LOC_10094B_DESCRIPTION">
+            <Text>{1_reward} on Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10094B_COMPLETION">
+            <Text>It is a dance atop the waves. The pirate ship turns about, drags their anchor, furls and unfurls their sail. The cetbang’s swivel-gun tracks their every move… until a stray shot sends it to the sharks.</Text>
+        </Row>
+        <Row Tag="LOC_10094B_IMPERATIVE">
+            <Text>Defeat a Cetbang.</Text>
+        </Row>
+        <Row Tag="LOC_10093C_NAME">
+            <Text>Broadsides it will be. Broadsides it will always be.</Text>
+        </Row>
+        <Row Tag="LOC_10093C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10095A_STORYTITLE">
+            <Text>All Profit is Theft</Text>
+        </Row>
+        <Row Tag="LOC_10095A_COMPLETION">
+            <Text>Production quotas and personnel lists, wage-books and land-deeds – these are things Edward Teach finds useless. As the captured ship lays bare its hold, he wonders if one could prosper simply by taking the spoils at gunpoint.</Text>
+        </Row>
+        <Row Tag="LOC_10096B_STORYTITLE">
+            <Text>All Profit is Theft</Text>
+        </Row>
+        <Row Tag="LOC_10096B_NAME">
+            <Text>The gun-sight, not the ledger, shall be Blackbeard’s new strategy.</Text>
+        </Row>
+        <Row Tag="LOC_10096B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10096B_COMPLETION">
+            <Text>What is yours is mine, and what’s mine is mine.</Text>
+        </Row>
+        <Row Tag="LOC_10096B_IMPERATIVE">
+            <Text>Return 3 more Treasure Convoys not produced in your Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_10095C_NAME">
+            <Text>Promise not to do it again.</Text>
+        </Row>
+        <Row Tag="LOC_10095C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10097A_STORYTITLE">
+            <Text>Gods of the Sea</Text>
+        </Row>
+        <Row Tag="LOC_10097A_COMPLETION">
+            <Text>“I’ll be a bilge-rat yet. Ye’ve gone an’ made me a god,” Blackbeard mutters at the doors of the temple. “Wood-scrivener!” he shouts, “Go an’ add some tentacles on yon beard, would ye?” The wood-carver tries to ignore the fact that his leader pronounces the word to rhyme with “cheese.”</Text>
+        </Row>
+        <Row Tag="LOC_10097B_NAME">
+            <Text>Add tentacles.</Text>
+        </Row>
+        <Row Tag="LOC_10097B_DESCRIPTION">
+            <Text>Extra Relic Slot on the Palace.</Text>
+        </Row>
+        <Row Tag="LOC_10097C_NAME">
+            <Text>Add tentacles and flames.</Text>
+        </Row>
+        <Row Tag="LOC_10097C_DESCRIPTION">
+            <Text>Extra Relic Slot on the Palace and {1_reward}, but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10098A_STORYTITLE">
+            <Text>“It is my lake”</Text>
+        </Row>
+        <Row Tag="LOC_10098A_COMPLETION">
+            <Text>At the news of his crew’s circling of the world, Blackbeard pours grog for all. A drunken foreigner wades into the surf and the pirate calls out: “Ahoy! Ye scurvy dog, what do ye in me lake? All the sea’s mine, savvy?”</Text>
+        </Row>
+        <Row Tag="LOC_10098B_NAME">
+            <Text>Make it policy. The sea is Blackbeard’s.</Text>
+        </Row>
+        <Row Tag="LOC_10098B_DESCRIPTION">
+            <Text>{1_reward} Naval Units, but -20 Relationship with all Civilizations.</Text>
+        </Row>
+        <Row Tag="LOC_10098C_NAME">
+            <Text>Make it a joke.</Text>
+        </Row>
+        <Row Tag="LOC_10098C_DESCRIPTION">
+            <Text>Nothing.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1263A_STORYTITLE">
+            <Text>Embarkation</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1263A_COMPLETION">
+            <Text>The anchor clanks as it is drawn aboard. The ship groans as it begins to move out of its slip. Edward Teach scans the horizon, and a fresh breeze sets his black beard dancing around his ears. “Where sail we?” his first mate asks.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1263B_NAME">
+            <Text>“For blood and plunder, matey.”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1263B_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1263C_NAME">
+            <Text>“For coin and profit.”</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1263C_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264A_STORYTITLE">
+            <Text>A Cotton Beard?</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264A_COMPLETION">
+            <Text>A satirical play has gained popularity, depicting Blackbeard as an inflated, pompous charlatan. The playwrights and performers have – of course – been keel-hauled, but Blackbeard worries about his image.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264B_STORYTITLE">
+            <Text>A Cotton Beard?</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264B_NAME">
+            <Text>Pick a fight with someone big.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264B_DESCRIPTION">
+            <Text>Fleet Commander with 4 Privateers.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264B_COMPLETION">
+            <Text>Audacity has its admirers. A pirate fleet joins the cause.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264B_IMPERATIVE">
+            <Text>Defeat 3 Units without being at War with that Civilization (Units from Independents Powers or City-States do not count).</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264C_NAME">
+            <Text>Blackbeard’ll be the director, now!</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1264C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1265A_STORYTITLE">
+            <Text>The Blackest of Beards</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1265A_COMPLETION">
+            <Text>In a dirty looking-glass, Blackbeard ties ribbons and braids into his namesake. It is an impressive beard. But does it strike fear?</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1265B_STORYTITLE">
+            <Text>The Blackest of Beards</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1265B_NAME">
+            <Text>Fuses – lit fuses – should do the trick.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1265B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1265B_COMPLETION">
+            <Text>The beard now sizzles and smokes. Blackbeard’s enemies now quiver and shake.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1265B_IMPERATIVE">
+            <Text>Defeat 3 Units with a Bombard.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266A_STORYTITLE">
+            <Text>The Land-Pirate Code</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266A_COMPLETION">
+            <Text>On a ship, there is the bosun and the purser, the sailing master and the cook, and the pirate code fixes each of them in their role. Edward Teach begins to see similarities in his cities: the smith, the scribe, the banker, the weaver.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266B_STORYTITLE">
+            <Text>The Land-Pirate Code</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266B_NAME">
+            <Text>Draft a Pirate Code for the land.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266B_COMPLETION">
+            <Text>Each urban quarter has its captain, each market its purser. Cities are but ships on land.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266B_IMPERATIVE">
+            <Text>Have 16 Specialists.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266C_NAME">
+            <Text>Let the pirates have their special status.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1266C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1267A_STORYTITLE">
+            <Text>The Sea-Pirate Code</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1267A_COMPLETION">
+            <Text>On deck, the whips crack again and again – forty lashes, sparing one. Such is the penalty under the Pirate Code for smoking one’s pipe below decks without a lid. Or dry-firing a weapon. Or lighting an uncovered candle. Or playing music on a Sunday.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1267B_STORYTITLE">
+            <Text>The Sea-Pirate Code</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1267B_NAME">
+            <Text>Aye, these be the Articles of Agreement.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1267B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1267B_COMPLETION">
+            <Text>The Pirate Code is set, and all agree to it.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1267B_IMPERATIVE">
+            <Text>Have 8 Policy Slots.</Text>
+        </Row>
+        <Row Tag="LOC_10104A_STORYTITLE">
+            <Text>The Games of Ed Teach</Text>
+        </Row>
+        <Row Tag="LOC_10104A_COMPLETION">
+            <Text>Edward Teach leans over his ship’s table to his assembled captains. Each looks around nervously, wondering why they have been called here, and if any of them will leave alive. The tall figure dumps a pile of scrimshaw pieces upon the table. “See ye,” the pirate announces, “these be me games o strategy. Choose which ye will play.” A captain points a trembling finger at one pile.</Text>
+        </Row>
+        <Row Tag="LOC_10104B_NAME">
+            <Text>"Aye, the storm's a-gatherin, I wot".</Text>
+        </Row>
+        <Row Tag="LOC_10104B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10104C_NAME">
+            <Text>Ed Teach grins. "Tis a brave new world we’re in.”</Text>
+        </Row>
+        <Row Tag="LOC_10104C_DESCRIPTION">
+            <Text>+1 [icon:YIELD_DIPLOMACY] Influence in Settlements per Great Work Slotted.</Text>
+        </Row>
+        <Row Tag="LOC_10104D_NAME">
+            <Text>Blackbeard gives a knowing chuckle. “Ye’re a reiver, ye are.”</Text>
+        </Row>
+        <Row Tag="LOC_10104D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10099A_STORYTITLE">
+            <Text>The Pirate’s Poet</Text>
+        </Row>
+        <Row Tag="LOC_10099A_COMPLETION">
+            <Text>One of Blackbeard’s admirals shows a surprising fondness for writing – forgeries and lascivious poems, mostly. But in the hold of his latest nautical prize, they spy an opportunity.</Text>
+        </Row>
+        <Row Tag="LOC_10099B_NAME">
+            <Text>Forge hostile war plans against Blackbeard’s navy.</Text>
+        </Row>
+        <Row Tag="LOC_10099B_DESCRIPTION">
+            <Text>+1 War Support on all wars, but {1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10099C_NAME">
+            <Text>Deface the ship’s standard.</Text>
+        </Row>
+        <Row Tag="LOC_10099C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10100A_STORYTITLE">
+            <Text>The Sea-Trophies</Text>
+        </Row>
+        <Row Tag="LOC_10100A_COMPLETION">
+            <Text>An admiral has grown melancholic after his fifth pint of grog, and the conversation turns toward foreign navies. “Avast!” he cries, “t’aren’t a ship afloat can stand against ‘em.” Blackbeard’s eyes glint: “We’ll see on that, bucko.”</Text>
+        </Row>
+        <Row Tag="LOC_10101B_STORYTITLE">
+            <Text>The Sea-Trophies</Text>
+        </Row>
+        <Row Tag="LOC_10101B_NAME">
+            <Text>Send the navy to collect.</Text>
+        </Row>
+        <Row Tag="LOC_10101B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10101B_COMPLETION">
+            <Text>The enemy standards, fire-scarred and crumpled, are tossed to Blackbeard’s feet. “Mount ‘em in the privy,” he orders.</Text>
+        </Row>
+        <Row Tag="LOC_10101B_IMPERATIVE">
+            <Text>Defeat a Mikasa.</Text>
+        </Row>
+        <Row Tag="LOC_10100C_NAME">
+            <Text>Show yer belly.</Text>
+        </Row>
+        <Row Tag="LOC_10100C_DESCRIPTION">
+            <Text>{1_reward} in all Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_10102A_STORYTITLE">
+            <Text>The Sea-Trophies Completed</Text>
+        </Row>
+        <Row Tag="LOC_10102A_COMPLETION">
+            <Text>The Admiralty headquarters, draped in black and cross-bones, is the home of a grisly gallery of Blackbeard’s triumphs over the ages. “The seas are mine,” the gallery says without saying. Blackbeard considers which of these to feature over the doorway.</Text>
+        </Row>
+        <Row Tag="LOC_10102B_NAME">
+            <Text>Mount the painted eyes of the dhow.</Text>
+        </Row>
+        <Row Tag="LOC_10102B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10102C_NAME">
+            <Text>Mount the swivel-gun of the cetbang.</Text>
+        </Row>
+        <Row Tag="LOC_10102C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10102D_NAME">
+            <Text>Mount the tattered standard of the Mikasa.</Text>
+        </Row>
+        <Row Tag="LOC_10102D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10103A_STORYTITLE">
+            <Text>The Louse-Bite</Text>
+        </Row>
+        <Row Tag="LOC_10103A_COMPLETION">
+            <Text>Blackbeard’s captains call him “the louse-bite,” “the sea-blight,” or a host of unprintable things – the most feared captain that stood against Edward Teach’s navy. And here he is, a prisoner.</Text>
+        </Row>
+        <Row Tag="LOC_10103B_NAME">
+            <Text>Keel-haul ‘im.</Text>
+        </Row>
+        <Row Tag="LOC_10103B_DESCRIPTION">
+            <Text>{1_reward} on Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10103C_NAME">
+            <Text>Press-gang ‘im.</Text>
+        </Row>
+        <Row Tag="LOC_10103C_DESCRIPTION">
+            <Text>{1_reward} with 5 Promotions.</Text>
+        </Row>
+        <Row Tag="LOC_10103D_NAME">
+            <Text>Have ‘im walk the plank.</Text>
+        </Row>
+        <Row Tag="LOC_10103D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268A_STORYTITLE">
+            <Text>Admiral of the Black</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268A_COMPLETION">
+            <Text>The black flag of Blackbeard used to send crews to flight the minute it crested the horizon. But his new ships offer yet another level of intimidation by being not seen, but unseen, lurking beneath the surface.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268B_STORYTITLE">
+            <Text>Admiral of the Black</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268B_NAME">
+            <Text>Sow the seeds of fear.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268B_DESCRIPTION">
+            <Text>{1_child_reward}</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268B_COMPLETION">
+            <Text>The black flag flies in the deep. The crashing surf whispers “death.” Davey Jones collects those who dare to sail on Blackbeard’s sea. Hark ye to the Admiral of the Black.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268B_IMPERATIVE">
+            <Text>Defeat 10 Units with Submarines.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268C_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268D_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1268D_DESCRIPTION">
+            <Text>{1_reward} and enter a Celebration.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269A_STORYTITLE">
+            <Text>Admiral of the Blue</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269A_COMPLETION">
+            <Text>One of Edward Teach’s merchant vessels has been impounded by foreign authorities. Whether or not it was smuggling seems to be beside the point – the trading companies demand that a law of the sea, written and administered by Teach himself, be imposed.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269B_STORYTITLE">
+            <Text>Admiral of the Blue</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269B_NAME">
+            <Text>The sea shall have its Admiral.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269B_DESCRIPTION">
+            <Text>{1_child_reward}</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269B_COMPLETION">
+            <Text>All who sail on the seas pay their respects to Edward Teach, the ruler of all that seethes and foams. Hark ye to the Admiral of the Blue.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269B_IMPERATIVE">
+            <Text>Capture a Coastal City.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269C_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269D_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1269D_DESCRIPTION">
+            <Text>{1_reward} and enter a Celebration.</Text>
+        </Row>
+    </EnglishText>
+</Database>

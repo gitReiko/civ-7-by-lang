@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_MACHIAVELLI_SILLA_TOOLTIP">
+			<Text>[B]Silla[/B] strategically complements [B]Machiavelli[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_SILLA_SILLA_TOOLTIP">
+			<Text>[B]Silla[/B] is able to endure throughout the Ages.</Text>
+		</Row>
+	</EnglishText>
+</Database>

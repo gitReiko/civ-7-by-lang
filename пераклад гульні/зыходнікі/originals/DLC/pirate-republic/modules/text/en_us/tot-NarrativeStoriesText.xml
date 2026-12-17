@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30030A_STORYTITLE">
+            <Text>A Villainous Band</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30030A_COMPLETION">
+            <Text>Herding cats. Farming rain. Teaching a goat to play the trombone. Organizing pirates. All of these are difficult. The vagabonds that attach themselves to the black flag come as they are: tattered, worn, broken…but with a drive for plunder.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30030B_NAME">
+            <Text>Take all comers and make them know the Code – it is their greed, not their equipment, that the pirates need.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30030B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30030C_NAME">
+            <Text>Turn the worst-off away. The Republic must have standards.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30030C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30073A_STORYTITLE">
+            <Text>Corporate Raiders</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30073A_COMPLETION">
+            <Text>Of all the pirate corporations in the Republic, Bloody Cutlasses Incorporated (BCI) is the most ruthless. But the recent installation of a walking plank off of the 32nd floor of their corporate headquarters is the most egregious - labor rights activists claim that a recent defenestrated whistleblower was unfairly targeted; BCI’s CEO countered that the worker “were a scurvy dog” and could “blow the devil’s whistle”.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30073B_NAME">
+            <Text>Corporations are ruled by their captains just as pirate ships are.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30073B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30073C_NAME">
+            <Text>Pirate justice works only on military pirate ships.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30073C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

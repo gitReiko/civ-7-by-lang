@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Exploration Resource v2 Tooltips-->
+		<Row Tag="LOC_ANT_RESOURCE_MANGOS_TOOLTIP">
+			<Text>+3[icon:YIELD_FOOD] Food, +3[icon:YIELD_CULTURE] Culture</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_CLAY_TOOLTIP">
+			<Text>+1 [icon:YIELD_PRODUCTION] Production on [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_FLAX_TOOLTIP">
+			<Text>+2[icon:YIELD_SCIENCE] Science, +2[icon:YIELD_CULTURE] Culture</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_RUBIES_TOOLTIP">
+			<Text>+1 [icon:YIELD_GOLD] Gold in [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_RICE_TOOLTIP">
+			<Text>+2 [icon:YIELD_FOOD] Food in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_LIMESTONE_TOOLTIP">
+			<Text>+10% [icon:YIELD_PRODUCTION] Production towards [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_TIN_TOOLTIP">
+			<Text>+3[icon:YIELD_PRODUCTION] Production, +3[icon:YIELD_GOLD] Gold</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_LLAMAS_TOOLTIP">
+			<Text>+1[icon:YIELD_PRODUCTION] Production, +5[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_HARDWOOD_TOOLTIP">
+			<Text>+20% [icon:YIELD_PRODUCTION] Production towards [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_WILD_GAME_TOOLTIP">
+			<Text>+3 [icon:YIELD_FOOD] Food in [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP], +6 [icon:YIELD_FOOD] Food in [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_CRABS_TOOLTIP">
+			<Text>+2[icon:YIELD_FOOD] Food on [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_COWRIE_TOOLTIP">
+			<Text>+5 [icon:YIELD_GOLD] Gold in [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP], +3 [icon:YIELD_SCIENCE] Science in [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_TURTLES_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] Culture on [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_PITCH_TOOLTIP">
+			<Text>+1 [icon:YIELD_GOLD] Gold on Water [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP]</Text>
+		</Row>
+	</EnglishText>
+</Database>

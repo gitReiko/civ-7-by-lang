@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Antiquity Resource Tooltips-->
+		<Row Tag="LOC_ANT_RESOURCE_COTTON_TOOLTIP">
+			<Text>+3[icon:YIELD_FOOD] Food, +3[icon:YIELD_PRODUCTION] Production</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_DATES_TOOLTIP">
+			<Text>+3[icon:YIELD_FOOD] Food, +3[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_DYES_TOOLTIP">
+			<Text>+5[icon:YIELD_HAPPINESS] Happiness</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_FISH_TOOLTIP">
+			<Text>+5[icon:YIELD_FOOD] Food</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GOLD_TOOLTIP">
+			<Text>+1[icon:YIELD_GOLD] Gold and [icon:YIELD_HAPPINESS] Happiness in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]. Worth 2 [icon:TREASURE_FLEET] Cargo for [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GOLD_DISTANT_LANDS_TOOLTIP">
+			<Text>Creates [icon:UNIT_TREASURE_FLEET] Treasure Convoys if improved in the Distant Lands.</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_GYPSUM_TOOLTIP">
+			<Text>+3 [icon:YIELD_PRODUCTION] Production to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homeland[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]; +6 [icon:YIELD_PRODUCTION] Production to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Land[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_INCENSE_TOOLTIP">
+			<Text>+100% [icon:YIELD_PRODUCTION] Production towards [icon:UNIT_MISSIONARY] Missionaries and Temples</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_IVORY_TOOLTIP">
+			<Text>+3[icon:YIELD_HAPPINESS] Happiness, +3[icon:YIELD_PRODUCTION] Production</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_JADE_TOOLTIP">
+			<Text>+15%[icon:YIELD_GOLD] Gold</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_KAOLIN_TOOLTIP">
+			<Text>+3 [icon:YIELD_FOOD] Food to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homeland[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]; +6 [icon:YIELD_FOOD] Food to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Land[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_MARBLE_TOOLTIP">
+			<Text>+10% [icon:YIELD_PRODUCTION] Production towards constructing [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_PEARLS_TOOLTIP">
+			<Text>+3 [icon:YIELD_HAPPINESS] Happiness to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homeland[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]; +6 [icon:YIELD_HAPPINESS] Happiness to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Land[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILK_TOOLTIP">
+			<Text>+10%[icon:YIELD_CULTURE] Culture</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILVER_TOOLTIP">
+			<Text>+1[icon:YIELD_GOLD] Gold and [icon:YIELD_FOOD] Food in all [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP]. Worth 2 [icon:TREASURE_FLEET] Cargo for [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_SILVER_DISTANT_LANDS_TOOLTIP">
+			<Text>Creates [icon:UNIT_TREASURE_FLEET] Treasure Convoys if improved in the Distant Lands.</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_WINE_TOOLTIP">
+			<Text>+3 [icon:YIELD_HAPPINESS] Happiness in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital and +10 [icon:YIELD_CULTURE] Culture when in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_CAMELS_TOOLTIP">
+			<Text>+2 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. Does not consume an open slot.</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_HORSES_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] (Max +6)</Text>
+		</Row>
+		<Row Tag="LOC_ANT_RESOURCE_IRON_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Units[/TIP] (Max +6)</Text>
+		</Row>
+		<!-- Exploration Resource Tooltips-->
+		<Row Tag="LOC_EXP_RESOURCE_COCOA_TOOLTIP">
+			<Text>+1 [icon:YIELD_HAPPINESS] Happiness in [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_FURS_TOOLTIP">
+			<Text>+3 [icon:YIELD_HAPPINESS] Happiness in the [icon:NOTIFICATION_SELECT_CAPITAL] Capital and +10 [icon:YIELD_GOLD] Gold when in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_SPICES_TOOLTIP">
+			<Text>+1 [icon:YIELD_CULTURE] Culture and [icon:YIELD_DIPLOMACY] Influence in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_SUGAR_TOOLTIP">
+			<Text>+1 [icon:YIELD_FOOD] Food and [icon:YIELD_HAPPINESS] Happiness in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_TEA_TOOLTIP">
+			<Text>+1 [icon:YIELD_SCIENCE] Science and [icon:YIELD_PRODUCTION] Production in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP], doubled in [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_TRUFFLES_TOOLTIP">
+			<Text>+20%[icon:YIELD_PRODUCTION] Production towards training Units</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_NITER_TOOLTIP">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] (Max +6)</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_WHALES_TOOLTIP">
+			<Text>+5[icon:YIELD_PRODUCTION] Production</Text>
+		</Row>
+		<Row Tag="LOC_EXP_RESOURCE_CLOVES_TOOLTIP">
+			<Text>+6[icon:YIELD_FOOD] Food, +10%[icon:YIELD_GOLD] Gold</Text>
+		</Row>
+		<Row Tag="LOC_CAN_CREATE_TREASURE_FLEET">
+			<Text>Creates [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP] if improved in the [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

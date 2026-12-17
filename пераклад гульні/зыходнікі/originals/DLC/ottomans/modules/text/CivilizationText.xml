@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_OTTOMANS_ABILITY_NAME">
+			<Text>Devlet-i ʿAlīye-i ʿOsmānīye</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_OTTOMANS_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Gain a [B][icon:GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_CODEX_TOOLTIP]Codex[/TIP][/B] when you enter a [B][icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP][/B], or conquer an [B][icon:NOTIFICATION_SELECT_CAPITAL] Original Capital[/B] for the first time.[LI][B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP][/B] and [B][TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] Units[/B] when attacking.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_OTTOMANS_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Gain a [B][icon:GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]Relic[/TIP][/B] when you enter a [B][icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP][/B], or conquer an [B][icon:NOTIFICATION_SELECT_CAPITAL] Original Capital[/B] for the first time.[LI][B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP][/B] and [B][TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] Units[/B] when attacking.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_OTTOMANS_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]When any Leader [B]Excavates[/B] an [B][icon:GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP][/B] in the Ottomans’ territory, they generate an additional [B][icon:GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP][/B].[LI][B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry[/TIP][/B] and [B][TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]Siege[/TIP] Units[/B] when attacking.[LI][B]+30%[icon:YIELD_PRODUCTION] Production[/B] towards constructing [B]Sultanahmet Camii[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_OTTOMANS_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Ottomans’ associated [icon:WONDER] Wonder.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_OTTOMANS_ABILITY_PREVIEW">
+			<Text>+{Amount} Devlet-i ʿAlīye-i ʿOsmānīye</Text>
+		</Row>
+		<!--Civilization Descriptions-->
+		<Row Tag="LOC_CIVILIZATION_OTTOMANS_DESCRIPTION">
+			<Text>When any Leader [B]Excavates[/B] an [B]Artifact[/B] in the Ottomans’ territory, they generate an additional [icon:NAR_REW_GREATWORK] Artifact. +3 [icon:NAR_REW_COMBAT] Combat Strength for Infantry and Siege Units when attacking.</Text>
+		</Row>		
+		<Row Tag="LOC_WORLD_ARTIFACT_OTTOMAN_FLOATER">
+			<Text>+{1_Artifacts} additional Artifact from being in Ottoman territory</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_KABUTO_NAME">
+			<Text>Kabuto</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_KABUTO_DESCRIPTION">
+			<Text>Requires regular watering.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_KABUTO_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_DIPLOMACY][/B] per [B]Age[/B].</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_HONEBAMI_NAME">
+			<Text>Honebami</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_HONEBAMI_DESCRIPTION">
+			<Text>The bone-eater.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_HONEBAMI_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+1 [icon:Action_Move] Movement[/B] on Tier 3 Units.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_TEA_CEREMONY_KIT_NAME">
+			<Text>Tea Ceremony Kit</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_TEA_CEREMONY_KIT_DESCRIPTION">
+			<Text>Wabi-sabi in a cup.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_TOYOTOMI_HIDEYOSHI_TEA_CEREMONY_KIT_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+20% [icon:YIELD_PRODUCTION][/B] towards constructing Altars, Temples, and Museums.</Text>
+		</Row>
+	</EnglishText>
+</Database>

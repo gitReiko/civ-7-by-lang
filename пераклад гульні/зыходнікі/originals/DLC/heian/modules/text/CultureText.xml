@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	Heian							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_AQ_HEIAN_NAME">
+			<Text>Heian Civics</Text>
+		</Row>
+		<!-- Civics-->
+		<Row Tag="LOC_NODE_CIVIC_EX_HEIAN_RENAISSANCE_NAME">
+			<Text>Heian Renaissance</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_HEIAN_MODERNIZATION_NAME">
+			<Text>Heian Modernization</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RITSURYO_NAME">
+			<Text>Ritsuryo</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RITSURYO_QUOTE">
+			<Text>"Perhaps for the first time in their history, the Japanese people came to understand what was meant by the State."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RITSURYO_AUTHOR">
+			<Text>Kanichi Asakawa</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WAKA_NAME">
+			<Text>Waka</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WAKA_QUOTE">
+			<Text>"Our tears are not the dew, but have become a sea in the center of our circle."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_WAKA_AUTHOR">
+			<Text>Ise</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_URBAN_GRID_NAME">
+			<Text>Urban Grid</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_URBAN_GRID_QUOTE">
+			<Text>"Heian-kyō’s planners started not with the master grid plan but rather with the single unit."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_URBAN_GRID_AUTHOR">
+			<Text>Matthew Stavros</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MONO_NO_AWARE_NAME">
+			<Text>Mono No Aware</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MONO_NO_AWARE_QUOTE">
+			<Text>"Real things in the dark seem no more real than dreams."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_MONO_NO_AWARE_AUTHOR">
+			<Text>Murasaki Shikibu</Text>
+		</Row>
+		<!--Heian Unique Traditions-->
+		<Row Tag="LOC_TRADITION_INSEI_NAME">
+			<Text>Insei I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_INSEI_II_NAME">
+			<Text>Insei II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_INSEI_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B] on [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] when not in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP]. [B]+2 [icon:YIELD_CULTURE][/B] on Happiness Buildings when in a [icon:CELEBRATION] Celebration.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_INSEI_II_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_HAPPINESS][/B] on [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] when not in a [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP]. [B]+4 [icon:YIELD_CULTURE][/B] on Happiness Buildings when in a [icon:CELEBRATION] Celebration.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_UTSUROU_NAME">
+			<Text>Utsurou</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_UTSUROU_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with an [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commander[/TIP] [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]Stationed[/TIP] receive [B]+2 [icon:YIELD_CULTURE][/B] for each [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] on display, but [icon:UNIT_ARMY_COMMANDER] Commanders receive [B]-25% [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]XP[/TIP][/B].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JO_BO_SYSTEM_NAME">
+			<Text>Jo-bo System I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JO_BO_SYSTEM_II_NAME">
+			<Text>Jo-bo System II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JO_BO_SYSTEM_DESCRIPTION">
+			<Text>All [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a [B]+0.5 [icon:YIELD_CULTURE][/B] Adjacency for [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP] tiles.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_JO_BO_SYSTEM_II_DESCRIPTION">
+			<Text>All [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a [B]+1 [icon:YIELD_CULTURE][/B] Adjacency for [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP] tiles.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MONOGATARI_NAME">
+			<Text>Monogatari</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MONOGATARI_DESCRIPTION">
+			<Text>[TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] receive a [B]+1 [icon:YIELD_HAPPINESS][/B] Adjacency with Charming tiles and [B]+2 [icon:YIELD_FOOD][/B] Adjacency with [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP] tiles.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HEIAN_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Shikken I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HEIAN_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP] tiles.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HEIAN_SYNCRETISM_MODERN_NAME">
+			<Text>Shikken II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HEIAN_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Breathtaking[/TIP] tiles.</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LEGACIES_TITLE">
+			<Text>Your Empire's Legacy</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_ALREADY_EARNED_BY">
+			<Text>Triumph already earned by {1_leaderName}</Text>
+		</Row>
+		<Row Tag="LOC_TRIUMPHS_TAB_DESCRIPTION">
+			<Text>Complete Major Triumphs to unlock Dedications. At the start of the next Age, you can choose up to 3 Dedications to boost your empire. Minor Triumphs unlock instant bonuses for this Age.</Text>
+		</Row>
+		<Row Tag="LOC_TRIUMPH_ALREADY_EARNED">
+			<Text>Triumph already earned by {1_playerName}</Text>
+		</Row>
+		<Row Tag="LOC_TRIUMPH_NOT_AVAILABLE">
+			<Text>No Longer Available</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_MAJOR_TRIUMPHS">
+			<Text>Major Triumphs</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_MINOR_TRIUMPHS">
+			<Text>Minor Triumphs</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_TRACK">
+			<Text>Track</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNTRACK">
+			<Text>Untrack</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_TRACK_UNTRACK">
+			<Text>Track/Untrack</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_COMMEMORATIVE">
+			<Text>Dedication</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_INSTANT">
+			<Text>Instant Reward</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_COMPLETE">
+			<Text>Complete</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_COMPLETE_TITLE">
+			<Text>Triumph Complete</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_TRIUMPHS_TITLE">
+			<Text>Triumphs</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNLOCKS_TITLE">
+			<Text>Civ Unlocks</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_ALL">
+			<Text>Show All</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_DEFAULT">
+			<Text>Default</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_DIPLOMATIC">
+			<Text>Diplomatic</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_CRISIS">
+			<Text>Crisis</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_MILITARISTIC">
+			<Text>Militaristic</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_ECONOMIC">
+			<Text>Economic</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_EXPANSIONIST">
+			<Text>Expansionist</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_CULTURAL">
+			<Text>Culture</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_SCIENTIFIC">
+			<Text>Scientific</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_IN_PROGRESS">
+			<Text>In Progress</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_COMPLETE">
+			<Text>Complete</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_INCOMPLETE">
+			<Text>Incomplete</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_FIRST_ONLY">
+			<Text>First Only</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_TRACKED">
+			<Text>Tracked</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_UNTRACKED">
+			<Text>Untracked</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_MAJOR_TRIUMPHS_DESC">
+			<Text>You've earned a Dedication! At the start of the next Age, you'll be able to choose up to 3 Dedications.</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNLOCKS_NUM_CIVS">
+			<Text>Civilizations ({1_numCivs})</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_ALL_ATTRIBUTES">
+			<Text>All Attributes</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UPCOMING_AGE">
+			<Text>Upcoming Age</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_CURRENT_AGE">
+			<Text>Current Age</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_CURRENT_CIV">
+			<Text>Current</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNLOCKS_ANY_REQUIREMENT">
+			<Text>Complete any requirement to unlock this civilization.</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_DESC">
+			<Text>Dedications are powerful bonuses selected at the start of the next Age.</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_EMPTY_DESC">
+			<Text>You will be able to assign your first Dedications at the next Age Transition.</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_TITLE">
+			<Text>Dedications</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_ACTIVE_DEDICATIONS">
+			<Text>Active Dedications</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_AVAILABLE_DEDICATIONS">
+			<Text>Available Dedications</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_ACTIVE_LEGACIES">
+			<Text>Active Legacies</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_ADVANCED_START_LEGACIES">
+			<Text>Advanced Start Legacies</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_AVAILABLE_DESC">
+			<Text>Dedications earned for the next Age of {1_ageName}.</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_SEARCH_DEDICATIONS">
+			<Text>Search Dedications</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_EMPTY_SLOT">
+			<Text>Empty Slot</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_CHOOSE_DEDICATIONS">
+			<Text>Choose Dedications</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_CHOOSE_DEDICATIONS_DESC">
+			<Text>Click or Drag a Dedication to assign it to an empty slot.</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_CONFIRM_DEDICATIONS_TITLE">
+			<Text>Confirm Dedication Selection</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_CONFIRM_DEDICATIONS_FULL">
+			<Text>Dedication Cards can only be changed during Age Transition.</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_CONFIRM_DEDICATIONS_EMPTY">
+			<Text>You have empty Dedication Slots. [N] Dedication Cards can only be changed during Age Transition. [N] Are you sure you wish to continue?</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_FINAL_AGE_DESC">
+			<Text>You will be unable to assign Dedications now you have reached the Final Age.</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_PICK_YOUR_CAPITAL">
+			<Text>Pick Your Capital</Text>
+		</Row>
+		<Row Tag="LOC_DEDICATIONS_CURRENT_CAPITAL">
+			<Text>{1_cityName} (Current Capital)</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNLOCKS_PRIMARY_UNLOCK_EXPLANATION">
+			<Text>Completing an objective will unlock [B]{1_civName}[/B] for the [B]{2_ageName} Age[/B].</Text>
+		</Row>		
+		<Row Tag="LOC_LEGACIES_UNLOCKS_ADDITIONAL">
+			<Text>Additional ways to Unlock</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNLOCKS_REQUIREMENTS">
+			<Text>Unlock Requirements</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNLOCKS_TOOLTIP_TITLE">
+			<Text>{1_civName} Unlocks</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_UNLOCKS_FINAL_AGE">
+			<Text>This is the final age. You cannot unlock any more civilizations.</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_ATTRIBUTES">
+			<Text>Attributes Filter</Text>
+		</Row>
+		<Row Tag="LOC_LEGACIES_FILTER_AGES">
+			<Text>Ages Filter</Text>
+		</Row>
+	</EnglishText>
+</Database>

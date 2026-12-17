@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LEADER_ALEXANDER_NAME">
+			<Text>Alexander</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_ALEXANDER_DESCRIPTION">
+			<Text>[icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] other than your Capital with a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] get +10% [icon:YIELD_PRODUCTION] Production and [icon:YIELD_CULTURE] Culture, doubled if they are on a different Continent than your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP]. +2 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Land Military Units[/TIP]. +1 [icon:NAR_REW_COMBAT] Combat Strength for Unique Military Units for every [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] other than your Capital (max 6). +2 [icon:MILITARY_VP] Dominion for every [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] other than your Capital. [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] converted into [icon:YIELD_CITIES] Cities are renamed after Alexander.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ALEXANDER_ABILITY_NAME">
+			<Text>King of the World</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ALEXANDER_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] other than your Capital with a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] get [B]+10% [icon:YIELD_PRODUCTION] Production[/B] and [icon:YIELD_CULTURE] [B]Culture[/B], doubled if they are on a different Continent than your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].
+				  [LI][B]+2[/B] [icon:NAR_REW_COMBAT] [B][TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [B]Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP][/B]. [B]+1 [icon:NAR_REW_COMBAT] Combat Strength[/B] for [B]Unique Military Units[/B] for every [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] other than your Capital (max 6).
+				  [LI][B]+2 [icon:MILITARY_VP] Dominion[/B] for every [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] with a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] other than your Capital.
+				  [LI][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] converted into [icon:YIELD_CITIES] [B]Cities[/B] are renamed after Alexander.[/LIST]
+			</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_GODLIKE_BASILEUS_NAME">
+			<Text>Godlike Basileus</Text>
+		</Row>
+		<Row Tag="LOC_ALEXANDER_KING_OF_THE_WORLD_NAME">
+			<Text>King of the World</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_GODLIKE_BASILEUS_DESC">
+			<Text>Likes Leaders with the fewest conquered Settlements. Dislikes Leaders with the most conquered Settlements.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_GODLIKE_BASILEUS_DESC_LIKES">
+			<Text>Alexander likes Leaders with the fewest conquered Settlements.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_GODLIKE_BASILEUS_DESC_DISLIKES">
+			<Text>Alexander dislikes Leaders with the most conquered Settlements.</Text>
+		</Row>
+		<Row Tag="LOC_ALEXANDER_KING_OF_THE_WORLD_SUZERAIN_PREVIEW">
+			<Text>+{1_Amount} King of the World</Text>
+		</Row>
+		<Row Tag="LOC_ALEXANDER_KING_OF_THE_WORLD_WONDERS_PREVIEW">
+			<Text>+{1_Amount} King of the World Wonders</Text>
+		</Row>
+		<Row Tag="LOC_ALEXANDER_ALEXANDRIA_RENAME">
+			<Text>Alexandria {1_OldName}</Text>
+		</Row>
+	</EnglishText>
+</Database>

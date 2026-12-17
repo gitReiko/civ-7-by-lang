@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civ Unique Buildings-->
+		<Row Tag="LOC_QUARTER_TOFI_A_NAME">
+			<Text>Tofi'a</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_TOFI_A_DESCRIPTION">
+			<Text>Tongan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Langi and Vaikaukau in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +2 [icon:YIELD_CULTURE] Culture for every [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] you have to a [icon:CITYSTATE] City-State.</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_TOFI_A_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] Culture for every [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] you have to a [icon:CITYSTATE] City-State.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LANGI_NAME">
+			<Text>Langi</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LANGI_DESCRIPTION">
+			<Text>Tongan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Culture Building[/TIP]. +3[icon:YIELD_CULTURE] Culture. +1[icon:YIELD_FOOD] Food Adjacency for [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_LANGI_TOOLTIP">
+			<Text>Tongan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_VAI_KAUKAU_NAME">
+			<Text>Vaikaukau</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_VAI_KAUKAU_DESCRIPTION">
+			<Text>Tongan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Happiness Building[/TIP]. +3[icon:YIELD_HAPPINESS] Happiness. +1[icon:YIELD_CULTURE] Culture Adjacency for Coast and [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_VAI_KAUKAU_TOOLTIP">
+			<Text>Tongan [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

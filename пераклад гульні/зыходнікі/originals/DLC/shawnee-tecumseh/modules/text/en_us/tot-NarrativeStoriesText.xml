@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30031A_STORYTITLE">
+            <Text>Cilicofe</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30031A_COMPLETION">
+            <Text>Two chiefs, flanked by their warriors, enter the council house as the Shawnee delegation looks on. Under Shawnee eyes, grievances are aired in tones tense but measured. The Shawnee diplomat makes a proposition: unite, there are greater threats than one’s neighbor.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30031B_NAME">
+            <Text>Such efforts would be much improved with a division of diplomats.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30031B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30031C_NAME">
+            <Text>Shawnee diplomats can offer advice, but nothing more.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30031C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30074A_STORYTITLE">
+            <Text>A Shawnee League</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30074A_COMPLETION">
+            <Text>A prominent Shawnee diplomat proposes an assembly: lesser states can meet and air grievances under Shawnee protection, without the interference of major powers. Shawnee economists see this as an opportunity for a trade league, even, a Shawnee Stock Exchange.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30074B_NAME">
+            <Text>What is sensible diplomacy rarely follows economic gain.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30074B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30074C_NAME">
+            <Text>What is sensible diplomacy always follows economic gain.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30074C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

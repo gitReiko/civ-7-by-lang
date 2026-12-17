@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_ICELAND_ABILITY_NAME">
+			<Text>Kringla Heimsins</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_ICELAND_DESCRIPTION">
+			<Text>Gain [icon:YIELD_CULTURE] 500 Culture when you discover a [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder in Distant Lands. Gain a [icon:NAR_REW_GREATWORK] Relic every time you study a [icon:RADIAL_CIVICS] Civic Mastery after completing the [icon:RADIAL_CIVICS] Landnámabók Civic. -50% [icon:YIELD_PRODUCTION] Production towards training [icon:UNIT_MISSIONARY] Missionaries, and [icon:UNIT_MISSIONARY] Missionaries cost 100% more [icon:YIELD_GOLD] Gold to purchase.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ICELAND_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP][/B].[LI]Gain [B]500 [icon:YIELD_CULTURE] Culture[/B] when you discover a [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] [B]Natural Wonder[/B] in [B]Distant Lands[/B] (On Standard Speed). [LI]Gain a [B][icon:NAR_REW_GREATWORK] Relic[/B] every time you study a [B][icon:RADIAL_CIVICS] Civic Mastery[/B].[LI][B]-50% [icon:YIELD_PRODUCTION] Production[/B] towards training [B][icon:UNIT_MISSIONARY] Missionaries[/B], and [icon:UNIT_MISSIONARY] Missionaries cost [B]100% more [icon:YIELD_GOLD] Gold[/B] to purchase.[LI][B]+30%[icon:YIELD_PRODUCTION] Production [/B]towards constructing [B]Reykjaholt[/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ICELAND_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP][/B].[LI]Gain [B]250 [icon:YIELD_CULTURE] Culture[/B] when you discover a [icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] [B]Natural Wonder[/B] (On Standard Speed).[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ICELAND_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP][/B] for [B][TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP][/B].[LI][B]+4 [icon:YIELD_CULTURE] Culture[/B] on [B][icon:NOTIFICATION_DISCOVER_NATURAL_WONDER] Natural Wonder[/B] and [B]Volcano Tiles[/B].[LI][B][TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP][/B] can Coastal Raid [B]Archaeology Sites[/B], gaining [B]2 [icon:GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifacts[/TIP][/B] and removing the site.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_ICELAND_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Iceland's associated [icon:YIELD_TOWNS] Wonder.</Text>
+		</Row>
+	</EnglishText>
+</Database>

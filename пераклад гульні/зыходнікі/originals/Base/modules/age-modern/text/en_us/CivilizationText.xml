@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_AMERICA_ABILITY_NAME">
+			<Text>Frontier Expansion</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_AMERICA_DESCRIPTION">
+			<Text>Gain 100 [icon:YIELD_GOLD] Gold every time you improve a [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP]. +1 [icon:YIELD_PRODUCTION] Production on [icon:RADIAL_RESOURCES] Resources.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_AMERICA_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Gain [B]50 [icon:YIELD_GOLD] Gold[/B] every time you improve a [icon:RADIAL_RESOURCES] [B]Resource[/B]. [LI]+1 [icon:YIELD_PRODUCTION] Production on [icon:RADIAL_RESOURCES] [B]Resources.[/B][/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_AMERICA_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Gain [B]100 [icon:YIELD_GOLD] Gold[/B] every time you improve a [icon:RADIAL_RESOURCES] [B]Resource[/B]. [LI]+1 [icon:YIELD_PRODUCTION] Production on [icon:RADIAL_RESOURCES] [B]Resources.[/B][/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_AMERICA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gain [B]150 [icon:YIELD_GOLD] Gold[/B] every time you improve a [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP]. [LI]+1 [icon:YIELD_PRODUCTION] Production on [icon:RADIAL_RESOURCES] [B]Resources.[/B] [LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing the Statue of Liberty.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_AMERICA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being America's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUGANDA_ABILITY_NAME">
+			<Text>Omugongo</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_BUGANDA_DESCRIPTION">
+			<Text>Land Units gain [icon:YIELD_CULTURE] Culture when [icon:Action_Pillage] Pillaging [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] equal to the Yield or [icon:Action_Heal] Healing gained. Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] gain the [TIP:LOC_PEDIA_CONCEPTS_AMPHIBIOUS_TOOLTIP]Amphibious[/TIP] ability.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUGANDA_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Land Units gain [icon:YIELD_CULTURE] [B]Culture[/B] when [icon:Action_Pillage] Pillaging [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] equal to the Yield or [icon:Action_Heal] Healing gained.[LI]Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] gain the [TIP:LOC_PEDIA_CONCEPTS_AMPHIBIOUS_TOOLTIP]Amphibious[/TIP] ability.[LI][B]+2 [icon:YIELD_CULTURE] Culture[/B] and [B][icon:YIELD_FOOD] Food[/B] on Lakes.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUGANDA_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Land Units gain [icon:YIELD_CULTURE] [B]Culture[/B] when [icon:Action_Pillage] Pillaging [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] equal to the Yield or [icon:Action_Heal] Healing gained.[LI]Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] gain the [TIP:LOC_PEDIA_CONCEPTS_AMPHIBIOUS_TOOLTIP]Amphibious[/TIP] ability.[LI][B]+4 [icon:YIELD_CULTURE] Culture[/B] and [B][icon:YIELD_FOOD] Food[/B] on Lakes.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_BUGANDA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Land Units gain [icon:YIELD_CULTURE] [B]Culture[/B] when [icon:Action_Pillage] Pillaging [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] or [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] equal to the Yield or [icon:Action_Heal] Healing gained.[LI]Land [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] gain the [TIP:LOC_PEDIA_CONCEPTS_AMPHIBIOUS_TOOLTIP]Amphibious[/TIP] ability.[LI][B]+6 [icon:YIELD_CULTURE] Culture[/B] and [B][icon:YIELD_FOOD] Food[/B] on Lakes, and +1 [icon:CULTURE_VP]  [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] from [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] and [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on Lakes.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Muzibu Azaala Mpanga.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_BUGANDA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Buganda's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_FRENCH_EMPIRE_ABILITY_NAME">
+			<Text>Liberté, Egalité, Fraternité</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_FRENCH_EMPIRE_DESCRIPTION">
+			<Text>You can select the [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effects of any standard [icon:GOVERNMENT] Government in Modern [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_FRENCH_EMPIRE_ALT_DESCRIPTION">
+			<Text>You have the passive effects of all standard Governments in Modern [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP], and can select from any of their [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effects.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_FRENCH_EMPIRE_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]You can select the [B][icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effects[/B] of any [B]standard Antiquity [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] [icon:GOVERNMENT] Government[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_FRENCH_EMPIRE_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]You can select the [B][icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effects[/B] of any [B]standard Exploration [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] [icon:GOVERNMENT] Government[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_FRENCH_EMPIRE_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]You can select the [B][icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effects[/B] of any [B]standard Modern [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] [icon:GOVERNMENT] Government[/B].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the [B]Eiffel Tower[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_FRENCH_EMPIRE_ABILITY_ALT_DESCRIPTION">
+			<Text>[BLIST][LI]You have the passive effects  of all standard Governments in Modern [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP], and can select from any of their [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effects.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing the Eiffel Tower.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_FRENCH_EMPIRE_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the French Empire's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEIJI_ABILITY_NAME">
+			<Text>Goisshin</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MEIJI_DESCRIPTION">
+			<Text>When you Overbuild a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 25% of the new Building's [icon:YIELD_PRODUCTION] Production cost.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEIJI_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]When you construct a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 25% of the Building's [icon:YIELD_PRODUCTION] Production cost.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEIJI_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]When you Overbuild a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 25% of the Building's [icon:YIELD_PRODUCTION] Production cost.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEIJI_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]When you Overbuild a [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Building[/TIP], gain [icon:YIELD_SCIENCE] Science equal to 25% of the Building's [icon:YIELD_PRODUCTION] Production cost.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Dogo Onsen.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MEIJI_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Meiji's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEXICO_ABILITY_NAME">
+			<Text>Revolución</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MEXICO_DESCRIPTION">
+			<Text>Starts with a unique [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP], Revolución. This Government's passive effect is +2 [icon:YIELD_HAPPINESS] Happiness per Age in Cities for every Tradition slotted in the Government. It starts with one [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effect, +2[icon:YIELD_CULTURE] Culture in Happy Settlements, or +6 in Joyous Settlements, or +10 in Ecstatic Settlements for 6 turns. Cannot enter any other Government type. +100% [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] from [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEXICO_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Starts with a unique [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP], Revolución. This Government's passive effect is +2 [icon:YIELD_HAPPINESS] Happiness in Cities for every Tradition slotted in the Government. It starts with one [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effect, +2[icon:YIELD_CULTURE] Culture in Happy Settlements, or +6 in Joyous Settlements, or +10 in Ecstatic Settlements for 6 turns. Cannot enter any other Government type.[LI]+100% [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] from [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP] once unlocked.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEXICO_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Starts with a unique [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP], Revolución. This Government's passive effect is +4 [icon:YIELD_HAPPINESS] Happiness in Cities for every Tradition slotted in the Government. It starts with one [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effect, +2[icon:YIELD_CULTURE] Culture in Happy Settlements, or +6 in Joyous Settlements, or +10 in Ecstatic Settlements for 6 turns. Cannot enter any other Government type.[LI]+100% [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] from [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MEXICO_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Starts with a unique [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP], Revolución. This Government's passive effect is +6 [icon:YIELD_HAPPINESS] Happiness in Cities for every Tradition slotted in the Government. It starts with one [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebration[/TIP] effect, +2[icon:YIELD_CULTURE] Culture in Happy Settlements, or +6 in Joyous Settlements, or +10 in Ecstatic Settlements for 6 turns. Cannot enter any other Government type.[LI]+100% [icon:CULTURE_VP] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]Tourism[/TIP] from [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]Celebrations[/TIP].[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Palacio de Bellas Artes.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MEXICO_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Mexico's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MUGHAL_ABILITY_NAME">
+			<Text>Paradise of Nations</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MUGHAL_DESCRIPTION">
+			<Text>+100% [icon:YIELD_GOLD] Gold yields. -25% to all other yields.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MUGHAL_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+100% [icon:YIELD_GOLD] Gold[/B] yields.[LI][B]-25%[/B] to [B]all other[/B] yields [B]except [icon:YIELD_FOOD] Food[/B].[LI]You can purchase [B][icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP][/B] with [B][icon:YIELD_GOLD] Gold[/B], but they are [B]150%[/B] more expensive.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MUGHAL_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+100% [icon:YIELD_GOLD] Gold[/B] yields.[LI][B]-25%[/B] to [B]all other[/B] yields [B]except [icon:YIELD_FOOD] Food[/B].[LI]You can purchase [B][icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP][/B] with [B][icon:YIELD_GOLD] Gold[/B], but they are [B]150%[/B] more expensive.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MUGHAL_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+100% [icon:YIELD_GOLD] Gold[/B] yields.[LI][B]-25%[/B] to [B]all other[/B] yields [B]except [icon:YIELD_FOOD] Food[/B].[LI]You can purchase [B][icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP][/B] with [B][icon:YIELD_GOLD] Gold[/B], but they are [B]150%[/B] more expensive.[LI][B]+30% [icon:YIELD_PRODUCTION] Production [/B]towards constructing the [B]Red Fort[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MUGHAL_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Mughal's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PRUSSIA_ABILITY_NAME">
+			<Text>Blood and Iron</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_PRUSSIA_DESCRIPTION">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] for every [icon:PLAYER_RELATIONSHIP_UNFRIENDLY] Unfriendly or [icon:PLAYER_RELATIONSHIP_HOSTILE] Hostile Relationship with another Leader.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PRUSSIA_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] for every [icon:PLAYER_RELATIONSHIP_UNFRIENDLY] Unfriendly or [icon:PLAYER_RELATIONSHIP_HOSTILE] Hostile Relationship with another Leader.[LI]You may establish and retain [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP] with Civilizations that you are at [icon:WAR] War with.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PRUSSIA_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] for every [icon:PLAYER_RELATIONSHIP_UNFRIENDLY] Unfriendly or [icon:PLAYER_RELATIONSHIP_HOSTILE] Hostile Relationship with another Leader.[LI]You may establish and retain [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP] with Civilizations that you are at [icon:WAR] War with.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_PRUSSIA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] for every [icon:PLAYER_RELATIONSHIP_UNFRIENDLY] Unfriendly or [icon:PLAYER_RELATIONSHIP_HOSTILE] Hostile Relationship with another Leader.[LI]You may establish and retain [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Routes[/TIP] with Civilizations that you are at [icon:WAR] War with.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Brandenburg Gate.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_PRUSSIA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Prussia's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MOD_BLOOD_AND_IRON_PREVIEW">
+			<Text>+{1_Amount} Blood and Iron</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_QING_ABILITY_NAME">
+			<Text>Kang Qian Shengshi</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_QING_DESCRIPTION">
+			<Text>+3 [icon:YIELD_GOLD] Gold and +3 [icon:YIELD_CULTURE] Culture for every imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP], but -6 [icon:YIELD_SCIENCE] Science for every [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP]. +1 [icon:ECONOMIC_VP] GDP per turn for imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP]. +1 [icon:NAR_REW_COMBAT] Combat Strength for Land Units for every other Civilization you have a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] with.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_QING_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:YIELD_GOLD] Gold[/B] and [B]+1 [icon:YIELD_CULTURE] Culture[/B] for every imported [icon:RADIAL_RESOURCES] [B]Resource[/B], but [B]-2 [icon:YIELD_SCIENCE] Science[/B] for every [icon:TRADE_ROUTE] [B]Trade Route[/B].[LI][B]+1 [icon:NAR_REW_COMBAT] Combat Strength[/B] for [B]Land Units[/B] for every other Civilization you have a [icon:TRADE_ROUTE] [B]Trade Route[/B] with.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_QING_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+2 [icon:YIELD_GOLD] Gold[/B] and [B]+2 [icon:YIELD_CULTURE] Culture[/B] for every imported [icon:RADIAL_RESOURCES] [B]Resource[/B], but [B]-4 [icon:YIELD_SCIENCE] Science[/B] for every [icon:TRADE_ROUTE] [B]Trade Route[/B].[LI][B]+1 [icon:NAR_REW_COMBAT] Combat Strength[/B] for [B]Land Units[/B] for every other Civilization you have a [icon:TRADE_ROUTE] [B]Trade Route[/B] with.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_QING_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+3 [icon:YIELD_GOLD] Gold and +3 [icon:YIELD_CULTURE] Culture for every imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP], but -6 [icon:YIELD_SCIENCE] Science for every [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP].[LI]+1 [icon:ECONOMIC_VP] GDP per turn for imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[LI]+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Land Units for every other Civilization you have a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] with.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Chengde Mountain Resort.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SHENGSHI_COMBAT_DESCRIPTION">
+			<Text>+1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Land Units for every other Civilization you have a [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] with.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SHENGSHI_COMBAT_PREVIEW">
+			<Text>+{1_Amount} Kang Qian Shengshi</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_QING_DESCRIPTION">
+			<Text>+30%[icon:YIELD_PRODUCTION] Production from being Qing's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_RUSSIA_ABILITY_NAME">
+			<Text>Prosveshchenie</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_RUSSIA_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] Culture on [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP], +1 [icon:YIELD_SCIENCE] Science on [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP] in [icon:CITY_UNIMPROVED] Tundra Terrain.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_RUSSIA_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:YIELD_CULTURE] Culture on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP][/B] in [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP][/B]. [B]+1 [icon:YIELD_SCIENCE] Science on [icon:CITY_UNIQUE_QUARTER] Quarters[/B] in [B][icon:YIELD_CITIES] Cities[/B] in [B]Tundra[/B].[LI][B]+1 [icon:YIELD_FOOD] Food on Farms[/B] in [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B]. [B]+1 [icon:YIELD_PRODUCTION] Production on Farms[/B] in [B][icon:YIELD_TOWNS] Towns[/B] in [B]Tundra[/B], count as [icon:YIELD_WAREHOUSE] Warehouse Bonus.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_RUSSIA_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:YIELD_CULTURE] Culture on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP][/B] in [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP][/B]. [B]+1 [icon:YIELD_SCIENCE] Science on [icon:CITY_UNIQUE_QUARTER] Quarters[/B] in [B][icon:YIELD_CITIES] Cities[/B] in [B]Tundra[/B].[LI][B]+1 [icon:YIELD_FOOD] Food on Farms[/B] in [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B]. [B]+1 [icon:YIELD_PRODUCTION] Production on Farms[/B] in [B][icon:YIELD_TOWNS] Towns[/B] in [B]Tundra[/B], count as [icon:YIELD_WAREHOUSE] Warehouse Bonus.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_RUSSIA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:YIELD_CULTURE] Culture on [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]Quarters[/TIP][/B] in [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP][/B]. [B]+1 [icon:YIELD_SCIENCE] Science on [icon:CITY_UNIQUE_QUARTER] Quarters[/B] in [B][icon:YIELD_CITIES] Cities[/B] in [B]Tundra[/B].[LI][B]+1 [icon:YIELD_FOOD] Food on Farms[/B] in [B][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP][/B]. [B]+1 [icon:YIELD_PRODUCTION] Production on Farms[/B] in [B][icon:YIELD_TOWNS] Towns[/B] in [B]Tundra[/B], count as [icon:YIELD_WAREHOUSE] Warehouse Bonus.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the [B]Hermitage[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_RUSSIA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Russia's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SIAM_ABILITY_NAME">
+			<Text>Itsaraphab</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_SIAM_DESCRIPTION">
+			<Text>Gains a unique [icon:DIPLOMATIC_ACTION] Diplomatic Action Itsaraphab to immediately become [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of a [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP] at a higher [icon:YIELD_DIPLOMACY] Influence cost than [icon:PROJECT] Befriend Independent.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SIAM_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Gains a [B]unique [icon:DIPLOMATIC_ACTION] Diplomatic Action[/B] Itsaraphab to immediately become [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP][/B] of a [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP][/B] at a higher [icon:YIELD_DIPLOMACY] Influence cost than [icon:PROJECT] Befriend Independent.[LI][B]+1 [icon:YIELD_DIPLOMACY] Influence[/B] for every Civilization you are [B][icon:PLAYER_RELATIONSHIP_FRIENDLY] Friendly[/B] or [B][icon:PLAYER_RELATIONSHIP_HELPFUL] Helpful[/B] with.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SIAM_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Gains a [B]unique [icon:DIPLOMATIC_ACTION] Diplomatic Action[/B] Itsaraphab to immediately become [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP][/B] of a [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP][/B] at a higher [icon:YIELD_DIPLOMACY] Influence cost than [icon:PROJECT] Befriend Independent.[LI][B]+2 [icon:YIELD_DIPLOMACY] Influence[/B] for every Civilization you are [B][icon:PLAYER_RELATIONSHIP_FRIENDLY] Friendly[/B] or [B][icon:PLAYER_RELATIONSHIP_HELPFUL] Helpful[/B] with.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SIAM_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Gains a [B]unique [icon:DIPLOMATIC_ACTION] Diplomatic Action[/B] Itsaraphab to immediately become [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP][/B] of a [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP][/B] at a higher [icon:YIELD_DIPLOMACY] Influence cost than [icon:PROJECT] Befriend Independent.[LI][B]+3 [icon:YIELD_DIPLOMACY] Influence[/B] for every Civilization you are [B][icon:PLAYER_RELATIONSHIP_FRIENDLY] Friendly[/B] or [B][icon:PLAYER_RELATIONSHIP_HELPFUL] Helpful[/B] with.[LI][B]+12 [icon:CULTURE_VP] Tourism[/B] for every [B][TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP][/B] you are [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP] of.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [B]Doi Suthep[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_SIAM_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Siam's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+	</EnglishText>
+</Database>

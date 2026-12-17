@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_QAJAR_ABILITY_NAME">
+			<Text>Kayānī Crown</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_QAJAR_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+50% [icon:YIELD_DIPLOMACY] Influence[/B] toward supporting [icon:DIPLOMATIC_ACTION] [B]Diplomatic Actions[/B].[LI][B]+10 [icon:YIELD_FOOD] Food[/B] and [B][icon:YIELD_PRODUCTION] Production[/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] Capital[/B] for every [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] under the [B][icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP][/B].[LI][B]+30%[icon:YIELD_PRODUCTION] Production [/B]towards constructing [B]Eram Garden[/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_QAJAR_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+50% [icon:YIELD_DIPLOMACY] Influence[/B] toward supporting [icon:DIPLOMATIC_ACTION] [B]Diplomatic Actions[/B].[LI][B]+2 [icon:YIELD_FOOD] Food[/B] and [B][icon:YIELD_PRODUCTION] Production[/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] Capital[/B] for every [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] under the [B][icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP][/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_QAJAR_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+50% [icon:YIELD_DIPLOMACY] Influence[/B] toward supporting [icon:DIPLOMATIC_ACTION] [B]Diplomatic Actions[/B].[LI][B]+6 [icon:YIELD_FOOD] Food[/B] and [B][icon:YIELD_PRODUCTION] Production[/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] Capital[/B] for every [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP][/B] under the [B][icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP][/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_QAJAR_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Qajar's associated [icon:WONDER] Wonder.</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_QAJAR_DESCRIPTION">
+			<Text>+50% [icon:YIELD_DIPLOMACY] Influence toward supporting [icon:DIPLOMATIC_ACTION] Diplomatic Actions.</Text>
+		</Row>
+	</EnglishText>
+</Database>

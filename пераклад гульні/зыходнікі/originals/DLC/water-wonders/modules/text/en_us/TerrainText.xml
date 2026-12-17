@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- Natural Wonders -->
+		<Row Tag="LOC_FEATURE_GREAT_BLUE_HOLE_NAME">
+			<Text>Great Blue Hole</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GREAT_BLUE_HOLE_DESCRIPTION">
+			<Text>+1 [icon:YIELD_SCIENCE] and +2 [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_SCIENCE] and +2 [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +2 [icon:YIELD_CULTURE] to [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on adjacent Marine Biome.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_GREAT_BLUE_HOLE_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] to [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on adjacent Marine Biome.</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MAPU_A_VAEA_BLOWHOLES_NAME">
+			<Text>Mapu 'a Vaea Blowholes</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MAPU_A_VAEA_BLOWHOLES_DESCRIPTION">
+			<Text>+1 [icon:YIELD_PRODUCTION] and +2 [icon:YIELD_HAPPINESS]. An additional +1 [icon:YIELD_PRODUCTION] and +2 [icon:YIELD_HAPPINESS] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP]. +2 [icon:YIELD_CULTURE] to [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on land tiles adjacent to Coast in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] (Not Lake).</Text>
+		</Row>
+		<Row Tag="LOC_FEATURE_MAPU_A_VAEA_BLOWHOLES_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] to [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] on land tiles adjacent to Coast in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] (Not Lake).</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_FEATURE_GREAT_BLUE_HOLE">
+			<Text>Gaze long into the abyss, and the abyss gazes also into you.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_FEATURE_GREAT_BLUE_HOLE">
+			<Text>Friedrich Nietzsche</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_FEATURE_MAPU_A_VAEA_BLOWHOLES">
+			<Text>Distinct as the billows, yet one as the sea.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_FEATURE_MAPU_A_VAEA_BLOWHOLES">
+			<Text>James Montgomery</Text>
+		</Row>
+	</EnglishText>
+</Database>

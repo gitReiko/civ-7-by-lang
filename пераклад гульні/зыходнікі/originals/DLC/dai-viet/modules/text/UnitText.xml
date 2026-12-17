@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Đại Việt Unique Units-->
+		<Row Tag="LOC_UNIT_VOI_CHIEN_NAME">
+			<Text>Voi Chiến</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VOI_CHIEN_BASE_DESCRIPTION">
+			<Text>Đại Việt Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased cost, [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP], +1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP], and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VOI_CHIEN_DESCRIPTION">
+			<Text>Tier 1 Đại Việt Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased cost, [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP], +1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP], and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VOI_CHIEN_2_DESCRIPTION">
+			<Text>Tier 2 Đại Việt Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased cost, [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP], +1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP], and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VOI_CHIEN_3_DESCRIPTION">
+			<Text>Tier 3 Đại Việt Unique [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]Ranged Unit[/TIP]. Has increased cost, [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP], +1 [icon:Action_Showall] [TIP:LOC_PEDIA_CONCEPTS_SIGHT_TOOLTIP]Sight[/TIP], and +1 [icon:Action_Move] Movement. Can move after attacking.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VIET_KIEU_NAME">
+			<Text>Quận Vương</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VIET_KIEU_DESCRIPTION">
+			<Text>Đại Việt Unique Settler. When this Unit creates a [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP], gain 25 [icon:YIELD_CULTURE] Culture for every Tropical Terrain within 3 tiles of the City Center (Scales by Game Speed).</Text>
+		</Row>
+		<Row Tag="LOC_CAM_QUAN_PREVIEW">
+			<Text>+{1_Amount} Cấm Quân</Text>
+		</Row>
+	</EnglishText>
+</Database>

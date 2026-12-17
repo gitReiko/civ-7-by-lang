@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- ==================================================	-->
+		<!--	ANTIQUITY									-->
+		<!-- ==================================================	-->
+		<!-- Civics -->
+		<Row Tag="LOC_TREE_CIVICS_AQ_CARTHAGE_NAME">
+			<Text>Carthage Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SHIPSHEDS_NAME">
+			<Text>Shipsheds</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SHIPSHEDS_QUOTE">
+			<Text>"Sailing quickly forth, we passed a country burning with fires and fragrance, from which streams of flames fell into the sea."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SHIPSHEDS_AUTHOR">
+			<Text>Hanno the Navigator</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SICILIAN_WARS_NAME">
+			<Text>Sicilian Wars</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SICILIAN_WARS_QUOTE">
+			<Text>"Presenting the captured fleet, the Carthaginians ensured that the people could not only hear but see the greatness of their success."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SICILIAN_WARS_AUTHOR">
+			<Text>Diodorus Siculus</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RED_SLIP_NAME">
+			<Text>Wisdom of Tanit</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RED_SLIP_QUOTE">
+			<Text>"He who finds more joy in an urban dwelling will have no need for a rural farm."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_RED_SLIP_AUTHOR">
+			<Text>Mago</Text>
+		</Row>
+		<!-- Civic Descriptions -->
+		<Row Tag="LOC_MOD_SICILIAN_WARS_SETTLEMENT_CAP_DESCRIPTION">
+			<Text>[B]+2 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP].</Text>
+		</Row>
+		<!-- Traditions -->
+		<Row Tag="LOC_TRADITION_GAULOS_I_NAME">
+			<Text>Gaulos I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GAULOS_I_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_GOLD][/B] towards purchasing [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Water Buildings[/TIP]. [B]+1 [icon:YIELD_GOLD][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_QUINQUEREME_I_NAME">
+			<Text>Quinquereme I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_QUINQUEREME_I_DESCRIPTION">
+			<Text>+1 Range for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Heavy Naval Units[/TIP]. [B]-1 [icon:YIELD_GOLD][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SUFFETES_NAME">
+			<Text>Suffetes</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SUFFETES_DESCRIPTION">
+			<Text>[B]+20% [icon:YIELD_GOLD][/B] in Mining [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP]. [B]+20% [icon:YIELD_FOOD][/B] in Fishing or Farming [icon:YIELD_TOWNS] Towns. [B]+1 [icon:TRADE_ROUTE][/B] Naval [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] Range for every [icon:YIELD_TOWNS] Town with a [icon:TOWN_FOCUS] Trade Outpost Focus.</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	EXPLORATION								-->
+		<!-- ==================================================	-->
+		<!-- Civics-->
+		<Row Tag="LOC_NODE_CIVIC_EX_CARTHAGE_RENAISSANCE_NAME">
+			<Text>Carthaginian Renaissance</Text>
+		</Row>
+		<!-- Traditions -->
+		<Row Tag="LOC_TRADITION_QUINQUEREME_II_NAME">
+			<Text>Quinquereme II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_QUINQUEREME_II_DESCRIPTION">
+			<Text>+1 Range for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Heavy Naval Units[/TIP]. [B]-2 [icon:YIELD_GOLD][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP]. [B]+1 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Naval Units for each [icon:RADIAL_RESOURCES] Unique [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_CITY_RESOURCES_TOOLTIP]City Resource[/TIP] assigned to your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_QUINQUEREME_COMBAT_PREVIEW">
+			<Text>+{1_Amount} Quinquereme</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CARTHAGE_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Hannoid Rule I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CARTHAGE_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_GOLD][/B] and [icon:YIELD_PRODUCTION] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to it.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CARTHAGE_SYNCRETISM_TOOLTIP">
+			<Text>Hannoid Rule</Text>
+		</Row>
+		<!-- ==================================================	-->
+		<!--	MODERN								-->
+		<!-- ==================================================	-->
+		<!-- Civics-->
+		<Row Tag="LOC_NODE_CIVIC_MO_CARTHAGE_MODERNIZATION_NAME">
+			<Text>Carthaginian Modernization</Text>
+		</Row>
+		<!-- Traditions -->
+		<Row Tag="LOC_TRADITION_GAULOS_II_NAME">
+			<Text>Gaulos II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_GAULOS_II_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_GOLD][/B] towards purchasing [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Naval Units[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Water Buildings[/TIP]. [B]+3 [icon:YIELD_GOLD][/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CARTHAGE_SYNCRETISM_MODERN_NAME">
+			<Text>Hannoid Rule II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_CARTHAGE_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_GOLD][/B] and [icon:YIELD_PRODUCTION] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP] for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to it.</Text>
+		</Row>
+	</EnglishText>
+</Database>

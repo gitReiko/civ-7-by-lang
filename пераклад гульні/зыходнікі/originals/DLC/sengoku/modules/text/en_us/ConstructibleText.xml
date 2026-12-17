@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!--Civ Unique Improvements-->
+		<Row Tag="LOC_IMPROVEMENT_TEA_HOUSE_NAME">
+			<Text>Tea House</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_TEA_HOUSE_DESCRIPTION">
+			<Text>Sengoku [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +2 [icon:YIELD_FOOD] [b]Food[/b] and +2 [icon:YIELD_HAPPINESS] [b]Happiness[/b]. +1 [icon:YIELD_CULTURE] [b]Culture[/b] for each adjacent [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Does not remove [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed on an existing [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvement[/TIP] not adjacent to another Tea House and on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_TEA_HOUSE_TOOLTIP">
+			<Text>Does not remove [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] bonuses on a tile. Must be placed on an existing [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvement[/TIP] not adjacent to another Tea House and on [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]Flat Terrain[/TIP].[N]Sengoku [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<!--Wonders-->
+		<Row Tag="LOC_WONDER_HIMEJI_CASTLE_NAME">
+			<Text>Himeji Castle</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HIMEJI_CASTLE_DESCRIPTION">
+			<Text>+4 [icon:YIELD_CULTURE] on [icon:Action_Fortify] Fortifications in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] in all Settlements. Acts as a [icon:CITY_FORTIFIED] Fortified District that must be conquered. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_HIMEJI_CASTLE_TOOLTIP">
+			<Text>+4 [icon:YIELD_CULTURE] on [icon:Action_Fortify] Fortifications in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. +5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] in all Settlements. Acts as a [icon:CITY_FORTIFIED] Fortified District that must be conquered.[n]Must be placed on [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MOD_HIMEJI_CASTLE_PREVIEW">
+			<Text>+{1_Amount} Himeji Castle</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_HIMEJI_CASTLE">
+			<Text>Eighteen times I have escaped from ten thousand deaths.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_HIMEJI_CASTLE">
+			<Text>Tokugawa Ieyasu</Text>
+		</Row>
+	</EnglishText>
+</Database>

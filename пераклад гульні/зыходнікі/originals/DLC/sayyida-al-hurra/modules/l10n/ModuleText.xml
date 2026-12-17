@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="pt_BR">
+      <Text>Contém uma nova Líder: Sayyida al-Hurra.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="pt_BR">
+      <Text>Sayyida al-Hurra</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="fr_FR">
+      <Text>Contient une nouvelle dirigeante : Sayyida al-Hurra.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="fr_FR">
+      <Text>Sayyida al-Hurra</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="de_DE">
+      <Text>Enthält eine neue Anführerin: Sayyida al Hurra.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="de_DE">
+      <Text>Sayyida al Hurra</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="it_IT">
+      <Text>Contiene un nuovo leader, Sayyida al Hurra.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="it_IT">
+      <Text>Sayyida al Hurra</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="ja_JP">
+      <Text>新たな指導者「サイイーダ・アル・フッラ」を含みます。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="ja_JP">
+      <Text>サイイーダ・アル・フッラ</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="ko_KR">
+      <Text>새로운 지도자 사이이다 알 후라가 포함되어 있습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="ko_KR">
+      <Text>사이이다 알 후라</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="pl_PL">
+      <Text>Zawiera nową przywódczynię – Sayyidę al Hurrę.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="pl_PL">
+      <Text>Sayyida al Hurra</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="ru_RU">
+      <Text>Содержит нового лидера — Саиду аль-Хурра.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="ru_RU">
+      <Text>Саида аль-Хурра|Саиды аль-Хурра|Саиде аль-Хурра|Саиду аль-Хурра|Саидой аль-Хурра|Саиде аль-Хурра</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>包含1位新领袖：萨伊达·胡拉。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="zh_Hans_CN">
+      <Text>萨伊达·胡拉</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="es_ES">
+      <Text>Contiene una nueva líder: Sayyida al Hurra.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="es_ES">
+      <Text>Sayyida al Hurra</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>包含一位新的領袖——薩伊達‧胡拉。</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_LEADER_SAYYIDA_AL_HURRA_NAME" Language="zh_Hant_HK">
+      <Text>薩伊達‧胡拉</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

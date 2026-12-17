@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!--Civ Unique Improvements-->
+		<Row Tag="LOC_IMPROVEMENT_GAMA_NAME">
+			<Text>Gama</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_GAMA_DESCRIPTION">
+			<Text>Goryeo [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +3[icon:YIELD_CULTURE] Culture. +1 [icon:YIELD_PRODUCTION] Production Adjacency for [icon:YIELD_WAREHOUSE] [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse[/TIP] buildings. Must be placed on a [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated[/TIP] tile.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_GAMA_TOOLTIP">
+			<Text>Must be placed on a [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated[/TIP] tile.</Text>
+		</Row>
+		<!--Wonders-->
+		<Row Tag="LOC_WONDER_BUSEOKSA_NAME">
+			<Text>Buseoksa</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_BUSEOKSA_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_HAPPINESS][/B]. Joyous [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] within 6 tiles of this [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] receive [B]+1 [icon:YIELD_DIPLOMACY] Influence[/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvements[/TIP]. Ecstatic Settlements within 6 tiles of this [icon:WONDER] Wonder receive [B]+1 [icon:YIELD_DIPLOMACY] Influence[/B] and [B]+2 [icon:YIELD_GOLD] Gold[/B] on [icon:CITY_RURAL] Unique Improvements. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on Tropical or Grassland adjacent to at least one Mountain tile.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_BUSEOKSA_TOOLTIP">
+			<Text>Joyous [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] within 6 tiles of this [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP] receive [B]+1 [icon:YIELD_DIPLOMACY] Influence[/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvements[/TIP]. Ecstatic Settlements within 6 tiles of this [icon:WONDER] Wonder receive [B]+1 [icon:YIELD_DIPLOMACY] Influence[/B] and [B]+2 [icon:YIELD_GOLD] Gold[/B] on [icon:CITY_RURAL] Unique Improvements. Must be placed on Tropical or Grassland adjacent to at least one Mountain tile.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_BUSEOKSA">
+			<Text>Water and stone, bamboo and pine. The moon rising over the eastern hill. What other companions should I wish for?</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_BUSEOKSA">
+			<Text>Yun Sondo</Text>
+		</Row>
+	</EnglishText>
+</Database>

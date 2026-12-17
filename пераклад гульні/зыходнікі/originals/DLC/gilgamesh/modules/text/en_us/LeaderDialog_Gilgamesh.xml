@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Gilgamesh Main Menu Char Select Text-->
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_GILGAMESH_ANY">
+			<Text>These others claim to be kings. Who among them can claim my godlike frame, my lapis beard, my flashing eyes?</Text>
+		</Row>
+
+		<!-- Gilgamesh Statement Text-->
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_GILGAMESH_ANY">
+			<Text>I am Gilgamesh, slayer of the cedar monster, destroyer of heaven's bull, grower of luxuriant beards, and best of friends.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_GILGAMESH_ANY">
+			<Text>I am Gilgamesh, slayer of the cedar monster, destroyer of heaven's bull, grower of luxuriant beards, and best of friends.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_GILGAMESH_ANY">
+			<Text>I am Gilgamesh, slayer of the cedar monster, destroyer of heaven's bull, grower of luxuriant beards, and best of friends.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_GILGAMESH_ANY">
+			<Text>Come, Enkidu! A new conquest awaits!</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_GILGAMESH_ANY">
+			<Text>Death comes to the house where my bed is - so death shall follow where my feet go.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_AI_LEADER_GILGAMESH_ANY">
+			<Text>Shall I, too, pass and become clay? To lie down, and never rise again?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_GILGAMESH">
+			<Text>We shall clasp hands, and it will be done.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_GILGAMESH">
+			<Text>Your deal tastes of ash.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_GILGAMESH">
+			<Text>Well done! Let us wrestle.</Text>
+		</Row>		
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_GILGAMESH">
+			<Text>You squawk like the Anzu-bird, you crawl like the Lilītu.</Text>
+		</Row>			
+		<!-- Gilgamesh Victory Flythrough Text -->
+		<Row Tag="LOC_VICTORY_LEADER_GILGAMESH">
+			<Text>What joy can there be in victory, when mortality still stalks my night-hours.</Text>
+		</Row>
+	</EnglishText>
+</Database>

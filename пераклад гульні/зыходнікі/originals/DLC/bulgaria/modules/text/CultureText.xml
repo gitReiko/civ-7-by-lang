@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!-- ==================================================	-->
+		<!--	BULGARIA							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_EX_BULGARIA_NAME">
+			<Text>Bulgaria Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SEVEN_TRIBES_NAME">
+			<Text>Seven Tribes</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SEVEN_TRIBES_QUOTE">
+			<Text>"As previously reported, the Bulgars annihilated all of their foes."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SEVEN_TRIBES_AUTHOR">
+			<Text>The Laws of Khan Krum</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TARNOVO_SCHOOLS_NAME">
+			<Text>Tarnovo Schools</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TARNOVO_SCHOOLS_QUOTE">
+			<Text>"Demons fear these relics and dare not approach their blessed contents."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TARNOVO_SCHOOLS_AUTHOR">
+			<Text>Presbyter Kosmas</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TSARSTVIE_NAME">
+			<Text>Tsarstvie</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TSARSTVIE_QUOTE">
+			<Text>"Like the morning star, you appeared to us and dispelled the shadow of the enemy."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_TSARSTVIE_AUTHOR">
+			<Text>Eulogy for Peter I</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_AQ_BULGARIA_ORIGINS_NAME">
+			<Text>Bulgarian Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_MO_BULGARIA_MODERNIZATION_NAME">
+			<Text>Bulgarian Modernization</Text>
+		</Row>
+		<!--Bulgaria Unique Traditions-->
+		<Row Tag="LOC_TRADITION_FALSE_RETREAT_NAME">
+			<Text>False Retreat</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FALSE_RETREAT_DESCRIPTION">
+			<Text>Receive [icon:YIELD_FOOD] in all [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] when Pillaging [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] equal to 50% of the Yield or [icon:Action_Heal] HP gained. [B]-3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for all Combat Units against [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_FALSE_RETREAT_PREVIEW">
+			<Text>{1_CombatAmount} False Retreat</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICONOLATRY_NAME">
+			<Text>Iconolatry I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICONOLATRY_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_HAPPINESS][/B] and [icon:YIELD_GOLD] from [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICONOLATRY_II_NAME">
+			<Text>Iconolatry II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICONOLATRY_II_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_HAPPINESS][/B] and [icon:YIELD_GOLD] from [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP]. [B]+3 [icon:YIELD_HAPPINESS][/B] on Hidden Fortresses in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with a [icon:NAR_REW_GREATWORK] Great Work Slotted.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICONOLATRY_II_GREAT_WORKS_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_HAPPINESS][/B] and [icon:YIELD_GOLD] from [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_ICONOLATRY_II_HIDDEN_FORTRESS_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_HAPPINESS][/B] on Hidden Fortresses in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] with a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] Slot.</Text>
+		</Row>
+		<Row Tag="LOC_STRATAGEMS_COMBAT_PREVIEW">
+			<Text>+{1_Amount} Stratagems</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_NAME">
+			<Text>Stratagems II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_DESCRIPTION">
+			<Text>+50% Yield and [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging. [B]+5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [icon:UNIT_CLASS_INFANTRY] Infantry and [icon:UNIT_CLASS_CAVALRY] [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] when you have at least [B]8 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP][/B] on display.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_COMBAT_DESCRIPTION">
+			<Text>[B]+5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for Infantry and [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] when you have at least [B]8 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP][/B] on display.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_I_NAME">
+			<Text>Stratagems I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_I_DESCRIPTION">
+			<Text>+25% Yield and [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging. [B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for [icon:UNIT_CLASS_INFANTRY] Infantry and [icon:UNIT_CLASS_CAVALRY] [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] when you have at least [B]4 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP][/B] on display.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_I_COMBAT_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP][/B] for Infantry and [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry[/TIP] against other [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] when you have at least [B]4 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP][/B] on display.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_I_PILLAGE_DESCRIPTION">
+			<Text>+25% Yield and [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_STRATAGEMS_PILLAGE_DESCRIPTION">
+			<Text>+50% Yield and [icon:Action_Heal] HP from [icon:Action_Pillage] Pillaging.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BULGARIA_SYNCRETISM_TOOLTIP">
+			<Text>Uporitost</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BULGARIA_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Uporitost I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BULGARIA_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_PRODUCTION][/B] on displayed [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BULGARIA_SYNCRETISM_MODERN_NAME">
+			<Text>Uporitost II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_BULGARIA_SYNCRETISM_MODERN_DESCRIPTION">
+			<Text>[B]+3 [icon:YIELD_PRODUCTION][/B] on displayed [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Works[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] can [icon:Action_Pillage] Pillage for [B]1 [icon:Action_Move] Movement[/B].</Text>
+		</Row>
+	</EnglishText>
+</Database>

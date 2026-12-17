@@ -1,0 +1,1167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAKSHMIBAI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Джханси был небольшим княжеством в северо-центральной Индии, исторически независимым и подкрепленным союзами с могущественными империями поблизости, в частности моголами. В 1740 году Джханси стал частью Маратхской империи, которая вскоре перешла под косвенное управление Британской Ост-Индской компании. Под европейским надзором преемник умершего раджи Джханси должен был быть одобрен британскими управляющими. После введения этого правила передача власти между правителями, которые все были кровными родственниками (от отца к сыну, от брата к брату), первые несколько раз прошла без споров.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAKSHMIBAI_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Однако, когда в 1853 году при смерти находился раджа Гангадар Рао, у него не было ни наследника, ни братьев, которые могли бы по праву занять его трон. Как было принято в таких ситуациях, он усыновил мальчика Дамодара Рао, сына своего кузена, на смертном одре и назвал его своим преемником. Свидетелем этой церемонии был один британский офицер, и Гангадар Рао написал письмо, в котором объяснял законность такого усыновления по традиции Джханси. Увидев возможность для экспансии, британцы решили не признавать Дамодара Рао законным наследником после смерти Гангадара Рао. Вместо этого они объявили трон пустым и аннексировали княжество.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAKSHMIBAI_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Однако они не приняли во внимание жену Гангадара Рао.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAKSHMIBAI_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Лакшми Баи она была наречена уже после замужества, а родилась она в 1835 году под именем Маникарника Тамби и воспитывалась в доме правителя маратхов Баджи Рао II, которому служил ее отец-солдат. Ее воспитание было необычным. Она научилась читать и писать в раннем возрасте, но в основном росла вместе с мальчиками при царском дворе. В результате она также обучалась вместе с ними спортивным дисциплинам и боевым искусствам, включая борьбу, фехтование и стрельбу. Особенно искусной она была в верховой езде и всю жизнь имела в распоряжении собственных лошадей. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAKSHMIBAI_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Ее брак с раджей Гангадаром Рао продлился чуть больше десяти лет, и после его смерти и британского захвата княжества она была вынуждена покинуть дворец вместе со своим приемным сыном. Она затаилась на несколько лет, понимая, что у британцев все карты на руках и что противостоять им пока что бесполезно. Однако она не исчезала из поля зрения своего народа, будучи матерью их законного правителя, и ее харизматичная персона заслужила повсеместное уважение.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAKSHMIBAI_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>В 1857 году в Мируте, к северу от Дели, началось Восстание сипаев. Последующие победы над британцами продемонстрировали силу мятежников, и Лакшми Баи воспользовалась возможностью присоединиться к ним, чтобы вернуть себе княжество. Она собрала собственное войско и стала частью мятежа, когда солдаты-повстанцы прибыли в Джханси, захватили британский форт и вырезали там европейский гарнизон и их семьи. Хотя роль Лакшми Баи в этом насилии остается предметом споров: неясно, принимала ли она участие и совершали ли зверства прибывшие солдаты, — британская пресса представила ее в негативном свете, но она продолжала финансировать мятежников. Ее малолетний сын Дамодар Рао был официально провозглашен раджой Джханси, а Лакшми Баи — регентом.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_LAKSHMIBAI_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>После короткого перерыва британцы решили вернуть себе Джханси в начале 1858 года, начав осаду, которая длилась несколько месяцев, пока силы Лакшми Баи не смогли больше держаться. Согласно популярной легенде, она сбежала из форта, перепрыгнув через стену верхом на лошади с сыном на спине, и сегодня на этом месте в форте Джханси установлен памятный знак. После этого она продолжила свое сопротивление, сплотив войска и сама сражаясь в битвах, часто переодетая в мужчину. Однако ее войска потерпели поражение, и Лакшми Баи была убита в бою 17 июня в возрасте всего 22 лет. Британцам потребовалось еще пять месяцев, чтобы возвратить полный контроль над Джханси.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_LAKSHMIBAI_ANY" Language="ru_RU">
+      <Text>Вашей демонической напасти скоро придет конец. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_LAKSHMIBAI_ANY" Language="ru_RU">
+      <Text>Как мать защищает свое дитя, так и я буду защищать свою империю от вашего разврата. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DEFEAT_AI_LEADER_LAKSHMIBAI_ANY" Language="ru_RU">
+      <Text>Бадаль, унеси меня отсюда. Наша битва окончена. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_LAKSHMIBAI_ANY" Language="ru_RU">
+      <Text>Я Рани Лакшми Баи, защитница свободы и мать своего народа. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_LAKSHMIBAI_ANY" Language="ru_RU">
+      <Text>Я Рани Лакшми Баи, защитница свободы и мать своего народа. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_LAKSHMIBAI_ANY" Language="ru_RU">
+      <Text>Я Рани Лакшми Баи, защитница свободы и мать своего народа. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_LAKSHMIBAI" Language="ru_RU">
+      <Text>Пусть наша совместная работа принесет много плодов. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_LAKSHMIBAI" Language="ru_RU">
+      <Text>Ха! Как будто я на это бы согласилась! </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_LAKSHMIBAI" Language="ru_RU">
+      <Text>Вы бросаете слова, будто они не имеют никаких последствий.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_LAKSHMIBAI" Language="ru_RU">
+      <Text>Я рада, что наши взгляды совпадают. Иначе...</Text>
+    </Replace>
+    <Replace Tag="LOC_MAIN_CHAR_SELECT_LEADER_LAKSHMIBAI_ANY" Language="ru_RU">
+      <Text>Оружие обладает силой только того, кто им владеет, и эта сила исходит от сердца. </Text>
+    </Replace>
+    <Replace Tag="LOC_VICTORY_LEADER_LAKSHMIBAI" Language="ru_RU">
+      <Text>Тьма сдалась, растоптанная копытами моего коня.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240B_NAME" Language="ru_RU">
+      <Text>Вера и милосердие не подведут нас.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240C_NAME" Language="ru_RU">
+      <Text>Следует полагаться лишь на боевую готовность.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240D_NAME" Language="ru_RU">
+      <Text>Главное — наладить отношения с другими странами.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241B_NAME" Language="ru_RU">
+      <Text>Нашим оплотом станет красота.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241C_NAME" Language="ru_RU">
+      <Text>Это всего лишь сказки.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242B_NAME" Language="ru_RU">
+      <Text>Хорошее начало. Следует обучить больше.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242C_NAME" Language="ru_RU">
+      <Text>Хватит. Пусть остальные возвращаются к своим трудам.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1243B_NAME" Language="ru_RU">
+      <Text>В их взгляде видна уверенность.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1243C_NAME" Language="ru_RU">
+      <Text>Мы должны вооружить их перед встречей с грядущей эпохой.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244B_NAME" Language="ru_RU">
+      <Text>Распространить эту новую религию.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244C_NAME" Language="ru_RU">
+      <Text>Достаточно и титула Рани.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1245B_NAME" Language="ru_RU">
+      <Text>Восхищение может превратиться в веру.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246B_NAME" Language="ru_RU">
+      <Text>Сначала нужно укрепить нашу позицию.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246C_NAME" Language="ru_RU">
+      <Text>Принести войну на земли врага.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1247B_NAME" Language="ru_RU">
+      <Text>Отправить их аристократов домой в гробах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248B_NAME" Language="ru_RU">
+      <Text>Показать вес истории и ее постоянство.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249B_NAME" Language="ru_RU">
+      <Text>Пусть наши враги узнают, кто они на самом деле.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_LAKSHMIBAI_NAME" Language="ru_RU">
+      <Text>Лакшми Баи|Лакшми Баи|Лакшми Баи|Лакшми Баи|Лакшми Баи|Лакшми Баи</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_10015A_COMPLETION" Language="ru_RU">
+      <Text>Недавняя череда дипломатических неудач могла бы сломить любую другую рани, но воля Лакшмибаи несгибаема — как железо, закаленное в огне.</Text>
+    </Replace>
+    <Replace Tag="LOC_10015A_STORYTITLE" Language="ru_RU">
+      <Text>Паутина дипломатии</Text>
+    </Replace>
+    <Replace Tag="LOC_10015B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехотинцев, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10015B_NAME" Language="ru_RU">
+      <Text>Продемонстрировать военную мощь.</Text>
+    </Replace>
+    <Replace Tag="LOC_10015C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10015C_NAME" Language="ru_RU">
+      <Text>Удовлетворить вкусы чужеземцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_10016A_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи, управляя Бадалем на полном скаку, безупречно преодолевает учебную дистанцию — под громовые аплодисменты новобранцев. Офицеры кавалерии, наблюдающие с краю, обсуждают, на каких элементах стоит сделать упор.</Text>
+    </Replace>
+    <Replace Tag="LOC_10016A_STORYTITLE" Language="ru_RU">
+      <Text>Прирожденный лидер</Text>
+    </Replace>
+    <Replace Tag="LOC_10016B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для кавалерии.</Text>
+    </Replace>
+    <Replace Tag="LOC_10016B_NAME" Language="ru_RU">
+      <Text>Бесстрашие.</Text>
+    </Replace>
+    <Replace Tag="LOC_10016C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для кавалерии.</Text>
+    </Replace>
+    <Replace Tag="LOC_10016C_NAME" Language="ru_RU">
+      <Text>Контроль.</Text>
+    </Replace>
+    <Replace Tag="LOC_10016D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10016D_NAME" Language="ru_RU">
+      <Text>Энтузиазм толпы.</Text>
+    </Replace>
+    <Replace Tag="LOC_10017A_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи проводит рукой по гриве Бадаля. Она чувствует через кожу, как бьется сердце коня.</Text>
+    </Replace>
+    <Replace Tag="LOC_10017A_STORYTITLE" Language="ru_RU">
+      <Text>Сила скакуна</Text>
+    </Replace>
+    <Replace Tag="LOC_10017B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для кавалерии.</Text>
+    </Replace>
+    <Replace Tag="LOC_10017B_NAME" Language="ru_RU">
+      <Text>Это бесстрашное сердце.</Text>
+    </Replace>
+    <Replace Tag="LOC_10017C_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_GOLD] золоту за каждый ресурс «Лошади».</Text>
+    </Replace>
+    <Replace Tag="LOC_10017C_NAME" Language="ru_RU">
+      <Text>Это послушное сердце.</Text>
+    </Replace>
+    <Replace Tag="LOC_10018A_COMPLETION" Language="ru_RU">
+      <Text>В монастырском саду ученики с широко открытыми глазами слушают, как Лакшми Баи рассказывает о своем строгом воспитании, которое включало чтение, письмо, верховую езду и маллакхамб. Один из учеников с сомнением спрашивает, возможно ли постичь и разум, и тело — так, как это сделала Рани.</Text>
+    </Replace>
+    <Replace Tag="LOC_10018A_STORYTITLE" Language="ru_RU">
+      <Text>Знание — сила</Text>
+    </Replace>
+    <Replace Tag="LOC_10018B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10018B_NAME" Language="ru_RU">
+      <Text>Знание — основа величия.</Text>
+    </Replace>
+    <Replace Tag="LOC_10018C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10018C_NAME" Language="ru_RU">
+      <Text>Облик мира создают те, у кого умелые руки.</Text>
+    </Replace>
+    <Replace Tag="LOC_10019A_COMPLETION" Language="ru_RU">
+      <Text>Деревня превращена в руины. Лакшми Баи, виновница этого опустошения, протягивает руку милосердия выжившим, предлагая им шанс построить нечто большее.</Text>
+    </Replace>
+    <Replace Tag="LOC_10019A_STORYTITLE" Language="ru_RU">
+      <Text>Останки</Text>
+    </Replace>
+    <Replace Tag="LOC_10019B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10019B_NAME" Language="ru_RU">
+      <Text>Их таланты востребованы в сельской местности.</Text>
+    </Replace>
+    <Replace Tag="LOC_10019C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10019C_NAME" Language="ru_RU">
+      <Text>Они могут посвятить свою силу Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_10020A_COMPLETION" Language="ru_RU">
+      <Text>Сладкий аромат благовоний и бархатцев витает над похоронной процессией в честь воинов, отдавших свою жизнь за родину. Шествие останавливается перед Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_10020A_STORYTITLE" Language="ru_RU">
+      <Text>Поклонение героям</Text>
+    </Replace>
+    <Replace Tag="LOC_10020B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10020B_NAME" Language="ru_RU">
+      <Text>Устроить пир в честь павших.</Text>
+    </Replace>
+    <Replace Tag="LOC_10020C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10020C_NAME" Language="ru_RU">
+      <Text>Увековечить их в стихах.</Text>
+    </Replace>
+    <Replace Tag="LOC_10021A_COMPLETION" Language="ru_RU">
+      <Text>Поскольку {1_Capital} стремительно расширяется, Лакшми Баи созывает совет, призывая к смелым мерам, чтобы идти в ногу с неумолимым ростом.</Text>
+    </Replace>
+    <Replace Tag="LOC_10021A_STORYTITLE" Language="ru_RU">
+      <Text>Растущий город</Text>
+    </Replace>
+    <Replace Tag="LOC_10021B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в столице {2_capital}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10021B_NAME" Language="ru_RU">
+      <Text>Удовлетворить потребности города в рабочей силе.</Text>
+    </Replace>
+    <Replace Tag="LOC_10021C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в столице {2_capital}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10021C_NAME" Language="ru_RU">
+      <Text>Развлекать народные массы.</Text>
+    </Replace>
+    <Replace Tag="LOC_10022A_COMPLETION" Language="ru_RU">
+      <Text>Глаза Лакшми Баи скользят по официальному прошению от {1_Independent_CS[2]}. Город-государство настаивает, что враги Лакшми Баи представляют собой неминуемую угрозу, но она знает, что, предоставляя помощь, она может подвергнуть опасности хрупкое благосостояние {2_Civilization_adj} народа.</Text>
+    </Replace>
+    <Replace Tag="LOC_10022A_STORYTITLE" Language="ru_RU">
+      <Text>Ответственность государя</Text>
+    </Replace>
+    <Replace Tag="LOC_10022B_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_DIPLOMACY] влиянию для каждого города-государства, но {1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10022B_NAME" Language="ru_RU">
+      <Text>Отправить ресурсы вассальным государствам.</Text>
+    </Replace>
+    <Replace Tag="LOC_10022C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10022C_NAME" Language="ru_RU">
+      <Text>Поставить благополучие {1_Civilization_adj} народа на первое место.</Text>
+    </Replace>
+    <Replace Tag="LOC_10023A_COMPLETION" Language="ru_RU">
+      <Text>Несмотря на недавнюю победу, солдаты, с пустыми глазами, скорчились среди обломков на поле боя. Командир подгоняет их вперед, но они остаются безучастными.</Text>
+    </Replace>
+    <Replace Tag="LOC_10023A_STORYTITLE" Language="ru_RU">
+      <Text>Истерзанные войной сердца</Text>
+    </Replace>
+    <Replace Tag="LOC_10023B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехотинцев, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10023B_NAME" Language="ru_RU">
+      <Text>Приказ есть приказ. Пусть двигаются побыстрее.</Text>
+    </Replace>
+    <Replace Tag="LOC_10023C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для дальнобойных юнитов, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10023C_NAME" Language="ru_RU">
+      <Text>Выплатить денежное пособие их семьям.</Text>
+    </Replace>
+    <Replace Tag="LOC_10023D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10023D_NAME" Language="ru_RU">
+      <Text>Распространить весть об их победе.</Text>
+    </Replace>
+    <Replace Tag="LOC_10024A_COMPLETION" Language="ru_RU">
+      <Text>Одним росчерком пера Лакшми Баи скрепляет мир, добытый дорогой ценой. Будучи непреклонной защитницей {1_CIVILIZATION_adj} народа, теперь она клянется стать его надежным проводником и хранительницей.</Text>
+    </Replace>
+    <Replace Tag="LOC_10024A_STORYTITLE" Language="ru_RU">
+      <Text>Договор о мире</Text>
+    </Replace>
+    <Replace Tag="LOC_10024B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10024B_NAME" Language="ru_RU">
+      <Text>Люди должны полагаться на собственные силы.</Text>
+    </Replace>
+    <Replace Tag="LOC_10024C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10024C_NAME" Language="ru_RU">
+      <Text>Молодежь должна быть готова к лишениям.</Text>
+    </Replace>
+    <Replace Tag="LOC_10025A_COMPLETION" Language="ru_RU">
+      <Text>Агенты Лакшми Баи прибывают с лунным светом, горя желанием получить ее следующее зашифрованное послание. {1_Independent} — это и меч, и щит для {2_Civilization_adj} народа, но Лакшми Баи знает, что борьба еще далека от завершения.</Text>
+    </Replace>
+    <Replace Tag="LOC_10025A_STORYTITLE" Language="ru_RU">
+      <Text>Агенты конфликта</Text>
+    </Replace>
+    <Replace Tag="LOC_10025B_DESCRIPTION" Language="ru_RU">
+      <Text>При мародерстве вы получаете [icon:YIELD_GOLD] золото, равное 25% полученной прибыли или лечения.</Text>
+    </Replace>
+    <Replace Tag="LOC_10025B_NAME" Language="ru_RU">
+      <Text>Собрать военные трофеи.</Text>
+    </Replace>
+    <Replace Tag="LOC_10025C_DESCRIPTION" Language="ru_RU">
+      <Text>При мародерстве вы получаете [icon:YIELD_SCIENCE] науку, равную 25% полученной прибыли или лечения.</Text>
+    </Replace>
+    <Replace Tag="LOC_10025C_NAME" Language="ru_RU">
+      <Text>Раскрыть секреты врага.</Text>
+    </Replace>
+    <Replace Tag="LOC_10026A_COMPLETION" Language="ru_RU">
+      <Text>Стрелы свистят у самых поводьев Бадаля, пока Лакшми Баи совершает дерзкий побег из охваченного огнем города в лунную ночь. Враги захватили ее дом, но саму Лакшми Баи не сломить.</Text>
+    </Replace>
+    <Replace Tag="LOC_10026A_STORYTITLE" Language="ru_RU">
+      <Text>Легенда, рожденная потерей</Text>
+    </Replace>
+    <Replace Tag="LOC_10026B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехоты.</Text>
+    </Replace>
+    <Replace Tag="LOC_10026B_NAME" Language="ru_RU">
+      <Text>Призвать к оружию.</Text>
+    </Replace>
+    <Replace Tag="LOC_10026C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10026C_NAME" Language="ru_RU">
+      <Text>Заручиться общественной поддержкой.</Text>
+    </Replace>
+    <Replace Tag="LOC_10027A_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи замечает, как один ребенок замахивается на другого. Схватив обоих за запястья, она объясняет, как представителям {1_Civilization_adj} народа следует разрешать споры.</Text>
+    </Replace>
+    <Replace Tag="LOC_10027A_STORYTITLE" Language="ru_RU">
+      <Text>Знание — сила</Text>
+    </Replace>
+    <Replace Tag="LOC_10027B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10027B_NAME" Language="ru_RU">
+      <Text>Стремиться к миру через диалог.</Text>
+    </Replace>
+    <Replace Tag="LOC_10027C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10027C_NAME" Language="ru_RU">
+      <Text>Учить стойкости через единство.</Text>
+    </Replace>
+    <Replace Tag="LOC_10028A_COMPLETION" Language="ru_RU">
+      <Text>Клинок Лакшми Баи сверкает на солнце, когда она оттачивает серию точных приемов во дворе. Проходящий мимо сановник удивленно приподнимает бровь, пораженный ее приверженностью боевым искусствам в век, когда всем правит огнестрельное оружие.</Text>
+    </Replace>
+    <Replace Tag="LOC_10028A_STORYTITLE" Language="ru_RU">
+      <Text>Владение мечом</Text>
+    </Replace>
+    <Replace Tag="LOC_10028B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10028B_NAME" Language="ru_RU">
+      <Text>Меч — это больше символ, чем инструмент.</Text>
+    </Replace>
+    <Replace Tag="LOC_10028C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10028C_NAME" Language="ru_RU">
+      <Text>В руках мастера клинок смертоносен.</Text>
+    </Replace>
+    <Replace Tag="LOC_10029A_COMPLETION" Language="ru_RU">
+      <Text>Когда вспыхивает война, Лакшми Баи взвешивает ее оправдания. Британский советник предлагает решение — он может подделать весьма убедительный документ, лишающий врага права на один из городов. Она размышляет об этом...</Text>
+    </Replace>
+    <Replace Tag="LOC_10029A_STORYTITLE" Language="ru_RU">
+      <Text>Карта мира</Text>
+    </Replace>
+    <Replace Tag="LOC_10029B_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к военной поддержке во всех войнах.</Text>
+    </Replace>
+    <Replace Tag="LOC_10029B_NAME" Language="ru_RU">
+      <Text>Создать подделку.</Text>
+    </Replace>
+    <Replace Tag="LOC_10029C_DESCRIPTION" Language="ru_RU">
+      <Text>Начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_10029C_NAME" Language="ru_RU">
+      <Text>Лакшми Баи правит не так.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240A_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи — королева по рождению, но власть всегда можно оспорить. Пока вестники возвращаются с поля битвы, она размышляет: достаточно ли благодати и законного права для правления, или все нужно изменить, чтобы удержать власть?</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240A_STORYTITLE" Language="ru_RU">
+      <Text>Право по рождению</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240B_COMPLETION" Language="ru_RU">
+      <Text>Двор стал центром всего хорошего и прекрасного в мире. В центре центра — Рани.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте 3 культурными зданиями</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240B_STORYTITLE" Language="ru_RU">
+      <Text>Право по рождению</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240C_COMPLETION" Language="ru_RU">
+      <Text>От поваров до уборщиков нужников — все утром готовятся к военным учениям.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехоты.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240C_IMPERATIVE" Language="ru_RU">
+      <Text>Получите командира с 3 повышениями</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240C_STORYTITLE" Language="ru_RU">
+      <Text>Право по рождению</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1240D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241A_COMPLETION" Language="ru_RU">
+      <Text>В дворце рассказывают историю о том, как кинжал несостоявшегося убийцы выпал из его пальцев, когда он с благоговением глядел на архитектуру, украшающую столицу Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241A_STORYTITLE" Language="ru_RU">
+      <Text>Притязательный взгляд</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241B_COMPLETION" Language="ru_RU">
+      <Text>Кто осмелится вторгнуться и поцарапать хотя бы один камень этих чудес?</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте 4 чудесами света.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241B_STORYTITLE" Language="ru_RU">
+      <Text>Притязательный взгляд</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1241C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242A_COMPLETION" Language="ru_RU">
+      <Text>Когда возникла потребность в новых воинах, они бросили работу в поле и стирку, кладку кирпичей и поддержание огня. Теперь они сидят верхом на конях, держа в руках оружие.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242A_STORYTITLE" Language="ru_RU">
+      <Text>Ответ на призыв</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242B_COMPLETION" Language="ru_RU">
+      <Text>Теперь, возможно, Лакшми Баи будет спать спокойно.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242B_IMPERATIVE" Language="ru_RU">
+      <Text>Подготовьте 6 кавалерийских юнитов 3-го уровня.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242B_STORYTITLE" Language="ru_RU">
+      <Text>Ответ на призыв</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1242C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от производственных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1243A_COMPLETION" Language="ru_RU">
+      <Text>Наступает эпоха перемен, расширения и завоеваний. Лакшми Баи, верхом на Бадале, скачет по своему городу, а ее народ ликует. Смотря на них, она видит два пути вперед.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1243A_STORYTITLE" Language="ru_RU">
+      <Text>Перекресток</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1243B_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1243C_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244A_COMPLETION" Language="ru_RU">
+      <Text>Титул Рани позволяет повелевать одними, но вера может охватить более широкие массы.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244A_STORYTITLE" Language="ru_RU">
+      <Text>Божественное право</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244B_COMPLETION" Language="ru_RU">
+      <Text>Образ Лакшми Баи появляется в храмах в качестве богини царственной власти. Похоже, с царским величием приходит и божественное право.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244B_IMPERATIVE" Language="ru_RU">
+      <Text>Обратите 5 поселений, чтобы они исповедовали вашу религию.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244B_STORYTITLE" Language="ru_RU">
+      <Text>Божественное право</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1244C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1245A_COMPLETION" Language="ru_RU">
+      <Text>Торговое судно с необычно вырезанным корпусом прибывает в порт. Моряки не говорят на местном языке, но знают одно слово: Рани.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1245A_STORYTITLE" Language="ru_RU">
+      <Text>Верующие</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1245B_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи приобретает последователей даже за соленым морем.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1245B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1245B_IMPERATIVE" Language="ru_RU">
+      <Text>Обратите 4 иностранных поселения в далеких землях, чтобы они исповедовали вашу религию.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1245B_STORYTITLE" Language="ru_RU">
+      <Text>Верующие</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246A_COMPLETION" Language="ru_RU">
+      <Text>На военном совете Лакшми Баи генерал разворачивает карту, показывая ее войска и силы врага. Карта охватывает весь мир; войска и корабли преодолевают самые большие расстояния, чтобы убить или быть убитыми.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246A_STORYTITLE" Language="ru_RU">
+      <Text>Нежеланные гости</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246B_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи не потерпит присутствия чужеземцев в своих городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246B_IMPERATIVE" Language="ru_RU">
+      <Text>Постройте еще 3 средневековые стены.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246B_STORYTITLE" Language="ru_RU">
+      <Text>Нежеланные гости</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1246C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1247A_COMPLETION" Language="ru_RU">
+      <Text>Люди месяцами путешествуют по морю, чтобы сойти на берег и умереть ради чьих-то амбиций. Лакшми Баи вступила в борьбу и положит ей конец.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1247A_STORYTITLE" Language="ru_RU">
+      <Text>Доставлен мертвым</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1247B_COMPLETION" Language="ru_RU">
+      <Text>Убитый командир лежит на поле боя, а воины Лакшми Баи образуют почтительный круг. Это не только победа, но и послание.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1247B_DESCRIPTION" Language="ru_RU">
+      <Text>Командир самого высокого уровня получает бесплатное повышение командира.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1247B_IMPERATIVE" Language="ru_RU">
+      <Text>Победите командира игрока из далеких земель в далеких землях.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1247B_STORYTITLE" Language="ru_RU">
+      <Text>Доставлен мертвым</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248A_COMPLETION" Language="ru_RU">
+      <Text>Вопрос легитимности в итоге решается настойчивостью. Мир пережил великие перемены, но Лакшми Баи остается — непреклонной, царственной, Рани.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248A_STORYTITLE" Language="ru_RU">
+      <Text>Сейчас и всегда</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248B_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи нечего доказывать. Ее благодать очевидна.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248B_IMPERATIVE" Language="ru_RU">
+      <Text>Разместите в ячейки 3 артефакта.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248B_STORYTITLE" Language="ru_RU">
+      <Text>Сейчас и всегда</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1248D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249A_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи становится более сосредоточенной, когда очертания мировых союзов и противостояний становятся ясными. Теперь друзья и враги выделяются с пугающей четкостью.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249A_STORYTITLE" Language="ru_RU">
+      <Text>Линия на песке</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249B_COMPLETION" Language="ru_RU">
+      <Text>Лакшми Баи нечего доказывать. Ее мощь очевидна.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249B_IMPERATIVE" Language="ru_RU">
+      <Text>Захватите 2 поселения.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249B_STORYTITLE" Language="ru_RU">
+      <Text>Линия на песке</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1249D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_LAKSHMIBAI_ARMY_COMMANDER_DESCRIPTION" Language="ru_RU">
+      <Text>Получите [icon:YIELD_DIPLOMACY] влияние в размере 25% от [icon:NAR_REW_COMBAT] боевой мощи пораженного юнита в [icon:COMMANDER_RADIUS] зоне командования.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_LAKSHMIBAI_COMMAND_RADIUS_DESCRIPTION" Language="ru_RU">
+      <Text>Получите [icon:YIELD_DIPLOMACY] влияние в размере 25% от [icon:NAR_REW_COMBAT] боевой мощи пораженного юнита.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_LAKSHMIBAI_L1_DESCRIPTION" Language="ru_RU">
+      <Text>+25% отношений за внедрение и поддержку инициатив. -25% отношений за введение санкций и отказ от инициатив.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_LAKSHMIBAI_L1_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики дипломатии</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_LAKSHMIBAI_L2_DESCRIPTION" Language="ru_RU">
+      <Text>+5 к боевой мощи всех юнитов против районов.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_LAKSHMIBAI_L2_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики военного дела</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_LAKSHMIBAI_NAME" Language="ru_RU">
+      <Text>Медаль 1 «Лакшми Баи»</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_LAKSHMIBAI_P_NAME" Language="ru_RU">
+      <Text>Медаль 2 «Лакшми Баи»</Text>
+    </Replace>
+    <Replace Tag="LOC_BANNER_LAKSHMIBAI_NAME" Language="ru_RU">
+      <Text>Штандарт «Лакшми Баи»</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_LAKSHMIBAI_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% [icon:YIELD_DIPLOMACY] влияния в обмен на -2 боевой мощи ваших морских юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_LAKSHMIBAI_1_NAME" Language="ru_RU">
+      <Text>Устремление Лакшми Баи в эпоху исследований: дипломатия</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_LAKSHMIBAI_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +3 к боевой мощи морских юнитов в обмен на -10% [icon:YIELD_DIPLOMACY] влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_LAKSHMIBAI_2_NAME" Language="ru_RU">
+      <Text>Устремление Лакшми Баи в эпоху исследований: военное дело</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_LAKSHMIBAI_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% к [icon:YIELD_DIPLOMACY] влиянию в обмен на -2 боевой мощи ваших воздушных юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_LAKSHMIBAI_1_NAME" Language="ru_RU">
+      <Text>Устремление Лакшми Баи в современную эпоху: дипломатия</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_LAKSHMIBAI_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +3 к боевой мощи воздушных юнитов в обмен на -10% [icon:YIELD_DIPLOMACY] влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_LAKSHMIBAI_2_NAME" Language="ru_RU">
+      <Text>Устремление Лакшми Баи в современную эпоху: военное дело</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ETERNAL_GLORY_DESC" Language="ru_RU">
+      <Text>Этому лидеру нравится лидер, у которого самое высокое [icon:YIELD_DIPLOMACY] влияние, и не нравится тот, у кого [icon:YIELD_DIPLOMACY] влияние самое низкое.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ETERNAL_GLORY_DESC_DISLIKES" Language="ru_RU">
+      <Text>Лакшми Баи не нравится лидер с самым низким [icon:YIELD_DIPLOMACY] влиянием.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ETERNAL_GLORY_DESC_LIKES" Language="ru_RU">
+      <Text>Лакшми Баи нравится лидер с самым высоким [icon:YIELD_DIPLOMACY] влиянием.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_ETERNAL_GLORY_NAME" Language="ru_RU">
+      <Text>Вечная слава</Text>
+    </Replace>
+    <Replace Tag="LOC_LAKSHMIBAI_COMMAND_RADIUS_INFLUENCE_PREVIEW" Language="ru_RU">
+      <Text>Получите влияние в размере 25% от боевой мощи пораженного юнита.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_LAKSHMIBAI_DESCRIPTION" Language="ru_RU">
+      <Text>+50% [icon:YIELD_DIPLOMACY] влияния для действия [icon:PROJECT] «Город-государство: присоединение». Присоединяя [icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]город-государство[/TIP], вы получаете всех его юнитов. Когда один из ваших сухопутных военных юнитов побеждает вражеского юнита, получите [icon:YIELD_DIPLOMACY] влияние в размере 100% от [icon:NAR_REW_COMBAT] боевой мощи побежденного юнита.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_LEADER_INTRO_TEXT_LAKSHMIBAI" Language="ru_RU">
+      <Text>Лакшми Баи, рани Джханси, ты сидишь верхом на великом Бадале, и гром его копыт возвещает о твоем прибытии. Никто не посмеет оспаривать твои права. С саблей наголо ты призываешь людей защищать свою землю и бороться с завоевателями и поработителями. Восстань, рани, и покажи, что значит быть вождем.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_DESCRIPTION" Language="ru_RU">
+      <Text>Воспоминание о верном коне.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_DIPLOMACY][/B] за [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху[/TIP] за каждое улучшение [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]пастбища[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_NAME" Language="ru_RU">
+      <Text>Поводья Бадаля</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 5 уровне Лакшми Баи</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_DESCRIPTION" Language="ru_RU">
+      <Text>Круглое средство защиты.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] при обороне на дружественной территории.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_NAME" Language="ru_RU">
+      <Text>Дхал</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 2 уровне Лакшми Баи</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_DESCRIPTION" Language="ru_RU">
+      <Text>Символ народа.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_DIPLOMACY][/B] за каждое [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]повышение[/TIP] [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командира армии[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_NAME" Language="ru_RU">
+      <Text>Флаг Джханси</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 9 уровне Лакшми Баи</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_ANTIQUITY_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности дважды, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_ANTIQUITY_2_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_ANTIQUITY_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности трижды, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_ANTIQUITY_3_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_EXPLORATION_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований дважды, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_EXPLORATION_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований трижды, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_EXPLORATION_3_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_MODERN_2_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху дважды, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_MODERN_2_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_MODERN_3_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху трижды, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_MODERN_3_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_AGE_COMPLETED_MODERN_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орфические тайны», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Орфические тайны</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Царство небесное», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Царство небесное</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Страна чудес», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Страна чудес</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Чудеса древнего мира», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Чудеса древнего мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Тошахана», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Тошахана</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Географическое общество», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Географическое общество</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите культурную победу, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_CULTURE_VICTORY_NAME" Language="ru_RU">
+      <Text>Культурная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DEITY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите победу на уровне сложности «Божество», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DEITY_VICTORY_NAME" Language="ru_RU">
+      <Text>Победа на уровне «Божество»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Хлеб и зрелища», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Хлеб и зрелища</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четверной союз», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Четверной союз</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Код "Энигмы"», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Код «Энигмы»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Дергая за ниточки», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Дергая за ниточки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орден ассасинов», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Орден ассасинов</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Лига Наций», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_DIPLOMATIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Лига Наций</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Жадность — золото», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Жадность — золото</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Каликутская сделка», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Каликутская сделка</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Всемирная мастерская», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Всемирная мастерская</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Шелковые пути», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Шелковые пути</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Серебряный флот», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Серебряный флот</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Железнодорожный магнат», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Железнодорожный магнат</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите экономическую победу, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_ECONOMIC_VICTORY_NAME" Language="ru_RU">
+      <Text>Экономическая победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вавилонская башня», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вавилонская башня</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «А у нас Габсбурги», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>А у нас Габсбурги</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Мегаполис», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Мегаполис</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четыре стороны света», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Четыре стороны света</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Здесь обитают драконы», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Здесь обитают драконы</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Над империей не заходит солнце», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_EXPANSIONIST_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Над империей не заходит солнце</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху античности, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху античности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_FOUR_MAJOR_TRIUMPHS_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху исследований, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_FOUR_MAJOR_TRIUMPHS_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вот это Гай», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вот это Гай</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Mongolica, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Pax Mongolica</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Враг мира», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Враг мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Imperatoria, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Pax Imperatoria</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «И целого мира мало», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>И целого мира мало</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Императив нравственности», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Императив нравственности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите военную победу, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_MILITARY_VICTORY_NAME" Language="ru_RU">
+      <Text>Военная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_PLAY_GAMES_1_DESC" Language="ru_RU">
+      <Text>Завершите великий триумф, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_PLAY_GAMES_1_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 1</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_PLAY_GAMES_2_DESC" Language="ru_RU">
+      <Text>Завершите 5 великих триумфов за любое количество эпох, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_PLAY_GAMES_2_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_PLAY_GAMES_3_DESC" Language="ru_RU">
+      <Text>Завершите 25 великих триумфов за любое количество эпох, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_PLAY_GAMES_3_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Круглая Земля», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Круглая Земля</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «О вращении небесных сфер», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>О вращении небесных сфер</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Уже не мечом», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Уже не мечом</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Библиотека Ашшурбанапала», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Библиотека Ашшурбанапала</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Просвещение», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Просвещение</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Начало космической гонки», играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Начало космической гонки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите научную победу, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LAKSHMIBAI_SCIENCE_VICTORY_NAME" Language="ru_RU">
+      <Text>Научная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_A_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>В эпоху античности, завершите задание о потерявшем дар речи убийце, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_A_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Притязательный взгляд</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_A_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Лакшми Баи в эпоху исследований, завершите задание и распространите новую веру.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_A_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Божественное право</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_A_MODERN_DESC" Language="ru_RU">
+      <Text>В современную эпоху, завершите задание по демонстрации легитимности, подтвержденной историей, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_A_MODERN_NAME" Language="ru_RU">
+      <Text>Сейчас и всегда</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_B_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>В эпоху античности, завершите задание по размещению солдат в седлах, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_B_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Ответ на призыв</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_B_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Лакшми Баи в эпоху исследований, завершите задание и создайте сильную оборону.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_B_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Нежеланные гости</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_B_MODERN_DESC" Language="ru_RU">
+      <Text>В современную эпоху, завершите задание по уничтожению врагов, играя за Лакшми Баи.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_LAKSHMIBAI_QUEST_B_MODERN_NAME" Language="ru_RU">
+      <Text>Линия на песке</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_DIPLOMATIC_LEGEND_LAKSHMIBAI_L1_DESCRIPTION" Language="ru_RU">
+      <Text>Открывается легендой. +25% к [icon:RELATIONSHIP] отношениям за запуск и поддержку [icon:ENDEAVOR] инициатив. -25% к [icon:RELATIONSHIP] отношениям за запуск [icon:SANCTIONS] санкций и отказ от [icon:ENDEAVOR] инициатив.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_MILITARISTIC_LEGEND_LAKSHMIBAI_L2_DESCRIPTION" Language="ru_RU">
+      <Text>Открывается легендой. +5 к [icon:NAR_REW_COMBAT] боевой мощи всех юнитов против [icon:CITY_FORTIFIED] укрепленных районов.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROFILE_TITLE_LAKSHMIBAI" Language="ru_RU">
+      <Text>Рани Джханси</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_EXPLORATION_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Лакшми Баи, получите доступ к новому устремлению в эпоху исследований:[n]
+
+				+15% влияния, -2 к боевой мощи для морских юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_EXPLORATION_1_NAME" Language="ru_RU">
+      <Text>Дипломатическое устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_EXPLORATION_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Лакшми Баи, получите доступ к новому устремлению в эпоху исследований:[n]
+
+				+3 к боевой мощи для ваших морских юнитов, -10% влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Военное устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_MODERN_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Лакшми Баи, получите доступ к новому устремлению в современную эпоху:[n]
+
+				+15% влияния, -2 к боевой мощи для воздушных юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_MODERN_1_NAME" Language="ru_RU">
+      <Text>Дипломатическое устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_MODERN_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Лакшми Баи, получите доступ к новому устремлению в современную эпоху:[n]
+
+				+3 к боевой мощи для ваших воздушных юнитов, -10% влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_LAKSHMIBAI_MODERN_2_NAME" Language="ru_RU">
+      <Text>Военное устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_TITLE_LAKSHMIBAI_NAME" Language="ru_RU">
+      <Text>Рани Джханси</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_LAKSHMIBAI_ABILITY_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+50% [icon:YIELD_DIPLOMACY] влияния [/B]для действия [icon:PROJECT] [B]«Город-государство: присоединение»[/B].[LI] Присоединяя [icon:CITYSTATE] [B][TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]город-государство[/TIP] [/B], вы получаете всех его юнитов.[LI]Когда один из ваших [B]сухопутных военных юнитов [/B]побеждает вражеского юнита, получите [icon:YIELD_DIPLOMACY] [B]влияние [/B] в размере [B]100% [/B]от [icon:NAR_REW_COMBAT] [B] боевой мощи[/B] побежденного юнита.[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_LAKSHMIBAI_ABILITY_NAME" Language="ru_RU">
+      <Text>Рани Джханси</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_LAKSHMIBAI_CHOLA_TOOLTIP" Language="ru_RU">
+      <Text>[B]Лакшми Баи[/B] была родом с того же континента, где находился [B]Чола[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_LAKSHMIBAI_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Лакшми Баи[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_LAKSHMIBAI_MAURYA_TOOLTIP" Language="ru_RU">
+      <Text>[B]Лакшми Баи[/B] была родом из того же региона, где находились [B]Маурьи[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_LAKSHMIBAI_MUGHAL_TOOLTIP" Language="ru_RU">
+      <Text>[B]Лакшми Баи[/B] была родом из того же региона, где находились [B]Великие Моголы[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_COMBAT_PREVIEW" Language="ru_RU">
+      <Text>Памятная вещь «Дхал»: +{1_Amount}</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_MILITARISTIC_LEGEND_LAKSHMIBAI_L2_COMBAT_PREVIEW" Language="ru_RU">
+      <Text>+{1_Value} легендарн. оч. характеристик в области военного дела</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

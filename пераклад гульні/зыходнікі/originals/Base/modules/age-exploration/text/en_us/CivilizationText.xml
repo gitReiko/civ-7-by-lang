@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_ABBASID_ABILITY_NAME">
+			<Text>Madina</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_ABBASID_DESCRIPTION">
+			<Text>Receive 30 [icon:YIELD_GOLD] Gold for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Rural Population[/TIP] of the [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] when you create a [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialist[/TIP]. (Scales by Game Speed)</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ABBASID_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Receive [B]30 [icon:YIELD_GOLD] Gold[/B] for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Rural Population[/TIP] of the [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] when you create a [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialist[/TIP]. (Scales by Game Speed)[LI][B]+20% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_CITIES] Cities with at least [B]5 [icon:SPECIALIST] Specialists[/B].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the House of Wisdom.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ABBASID_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Receive [B]10 [icon:YIELD_GOLD] Gold[/B] for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Rural Population[/TIP] of the [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] when it has a Growth Event. (Scales by Game Speed)[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_ABBASID_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]Receive [B]50 [icon:YIELD_GOLD] Gold[/B] for each [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]Rural Population[/TIP] of the [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] when you create a [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialist[/TIP]. (Scales by Game Speed)[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] in [icon:YIELD_CITIES] Cities with at least [B]8 [icon:SPECIALIST] Specialists[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_ABBASID_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Abbasid's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CHOLA_ABILITY_NAME">
+			<Text>Samayam</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_CHOLA_DESCRIPTION">
+			<Text>+1 [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] from the Improve Trade Relations Action. +3 [icon:YIELD_GOLD] Gold and +2 [icon:YIELD_DIPLOMACY] Influence for every active [icon:TRADE_ROUTE] Trade Route. +1 [icon:Action_Move] Movement for [icon:UNIT_MERCHANT] Merchants. +1 [icon:ECONOMIC_VP] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] per turn for imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CHOLA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] from the Improve Trade Relations Action.[LI][B]+3 [icon:YIELD_GOLD] Gold[/B] and [B]+2 [icon:YIELD_DIPLOMACY] Influence[/B] for every active [icon:TRADE_ROUTE] Trade Route.[LI][B]+1 [icon:Action_Move] Movement[/B] for [icon:UNIT_MERCHANT] Merchants.[LI][B]+1 [icon:ECONOMIC_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] per turn for imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the Brihadeeswarar Temple.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CHOLA_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] from the Improve Trade Relations Action.[LI][B]+2 [icon:YIELD_GOLD] Gold[/B] and [B]+1 [icon:YIELD_DIPLOMACY] Influence[/B] for every active [icon:TRADE_ROUTE] Trade Route.[LI][B]+1 [icon:Action_Move] Movement[/B] for [icon:UNIT_MERCHANT] Merchants.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CHOLA_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:TRADE_ROUTE][/B] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]Trade Route[/TIP] from the Improve Trade Relations Action.[LI][B]+4 [icon:YIELD_GOLD] Gold[/B] and [B]+3 [icon:YIELD_DIPLOMACY] Influence[/B] for every active [icon:TRADE_ROUTE] Trade Route.[LI][B]+1 [icon:Action_Move] Movement[/B] for [icon:UNIT_MERCHANT] Merchants.[LI][B]+1 [icon:ECONOMIC_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_GDP_TOOLTIP]GDP[/TIP] per turn for imported [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resources[/TIP] assigned to [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_CHOLA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Chola's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAWAII_ABILITY_NAME">
+			<Text>Moananuiākea</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_HAWAII_DESCRIPTION">
+			<Text>Can work Ocean Terrain. +1 [icon:YIELD_HAPPINESS] Happiness and +2 [icon:YIELD_CULTURE] Culture on all Marine Terrain.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAWAII_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Can work Ocean Terrain.[LI][B]+1 [icon:YIELD_HAPPINESS] Happiness[/B] and [B]+2 [icon:YIELD_CULTURE] Culture[/B] on all Marine Terrain.[LI]+30% [icon:YIELD_PRODUCTION] Production towards constructing Hale o Keawe.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAWAII_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Can work Ocean Terrain.[LI][B]+1 [icon:YIELD_CULTURE] Culture[/B] on all Marine Terrain.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_HAWAII_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]Can work Ocean Terrain.[LI][B]+1 [icon:YIELD_HAPPINESS] Happiness[/B] and [B]+2 [icon:YIELD_CULTURE] Culture[/B] on all Marine Terrain.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_HAWAII_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Hawai‘i's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_INCA_ABILITY_NAME">
+			<Text>Apus</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_INCA_DESCRIPTION">
+			<Text>Can work Mountain Terrain. +2 [icon:YIELD_FOOD] Food and +1 [icon:YIELD_PRODUCTION] Production on Mountain Terrain. Can generate [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP] [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with 3 Worked Mountains after completing the Qhapaq Ñan [icon:CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_INCA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Can work Mountain Terrain.[LI][B]+2 [icon:YIELD_FOOD] Food[/B] and [B]+1 [icon:YIELD_PRODUCTION] Production[/B] on Mountain Terrain.[LI]Can generate [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP] [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] with 3 Worked Mountains after completing the Qhapaq Ñan [icon:CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing Machu Pikchu.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_INCA_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]Can work Mountain Terrain.[LI][B]+1 [icon:YIELD_FOOD] Food[/B] and [B]+1 [icon:YIELD_PRODUCTION] Production[/B] on Mountain Terrain.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_INCA_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+3 [icon:YIELD_FOOD] Food[/B] and [B]+2 [icon:YIELD_PRODUCTION] Production[/B] on Mountain Terrain.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_INCA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Inca's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAJAPAHIT_ABILITY_NAME">
+			<Text>Negara</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MAJAPAHIT_DESCRIPTION">
+			<Text>[icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] gain an adjacency for Coast. +1 [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on or adjacent to Coast. If you transition away from the Majapahit, the [icon:SPECIALIST] Specialist Limit increase goes away. [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] over the Limit become inactive until you increase the Limit.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAJAPAHIT_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] gain an adjacency for Coast.[LI][B]+1 [icon:SPECIALIST][/B] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on or adjacent to Coast.[LI]If you transition away from the Majapahit, the [icon:SPECIALIST] Specialist Limit increase goes away. [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] over the Limit become inactive until you increase the Limit.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing Borobudur.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAJAPAHIT_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] gain an adjacency for Coast.[LI][B]+1 [icon:SPECIALIST][/B] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on or adjacent to Coast.[LI]If you transition away from the Majapahit, the [icon:SPECIALIST] Specialist Limit increase goes away. [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] over the Limit become inactive until you increase the Limit.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MAJAPAHIT_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Culture Buildings[/TIP] gain an adjacency for Coast.[LI][B]+1 [icon:SPECIALIST][/B] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]Specialist Limit[/TIP] in [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on or adjacent to Coast.[LI]If you transition away from the Majapahit, the [icon:SPECIALIST] Specialist Limit increase goes away. [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] over the Limit become inactive until you increase the Limit.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MAJAPAHIT_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Majapahit's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MING_ABILITY_NAME">
+			<Text>Great Canon of Yongle</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MING_DESCRIPTION">
+			<Text>+50% [icon:YIELD_SCIENCE] Science in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP]. -15 [icon:YIELD_SCIENCE] Science per turn for each [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP], but not [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP], slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MING_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+50% [icon:YIELD_SCIENCE] Science[/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].[LI][B]-15 [icon:YIELD_SCIENCE] Science[/B] per turn for each [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP], but not [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP], slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].[LI][B]+1 [icon:NAR_REW_TRADITION_SLOT] Tradition Slot[/B].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the Forbidden City.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MING_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+50% [icon:YIELD_SCIENCE] Science[/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].[LI][B]-2 [icon:YIELD_SCIENCE] Science[/B] per turn for each [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP], but not [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP], slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].[LI][B]+1 [icon:NAR_REW_TRADITION_SLOT] Tradition Slot[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MING_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+50% [icon:YIELD_SCIENCE] Science[/B] in the [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP].[LI][B]-25 [icon:YIELD_SCIENCE] Science[/B] per turn for each [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]Social Policy[/TIP], but not [icon:TRADITION] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]Tradition[/TIP], slotted in the [icon:GOVERNMENT] [TIP:LOC_PEDIA_CONCEPTS_GOVERNMENT_TOOLTIP]Government[/TIP].[LI][B]+1 [icon:NAR_REW_TRADITION_SLOT] Tradition Slot[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MOD_TOT_MING_TRADITION_SLOT_DESCRIPTION">
+			<Text>+1 [icon:NAR_REW_TRADITION_SLOT] Tradition Slot.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MING_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Ming's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MONGOLIA_ABILITY_NAME">
+			<Text>Bokh</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MONGOLIA_DESCRIPTION">
+			<Text>When you capture an opposing [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] gain the strongest [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP] you can currently train, but -50% [icon:YIELD_PRODUCTION] Production towards training [icon:UNIT_SETTLER] Settlers.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MONGOLIA_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]When you capture an opposing [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] gain the strongest [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP] you can currently train.[LI][B]-50% [icon:YIELD_PRODUCTION] Production[/B] towards training [icon:UNIT_SETTLER] Settlers.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing Erdene Zuu.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MONGOLIA_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI]When you capture an opposing [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] gain the strongest [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP] you can currently train.[LI][B]-50% [icon:YIELD_PRODUCTION] Production[/B] towards training [icon:UNIT_SETTLER] Settlers.[LI]Chariots are unlocked with Agriculture.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MONGOLIA_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]When you capture an opposing [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] gain the strongest [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Unit[/TIP] you can currently train.[LI][B]-50% [icon:YIELD_PRODUCTION] Production[/B] towards training [icon:UNIT_SETTLER] Settlers.[LI][B]+3 [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]Settlement Limit[/TIP] in Advanced Starts.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_MONGOLIA_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Mongolia's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NORMAN_ABILITY_NAME">
+			<Text>Normannitas</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_NORMAN_DESCRIPTION">
+			<Text>+5 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] and [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] adjacent to Coast. +25 [icon:Action_Heal] HP on [icon:CITY_FORTIFIED] Fortified Districts.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NORMAN_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] and [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] adjacent to Coast.[LI][B]+25 [icon:Action_Heal] HP[/B] on [icon:CITY_FORTIFIED] Fortified Districts.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the White Tower.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NORMAN_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] and [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] adjacent to Coast.[LI][B]+25 [icon:Action_Heal] HP[/B] on [icon:CITY_FORTIFIED] Fortified Districts.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NORMAN_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+5 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Land Units[/TIP] and [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]Fortified Districts[/TIP] adjacent to Coast.[LI][B]+25 [icon:Action_Heal] HP[/B] on [icon:CITY_FORTIFIED] Fortified Districts.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_NORMAN_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Norman's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_NORMAN_ABILITY_PREVIEW">
+			<Text>+{1_Amount} Normannitas</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SONGHAI_ABILITY_NAME">
+			<Text>Tarikh al-Sudan</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_SONGHAI_DESCRIPTION">
+			<Text>+2 [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP]. +1 [icon:YIELD_PRODUCTION] Production in [icon:YIELD_CITIES] Cities on Navigable Rivers for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to them. Can generate [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP] [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP] on Navigable Rivers after completing the Kanta [icon:CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SONGHAI_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+2 [icon:RADIAL_RESOURCES][/B] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].[LI][B]+1 [icon:YIELD_PRODUCTION] Production[/B] in [icon:YIELD_CITIES] Cities on Navigable Rivers for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to them.[LI]Can generate [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]Homelands[/TIP] [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]Treasure Convoys[/TIP] on Navigable Rivers after completing the Kanta [icon:CIVICS] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]Civic[/TIP].[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing the Tomb of Askia.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SONGHAI_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:RADIAL_RESOURCES][/B] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].[LI][B]+1 [icon:YIELD_PRODUCTION] Production[/B] in [icon:YIELD_CITIES] Cities on Navigable Rivers for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to them.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SONGHAI_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+2 [icon:RADIAL_RESOURCES][/B] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]Resource Capacity[/TIP] in [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Cities[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_NAVIGABLE_RIVER_TOOLTIP]Navigable Rivers[/TIP].[LI][B]+2 [icon:YIELD_PRODUCTION] Production[/B] in [icon:YIELD_CITIES] Cities on Navigable Rivers for every [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]Resource[/TIP] assigned to them.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_SONGHAI_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being the Songhai's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SPAIN_ABILITY_NAME">
+			<Text>Siglo de Oro</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_SPAIN_DESCRIPTION">
+			<Text>+2 [icon:YIELD_FOOD] Food, [icon:YIELD_GOLD] Gold, and [icon:YIELD_PRODUCTION] Production in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast and in Settlements following your own [icon:NAR_REW_RELIGION] [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]Religion[/TIP], or +4 if it is both. This is doubled in Settlements in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SPAIN_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI][B]+2 [icon:YIELD_FOOD] Food[/B], [B]+2 [icon:YIELD_GOLD] Gold[/B] and [B]+2 [icon:YIELD_PRODUCTION] Production[/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast and in Settlements following your own [icon:NAR_REW_RELIGION] [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]Religion[/TIP], or +4 if it is both. Doubled in Settlements in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].[LI][B]+15% [icon:YIELD_GOLD] Gold[/B] towards converting a [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP] to a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP], or [B]+30% [icon:YIELD_GOLD] Gold[/B] in Settlements in Distant Lands.[LI][B]+30% [icon:YIELD_PRODUCTION] Production[/B] towards constructing El Escorial.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SPAIN_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:YIELD_FOOD] Food[/B], [B]+1 [icon:YIELD_GOLD] Gold[/B], and [B]+1 [icon:YIELD_PRODUCTION] Production[/B] in Coastal [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] and in Settlements with an Altar, or +2 if it is both.[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SPAIN_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+3 [icon:YIELD_FOOD] Food[/B], [B]+3 [icon:YIELD_GOLD] Gold[/B] and [B]+3 [icon:YIELD_PRODUCTION] Production[/B] in [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP] adjacent to Coast and in Settlements following your own [icon:NAR_REW_RELIGION] [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]Religion[/TIP], or +6 if it is both. Doubled in Settlements in [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]Distant Lands[/TIP].[LI][B]+15% [icon:YIELD_GOLD] Gold[/B] towards converting a [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP] to a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP], or [B]+30% [icon:YIELD_GOLD] Gold[/B] in Settlements in Distant Lands.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_SPAIN_DESCRIPTION">
+			<Text>+30% [icon:YIELD_PRODUCTION] Production from being Spain's associated [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SPAIN_ABILITY_PREVIEW_COASTAL">
+			<Text>Siglo de Oro (Coastal)</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SPAIN_ABILITY_PREVIEW_RELIGIOUS">
+			<Text>Siglo de Oro (Religious)</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SPAIN_ABILITY_PREVIEW_ALTAR">
+			<Text>Siglo de Oro (Altar)</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,848 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_JOSEON1" Language="ru_RU">
+      <Text>Хансон|Хансона|Хансону|Хансон|Хансоном|Хансоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON10" Language="ru_RU">
+      <Text>Хэджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON11" Language="ru_RU">
+      <Text>Пхеньян|Пхеньяна|Пхеньяну|Пхеньян|Пхеньяном|Пхеньяне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON12" Language="ru_RU">
+      <Text>Инчхон|Инчхона|Инчхону|Инчхон|Инчхоном|Инчхоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON13" Language="ru_RU">
+      <Text>Вонсан|Вонсана|Вонсану|Вонсан|Вонсаном|Вонсане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON14" Language="ru_RU">
+      <Text>Хамхын|Хамхына|Хамхыну|Хамхын|Хамхыном|Хамхыне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON15" Language="ru_RU">
+      <Text>Хверён|Хверёна|Хверёну|Хверён|Хверёном|Хверёне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON16" Language="ru_RU">
+      <Text>Чхунджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON17" Language="ru_RU">
+      <Text>Ыйджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON18" Language="ru_RU">
+      <Text>Чинджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON2" Language="ru_RU">
+      <Text>Кэсон|Кэсона|Кэсону|Кэсон|Кэсоном|Кэсоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON3" Language="ru_RU">
+      <Text>Сувон|Сувона|Сувону|Сувон|Сувоном|Сувоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON4" Language="ru_RU">
+      <Text>Конджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON5" Language="ru_RU">
+      <Text>Чонджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON6" Language="ru_RU">
+      <Text>Тэгу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON7" Language="ru_RU">
+      <Text>Тоннэ</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON8" Language="ru_RU">
+      <Text>Каннын|Каннына|Канныну|Каннын|Канныном|Канныне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_JOSEON9" Language="ru_RU">
+      <Text>Вонджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_1" Language="ru_RU">
+      <Text>Мэри|Мэри|Мэри|Мэри|Мэри|Мэри</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_10" Language="ru_RU">
+      <Text>Ханна|Ханны|Ханне|Ханну|Ханной|Ханне</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_2" Language="ru_RU">
+      <Text>Элизабет|Элизабет|Элизабет|Элизабет|Элизабет|Элизабет</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_3" Language="ru_RU">
+      <Text>Сара|Сары|Саре|Сару|Сарой|Саре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_4" Language="ru_RU">
+      <Text>Маргарет|Маргарет|Маргарет|Маргарет|Маргарет|Маргарет</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_5" Language="ru_RU">
+      <Text>Элайза|Элайзы|Элайзе|Элайзу|Элайзой|Элайзе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_6" Language="ru_RU">
+      <Text>Энн|Энн|Энн|Энн|Энн|Энн</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_7" Language="ru_RU">
+      <Text>Эллен|Эллен|Эллен|Эллен|Эллен|Эллен</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_8" Language="ru_RU">
+      <Text>Джейн|Джейн|Джейн|Джейн|Джейн|Джейн</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_FEMALE_9" Language="ru_RU">
+      <Text>Эмма|Эммы|Эмме|Эмму|Эммой|Эмме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_1" Language="ru_RU">
+      <Text>Уильям|Уильяма|Уильяму|Уильяма|Уильямом|Уильяме</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_10" Language="ru_RU">
+      <Text>Джозеф|Джозефа|Джозефу|Джозефа|Джозефом|Джозефе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_2" Language="ru_RU">
+      <Text>Джон|Джона|Джону|Джона|Джоном|Джоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_3" Language="ru_RU">
+      <Text>Джордж|Джорджа|Джорджу|Джорджа|Джорджем|Джордже</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_4" Language="ru_RU">
+      <Text>Томас|Томаса|Томасу|Томаса|Томасом|Томасе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_5" Language="ru_RU">
+      <Text>Джеймс|Джеймса|Джеймсу|Джеймса|Джеймсом|Джеймсе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_6" Language="ru_RU">
+      <Text>Роберт|Роберта|Роберту|Роберта|Робертом|Роберте</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_7" Language="ru_RU">
+      <Text>Генри|Генри|Генри|Генри|Генри|Генри</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_8" Language="ru_RU">
+      <Text>Эдвард|Эдварда|Эдварду|Эдварда|Эдвардом|Эдварде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_JOSEON_MALE_9" Language="ru_RU">
+      <Text>Чарльз|Чарльза|Чарльзу|Чарльза|Чарльзом|Чарльзе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_JOSEON_ADJECTIVE" Language="ru_RU">
+      <Text>Чосонский|Чосонск|чосонск</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_JOSEON_FULLNAME" Language="ru_RU">
+      <Text>Государство Чосон|государства Чосон|государству Чосон|государство Чосон|государством Чосон|государстве Чосон</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_JOSEON_NAME" Language="ru_RU">
+      <Text>Чосон|Чосона|Чосону|Чосон|Чосоном|Чосоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_MODERN_12_MAJOR_JOSEON_NAME" Language="ru_RU">
+      <Text>Чеджу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_MODERN_12_MINOR_JOSEON_NAME" Language="ru_RU">
+      <Text>Чеджуйский|Чеджуйск|чеджуйск</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_CONFUCIAN_ACADEMY_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В отличие от частных совонов, хянгё были государственными конфуцианскими школами, существовавшими в каждой общине Кореи. Их целью было обучение детей янбан (дворянского сословия) для подготовки к экзаменам на государственную службу, однако они не были теми влиятельными центрами теоретической и политической мысли, какими со временем стали совоны. Тем не менее именно они обеспечивали грамотность среди высших слоев корейского общества и способствовали укреплению меритократического строя.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_BUILDING_PRINTING_HOUSE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Корея имеет долгую историю книгопечатания с использованием наборного металлического шрифта. Технология зародилась в Корё, где в 1377 году появился «Чикчи» — сборник записей монахов школы сон (дзен) и самая древняя из сохранившихся печатных книг. Однако уже в Чосоне книгопечатание стало играть ключевую роль в государственном управлении. По мере того как господствующей религией в Корее становилось конфуцианство, типографии превратились в средство распространения конфуцианских и других культурных идей: они позволяли стандартизировать и массово выпускать наставления, которые затем раздавались чиновникам, помогая установить единые нормы управления в Чосоне.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_JOSEON_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Последняя крупная династия Кореи — Чосон (1392–1897 гг. н. э.) — находилась под властью дома Ли (одновременно являясь данником Мин и Цин), правившего полуостровом, на протяжении более пятисот лет. Чосон, описываемый как «королевство-отшельник» из-за своей изолированности и самодостаточности, оставался островком стабильности в эпоху расцвета колониализма, оплотом конфуцианства и трудной целью для потенциальных захватчиков. В мире, который, казалось, рушился вокруг, корейцы эпохи Чосон искали прочную опору — и путь вперед.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_JOSEON_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В последние годы XIV века Китай находился на переломном этапе: правление двора Юань, возглавляемого монголами, рушилось, и новая династия Мин пыталась укрепить свои позиции. В условиях этого хаоса Корё, бывший вассал Юань, заявило свои права на древние земли в Маньчжурии. Однако не все корейцы были готовы в одиночку противостоять набиравшей силу Мин. Генерал Ли Сонге усмотрел в этом возможность для создания нового, более мирного будущего порядка в Восточной Азии. Он ослушался приказа выступить против Мин и вместо этого повернул свои войска назад, захватил столицу Корё и основал новую корейскую династию. Ею стала Чосон, а генерал Ли после восшествия на престол принял имя Тхэджо.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_JOSEON_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>В этот ранний период Чосон был данником Мин, но сохранял значительную независимость. В государстве происходили систематизация и расцвет корейской культуры, особенно при Седжоне Великом (правил в 1418–1450 гг.), который разработал хангыль — систему письменности, используемую корейцами и по сей день, — и стремился сделать неоконфуцианскую этику организующим принципом корейской жизни. Группы влиявших на политику конфуцианских ученых (Сарим) получили право участвовать в придворной жизни благодаря обучению в рамках меритократической системы и заложили основу для гибридной формы правления, сочетавшей монархию с бюрократией, основанной на заслугах.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_JOSEON_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Наибольшие испытания для раннего Чосона пришли извне, и случилось это дважды. В 1592 году Япония предприняла попытку вторжения, стремясь создать плацдарм для дальнейшего наступления на Китай династии Мин, но в итоге была отброшена. Однако Мин все равно пала. В 1636 году недавно основанная династия Цин вторглась в Чосон, и после разрушительной войны Чосон стал ее данником. Правда, несмотря на эту зависимость, Чосон с почтением относился к павшей династии Мин и сохранил многие из ее конфуцианских идеалов. Став более замкнутым, он продолжал процветать. В этот период мира, изоляции и изучения конфуцианства Чосон вступает в современную эпоху.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_JOSEON_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Хотя американский писатель Уильям Эллиот Гриффис назвал Чосон Нового времени «страной-отшельником» или «королевством-отшельником» из-за его политики изоляции, это было не совсем так. Вернее сказать, элиты Чосона стремились самостоятельно определять условия своей открытости внешнему миру. Ученые течения сирхак — новой школы конфуцианской мысли, ориентированной на практические знания, — отстаивали философию «восточного пути и западных инструментов» («тонто соки рон»), предполагавшую перенимать западные технологии при одновременном сохранении корейских религиозных традиций и конфуцианских принципов управления с целью достижения процветания как у западных держав, но без утраты корейской самобытности.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_JOSEON_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>Чосонское общество отличалось строгой иерархией: в нем существовали четыре четко разграниченных сословия, а повседневная жизнь регулировалась конфуцианскими законами. Сословные и гендерные различия были жестко закреплены: наверху находилась знать, ниже — «средние люди», а еще ниже — рабы (до 1800 года). В Чосоне у каждого всегда было свое место. На практике Чосон представлял собой абсолютную монархию, однако чосонская монархия рассматривала себя как часть общества, стремясь выступать уравновешивающей силой и смягчать раскалывавшую страну борьбу между политическими фракциями.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_JOSEON_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>Это внутреннее равновесие и относительная самостоятельность по отношению к Цин обеспечили стране стабильное спокойствие. Армия и флот Чосона почти не участвовали в войнах, а гражданское общество, хотя и подвергалось тщательному контролю, процветало. Однако в конце XIX века начали нарастать новые противоречия. Воспользовавшись ослаблением Цин в результате войны с Японией, Корея провозгласила независимость — и приняла имперский статус. Корейская империя ознаменовала конец Чосона, а также краткий всплеск корейской независимости. Однако Россия и Япония не прекратили борьбу за контроль над Северо-Восточной Азией, и обе державы стремились подчинить Корею себе. На фоне усиления японского империализма в конце периода Мэйдзи Корея была аннексирована Японской империей в 1910 году и оставалась под японским контролем до конца Второй мировой войны.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_JOSEON_GYEONGGUK_DAEJEON_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>«Кёнгук тэджон» — большой свод законов, составленный в Корё, но послуживший основой для политических норм Чосона. Завершенный в 1485 году, он содержал 319 положений. Документ определил структуру ведомств Чосона, разделив управление гражданскими чиновниками, налогами, религиозными обрядами, военным делом, правосудием и общественными работами, и оставался основополагающим текстом для права и общества Чосона.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_JOSEON_IHAK_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Неоконфуцианство, известное в Корее как соннихак, лежало в основе общественного устройства государства Чосон. Опираясь на неоконфуцианское учение школы Чэн Чжу, оно делало акцент на чистоте нравственных принципов (ли), которые неизбежно подвергались искажению под воздействием материальных сил и реальности. Таким образом, роль конфуцианского ученого заключалась в проведении философских и научных исследований и анализа с целью выявления, очищения и последующего претворения принципов ли в жизнь — хотя бы в той мере, в какой это было возможно.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_JOSEON_SAMGANG_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Чосонская культура основывалась на самган — трех основополагающих принципах: верности монарху, послушании родителям и разделении ролей между мужчинами и женщинами. Самган способствовали формированию стабильного, но иерархического общества, в котором место и обязанности каждого человека всегда были четко определены. Корейское общество также делилось на различные сословия: янбан (знать), санмин (обычные простолюдины) и чхонмин (низшие касты, к которым относились, например, мясники, шаманы и рабы).</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_MO_JOSEON_SEONBI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Сонби — сословие и категория конфуцианских ученых в Корё и Чосоне, которые отказывались от соблазнов власти и богатства ради того, чтобы просвещать общество и содействовать его развитию. Они могли служить важным сдерживающим фактором для королевской власти, особенно с учетом того, что сонби имели право обращаться к правителю с прошениями, могли собирать вооруженные отряды, а также практиковали стрельбу из лука (которая в Чосоне считалась философским искусством), и многие из них пострадали из-за того, что, по мнению властей, превысили свои полномочия. Тем не менее роль независимого ученого была важнейшей составляющей жизни в Чосоне и одним из способов сохранения стабильности в обществе, поскольку она обеспечивала противовес правителям, стремившимся укрепить власть ради собственной выгоды.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_QUARTER_SEOWON_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Конфуцианство определило облик культуры Чосона, сочетая приверженность учебе и познанию со стремлением к нравственному совершенствованию и ориентацией на поддержание общественного порядка. Для интеллектуалов из числа знати были созданы совоны — учреждения, где ученые могли развивать конфуцианские идеи и формировать просвещенный идеал нравственного управления. Совоны даже обладали правом обращаться с прошениями к правителю, если считали, что какая-то проблема требует вмешательства. Уделяя особое внимание местному и общегосударственному образованию, эти ученые создавали широкие круги учеников и единомышленников, со временем ставшие мощной силой. Однако политика — дело непростое, и совоны оказались расколоты из-за ожесточенного спора по вопросу о том, что важнее: традиции или реформы, возвеличивание монарха или гражданская добродетель.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_BYEONGSA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Монархия Чосона стремилась поддерживать стабильность, уравновешивая конкурирующие интересы знатных родов и конфуцианских групп, а также противодействуя угрозам чужеземных вторжений и народных восстаний. Особенно заметно это проявилось при короле Чонджо (правил в 1776–1800 гг.), который провел ряд реформ, направленных на укрепление культурной, военной и политической безопасности государства. Частью этих преобразований стало создание королевской элитной гвардии — чангёнёна.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_BYEONGSA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Элитные войска, традиционно набиравшиеся из рядов знати, создавали проблему: в какой степени они служили монарху, а в какой — своему господину? В отличие от них, чангёнён состоял из способных простолюдинов, прошедших интенсивную подготовку в обращении с огнестрельным оружием, боевых искусствах и дисциплине; так был создан корпус, преданный прежде всего Чосону, а не отдельному клану. Судя по результатам, он оказался успешным: с момента его создания и до падения Чосона 200 лет спустя в государстве сохранялся мир.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TURTLE_SHIP_2_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Кобуксон («корабль-черепаха») представлял собой бронированный военный корабль, использовавшийся на протяжении всего существования Чосона. В XIX веке они были почти полностью закрыты сверху, чтобы не допустить абордажа, и оснащены шипами и острыми выступами, возможно, изготовленными из железа, хотя вес металла мог оказаться чрезмерным. Одни из этих кораблей были вооружены пушками, другие — огненными стрелами, а на третьих устанавливалась устрашающая драконья голова, чтобы в качестве оружия использовать не только огонь, но и страх.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TURTLE_SHIP_2_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Адмирал Ли Сунсин задействовал корабли-черепахи при обороне Чосона во время Имджинской войны, и именно в его эпоху они достигли пика своего развития. Хотя они и продолжали служить в корейском флоте вплоть до XIX века, после чего военно-морские силы Чосона пришли в упадок и практически перестали существовать, а более поздние механизированные суда оказались эффективнее.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TURTLE_SHIP_3_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Кобуксон («корабль-черепаха») представлял собой бронированный военный корабль, использовавшийся на протяжении всего существования Чосона. В XIX веке они были почти полностью закрыты сверху, чтобы не допустить абордажа, и оснащены шипами и острыми выступами, возможно, изготовленными из железа, хотя вес металла мог оказаться чрезмерным. Одни из этих кораблей были вооружены пушками, другие — огненными стрелами, а на третьих устанавливалась устрашающая драконья голова, чтобы в качестве оружия использовать не только огонь, но и страх.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TURTLE_SHIP_3_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Адмирал Ли Сунсин задействовал корабли-черепахи при обороне Чосона во время Имджинской войны, и именно в его эпоху они достигли пика своего развития. Хотя они и продолжали служить в корейском флоте вплоть до XIX века, после чего военно-морские силы Чосона пришли в упадок и практически перестали существовать, а более поздние механизированные суда оказались эффективнее.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TURTLE_SHIP_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Кобуксон («корабль-черепаха») представлял собой бронированный военный корабль, использовавшийся на протяжении всего существования Чосона. В XIX веке они были почти полностью закрыты сверху, чтобы не допустить абордажа, и оснащены шипами и острыми выступами, возможно, изготовленными из железа, хотя вес металла мог оказаться чрезмерным. Одни из этих кораблей были вооружены пушками, другие — огненными стрелами, а на третьих устанавливалась устрашающая драконья голова, чтобы в качестве оружия использовать не только огонь, но и страх.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TURTLE_SHIP_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Адмирал Ли Сунсин задействовал корабли-черепахи при обороне Чосона во время Имджинской войны, и именно в его эпоху они достигли пика своего развития. Хотя они и продолжали служить в корейском флоте вплоть до XIX века, после чего военно-морские силы Чосона пришли в упадок и практически перестали существовать, а более поздние механизированные суда оказались эффективнее.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HWASEONG_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Король Чонджо (правил в 1776–1800 гг.) был одним из наиболее выдающихся монархов Чосона, который провел реформы в обществе и модернизировал армию. Одним из ключевых элементов этой модернизации стало строительство крепости Хвасон — огромного бастиона, возведенного в 1794–1796 гг. в память о жестоко убитом отце Чонджо. Это впечатляющее сооружение с несколькими стенами и арбалетными укреплениями, потайными воротами и сторожевыми башнями было практически неприступным. В эпоху Чосон никто не осмеливался захватить его, что свидетельствовало как об относительном мире в стране, так и о прочности ее обороны. При этом крепость оставалась не только центром военной организации, но и местом, куда Чонджо приезжал, чтобы посетить гробницу своего отца.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HWASEONG_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Однако Хвасон все же оказался вовлечен в боевые действия в середине XX века, во время Корейской войны, когда в тени арбалетных укреплений горели танки. Сегодня крепость остается важным памятником эпохи Чосон.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_CONFUCIAN_ACADEMY_NAME" Language="ru_RU">
+      <Text>Конфуцианская академия|Конфуцианской академии|Конфуцианской академии|Конфуцианскую академию|Конфуцианской академией|Конфуцианской академии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_PRINTING_HOUSE_NAME" Language="ru_RU">
+      <Text>Типография|типографии|типографии|типографию|типографией|типографии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_SEOWON_NAME" Language="ru_RU">
+      <Text>Совон|совона|совону|совон|совоном|совоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HWASEONG_NAME" Language="ru_RU">
+      <Text>Хвасон|Хвасона|Хвасону|Хвасон|Хвасоном|Хвасоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_GYEONGGUK_DAEJEON_NAME" Language="ru_RU">
+      <Text>Кёнгук тэджон</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_IHAK_NAME" Language="ru_RU">
+      <Text>Соннихак</Text>
+      <Gender>neutrum</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SAMGANG_NAME" Language="ru_RU">
+      <Text>Самган|самган|самган|самган|самган|самган</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SEONBI_NAME" Language="ru_RU">
+      <Text>Сонби|сонби|сонби|сонби|сонби|сонби</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11196A_COMPLETION" Language="ru_RU">
+      <Text>Сын опального дворянина прибывает в Хвасон, надеясь с помощью этого величественного места восстановить доброе имя своей семьи. Среди его свиты, насчитывающей 1800 слуг, помощников и телохранителей, есть художники, которым поручено запечатлеть великолепие этого визита, но изобразить каждое пышное событие просто невозможно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11196A_STORYTITLE" Language="ru_RU">
+      <Text>Банчадо</Text>
+    </Replace>
+    <Replace Tag="LOC_11196B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11196B_NAME" Language="ru_RU">
+      <Text>Изобразить его щедрость через пир в честь дня рождения его матери.</Text>
+    </Replace>
+    <Replace Tag="LOC_11196C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11196C_NAME" Language="ru_RU">
+      <Text>Передать его строгие требования через особые экзамены на госслужбу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11196D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от юнитов чангёнёна.</Text>
+    </Replace>
+    <Replace Tag="LOC_11196D_NAME" Language="ru_RU">
+      <Text>Доказать преданность его людей с помощью военных учений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11197A_COMPLETION" Language="ru_RU">
+      <Text>Одна из фракций Сарим вызвала волнения в столице, ставя под сомнение власть правящей элиты и призывая услышать голоса простых людей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11197A_STORYTITLE" Language="ru_RU">
+      <Text>Интеллектуалы</Text>
+    </Replace>
+    <Replace Tag="LOC_11197B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11197B_NAME" Language="ru_RU">
+      <Text>Выслушать, что они хотят сказать.</Text>
+    </Replace>
+    <Replace Tag="LOC_11197C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11197C_NAME" Language="ru_RU">
+      <Text>Устроить чистку!</Text>
+    </Replace>
+    <Replace Tag="LOC_11197D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11197D_NAME" Language="ru_RU">
+      <Text>Обратите свои сердца к учению, а не к пустым ссорам.</Text>
+    </Replace>
+    <Replace Tag="LOC_11198A_COMPLETION" Language="ru_RU">
+      <Text>После изгнания фракции интеллектуалов из {1_Capital[2]} в столице вновь устанавливается порядок. Однако подвергшиеся чистке Cарим основали в сельской местности совон, где их идеи вновь начинают распространяться.</Text>
+    </Replace>
+    <Replace Tag="LOC_11198A_STORYTITLE" Language="ru_RU">
+      <Text>Чистка</Text>
+    </Replace>
+    <Replace Tag="LOC_11198B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} за уникальные кварталы с совоном.</Text>
+    </Replace>
+    <Replace Tag="LOC_11198B_NAME" Language="ru_RU">
+      <Text>Общественность нужно выслушать.</Text>
+    </Replace>
+    <Replace Tag="LOC_11198C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11198C_NAME" Language="ru_RU">
+      <Text>Не нужно обращать внимания на Сарим — они больше не представляют угрозы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11199A_COMPLETION" Language="ru_RU">
+      <Text>Поклявшись защищать сердце державы, все воины чангёнёна изучают двадцать четыре боевых искусства, изложенных в официальных военных руководствах. Каждый должен быть готов к любому развитию событий, однако некоторые приемы пользуются среди стражников особой популярностью.</Text>
+    </Replace>
+    <Replace Tag="LOC_11199A_STORYTITLE" Language="ru_RU">
+      <Text>Двадцать четыре боевых искусства</Text>
+    </Replace>
+    <Replace Tag="LOC_11199B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для пехотинцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_11199B_NAME" Language="ru_RU">
+      <Text>Контроль — это всё.</Text>
+    </Replace>
+    <Replace Tag="LOC_11199C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для кавалерийских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11199C_NAME" Language="ru_RU">
+      <Text>Сила — это всё.</Text>
+    </Replace>
+    <Replace Tag="LOC_11199D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11199D_NAME" Language="ru_RU">
+      <Text>Почему не двадцать пять?</Text>
+    </Replace>
+    <Replace Tag="LOC_11200A_COMPLETION" Language="ru_RU">
+      <Text>Новый корабль, с головой дракона, из которой валит огонь, и корпусом, усеянным шипами, забирает свою первую жертву, подтверждая достоинства своей смелой конструкции. Теперь по морям рыщет еще одно чудовище.</Text>
+    </Replace>
+    <Replace Tag="LOC_11200A_STORYTITLE" Language="ru_RU">
+      <Text>Огонь и дым</Text>
+    </Replace>
+    <Replace Tag="LOC_11200B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward} за корабли-черепахи, но все новые корабли-черепахи в начале имеют 50 ед. урона.</Text>
+    </Replace>
+    <Replace Tag="LOC_11200B_NAME" Language="ru_RU">
+      <Text>Стройте больше, не жалея средств.</Text>
+    </Replace>
+    <Replace Tag="LOC_11200C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} за корабли-черепахи, но содержание кораблей-черепах стоит на 50% выше.</Text>
+    </Replace>
+    <Replace Tag="LOC_11200C_NAME" Language="ru_RU">
+      <Text>Пусть самые отважные из наших команд плавают на кобуксонах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11200D_DESCRIPTION" Language="ru_RU">
+      <Text>Командир флота с 2 повышениями и 4 кораблями-черепахами.</Text>
+    </Replace>
+    <Replace Tag="LOC_11200D_NAME" Language="ru_RU">
+      <Text>Под командованием Ли Сунсина флот не будет иметь себе равных.</Text>
+    </Replace>
+    <Replace Tag="LOC_11201A_COMPLETION" Language="ru_RU">
+      <Text>При первой встрече трудно сказать, кто потрясен больше: чужеземная делегация, обнаружившая, что у принимающих ее хозяев на самом деле нет ушей на локтях, или корейские чиновники, узнавшие, что именно так их представляют за рубежом.</Text>
+    </Replace>
+    <Replace Tag="LOC_11201A_STORYTITLE" Language="ru_RU">
+      <Text>Королевство-отшельник</Text>
+    </Replace>
+    <Replace Tag="LOC_11201B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11201B_NAME" Language="ru_RU">
+      <Text>Мир должен узнать настоящий Чосон.</Text>
+    </Replace>
+    <Replace Tag="LOC_11201C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} за корабли-черепахи.</Text>
+    </Replace>
+    <Replace Tag="LOC_11201C_NAME" Language="ru_RU">
+      <Text>Пусть другие думают, что хотят.</Text>
+    </Replace>
+    <Replace Tag="LOC_11202A_COMPLETION" Language="ru_RU">
+      <Text>«Иллюстрации практики исполнения Трех заповедей» — новый источник нравственных наставлений как для грамотных, так и для неграмотных корейцев. Если человек верен своим узам, его ожидают мир и гармония под небесами.</Text>
+    </Replace>
+    <Replace Tag="LOC_11202A_STORYTITLE" Language="ru_RU">
+      <Text>Самган хэнсильдо</Text>
+    </Replace>
+    <Replace Tag="LOC_11202B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11202B_NAME" Language="ru_RU">
+      <Text>Сделать его обязательным для чтения при сдаче госэкзаменов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11202C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11202C_NAME" Language="ru_RU">
+      <Text>Обеспечить его распространение в провинциях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11203A_COMPLETION" Language="ru_RU">
+      <Text>Из тридцати трех учеников, которым раз в три года разрешается сдавать кваго, тридцать два уже отобраны для поступления на госслужбу. На последнее место претендуют лишь двое: младший отпрыск старинного рода саджоков и янъин из далекого земледельческого городка.</Text>
+    </Replace>
+    <Replace Tag="LOC_11203A_STORYTITLE" Language="ru_RU">
+      <Text>Кваго</Text>
+    </Replace>
+    <Replace Tag="LOC_11203B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11203B_NAME" Language="ru_RU">
+      <Text>Пусть сайок займет свое законное место.</Text>
+    </Replace>
+    <Replace Tag="LOC_11203C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11203C_NAME" Language="ru_RU">
+      <Text>Дать янъину возможность проявить себя.</Text>
+    </Replace>
+    <Replace Tag="LOC_11204A_COMPLETION" Language="ru_RU">
+      <Text>Многие местные рынки вышли из-под контроля государства. Эти чанси слишком прибыльны, чтобы оставлять их без внимания, но вряд ли они добровольно покорятся правительству.</Text>
+    </Replace>
+    <Replace Tag="LOC_11204A_STORYTITLE" Language="ru_RU">
+      <Text>Частное предприятие</Text>
+    </Replace>
+    <Replace Tag="LOC_11204B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11204B_NAME" Language="ru_RU">
+      <Text>Не вмешиваться — они сами знают, что делают.</Text>
+    </Replace>
+    <Replace Tag="LOC_11204C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11204C_NAME" Language="ru_RU">
+      <Text>Нельзя оставлять их без контроля.</Text>
+    </Replace>
+    <Replace Tag="LOC_11205A_COMPLETION" Language="ru_RU">
+      <Text>Уровень грамотности в корейском государстве стремительно растет. Но чтобы сделать знания доступными каждому, типографиям нужны тысячи и тысячи литер для наборной печати. Тысячи крошечных металлических букв.</Text>
+    </Replace>
+    <Replace Tag="LOC_11205A_STORYTITLE" Language="ru_RU">
+      <Text>Впечатляющая коллекция</Text>
+    </Replace>
+    <Replace Tag="LOC_11205B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11205B_NAME" Language="ru_RU">
+      <Text>Наладить организованное хранение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11205C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11205C_NAME" Language="ru_RU">
+      <Text>Этим ресурсам наверняка найдется лучшее применение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11282A_COMPLETION" Language="ru_RU">
+      <Text>Эмиссар предстает перед двором Чосона. На его лице играет улыбка, едва шевелящая тщательно навощенные усы. Говорит он по-корейски вполне понятно, хотя и без особой учтивости. По его знаку носильщики открывают ящики с дарами. «Взгляните! И это лишь малая часть чудес, которые ждут вас, если вы откроете нам свои земли».</Text>
+    </Replace>
+    <Replace Tag="LOC_11282A_STORYTITLE" Language="ru_RU">
+      <Text>Чаджу</Text>
+    </Replace>
+    <Replace Tag="LOC_11282B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11282B_NAME" Language="ru_RU">
+      <Text>Ответить: «У нас уже есть все, что нам нужно».</Text>
+    </Replace>
+    <Replace Tag="LOC_11282C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11282C_NAME" Language="ru_RU">
+      <Text>Осмотреть дары.</Text>
+    </Replace>
+    <Replace Tag="LOC_11283A_COMPLETION" Language="ru_RU">
+      <Text>Управляющий {1_Capital[2]} представляет новый план застройки. Рыночные площади, широкие улицы, ворота и стены тщательно выведены на свитке искусной кистью. Вперед выходит придворный геомант и одним движением кисти наносит другие линии — пути ветра и воды, потоки ки, текущие с гор и вдоль рек.</Text>
+    </Replace>
+    <Replace Tag="LOC_11283A_STORYTITLE" Language="ru_RU">
+      <Text>Искусство геомантии</Text>
+    </Replace>
+    <Replace Tag="LOC_11283B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11283B_NAME" Language="ru_RU">
+      <Text>Учесть рекомендации геоманта.</Text>
+    </Replace>
+    <Replace Tag="LOC_11283C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11283C_NAME" Language="ru_RU">
+      <Text>Градостроительство — дело земное.</Text>
+    </Replace>
+    <Replace Tag="LOC_12019A_COMPLETION" Language="ru_RU">
+      <Text>Покинув тень старого гинкго, доктор направляется в совон. Его влечет это место, где стремление к знаниям переплетается с духовными исканиями. Но что посетить прежде всего?</Text>
+    </Replace>
+    <Replace Tag="LOC_12019A_STORYTITLE" Language="ru_RU">
+      <Text>Доктор Рисаль в совоне</Text>
+    </Replace>
+    <Replace Tag="LOC_12019B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12019B_NAME" Language="ru_RU">
+      <Text>Побеседовать с учеными в пагоде.</Text>
+    </Replace>
+    <Replace Tag="LOC_12019C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_12019C_NAME" Language="ru_RU">
+      <Text>Почтить память усопших в святилище.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_CONFUCIAN_ACADEMY_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное культурное здание[/TIP] Чосона. +9 к [icon:YIELD_CULTURE] культуре. Бонус за соседство +1 к [icon:YIELD_HAPPINESS] довольству от [icon:CITY_UNIMPROVED] гор и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP]. Может быть куплено в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP], но не может быть построено в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_CONFUCIAN_ACADEMY_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Чосона. Может быть куплено в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP], но не может быть построено в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_PRINTING_HOUSE_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное научное здание[/TIP] Чосона. +9 к [icon:YIELD_SCIENCE] науке. Бонус за соседство +1 к [icon:YIELD_PRODUCTION] производству от [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTERS_TOOLTIP]кварталов[/TIP] и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP]. Может быть куплено в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP], но не может быть построено в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_PRINTING_HOUSE_TOOLTIP" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Уникальное здание[/TIP] Чосона. Может быть куплено в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP], но не может быть построено в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_GYEONGGUK_DAEJEON_AUTHOR" Language="ru_RU">
+      <Text>Чон Яг Ён</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_GYEONGGUK_DAEJEON_QUOTE" Language="ru_RU">
+      <Text>«У скупого отца всегда расточительный сын, а у умной жены — глупый муж. Таков уж порядок вещей, и поэтому я смеюсь про себя. Но никто об этом не знает».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_IHAK_AUTHOR" Language="ru_RU">
+      <Text>Конфуций</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_IHAK_QUOTE" Language="ru_RU">
+      <Text>«Учиться и не размышлять — напрасно терять время, размышлять и не учиться — губительно».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SAMGANG_AUTHOR" Language="ru_RU">
+      <Text>Самган хэнсильдо</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SAMGANG_QUOTE" Language="ru_RU">
+      <Text>«Правитель смотрит на своих подданных как на руки и ноги. Подданные же видят в нем свою голову».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SEONBI_AUTHOR" Language="ru_RU">
+      <Text>Тонмон сонсып</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_SEONBI_QUOTE" Language="ru_RU">
+      <Text>«Небо сотворило десять тысяч вещей, и самое высшее его творение — человек».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_JOSEON_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [/B] [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].
+
+			[B]Другие [/B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]города[/TIP] получают +1 к [icon:SPECIALIST]лимиту специалистов, если в них есть [icon:CITY_UNIQUE_QUARTER] совон, а если в них нет совона, они получают [B]-1 [/B][icon:SPECIALIST] к [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP]. [BLIST][LI][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Городки[/TIP] могут приобрести [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] культуры и науки [TIP:LOC_PEDIA_CONCEPTS_BUILDING_TIER_TOOLTIP]1-го уровня[/TIP] с любой [icon:TOWN_FOCUS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]специализацией городка[/TIP].
+
+			[LI][B]Исходный лимит городов: 2[/B]. [B]+30%[icon:YIELD_PRODUCTION] производства [/B]при строительстве [B]Хвасона[/B].[/BLIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_JOSEON" Language="ru_RU">
+      <Text>Империи рождаются и исчезают, а Чосон живет. Корабли-черепахи охраняют спокойствие страны, а правители поддерживают равновесие между королевской властью и меритократией. Пока весь мир рушится, здесь царит гармония. Не сдавайте позиций, будьте тверды, и пусть Чосон процветает.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_JOSEON" Language="ru_RU">
+      <Text>У Чосона есть уникальный параметр — лимит городов. Он буквально определяет максимальное число поселений, которые можно превратить в города, поэтому тщательно планируйте развитие своей державы!</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_JOSEON_COMPLETE_HWASEONG_DESC" Language="ru_RU">
+      <Text>Играя за Чосон, завершите Хвасон.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_JOSEON_COMPLETE_HWASEONG_NAME" Language="ru_RU">
+      <Text>Хвасон</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_JOSEON_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 малых культурных или экспансионистских триумфа за одну эпоху зенита, играя за Чосон.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_JOSEON_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 малых триумфа Чосона</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_JOSEON_DESCRIPTION" Language="ru_RU">
+      <Text>+30% [icon:YIELD_PRODUCTION] производства за [icon:WONDER] чудо света, связанное с Чосоном.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_PROGRESSION_TREE_JOSEON_CITY_LIMIT_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [TIP:LOC_PEDIA_CONCEPTS_PAGE_CITY_CAP_1_CHAPTER_CONTENT_PARA_1]лимиту городов[/TIP].[/B]</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_AQ_JOSEON_ORIGINS_NAME" Language="ru_RU">
+      <Text>Происхождение Чосона</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_EX_JOSEON_RENAISSANCE_NAME" Language="ru_RU">
+      <Text>Возрождение Чосона</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_SEOWON_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Уникальный квартал[/TIP] Чосона. Создается путем строительства Конфуцианской академии и типографии в одном и том же [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районе[/TIP]. Это [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] получает +10% от своего [icon:YIELD_PRODUCTION] производства в виде [icon:YIELD_CULTURE] культуры. При строительстве в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городке[/TIP] [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столица[/TIP] получает +1 к [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населению[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_QUARTER_SEOWON_TOOLTIP" Language="ru_RU">
+      <Text>Это [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] получает +10% от своего [icon:YIELD_PRODUCTION] производства в виде [icon:YIELD_CULTURE] культуры. При строительстве в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городке[/TIP] [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столица[/TIP] получает +1 к [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населению[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_HWASEONG" Language="ru_RU">
+      <Text>Ли Сунсин</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_HWASEONG" Language="ru_RU">
+      <Text>Будь как гора.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GWAGEO_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 [icon:YIELD_CULTURE][/B] от [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]специалистов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GWAGEO_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 [icon:YIELD_CULTURE][/B] от [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]специалистов[/TIP]. Но [B]-0,5 [icon:YIELD_HAPPINESS][/B] от [icon:SPECIALIST] специалистов.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JOSEON_SYNCRETISM_ANTIQUITY_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+0,5 к [icon:YIELD_HAPPINESS][/B] за каждую единицу [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населения[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JOSEON_SYNCRETISM_EXPLORATION_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_HAPPINESS][/B] за каждую единицу [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населения[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SILHAK_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 [icon:YIELD_SCIENCE][/B] от [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]специалистов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBAN_BUREAUCRACY_DESCRIPTION" Language="ru_RU">
+      <Text>[icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Города[/TIP] получают [B]+2 к [icon:YIELD_FOOD][/B] и [icon:YIELD_PRODUCTION] за [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районы[/TIP], где есть хотя бы [B]3[/B] [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]специалиста[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBAN_BUREAUCRACY_I_DESCRIPTION" Language="ru_RU">
+      <Text>[icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]Города[/TIP] получают [B]+1 к [icon:YIELD_FOOD][/B] и [icon:YIELD_PRODUCTION] за [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районы[/TIP], где есть хотя бы [B]2[/B] [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]специалиста[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBEOBMIUI_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+0,5 к [icon:YIELD_CULTURE][/B] за каждую единицу [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населения[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] и [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP], где есть Совон. [B]-10% [icon:YIELD_CULTURE][/B] в других [icon:YIELD_CITIES] городах. [B]+15% к [icon:YIELD_FOOD][/B] в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP] с любой специализацией.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBEOBMIUI_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+0,5 к [icon:YIELD_CULTURE][/B] за каждую единицу [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населения[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP]. [B]+15% к [icon:YIELD_FOOD][/B] в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP] с любой специализацией.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_JOSEON_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+1 [icon:SPECIALIST] к [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP][/B] в [B][icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP][/B].
+
+			[LI][B]-1 к [icon:SPECIALIST]лимиту специалистов[/B] в других [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP][/B].
+
+			[LI][B]Исходный [TIP:LOC_PEDIA_CONCEPTS_PAGE_CITY_CAP_1_CHAPTER_CONTENT_PARA_1]лимит городов[/TIP]: 1[/B].
+
+			[LI][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Городки[/TIP] могут приобрести [/B][TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] [B][icon:YIELD_CULTURE] культуры и [icon:YIELD_SCIENCE] науки [TIP:LOC_PEDIA_CONCEPTS_BUILDING_TIER_TOOLTIP]1-го уровня[/TIP] с любой [icon:TOWN_FOCUS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]специализацией городка[/TIP].[/LIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_JOSEON_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+2 [icon:SPECIALIST] к [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP][/B] в [B][icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP][/B].
+
+			[LI][B]-1 к [icon:SPECIALIST]лимиту специалистов[/B] в других [B][icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP][/B].
+
+			[LI][B]Исходный [TIP:LOC_PEDIA_CONCEPTS_PAGE_CITY_CAP_1_CHAPTER_CONTENT_PARA_1]лимит городов[/TIP]: 2[/B].
+
+			[LI][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Городки[/TIP] могут приобрести [/B][TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] [B][icon:YIELD_CULTURE] культуры и [icon:YIELD_SCIENCE] науки [TIP:LOC_PEDIA_CONCEPTS_BUILDING_TIER_TOOLTIP]1-го уровня[/TIP] с любой [icon:TOWN_FOCUS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]специализацией городка[/TIP].[/LIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_JOSEON_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI][B]+2 [icon:SPECIALIST] к [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP][/B] в [B][icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP][/B].
+
+			[LI][B][icon:YIELD_CITIES] Другие [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]города[/TIP][/B], кроме [B][icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столицы[/TIP][/B], получают [B]+1 [icon:SPECIALIST] к [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP][/B], если в них есть [icon:CITY_UNIQUE_QUARTER] [B]совон[/B], а если в них нет [B]совона[/B], они получают [B]-1 [icon:SPECIALIST] к [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP][/B].
+
+			[LI][B]Исходный [TIP:LOC_PEDIA_CONCEPTS_PAGE_CITY_CAP_1_CHAPTER_CONTENT_PARA_1]лимит городов[/TIP]: 2[/B].
+
+			[LI][icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Городки[/TIP] могут приобрести [/B][TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] [B][icon:YIELD_CULTURE] культуры и [icon:YIELD_SCIENCE] науки [TIP:LOC_PEDIA_CONCEPTS_BUILDING_TIER_TOOLTIP]1-го уровня[/TIP] с любой [icon:TOWN_FOCUS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]специализацией городка[/TIP].
+
+			[LI][B]+30%[icon:YIELD_PRODUCTION] производства [/B]при строительстве [B]Хвасона[/B].[/LIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_JOSEON_ABILITY_NAME" Language="ru_RU">
+      <Text>Манчи</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_MO_JOSEON_NAME" Language="ru_RU">
+      <Text>Социальные институты Чосона</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_BYEONGSA_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командир армии[/TIP] Чосона. [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]Сухопутные юниты[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP] получают [B]+5 [icon:NAR_REW_COMBAT] к [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP][/B] в [icon:COMMANDER_RADIUS] [TIP:LOC_PEDIA_CONCEPTS_COMMAND_RADIUS_TOOLTIP]зоне командования[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TURTLE_SHIP_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный тяжелый морской юнит Чосона 2-го уровня. -3 от дальнобойности и [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силы обстрела[/TIP] по сравнению с другими [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]тяжелыми морскими юнитами[/TIP] 2-го уровня. Получает [B]+10 к [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силе обстрела[/TIP][/B] и +7 к дальнобойной мощи, когда корабль-черепаха находится на побережье.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TURTLE_SHIP_3_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный тяжелый морской юнит Чосона 3-го уровня. -3 от дальнобойности и [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силы обстрела[/TIP] по сравнению с другими [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]тяжелыми морскими юнитами[/TIP] 3-го уровня. Получает [B]+10 к [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силе обстрела[/TIP][/B] и +7 к дальнобойной мощи, когда корабль-черепаха находится на побережье.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TURTLE_SHIP_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный тяжелый морской юнит Чосона. -3 от дальнобойности и [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силы обстрела[/TIP] по сравнению с другими тяжелыми [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морскими юнитами[/TIP]. Получает [B]+10 к [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силе обстрела[/TIP][/B] и +7 к дальнобойной мощи, когда корабль-черепаха находится на побережье.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TURTLE_SHIP_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный тяжелый морской юнит Чосона. -3 от дальнобойности и [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силы обстрела[/TIP] по сравнению с другими [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]тяжелыми морскими юнитами[/TIP] 1-го уровня. Получает [B]+10 к [icon:Action_Bombard] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]силе обстрела[/TIP][/B] и +7 к дальнобойной мощи, когда корабль-черепаха находится на побережье.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_LOTS_OF_SPECIALISTS_DESCRIPTION" Language="ru_RU">
+      <Text>Владейте 16 [B]специалистами[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_LOTS_OF_SPECIALISTS_JOSEON_NARRATIVE" Language="ru_RU">
+      <Text>Города стали велики и многолюдны. На их улицах соседствуют сотни ремесел, а вместе с ними возникают бесчисленные споры и распри. Среди этой суеты ученые призывают к порядку — к обществу, в котором каждый служит общему благу и занимает подобающее ему место. </Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_LOTS_OF_SPECIALISTS_JOSEON_TOOLTIP" Language="ru_RU">
+      <Text>[B]Специалисты[/B] были важной частью идентичности [B]Чосона[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_CONFUCIUS_JOSEON_TOOLTIP" Language="ru_RU">
+      <Text>Династия [B]Чосон[/B] черпала вдохновение у [B]Конфуция[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_JOSEON_DESCRIPTION" Language="ru_RU">
+      <Text>Игра за [B]Чосон[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_JOSEON_JOSEON_TOOLTIP" Language="ru_RU">
+      <Text>[B]Чосон[/B] способен выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_PACHACUTI_JOSEON_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Чосона[/B] стратегически сочетаются с игрой за [B]Пачакутека[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_YI_SUN_SIN_JOSEON_TOOLTIP" Language="ru_RU">
+      <Text>[B]Ли Сунсин[/B] привел корабли-черепах [B]Чосона[/B] к победе.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HWASEONG_DESCRIPTION" Language="ru_RU">
+      <Text>+4[icon:YIELD_CULTURE]. +1 ячейка [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]общественного курса[/TIP] и [icon:NAR_REW_TRADITION_SLOT] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]традиции[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Размещается на [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]ровном ландшафте[/TIP] по соседству с [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]пересеченной местностью[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HWASEONG_TOOLTIP" Language="ru_RU">
+      <Text>+1 ячейка [icon:SOCIAL_POLICY] [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]общественного курса[/TIP] и [icon:NAR_REW_TRADITION_SLOT] [TIP:LOC_PEDIA_CONCEPTS_TRADITION_TOOLTIP]традиции[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Не устаревает[/TIP]. Размещается на [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]ровном ландшафте[/TIP] по соседству с [icon:CITY_UNIMPROVED] [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]пересеченной местностью[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ABILITY_BYEONGSA_PREVIEW" Language="ru_RU">
+      <Text>+{Amount} к чангёнёнам</Text>
+    </Replace>
+    <Replace Tag="LOC_TURTLE_SHIP_COMBAT_STRENGTH_PREVIEW" Language="ru_RU">
+      <Text>+{1_Amount} к побережью</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GWAGEO_I_NAME" Language="ru_RU">
+      <Text>Кваго I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_GWAGEO_II_NAME" Language="ru_RU">
+      <Text>Кваго II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JOSEON_SYNCRETISM_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Королевство-отшельник I|Королевства-отшельника I|Королевству-отшельнику I|Королевство-отшельник I|Королевством-отшельником I|Королевстве-отшельнике I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JOSEON_SYNCRETISM_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Королевство-отшельник II|Королевства-отшельника II|Королевству-отшельнику II|Королевство-отшельник II|Королевством-отшельником II|Королевстве-отшельнике II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_SILHAK_NAME" Language="ru_RU">
+      <Text>Сирхак|сирхак|сирхак|сирхак|сирхак|сирхак</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBAN_BUREAUCRACY_I_NAME" Language="ru_RU">
+      <Text>Бюрократия янбан I|Бюрократии янбан I|Бюрократии янбан I|Бюрократию янбан I|Бюрократией янбан I|Бюрократии янбан I</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBAN_BUREAUCRACY_II_NAME" Language="ru_RU">
+      <Text>Бюрократия янбан II|Бюрократии янбан II|Бюрократии янбан II|Бюрократию янбан II|Бюрократией янбан II|Бюрократии янбан II</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBEOBMIUI_I_NAME" Language="ru_RU">
+      <Text>Янбопмии I</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_YANGBEOBMIUI_II_NAME" Language="ru_RU">
+      <Text>Янбопмии II</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_BYEONGSA_NAME" Language="ru_RU">
+      <Text>Чангёнён|чангёнёна|чангёнёну|чангёнёна|чангёнёном|чангёнёне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TURTLE_SHIP_NAME" Language="ru_RU">
+      <Text>Корабль-черепаха|корабля-черепахи|кораблю-черепахе|корабль-черепаху|кораблем-черепахой|корабле-черепахе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

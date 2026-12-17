@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30042A_STORYTITLE">
+            <Text>A Relic’s Answer</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30042A_COMPLETION">
+            <Text>The Qajar commander kneels before his father’s enshrined skull, silently asking for guidance. At home, the Zand tribe and other claimants to Iran’s throne plot their uprisings, and the great powers of the world constantly conspire for Iran’s riches. How can he, whose line stems not from the great Persian shahs but from the tribal people on civilization’s edge, secure Qajar’s hold on Iran?</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30042B_NAME">
+            <Text>The skull is silent, but its eye sockets convey a message: to give ground is death.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30042B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30042C_NAME">
+            <Text>The skull waits silently. So shall the Qajar be patient.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30042C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30085A_STORYTITLE">
+            <Text>The Long Trail</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30085A_COMPLETION">
+            <Text>The Qajar prince spends his days on horseback, disappearing at times for weeks. He returns, at times speaking strange tongues and with stories of far-off lands. These have become popular at court, but a day may well come that he does not return at all.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30085B_NAME">
+            <Text>Qajar is lucky to have such a noble emissary at large in the land.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30085B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30085C_NAME">
+            <Text>Settle him. He can receive foreigners in the city.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30085C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

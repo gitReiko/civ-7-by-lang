@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+
+		<!-- ==================================================	-->
+		<!--	NEPAL							-->
+		<!-- ==================================================	-->
+		<Row Tag="LOC_TREE_CIVICS_MO_NEPAL_NAME">
+			<Text>Nepal Civics</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAGARMATHA_NAME">
+			<Text>Sagarmatha</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAGARMATHA_QUOTE">
+			<Text>"Flee to the mountains, once and for all – to the calm, cool rains and the drifting fog."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SAGARMATHA_AUTHOR">
+			<Text>Rudyard Kipling</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_JYUMDO_BAGHA_NAME">
+			<Text>Jyumdo Bagha</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_JYUMDO_BAGHA_QUOTE">
+			<Text>"Better to die than be a coward."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_JYUMDO_BAGHA_AUTHOR">
+			<Text>Gurkha Motto</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SINGHA_DURBAR_NAME">
+			<Text>Singha Durbar</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SINGHA_DURBAR_QUOTE">
+			<Text>"Ayo gorkhali! The Gurkhas are upon you!"</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_SINGHA_DURBAR_AUTHOR">
+			<Text>Gurkha Battle Cry</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_GORKHAPATRA_NAME">
+			<Text>Gorkhapatra</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_GORKHAPATRA_QUOTE">
+			<Text>"There is an inseparable relationship between the culture of a country and the ideology it follows."</Text>
+		</Row>
+		<Row Tag="LOC_CIVIC_GORKHAPATRA_AUTHOR">
+			<Text>King Birendra</Text>
+		</Row>
+
+		<Row Tag="LOC_NODE_CIVIC_AQ_NEPAL_ORIGINS_NAME">
+			<Text>Nepali Origins</Text>
+		</Row>
+		<Row Tag="LOC_NODE_CIVIC_EX_NEPAL_RENAISSANCE_NAME">
+			<Text>Nepali Renaissance</Text>
+		</Row>
+		<!--Nepal Civic Description-->
+		<Row Tag="LOC_MOD_SHERPA_MOUNTAIN_CLAIM_DESCRIPTION">
+			<Text>[icon:UNIT_SHERPA] Sherpas can activate on a [icon:CITY_UNIMPROVED] Mountain Te within 5 tiles of one of your [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements'[/TIP] [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP] or [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] Hall once every 5 turns. A path of tiles is claimed back to the [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP] and the [icon:CITY_UNIMPROVED] Mountain Terrain is [icon:CITY_RURAL] Improved immediately with a Highland Power Station.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GIFT_GURKHA_DESCRIPTION">
+			<Text>Unlocks the [icon:DIPLOMATIC_ACTION] Gift Gurkha Action which grants a Gurkha Unit to another Civilization. Nepal receives a [B]+10 [icon:RELATIONSHIP][/B] [TIP:LOC_PEDIA_CONCEPTS_RELATIONSHIP_TOOLTIP]Relationship[/TIP] with them and [B]5 [icon:YIELD_CULTURE][/B] (Scales by Gamespeed) for the current [icon:RELATIONSHIP] Relationship Level with them. Can only be done with [icon:PLAYER_RELATIONSHIP_FRIENDLY] Friendly or [icon:PLAYER_RELATIONSHIP_HELPFUL] Helpful Civilizations.</Text>
+		</Row>
+		<!--Nepal Unique Traditions-->
+		<Row Tag="LOC_TRADITION_HIMAL_TOOLTIP">
+			<Text>Himāl</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HIMAL_I_NAME">
+			<Text>Himāl I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HIMAL_I_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_UNIMPROVED] Mountain Terrain in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP], [B]+1 [icon:YIELD_CULTURE][/B] on [icon:CITY_UNIMPROVED] Mountain Terrain in other [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HIMAL_NAME">
+			<Text>Himāl II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_HIMAL_DESCRIPTION">
+			<Text>[B]+4 [icon:YIELD_CULTURE][/B] on [icon:CITY_UNIMPROVED] Mountain Terrain in your [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]Capital[/TIP], [B]+2 [icon:YIELD_CULTURE][/B] on [icon:CITY_UNIMPROVED] Mountain Terrain in other [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAITRI_SANDHI_I_NAME">
+			<Text>Maitri Sandhi I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAITRI_SANDHI_I_DESCRIPTION">
+			<Text>[B]+25% [icon:YIELD_DIPLOMACY][/B] towards initiating [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] if you have the least amount of [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], +10% otherwise.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAITRI_SANDHI_NAME">
+			<Text>Maitri Sandhi II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_MAITRI_SANDHI_DESCRIPTION">
+			<Text>[B]+50% [icon:YIELD_DIPLOMACY][/B] towards initiating [icon:ENDEAVOR] [TIP:LOC_PEDIA_CONCEPTS_ENDEAVOR_TOOLTIP]Endeavors[/TIP] if you have the least amount of [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP], +20% otherwise.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TUNDIKHEL_NAME">
+			<Text>Tundikhel</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_TUNDIKHEL_DESCRIPTION">
+			<Text>[B]+3 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for all Units adjacent to [icon:CITY_UNIMPROVED] Mountains. This is doubled if the Unit is also in your territory. Units complete [icon:Action_Fortify] Fortifications in 1 turn if adjacent to a [icon:CITY_UNIMPROVED] Mountain.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SAGARMATHA_NAME">
+			<Text>Sagarmatha</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_SAGARMATHA_DESCRIPTION">
+			<Text>Food and [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Science Buildings[/TIP] receive an Adjacency from [icon:CITY_UNIMPROVED] Mountains.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NEPAL_SYNCRETISM_TOOLTIP">
+			<Text>Kumar and Kumari</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NEPAL_SYNCRETISM_ANTIQUITY_NAME">
+			<Text>Kumar and Kumari I</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NEPAL_SYNCRETISM_ANTIQUITY_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] on [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP]. [B]+1 [icon:YIELD_DIPLOMACY][/B] on Mountains.</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NEPAL_SYNCRETISM_EXPLORATION_NAME">
+			<Text>Kumar and Kumari II</Text>
+		</Row>
+		<Row Tag="LOC_TRADITION_NEPAL_SYNCRETISM_EXPLORATION_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_CULTURE][/B] on [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]Warehouse Buildings[/TIP]. [B]+1 [icon:YIELD_DIPLOMACY][/B] on Mountains.</Text>
+		</Row>
+	</EnglishText>
+</Database>

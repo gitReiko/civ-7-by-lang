@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civ Unique Improvements-->
+		<Row Tag="LOC_IMPROVEMENT_THING_NAME">
+			<Text>Þingstaðr</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_THING_DESCRIPTION">
+			<Text>Icelandic [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +4[icon:YIELD_HAPPINESS] Happiness. +1[icon:YIELD_CULTURE] Culture Adjacency for Wet, [TIP:LOC_PEDIA_CONCEPTS_FLOODPLAINS_TOOLTIP]Floodplains[/TIP], Volcano, and [TIP:LOC_PEDIA_CONCEPTS_VEGETATED_TERRAIN_TOOLTIP]Vegetated[/TIP] tiles. Must be placed on Tundra or Grassland not adjacent to another Þingstaðr.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_THING_TOOLTIP">
+			<Text>Must be placed on Tundra or Grassland not adjacent to another Þingstaðr.[n]Icelandic [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<!--Wonders-->
+		<Row Tag="LOC_WONDER_REYKHOLT_NAME">
+			<Text>Reykjaholt</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_REYKHOLT_DESCRIPTION">
+			<Text>+3 [icon:YIELD_CULTURE]. +25% [icon:YIELD_PRODUCTION] towards training [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] for every [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. Has 3 [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] Slots. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be placed on Tundra.</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_REYKHOLT_TOOLTIP">
+			<Text>+25% [icon:YIELD_PRODUCTION] towards training [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]Military Units[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] for every [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. [N]Has 3 Relic Slots. [N]Must be placed on Tundra.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_REYKHOLT">
+			<Text>Sturla was often at Reykjaholt, and gave much thought to having copies made of those saga books which Snorri was writing.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_REYKHOLT">
+			<Text>Íslendinga saga</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,1284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_EDWARD_TEACH_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Страх — мощное оружие. Из-за него целые города сдавались монгольской орде, едва заслышав о ее приближении, и именно он стал ключевым элементом пиратской кампании Черной Бороды в Карибском регионе. При виде его простого красного «кровавого» флага или черного «флага головы смерти» с изображением черепа (а не дьявола, пронзающего сердце, вопреки распространенному мифу) корабли предпочитали сдаться и отдать груз, нежели сражаться с внушавшим им ужас пиратом. Высокий и эксцентрично одетый, Черная Борода славился тем, что вставлял в бороду тлеющие фитили — чтобы еще сильнее пугать противников. Но это образ Черной Бороды из народного воображения, а не Эдвард Тич, человек из плоти и крови. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_EDWARD_TEACH_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Тич (иногда его имя записывали как «Тэтч») впервые упоминается в исторических источниках как фигура, связанная с островом Нью-Провиденс, базой недолговечной Республики Пиратов в Карибском море. Обо всем, что было до этого, остается лишь догадываться: например, строить предположения, что он был капером во время Войны королевы Анны (конфликта с Францией и Испанией за контроль над Северной Америкой). Черная Борода служил под началом Бенджамина Хорниголда, одного из лидеров Республики Пиратов, и быстро завоевал славу и боевые трофеи — особенно после того, как взял под командование корабль своего бывшего соратника Стида Боннета по прозвищу «Джентльмен», когда команда последнего едва не устроила мятеж.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_EDWARD_TEACH_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Но Республика не выдержала внутреннего и внешнего давления. После ее распада Тич отправился в самостоятельное плавание, захватил французское судно и дал ему имя «Месть королевы Анны». Под его парусами он и терроризировал европейские торговые суда в Новом Свете. Пожалуй, самый известный его «подвиг» — блокада порта Чарльз-Таун (ныне Чарлстон, штат Южная Каролина), во время которой он фактически удерживал горожан в заложниках ради выкупа.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_EDWARD_TEACH_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Несмотря на устрашающую репутацию, Тич часто проявлял милосердие при захвате кораблей и редко устраивал кровавые рукопашные схватки на саблях, которые стали считаться его визитной карточкой. С пленниками на его судне, как правило, обращались гуманно, и порой капитан мог быть удивительно великодушным. Его главным оружием было не насилие, а угроза его применить. </Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_EDWARD_TEACH_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>В какой-то момент Черная Борода попытался уйти от пиратства и начать мирную жизнь в Северной Каролине, но эта передышка продлилась всего несколько месяцев. Уже получив королевское помилование, он вновь вышел в Атлантику на «Мести королевы Анны». Утром 22 ноября 1718 года он был убит в бою Робертом Мэйнардом, лейтенантом британского Королевского военно-морского флота. По преданию, голову Черной Бороды подвесили к бушприту флагманского судна Мэйнарда, а жители Северной Каролины поговаривают, что его призрак до сих пор бродит по Внешним отмелям.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_EDWARD_TEACH_ANY" Language="ru_RU">
+      <Text>Держите крепче канат, братцы! Пора пролить кровь. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_EDWARD_TEACH_ANY" Language="ru_RU">
+      <Text>Будь проклята моя душа, если я пощажу вас или приму от вас пощаду! </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_DEFEAT_AI_LEADER_EDWARD_TEACH_ANY" Language="ru_RU">
+      <Text>Да, вы потопили меня. Между дьяволом и Дейви Джонсом оказались вы. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_EDWARD_TEACH_ANY" Language="ru_RU">
+      <Text>Внемлите адмиралу черного флага, бичу семи морей, — Эдварду Тичу, Черной Бороде во плоти. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_EDWARD_TEACH_ANY" Language="ru_RU">
+      <Text>Внемлите адмиралу черного флага, бичу семи морей, — Эдварду Тичу, Черной Бороде во плоти. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_EDWARD_TEACH_ANY" Language="ru_RU">
+      <Text>Внемлите адмиралу черного флага, бичу семи морей, — Эдварду Тичу, Черной Бороде во плоти. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_EDWARD_TEACH" Language="ru_RU">
+      <Text>Сделано великолепно. </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_EDWARD_TEACH" Language="ru_RU">
+      <Text>С глаз долой! </Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_EDWARD_TEACH" Language="ru_RU">
+      <Text>Я бы назвал вас цинготной собакой, но я люблю собак.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_EDWARD_TEACH" Language="ru_RU">
+      <Text>От такого у меня фитиль зажегся.</Text>
+    </Replace>
+    <Replace Tag="LOC_MAIN_CHAR_SELECT_LEADER_EDWARD_TEACH_ANY" Language="ru_RU">
+      <Text>Гляди в оба, приятель. В погоне за грабежом и наживой мы не отдаем ничего ни королю, ни Богу. </Text>
+    </Replace>
+    <Replace Tag="LOC_VICTORY_LEADER_EDWARD_TEACH" Language="ru_RU">
+      <Text>Поднимайте черный флаг, братцы, тяните!</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260B_NAME" Language="ru_RU">
+      <Text>«Кинжалы», — отвечает другой.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260C_NAME" Language="ru_RU">
+      <Text>«Золотой подбородок, точно говорю».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260D_NAME" Language="ru_RU">
+      <Text>«Еще одна борода, поменьше».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261B_NAME" Language="ru_RU">
+      <Text>Отпереть дверь.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261C_NAME" Language="ru_RU">
+      <Text>Сосредоточиться на наземных войсках.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262B_NAME" Language="ru_RU">
+      <Text>«Да, дружище. Ты получишь по заслугам». Капитан отступает.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262C_NAME" Language="ru_RU">
+      <Text>«Да, дружище. Ты получишь по заслугам». Всплеск.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1263B_NAME" Language="ru_RU">
+      <Text>«За кровь и грабежи, приятель».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1263C_NAME" Language="ru_RU">
+      <Text>«За деньги и прибыли».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264B_NAME" Language="ru_RU">
+      <Text>Ввяжитесь в драку с кем-то сильным.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264C_NAME" Language="ru_RU">
+      <Text>Теперь руководить будет Черная Борода!</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1265B_NAME" Language="ru_RU">
+      <Text>Эту проблему должны решить зажженные бикфордовы шнуры.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266B_NAME" Language="ru_RU">
+      <Text>Разработать пиратский кодекс для этой страны.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266C_NAME" Language="ru_RU">
+      <Text>Пусть у пиратов будет особый статус.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1267B_NAME" Language="ru_RU">
+      <Text>Да, это Статьи соглашения.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268B_NAME" Language="ru_RU">
+      <Text>Посейте семена страха.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269B_NAME" Language="ru_RU">
+      <Text>У моря будет свой адмирал.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269D_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_EDWARD_TEACH_NAME" Language="ru_RU">
+      <Text>Эдвард Тич|Эдварда Тича|Эдварду Тичу|Эдварда Тича|Эдвардом Тичем|Эдварде Тиче</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_10082A_COMPLETION" Language="ru_RU">
+      <Text>Ветер с воды доносит жгучий запах соли и голоса морских птиц, когда певец выходит на площадь. Он смотрит на капитанов Черной Бороды, ожидающих услышать песню. Сабли у них остры, и пальцы явно чешутся.</Text>
+    </Replace>
+    <Replace Tag="LOC_10082A_STORYTITLE" Language="ru_RU">
+      <Text>Песни моряков</Text>
+    </Replace>
+    <Replace Tag="LOC_10083A_COMPLETION" Language="ru_RU">
+      <Text>Похоже, грог утолил их жажду чего-то более красного.</Text>
+    </Replace>
+    <Replace Tag="LOC_10083A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10083A_IMPERATIVE" Language="ru_RU">
+      <Text>Добейтесь празднества.</Text>
+    </Replace>
+    <Replace Tag="LOC_10083A_NAME" Language="ru_RU">
+      <Text>«Что нам делать с пьяным матросом?»</Text>
+    </Replace>
+    <Replace Tag="LOC_10083A_STORYTITLE" Language="ru_RU">
+      <Text>Песни моряков</Text>
+    </Replace>
+    <Replace Tag="LOC_10084A_COMPLETION" Language="ru_RU">
+      <Text>В глазах капитанов Тича загорается зловещий огонек.</Text>
+    </Replace>
+    <Replace Tag="LOC_10084A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10084A_IMPERATIVE" Language="ru_RU">
+      <Text>Победите 2 морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10084A_NAME" Language="ru_RU">
+      <Text>«Сбивает с ног».</Text>
+    </Replace>
+    <Replace Tag="LOC_10084A_STORYTITLE" Language="ru_RU">
+      <Text>Песни моряков</Text>
+    </Replace>
+    <Replace Tag="LOC_10085A_COMPLETION" Language="ru_RU">
+      <Text>Капитаны отправляются в порт для ожидания прибыли.</Text>
+    </Replace>
+    <Replace Tag="LOC_10085A_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10085A_IMPERATIVE" Language="ru_RU">
+      <Text>Улучшите прибрежный ресурс.</Text>
+    </Replace>
+    <Replace Tag="LOC_10085A_NAME" Language="ru_RU">
+      <Text>«Скоро веллерман прибудет».</Text>
+    </Replace>
+    <Replace Tag="LOC_10085A_STORYTITLE" Language="ru_RU">
+      <Text>Песни моряков</Text>
+    </Replace>
+    <Replace Tag="LOC_10086A_COMPLETION" Language="ru_RU">
+      <Text>Доу скользят по аксумским водам, даже когда они нагружены богатствами, и столь же легко ускользают прочь от корсаров Черной Бороды. Конечно, это можно исправить.</Text>
+    </Replace>
+    <Replace Tag="LOC_10086A_STORYTITLE" Language="ru_RU">
+      <Text>Морские трофеи</Text>
+    </Replace>
+    <Replace Tag="LOC_10086B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10086B_NAME" Language="ru_RU">
+      <Text>Адмирал черного флага милостив. Аксум может плавать где угодно.</Text>
+    </Replace>
+    <Replace Tag="LOC_10087B_COMPLETION" Language="ru_RU">
+      <Text>«Владыки морей»? Нет, Аксум больше ими не является.</Text>
+    </Replace>
+    <Replace Tag="LOC_10087B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10087B_IMPERATIVE" Language="ru_RU">
+      <Text>Нанесите поражение доу.</Text>
+    </Replace>
+    <Replace Tag="LOC_10087B_NAME" Language="ru_RU">
+      <Text>Притупить водяной нож.</Text>
+    </Replace>
+    <Replace Tag="LOC_10087B_STORYTITLE" Language="ru_RU">
+      <Text>Морские трофеи</Text>
+    </Replace>
+    <Replace Tag="LOC_10088A_COMPLETION" Language="ru_RU">
+      <Text>Плавая вблизи родных портов, где можно найти укромную бухту, если небо почернело, а вода приобрела цвет стали, любой капитан, кроме разве что самого некомпетентного, уверен, что доберется до безопасной гавани. Однако в дальних плаваниях неопределенности больше — бури и враждебные берега погубили множество судов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10088A_STORYTITLE" Language="ru_RU">
+      <Text>Незнакомые берега</Text>
+    </Replace>
+    <Replace Tag="LOC_10088B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10088B_NAME" Language="ru_RU">
+      <Text>Предоставить капитанам средства для подкупа начальников портов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10088C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10088C_NAME" Language="ru_RU">
+      <Text>Отдать приказ работникам погоды завязать ветры в узлы.</Text>
+    </Replace>
+    <Replace Tag="LOC_10088D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10088D_NAME" Language="ru_RU">
+      <Text>Начать делать ставки на то, кто же утонет.</Text>
+    </Replace>
+    <Replace Tag="LOC_10089A_COMPLETION" Language="ru_RU">
+      <Text>У пиратов Черной Бороды появился друг — захваченный в бою знатный юноша, утверждающий, что он происходит из рода Венеры. Его соотечественники предложили за его освобождение небольшую сумму денег, но юноша убеждает ее удвоить. «Когда вы увидите меня в следующий раз, — говорит он с улыбкой, — я убью вас всех».</Text>
+    </Replace>
+    <Replace Tag="LOC_10089A_STORYTITLE" Language="ru_RU">
+      <Text>Римский пленник</Text>
+    </Replace>
+    <Replace Tag="LOC_10089B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10089B_NAME" Language="ru_RU">
+      <Text>Хорошая шутка! Взять деньги.</Text>
+    </Replace>
+    <Replace Tag="LOC_10089C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} с Римом.</Text>
+    </Replace>
+    <Replace Tag="LOC_10089C_NAME" Language="ru_RU">
+      <Text>Хорошая шутка! Бросить его в море.</Text>
+    </Replace>
+    <Replace Tag="LOC_10090A_COMPLETION" Language="ru_RU">
+      <Text>С глухим треском вражеский корабль резко кренится. Вода льется потоком в трюм, и матросы Черной Бороды бросаются на борт, чтобы забрать всё, что можно, прежде чем корабль уйдет на дно. Спасти всё не удается.</Text>
+    </Replace>
+    <Replace Tag="LOC_10090A_STORYTITLE" Language="ru_RU">
+      <Text>Рундук Дейви Джонса</Text>
+    </Replace>
+    <Replace Tag="LOC_10090B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10090B_NAME" Language="ru_RU">
+      <Text>Припасы!</Text>
+    </Replace>
+    <Replace Tag="LOC_10090C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10090C_NAME" Language="ru_RU">
+      <Text>Золото!</Text>
+    </Replace>
+    <Replace Tag="LOC_10090D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10090D_NAME" Language="ru_RU">
+      <Text>Пусть его судьба станет уроком.</Text>
+    </Replace>
+    <Replace Tag="LOC_10091A_COMPLETION" Language="ru_RU">
+      <Text>Среди капитанов Черной Бороды один занял видное положение. Говорят, что он может повелевать волнами и рыбами, что над его кораблем темнеет небо и что он способен одним взглядом сокрушать мачты и брусья.</Text>
+    </Replace>
+    <Replace Tag="LOC_10091A_STORYTITLE" Language="ru_RU">
+      <Text>Жуткий пират</Text>
+    </Replace>
+    <Replace Tag="LOC_10091B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для текущих командиров флота, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10091B_NAME" Language="ru_RU">
+      <Text>Это владыка морей. Дайте ему все, что он пожелает.</Text>
+    </Replace>
+    <Replace Tag="LOC_10091C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10091C_NAME" Language="ru_RU">
+      <Text>Командиры равны под черным флагом.</Text>
+    </Replace>
+    <Replace Tag="LOC_10091D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, а все текущие командиры флота получают повышение уровня, но теряют командира флота самого высокого уровня.</Text>
+    </Replace>
+    <Replace Tag="LOC_10091D_NAME" Language="ru_RU">
+      <Text>Черная Борода — капитан, а не какой-то выскочка.</Text>
+    </Replace>
+    <Replace Tag="LOC_10092A_COMPLETION" Language="ru_RU">
+      <Text>Побежденный капитан стоит на коленях на палубе своего бывшего корабля. В морском воздухе тяжелыми клубами висит пороховой дым. «Отпустите нас! — умоляет он. — Вам будет с этого выгода... — Его взгляд поднимается выше: — Лично вам...»</Text>
+    </Replace>
+    <Replace Tag="LOC_10092A_STORYTITLE" Language="ru_RU">
+      <Text>Владение — это собственность</Text>
+    </Replace>
+    <Replace Tag="LOC_10092B_DESCRIPTION" Language="ru_RU">
+      <Text>Украдите {1_SUBJECT_CIVILIZATION_ADJ} карту (исследуйте все клетки, исследованные ими).</Text>
+    </Replace>
+    <Replace Tag="LOC_10092B_NAME" Language="ru_RU">
+      <Text>«Ты дашь клятву».</Text>
+    </Replace>
+    <Replace Tag="LOC_10092C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} стоит 1 груз.</Text>
+    </Replace>
+    <Replace Tag="LOC_10092C_NAME" Language="ru_RU">
+      <Text>«Ты скажешь нам, где найти других из вас».</Text>
+    </Replace>
+    <Replace Tag="LOC_10092D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10092D_NAME" Language="ru_RU">
+      <Text>«Все вопросы к дьяволу». Раздается всплеск.</Text>
+    </Replace>
+    <Replace Tag="LOC_10093A_COMPLETION" Language="ru_RU">
+      <Text>Маджапахитский флот довел до совершенства вертлюжную пушку — палубное орудие, для которого капитанам не требуется ставить корабль бортом к врагам. Прекрасный трофей, если удастся захватить.</Text>
+    </Replace>
+    <Replace Tag="LOC_10093A_STORYTITLE" Language="ru_RU">
+      <Text>Морские трофеи</Text>
+    </Replace>
+    <Replace Tag="LOC_10093C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10093C_NAME" Language="ru_RU">
+      <Text>Бортом. Всегда только бортом.</Text>
+    </Replace>
+    <Replace Tag="LOC_10094B_COMPLETION" Language="ru_RU">
+      <Text>Это танец на волнах. Пиратский корабль разворачивается, якорь волочится, парус то убирают, то поднимают. Вертлюжное орудие четбанга следит за каждым его маневром... пока шальное ядро не отправляет его к акулам.</Text>
+    </Replace>
+    <Replace Tag="LOC_10094B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10094B_IMPERATIVE" Language="ru_RU">
+      <Text>Нанесите поражение четбангу.</Text>
+    </Replace>
+    <Replace Tag="LOC_10094B_NAME" Language="ru_RU">
+      <Text>Захватить его.</Text>
+    </Replace>
+    <Replace Tag="LOC_10094B_STORYTITLE" Language="ru_RU">
+      <Text>Морские трофеи</Text>
+    </Replace>
+    <Replace Tag="LOC_10095A_COMPLETION" Language="ru_RU">
+      <Text>Производственные нормы и штатное расписание, зарплатные книжки и земельные акты — все это Эдвард Тич считает бесполезным. Когда обнажается трюм захваченного корабля, он задумывается: можно ли добиться успехов, просто забирая добычу силой пушек?</Text>
+    </Replace>
+    <Replace Tag="LOC_10095A_STORYTITLE" Language="ru_RU">
+      <Text>Любая прибыль — это воровство</Text>
+    </Replace>
+    <Replace Tag="LOC_10095C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10095C_NAME" Language="ru_RU">
+      <Text>Обещайте больше так не делать.</Text>
+    </Replace>
+    <Replace Tag="LOC_10096B_COMPLETION" Language="ru_RU">
+      <Text>Что ваше, то мое, а что мое, то мое.</Text>
+    </Replace>
+    <Replace Tag="LOC_10096B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10096B_IMPERATIVE" Language="ru_RU">
+      <Text>Верните домой еще 3 серебряных каравана, созданных не в ваших поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10096B_NAME" Language="ru_RU">
+      <Text>Орудийный прицел, а не гроссбух — такой будет новая стратегия Черной Бороды.</Text>
+    </Replace>
+    <Replace Tag="LOC_10096B_STORYTITLE" Language="ru_RU">
+      <Text>Любая прибыль — это воровство</Text>
+    </Replace>
+    <Replace Tag="LOC_10097A_COMPLETION" Language="ru_RU">
+      <Text>«Я же трюмная крыса, а вы сделали из меня бога, — бормочет Черная Борода у дверей храма. — Древодел! — кричит он. — Добавь-ка на эту бороду щупальца!» Резчик по дереву старается не обращать внимания на то, что капитан коверкает последнее слово, произнося его «шупильцы».</Text>
+    </Replace>
+    <Replace Tag="LOC_10097A_STORYTITLE" Language="ru_RU">
+      <Text>Боги моря</Text>
+    </Replace>
+    <Replace Tag="LOC_10097B_DESCRIPTION" Language="ru_RU">
+      <Text>Дополнительная ячейка реликвии во дворце.</Text>
+    </Replace>
+    <Replace Tag="LOC_10097B_NAME" Language="ru_RU">
+      <Text>Добавить щупальца.</Text>
+    </Replace>
+    <Replace Tag="LOC_10097C_DESCRIPTION" Language="ru_RU">
+      <Text>Дополнительная ячейка реликвии во дворце и {1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10097C_NAME" Language="ru_RU">
+      <Text>Добавить щупальца и пламя.</Text>
+    </Replace>
+    <Replace Tag="LOC_10098A_COMPLETION" Language="ru_RU">
+      <Text>При известии о том, что его команда совершила кругосветное путешествие, Черная Борода наливает всем грог. Пьяный чужеземец заходит в прибой, и пират окликает его: «Эй! Цинготный пес, ты чего делаешь в моем озере? Всё море мое, смекаешь?»</Text>
+    </Replace>
+    <Replace Tag="LOC_10098A_STORYTITLE" Language="ru_RU">
+      <Text>«Это мое озеро».</Text>
+    </Replace>
+    <Replace Tag="LOC_10098B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов, но -20 к отношениям со всеми цивилизациями.</Text>
+    </Replace>
+    <Replace Tag="LOC_10098B_NAME" Language="ru_RU">
+      <Text>Превратим это в правило. Море принадлежит Черной Бороде.</Text>
+    </Replace>
+    <Replace Tag="LOC_10098C_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_10098C_NAME" Language="ru_RU">
+      <Text>Превратим это в шутку.</Text>
+    </Replace>
+    <Replace Tag="LOC_10099A_COMPLETION" Language="ru_RU">
+      <Text>Один из адмиралов Черной Бороды проявляет удивительную любовь к письму — в основном это поддельные документы и непристойные стихи. Однако в трюме последнего захваченного им морского трофея они находят возможность этим воспользоваться.</Text>
+    </Replace>
+    <Replace Tag="LOC_10099A_STORYTITLE" Language="ru_RU">
+      <Text>Пиратский поэт</Text>
+    </Replace>
+    <Replace Tag="LOC_10099B_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к военной поддержке во всех войнах, но {1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10099B_NAME" Language="ru_RU">
+      <Text>Подделать вражеские военные планы, касающиеся флота Черной Бороды.</Text>
+    </Replace>
+    <Replace Tag="LOC_10099C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10099C_NAME" Language="ru_RU">
+      <Text>Испортить корабельный штандарт.</Text>
+    </Replace>
+    <Replace Tag="LOC_10100A_COMPLETION" Language="ru_RU">
+      <Text>Адмирал впадает в меланхолию после пятой пинты грога, и разговор заходит о чужеземных флотах. «Отставить! — кричит он. — Нет на плаву такого корабля, что мог бы им противостоять». Черная Борода сверкает глазами: «Это мы еще посмотрим, дружище».</Text>
+    </Replace>
+    <Replace Tag="LOC_10100A_STORYTITLE" Language="ru_RU">
+      <Text>Морские трофеи</Text>
+    </Replace>
+    <Replace Tag="LOC_10100C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_10100C_NAME" Language="ru_RU">
+      <Text>Ложись кверху брюхом.</Text>
+    </Replace>
+    <Replace Tag="LOC_10101B_COMPLETION" Language="ru_RU">
+      <Text>Вражеские штандарты, обугленные и смятые, бросают к ногам Черной Бороды. «Повесьте их на стену в гальюне», — приказывает он.</Text>
+    </Replace>
+    <Replace Tag="LOC_10101B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10101B_IMPERATIVE" Language="ru_RU">
+      <Text>Нанесите поражение «Микасе».</Text>
+    </Replace>
+    <Replace Tag="LOC_10101B_NAME" Language="ru_RU">
+      <Text>Отправить флот для сбора.</Text>
+    </Replace>
+    <Replace Tag="LOC_10101B_STORYTITLE" Language="ru_RU">
+      <Text>Морские трофеи</Text>
+    </Replace>
+    <Replace Tag="LOC_10102A_COMPLETION" Language="ru_RU">
+      <Text>Штаб Адмиралтейства, украшенный черным флагом с черепом и костями, представляет собой жуткую галерею, где выставлены трофеи Черной Бороды за многие годы. «Моря мои», — словно говорит она. Черная Борода размышляет о том, что именно из них разместить над дверью.</Text>
+    </Replace>
+    <Replace Tag="LOC_10102A_STORYTITLE" Language="ru_RU">
+      <Text>Морские трофеи собраны</Text>
+    </Replace>
+    <Replace Tag="LOC_10102B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10102B_NAME" Language="ru_RU">
+      <Text>Разместить рисунок глаз с доу.</Text>
+    </Replace>
+    <Replace Tag="LOC_10102C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10102C_NAME" Language="ru_RU">
+      <Text>Разместить вертлюжную пушку с четбанга.</Text>
+    </Replace>
+    <Replace Tag="LOC_10102D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10102D_NAME" Language="ru_RU">
+      <Text>Разместить потрепанный штандарт с «Микасы».</Text>
+    </Replace>
+    <Replace Tag="LOC_10103A_COMPLETION" Language="ru_RU">
+      <Text>Капитаны Черной Бороды называли его «кусачей вошью», «морской гнилью» и еще целым ворохом непечатных прозвищ. Это был самый страшный капитан, противостоявший флоту Эдварда Тича. И вот он здесь, в плену.</Text>
+    </Replace>
+    <Replace Tag="LOC_10103A_STORYTITLE" Language="ru_RU">
+      <Text>Кусачая вошь</Text>
+    </Replace>
+    <Replace Tag="LOC_10103B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_10103B_NAME" Language="ru_RU">
+      <Text>Протащить его под килем.</Text>
+    </Replace>
+    <Replace Tag="LOC_10103C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} с 5 повышениями.</Text>
+    </Replace>
+    <Replace Tag="LOC_10103C_NAME" Language="ru_RU">
+      <Text>Устроить ему принудительную вербовку.</Text>
+    </Replace>
+    <Replace Tag="LOC_10103D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10103D_NAME" Language="ru_RU">
+      <Text>Устроить ему прогулку по доске.</Text>
+    </Replace>
+    <Replace Tag="LOC_10104A_COMPLETION" Language="ru_RU">
+      <Text>Эдвард Тич склоняется над корабельным столом, вокруг которого собрались капитаны. Каждый нервно оглядывается, гадая, зачем их сюда позвали и выйдет ли кто-нибудь из них отсюда живым. Высокая фигура высыпает на стол резные фигуры. «Глядите-ка, — объявляет пират, — вот мои стратегические расклады. Выбирайте, во что будете играть». Какой-то капитан дрожащим пальцем тычет в одну из кучек.</Text>
+    </Replace>
+    <Replace Tag="LOC_10104A_STORYTITLE" Language="ru_RU">
+      <Text>Игры Эда Тича</Text>
+    </Replace>
+    <Replace Tag="LOC_10104B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10104B_NAME" Language="ru_RU">
+      <Text>«Да, буря надвигается, я знаю».</Text>
+    </Replace>
+    <Replace Tag="LOC_10104C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_DIPLOMACY] влиянию в поселениях за заполненную ячейку шедевра.</Text>
+    </Replace>
+    <Replace Tag="LOC_10104C_NAME" Language="ru_RU">
+      <Text>Эд Тич ухмыляется: «Мы живем в дивном новом мире».</Text>
+    </Replace>
+    <Replace Tag="LOC_10104D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_10104D_NAME" Language="ru_RU">
+      <Text>Черная Борода многозначительно усмехается: «Вот ты разбойник».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260A_COMPLETION" Language="ru_RU">
+      <Text>Когда Эдвард Тич проходит мимо, моряки шепчутся: «Вы поглядите, какая у него борода. Что же у него там?»</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260A_STORYTITLE" Language="ru_RU">
+      <Text>Под бородой</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260B_COMPLETION" Language="ru_RU">
+      <Text>«Я же говорил, — говорит первый матрос, — эти галеры для слитков и крови».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260B_IMPERATIVE" Language="ru_RU">
+      <Text>Подготовьте еще 4 морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260B_STORYTITLE" Language="ru_RU">
+      <Text>Под бородой</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260C_COMPLETION" Language="ru_RU">
+      <Text>«Глядите-ка, — говорит второй матрос, — он трет подбородок, и оттуда сыплется золото».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260C_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте 2 торговыми путями.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260C_STORYTITLE" Language="ru_RU">
+      <Text>Под бородой</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1260D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261A_COMPLETION" Language="ru_RU">
+      <Text>«Сухопутные крысы, — замечает Черная Борода одному капитану, — ничего не замечают в море. Они видят стену, а мы — дверь в море, ясно? А это, — он жестом указывает на корабль, — ключ от двери».</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261A_STORYTITLE" Language="ru_RU">
+      <Text>Дверь в море</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261B_COMPLETION" Language="ru_RU">
+      <Text>Море — это открытая дверь, как и пророчил Черная Борода. Через эту дверь проникают клинки и огонь.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261B_IMPERATIVE" Language="ru_RU">
+      <Text>Разграбьте 3 клетки с помощью морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261B_STORYTITLE" Language="ru_RU">
+      <Text>Дверь в море</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1261C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262A_COMPLETION" Language="ru_RU">
+      <Text>На борту торгового судна, только что вернувшегося из долгого плавания, разгорается спор между первым помощником и капитаном. «Провалиться мне на этом месте! — восклицает, задыхаясь, мятежник. — Ах ты, трюмная крыса! Столько лет отслужить на этом судне, и это моя доля?» Тут вмешивается Эдвард Тич.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262A_STORYTITLE" Language="ru_RU">
+      <Text>Наброски плана</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262B_COMPLETION" Language="ru_RU">
+      <Text>Уровень жизни стал лучше, но вопрос о моряках и их жалованье остается открытым. Возможно, необходимо ввести какой-то кодекс.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262B_IMPERATIVE" Language="ru_RU">
+      <Text>Добейтесь празднества.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262B_STORYTITLE" Language="ru_RU">
+      <Text>Наброски плана</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1262C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1263A_COMPLETION" Language="ru_RU">
+      <Text>Якорь лязгает, когда его поднимают на борт. Корабль стонет, выходя из стапелей. Эдвард Тич осматривает горизонт, и свежий ветер развевает его черную бороду за ушами. «Куда мы плывем?» — спрашивает его первый помощник.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1263A_STORYTITLE" Language="ru_RU">
+      <Text>Морские перевозки</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1263B_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1263C_DESCRIPTION" Language="ru_RU">
+      <Text>История продолжается.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264A_COMPLETION" Language="ru_RU">
+      <Text>Приобрела популярность сатирическая пьеса, в которой Черная Борода изображается надутым и напыщенным шарлатаном. Драматургов и исполнителей, разумеется, протащили под килем, но Черная Борода беспокоится о своей репутации.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264A_STORYTITLE" Language="ru_RU">
+      <Text>Хлопковая борода?</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264B_COMPLETION" Language="ru_RU">
+      <Text>Дерзость находит своих почитателей. Пиратский флот присоединяется к делу.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264B_DESCRIPTION" Language="ru_RU">
+      <Text>Командир флота с 4 каперами.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264B_IMPERATIVE" Language="ru_RU">
+      <Text>Победите 3 юнитов, не находясь в состоянии войны с этой цивилизацией (юниты независимых сил или городов-государств не учитываются).</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264B_STORYTITLE" Language="ru_RU">
+      <Text>Хлопковая борода?</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1264C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1265A_COMPLETION" Language="ru_RU">
+      <Text>Смотрясь в грязное зеркало, Черная Борода вплетает ленточки в часть тела, из-за которую он получил свое прозвище, и делает косички. Впечатляющая борода. Но внушает ли она страх?</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1265A_STORYTITLE" Language="ru_RU">
+      <Text>Самая черная борода</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1265B_COMPLETION" Language="ru_RU">
+      <Text>Борода теперь шипит и дымится. Враги Черной Бороды трепещут и дрожат.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1265B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1265B_IMPERATIVE" Language="ru_RU">
+      <Text>Победите 3 юнитов с помощью бомбарды.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1265B_STORYTITLE" Language="ru_RU">
+      <Text>Самая черная борода</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266A_COMPLETION" Language="ru_RU">
+      <Text>На корабле есть боцман и казначей, штурман и кок, и за каждым из них пиратский кодекс закрепляет определенную роль. Эдвард Тич начинает замечать сходство и в своих городах: кузнец, писец, банкир, ткач...</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266A_STORYTITLE" Language="ru_RU">
+      <Text>Кодекс сухопутных пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266B_COMPLETION" Language="ru_RU">
+      <Text>В каждом городском квартале есть свой капитан, а на каждом рынке — свой казначей. Города — это всего лишь корабли на суше.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте 16 специалистами.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266B_STORYTITLE" Language="ru_RU">
+      <Text>Кодекс сухопутных пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1266C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1267A_COMPLETION" Language="ru_RU">
+      <Text>На палубе снова и снова щелкают плети — сорок ударов, никакой пощады ни для кого. Таково наказание по пиратскому кодексу за курение трубки без крышки в подпалубных помещениях. Или холостую стрельбу из оружия. Или зажжение открытой свечи. Или музыку в воскресенье.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1267A_STORYTITLE" Language="ru_RU">
+      <Text>Кодекс морских пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1267B_COMPLETION" Language="ru_RU">
+      <Text>Пиратский кодекс готов, и все с ним согласны.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1267B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1267B_IMPERATIVE" Language="ru_RU">
+      <Text>Владейте 8 ячейками политического курса.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1267B_STORYTITLE" Language="ru_RU">
+      <Text>Кодекс морских пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268A_COMPLETION" Language="ru_RU">
+      <Text>Черный флаг Черной Бороды раньше заставлял всех спасаться бегством, едва показывался на горизонте. Но его новые корабли устрашают еще больше, поскольку скрываются под поверхностью воды так, что их не видно.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268A_STORYTITLE" Language="ru_RU">
+      <Text>Адмирал черного флага</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268B_COMPLETION" Language="ru_RU">
+      <Text>Черный флаг реет в глубинах. Шум прибоя шепчет слово «смерть». Дейви Джонс собирает души тех, кто осмелился выйти в море, принадлежащее Черной Бороде. Внемлите адмиралу черного флага.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268B_IMPERATIVE" Language="ru_RU">
+      <Text>Победите 10 юнитов с помощью подводных лодок.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268B_STORYTITLE" Language="ru_RU">
+      <Text>Адмирал черного флага</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1268D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269A_COMPLETION" Language="ru_RU">
+      <Text>Одно из торговых судов Эдварда Тича конфисковано иностранными властями. Было ли оно замешано в контрабанде или нет, похоже, не имеет значения — торговые компании требуют ввести морской закон, написанный и применяемый самим Тичем.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269A_STORYTITLE" Language="ru_RU">
+      <Text>Адмирал синего флага</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269B_COMPLETION" Language="ru_RU">
+      <Text>Все, кто плавает по морям, выражают свое почтение Эдварду Тичу, повелителю всего, что бурлит и пенится. Внемлите адмиралу синего флага.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_child_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269B_IMPERATIVE" Language="ru_RU">
+      <Text>Захватите прибрежный город.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269B_STORYTITLE" Language="ru_RU">
+      <Text>Адмирал синего флага</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_CHAIN_1269D_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_EDWARD_TEACH_L1_DESCRIPTION" Language="ru_RU">
+      <Text>+5 к боевой мощи всех юнитов против районов.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_EDWARD_TEACH_L1_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики военного дела</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_EDWARD_TEACH_L2_DESCRIPTION" Language="ru_RU">
+      <Text>+25% золота от торговли и серебряных караванов.</Text>
+    </Replace>
+    <Replace Tag="LOC_ATTRIBUTENODE_EDWARD_TEACH_L2_NAME" Language="ru_RU">
+      <Text>Ячейка характеристики экономики</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_EDWARD_TEACH_NAME" Language="ru_RU">
+      <Text>Медаль 1 «Эдвард Тич»</Text>
+    </Replace>
+    <Replace Tag="LOC_BADGE_EDWARD_TEACH_P_NAME" Language="ru_RU">
+      <Text>Медаль 2 «Эдвард Тич»</Text>
+    </Replace>
+    <Replace Tag="LOC_BANNER_EDWARD_TEACH_NAME" Language="ru_RU">
+      <Text>Штандарт «Эдвард Тич»</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_EDWARD_TEACH_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +3 к боевой мощи морских юнитов в обмен на -10% [icon:YIELD_DIPLOMACY] влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_EDWARD_TEACH_1_NAME" Language="ru_RU">
+      <Text>Устремление Эдварда Тича в эпоху исследований: военное дело</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_EDWARD_TEACH_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% [icon:YIELD_GOLD] золота в обмен на -10% [icon:YIELD_FOOD] пищи</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_EXP_LEGEND_EDWARD_TEACH_2_NAME" Language="ru_RU">
+      <Text>Устремление Эдварда Тича в эпоху исследований: экономика</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_EDWARD_TEACH_1_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +3 к боевой мощи воздушных юнитов в обмен на -10% [icon:YIELD_DIPLOMACY] влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_EDWARD_TEACH_1_NAME" Language="ru_RU">
+      <Text>Устремление Эдварда Тича в эпоху современности: военное дело</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_EDWARD_TEACH_2_DESCRIPTION" Language="ru_RU">
+      <Text>В эту эпоху вы получите +15% [icon:YIELD_GOLD] золота в обмен на -10% [icon:YIELD_FOOD] пищи</Text>
+    </Replace>
+    <Replace Tag="LOC_CARD_AT_MOD_LEGEND_EDWARD_TEACH_2_NAME" Language="ru_RU">
+      <Text>Устремление Эдварда Тича в эпоху современности: экономика</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_DESC" Language="ru_RU">
+      <Text>Любит лидеров, которые строят морских юнитов. Не любит лидеров, которые пренебрегают строительством морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_DESC_DISLIKES" Language="ru_RU">
+      <Text>Эдварду Тичу не нравятся лидеры, которые пренебрегают созданием морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_DESC_LIKES" Language="ru_RU">
+      <Text>Эдварду Тичу нравятся лидеры, которые создают морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_AGENDA_EDWARD_TEACH_NAME" Language="ru_RU">
+      <Text>Месть королевы Анны</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_EDWARD_TEACH_DESCRIPTION" Language="ru_RU">
+      <Text>Все морские юниты получают [icon:UNIT_CAUTION] способность «Пиратство», которая позволяет им пересекать границы других цивилизаций, [icon:Action_Pillage] грабить торговые пути и атаковать юнитов не-союзников без объявления [icon:WAR] войны. Победа вашего морского юнита над любым чужим морским юнитом дает [icon:YIELD_GOLD] золото в объеме, равном 50% [icon:NAR_REW_COMBAT] боевой силы этого юнита, и помещает его под ваш контроль. +1 к золоту на содержание морских юнитов.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_LEADER_INTRO_TEXT_EDWARD_TEACH" Language="ru_RU">
+      <Text>Адмирал черного флага, ты хорошо знаешь, что имя может быть страшнее пистолета. И пусть при рождении тебя нарекли Эдвардом Тичем, моряков заставляет дрожать от страха твое прозвище — Черная Борода. Пора отдать швартовы: кругом полно судов и караванов, набитых добычей. Подготовь «Месть королевы Анны» к сражениям — пора отправляться за трофеями.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_BRACE_OF_PISTOLS_DESCRIPTION" Language="ru_RU">
+      <Text>Да начнется битва.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_BRACE_OF_PISTOLS_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP] во время атаки.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_BRACE_OF_PISTOLS_NAME" Language="ru_RU">
+      <Text>Пара пистолетов</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_BRACE_OF_PISTOLS_PREVIEW" Language="ru_RU">
+      <Text>Пара пистолетов: +2</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_BRACE_OF_PISTOLS_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 2 уровне Эдварда Тича</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_FIGUREHEAD_OF_QUEEN_ANNES_REVENGE_DESCRIPTION" Language="ru_RU">
+      <Text>Бороздит моря.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_FIGUREHEAD_OF_QUEEN_ANNES_REVENGE_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>Победа над любым морским юнитом дает [icon:YIELD_GOLD] в размере 25% от его [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_FIGUREHEAD_OF_QUEEN_ANNES_REVENGE_NAME" Language="ru_RU">
+      <Text>Носовая фигура «Мести королевы Анны»</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_FIGUREHEAD_OF_QUEEN_ANNES_REVENGE_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 9 уровне Эдварда Тича</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_MEDICINE_CHEST_DESCRIPTION" Language="ru_RU">
+      <Text>Лекарство от всех болезней.</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_MEDICINE_CHEST_FUNCTIONAL_DESCRIPTION" Language="ru_RU">
+      <Text>+5 к лечению [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_MEDICINE_CHEST_NAME" Language="ru_RU">
+      <Text>Сундук с лекарствами</Text>
+    </Replace>
+    <Replace Tag="LOC_MEMENTO_EDWARD_TEACH_MEDICINE_CHEST_UNLOCK_TITLE" Language="ru_RU">
+      <Text>Открывается на 5 уровне Эдварда Тича</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_ANTIQUITY_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности дважды, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_ANTIQUITY_2_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_ANTIQUITY_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности трижды, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_ANTIQUITY_3_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите эпоху античности, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Эпоха античности завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_EXPLORATION_2_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований дважды, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_EXPLORATION_3_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований трижды, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_EXPLORATION_3_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите эпоху исследований, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Эпоха исследований завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_MODERN_2_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху дважды, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_MODERN_2_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_MODERN_3_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху трижды, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_MODERN_3_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите современную эпоху, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_AGE_COMPLETED_MODERN_NAME" Language="ru_RU">
+      <Text>Современная эпоха завершена</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орфические тайны», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Орфические тайны</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Царство небесное», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Царство небесное</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Страна чудес», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Страна чудес</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Чудеса древнего мира», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Чудеса древнего мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Тошахана», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Тошахана</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Географическое общество», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Географическое общество</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите культурную победу, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_CULTURE_VICTORY_NAME" Language="ru_RU">
+      <Text>Культурная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DEITY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите победу на уровне сложности «Божество», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DEITY_VICTORY_NAME" Language="ru_RU">
+      <Text>Победа на уровне «Божество»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Хлеб и зрелища», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Хлеб и зрелища</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четверной союз», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Четверной союз</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Код "Энигмы"», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Код «Энигмы»</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Дергая за ниточки», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Дергая за ниточки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Орден ассасинов», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Орден ассасинов</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Лига Наций», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_DIPLOMATIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Лига Наций</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Жадность — золото», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Жадность — золото</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Каликутская сделка», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Каликутская сделка</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Всемирная мастерская», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Всемирная мастерская</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Шелковые пути», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Шелковые пути</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Серебряный флот», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Серебряный флот</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Железнодорожный магнат», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Железнодорожный магнат</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите экономическую победу, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_ECONOMIC_VICTORY_NAME" Language="ru_RU">
+      <Text>Экономическая победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вавилонская башня», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вавилонская башня</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «А у нас Габсбурги», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>А у нас Габсбурги</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Мегаполис», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Мегаполис</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Четыре стороны света», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Четыре стороны света</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Здесь обитают драконы», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Здесь обитают драконы</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Над империей не заходит солнце», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_EXPANSIONIST_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Над империей не заходит солнце</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху античности, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_FOUR_MAJOR_TRIUMPHS_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху античности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_FOUR_MAJOR_TRIUMPHS_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих триумфа за одну эпоху исследований, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_FOUR_MAJOR_TRIUMPHS_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Триумфы в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Вот это Гай», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Вот это Гай</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Mongolica, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Pax Mongolica</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Враг мира», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Враг мира</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф Pax Imperatoria, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Pax Imperatoria</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «И целого мира мало», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>И целого мира мало</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Императив нравственности», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Императив нравственности</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите военную победу, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_MILITARY_VICTORY_NAME" Language="ru_RU">
+      <Text>Военная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_PLAY_GAMES_1_DESC" Language="ru_RU">
+      <Text>Завершите великий триумф, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_PLAY_GAMES_1_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 1</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_PLAY_GAMES_2_DESC" Language="ru_RU">
+      <Text>Завершите 5 великих триумфов за любое количество эпох, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_PLAY_GAMES_2_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 2</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_PLAY_GAMES_3_DESC" Language="ru_RU">
+      <Text>Завершите 25 великих триумфов за любое количество эпох, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_PLAY_GAMES_3_NAME" Language="ru_RU">
+      <Text>Сыграть в игру 3</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_2_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Круглая Земля», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_2_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Круглая Земля</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_2_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «О вращении небесных сфер», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_2_EXPLORATION_NAME" Language="ru_RU">
+      <Text>О вращении небесных сфер</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_2_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Уже не мечом», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_2_MODERN_NAME" Language="ru_RU">
+      <Text>Уже не мечом</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Библиотека Ашшурбанапала», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Библиотека Ашшурбанапала</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Просвещение», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Просвещение</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_MODERN_DESC" Language="ru_RU">
+      <Text>Завершите триумф «Начало космической гонки», играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_TRIUMPH_MODERN_NAME" Language="ru_RU">
+      <Text>Начало космической гонки</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_VICTORY_DESC" Language="ru_RU">
+      <Text>Одержите научную победу, играя за Эдварда Тича.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_EDWARD_TEACH_SCIENCE_VICTORY_NAME" Language="ru_RU">
+      <Text>Научная победа</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_A_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Играя за Эдварда Тича в эпоху античности, завершите задание и откройте море.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_A_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Дверь в море</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_A_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Эдварда Тича в эпоху исследований, завершите задание и подожгите фитили.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_A_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Самая черная борода</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_A_MODERN_DESC" Language="ru_RU">
+      <Text>Играя за Эдварда Тича в современную эпоху, завершите задание и создайте подводную угрозу.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_A_MODERN_NAME" Language="ru_RU">
+      <Text>Адмирал черного флага</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_B_ANTIQUITY_DESC" Language="ru_RU">
+      <Text>Играя за Эдварда Тича в эпоху античности, завершите задание и урегулируйте разногласия.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_B_ANTIQUITY_NAME" Language="ru_RU">
+      <Text>Наброски плана</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_B_EXPLORATION_DESC" Language="ru_RU">
+      <Text>Играя за Эдварда Тича в эпоху исследований, завершите задание и обеспечьте соблюдение пиратского кодекса.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_B_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Кодекс морских пиратов</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_B_MODERN_DESC" Language="ru_RU">
+      <Text>Играя за Эдварда Тича в современную эпоху, завершите задание и утвердите закон моря.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_LEADER_EDWARD_TEACH_QUEST_B_MODERN_NAME" Language="ru_RU">
+      <Text>Адмирал синего флага</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_ECONOMIC_LEGEND_EDWARD_TEACH_L2_DESCRIPTION" Language="ru_RU">
+      <Text>Открывается легендой.[n]+25% [icon:YIELD_GOLD] золота от [icon:TRADE_INCOME] торгового дохода и [icon:UNIT_TREASURE_FLEET] серебряных караванов.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_MILITARISTIC_LEGEND_EDWARD_TEACH_L1_DESCRIPTION" Language="ru_RU">
+      <Text>Открывается легендой. +5 к [icon:NAR_REW_COMBAT] боевой мощи всех юнитов против [icon:CITY_FORTIFIED] укрепленных районов.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROFILE_TITLE_EDWARD_TEACH" Language="ru_RU">
+      <Text>Черная Борода</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_EXPLORATION_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Эдварда Тича, получите доступ к новому устремлению в эпоху исследований:[n]
+
+				+3 к боевой мощи против морских юнитов, -10% влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_EXPLORATION_1_NAME" Language="ru_RU">
+      <Text>Военное устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_EXPLORATION_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Эдварда Тича, получите доступ к новому устремлению в эпоху исследований:[n]
+
+				+15% золота, -10% пищи</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_EXPLORATION_2_NAME" Language="ru_RU">
+      <Text>Экономическое устремление в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_MODERN_1_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Эдварда Тича, получите доступ к новому устремлению в современную эпоху:[n]
+
+				+3 к боевой мощи против воздушных юнитов, -10% влияния</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_MODERN_1_NAME" Language="ru_RU">
+      <Text>Военное устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_MODERN_2_DESCRIPTION" Language="ru_RU">
+      <Text>Играя за Эдварда Тича, получите доступ к новому устремлению в современную эпоху:[n]
+
+				+15% золота, -10% пищи</Text>
+    </Replace>
+    <Replace Tag="LOC_STRATEGYCARD_EDWARD_TEACH_MODERN_2_NAME" Language="ru_RU">
+      <Text>Экономическое устремление в современную эпоху</Text>
+    </Replace>
+    <Replace Tag="LOC_TITLE_EDWARD_TEACH_NAME" Language="ru_RU">
+      <Text>Черная Борода</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_EDWARD_TEACH_ABILITY_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]Все морские юниты получают [icon:UNIT_CAUTION] [B]способность[/B] «Пиратство», которая позволяет им пересекать границы других цивилизаций, [icon:Action_Pillage] [B]грабить торговые пути[/B] и атаковать юнитов не-союзников [B]без объявления [icon:WAR] войны[/B].[LI]Победа вашего морского юнита над любым чужим морским юнитом дает [B][icon:YIELD_GOLD] золото[/B] в объеме, равном 50% [icon:NAR_REW_COMBAT] [B]боевой силы[/B] этого юнита, и помещает его под ваш контроль. [LI][B]+1 к [icon:YIELD_GOLD] золоту[/B] на содержание [B]морских юнитов[/B].[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_EDWARD_TEACH_ABILITY_NAME" Language="ru_RU">
+      <Text>Черная Борода</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_AKSUM_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Аксума[/B] стратегически сочетаются с игрой за [B]Эдварда Тича[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_CARTHAGE_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Карфагена[/B] стратегически сочетаются с игрой за [B]Эдварда Тича[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_DESCRIPTION" Language="ru_RU">
+      <Text>Игра за [B]Эдварда Тича[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_FRENCH_EMPIRE_TOOLTIP" Language="ru_RU">
+      <Text>[B]Эдвард Тич[/B] был родом с того же континента, где находилась [B]Франция[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_GREAT_BRITAIN_TOOLTIP" Language="ru_RU">
+      <Text>[B]Эдвард Тич[/B] был родом из [B]Великобритании[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_ICELAND_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Исландии[/B] стратегически сочетаются с игрой за [B]Эдварда Тича[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_EDWARD_TEACH_SPAIN_TOOLTIP" Language="ru_RU">
+      <Text>[B]Эдвард Тич[/B] был пиратом в [B]испанских[/B] водах.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_ATTRIBUTE_MILITARISTIC_LEGEND_EDWARD_TEACH_L1_COMBAT_PREVIEW" Language="ru_RU">
+      <Text>+{1_Value} легендарн. оч. характеристик в области военного дела</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_PIRATE_ANTIQUITY_BODY" Language="ru_RU">
+      <Text>Некоторые юниты, такие как морские юниты под командованием {LOC_LEADER_EDWARD_TEACH_NAME[2]}, обладают способностью [icon:UNIT_CAUTION] [b]«Пиратство»[/b]. С ее помощью юниты могут атаковать других юнитов, с которыми они не находятся в состоянии войны. Будьте начеку: возможно, вам придется дать отпор [icon:UNIT_CAUTION] [b]пиратам[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_PIRATE_ANTIQUITY_TITLE" Language="ru_RU">
+      <Text>Пиратство</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

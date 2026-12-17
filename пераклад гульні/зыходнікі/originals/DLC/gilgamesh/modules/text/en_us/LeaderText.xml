@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LEADER_GILGAMESH_NAME">
+			<Text>Gilgamesh</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_GILGAMESH_DESCRIPTION">
+			<Text>+2 [icon:WAR_SUPPORT] War Support when in only one [icon:PLAYER_RELATIONSHIP_ALLIANCE] Alliance. When one of your Military Units defeats an enemy Unit, gain [icon:YIELD_DIPLOMACY] Influence equal to 50% of the defeated Unit's [icon:NAR_REW_COMBAT] Combat Strength. All basic Endeavors are automatically unlocked. Endeavors with Allies don’t count against the limit of having one Endeavor of a given type active at a time. Allies can support your Endeavors for free.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_GILGAMESH_ABILITY_NAME">
+			<Text>Once Mortal, Twice Divine</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_GILGAMESH_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]+2 [B][icon:WAR_SUPPORT] War Support[/B] when in only one [icon:PLAYER_RELATIONSHIP_ALLIANCE] Alliance.
+				[LI]When one of your Military Units defeats an enemy Unit, gain [B][icon:YIELD_DIPLOMACY] Influence[/B] equal to 50% of the defeated Unit's [icon:NAR_REW_COMBAT] Combat Strength. 
+				[LI]All basic Endeavors are automatically unlocked. Endeavors with Allies don’t count against the limit of having one Endeavor of a given type active at a time. Allies can support your Endeavors for free. [/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_NAME">
+			<Text>Ally of Enkidu</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_DESC">
+			<Text>Likes the Leader that has started or supported the most [icon:ENDEAVOR] Endeavors. Dislikes Leaders that are in an [icon:PLAYER_RELATIONSHIP_ALLIANCE] Alliance with someone else.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_DESC_LIKES">
+			<Text>Gilgamesh likes the Leader that has started or supported the most [icon:ENDEAVOR] Endeavors.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLOMACY_AGENDA_ALLY_OF_ENKIDU_DESC_DISLIKES">
+			<Text>Gilgamesh dislikes Leaders that are in an [icon:PLAYER_RELATIONSHIP_ALLIANCE] Alliance with someone else.</Text>
+		</Row>
+	</EnglishText>
+</Database>

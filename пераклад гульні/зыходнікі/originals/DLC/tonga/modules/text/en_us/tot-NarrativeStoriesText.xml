@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30016A_STORYTITLE">
+            <Text>The Net of Mana</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30016A_COMPLETION">
+            <Text>Mana is that power that resides in chiefs – it causes the wind to blow, the storms to rage or calm, crops to come from the land…and the people to love them. But a new era brings a new line of kings, and the T’ui Ha’atakalaua struggles to assert their power over a skeptical public.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30016B_NAME">
+            <Text>Power is prosperity. All things will be done in accordance with tapu.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30016B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30016C_NAME">
+            <Text>Prosperity is power. Adopt new ways for a new age.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30016C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30059A_STORYTITLE">
+            <Text>Talua Langi</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30059A_COMPLETION">
+            <Text>Before a vessel embarks on a long sea voyage, the talua sings a sea-song over its hull. But the council of talua wonders about aircraft: if one sings a sea-song, would this cause the aircraft to seek the sea, instead of the sky? Should there be a sky-priest, a talua langi?</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30059B_NAME">
+            <Text>Establish the talua langi.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30059B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30059C_NAME">
+            <Text>The talua manage themselves.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30059C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

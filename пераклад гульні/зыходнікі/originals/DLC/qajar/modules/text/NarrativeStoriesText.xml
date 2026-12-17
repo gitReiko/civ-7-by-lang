@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_11081A_STORYTITLE">
+            <Text>Tour Diary</Text>
+        </Row>
+        <Row Tag="LOC_11081A_COMPLETION">
+            <Text>A Qajar official returns from a tour of other empires and publishes a travelogue to share his journey with the people. Yet keen readers complain that he has eschewed diplomatic conversations in favor of his own personal fascinations.</Text>
+        </Row>
+        <Row Tag="LOC_11081B_NAME">
+            <Text>International dealings should be public knowledge.</Text>
+        </Row>
+        <Row Tag="LOC_11081B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11081C_NAME">
+            <Text>More must be told of the habits of sloths.</Text>
+        </Row>
+        <Row Tag="LOC_11081C_DESCRIPTION">
+            <Text>Enter a Celebration.</Text>
+        </Row>
+        <Row Tag="LOC_11082A_STORYTITLE">
+            <Text>A New Lens</Text>
+        </Row>
+        <Row Tag="LOC_11082A_COMPLETION">
+            <Text>The newly invented camera invites the Qajar people to see themselves and their world from new perspectives. Families pile into studios to formally immortalize their faces, while amateur photographers take their cameras into the world to capture more candid moments.</Text>
+        </Row>
+        <Row Tag="LOC_11082B_NAME">
+            <Text>Through technology, one sees oneself anew.</Text>
+        </Row>
+        <Row Tag="LOC_11082B_DESCRIPTION">
+            <Text>{1_reward} and {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11082C_NAME">
+            <Text>Cats are remarkably photogenic...</Text>
+        </Row>
+        <Row Tag="LOC_11082C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11083A_STORYTITLE">
+            <Text>The Cliffs of the Ancients</Text>
+        </Row>
+        <Row Tag="LOC_11083A_COMPLETION">
+            <Text>The Achaemenid legacy reignites across the Qajar Empire. Artists, inspired by the grand works of their ancestors, take interest in ancient rock carvings, traditional depictions of power. Herein is a legacy of rule, they say — one that may be leveraged even today.</Text>
+        </Row>
+        <Row Tag="LOC_11083B_NAME">
+            <Text>New royal carvings shall be added to the old ones.</Text>
+        </Row>
+        <Row Tag="LOC_11083B_DESCRIPTION">
+            <Text>{1_reward} in all Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_11083C_NAME">
+            <Text>Copies of the originals will be installed at the palace.</Text>
+        </Row>
+        <Row Tag="LOC_11083C_DESCRIPTION">
+            <Text>+6 [icon:YIELD_CULTURE] Culture on all Great Works.</Text>
+        </Row>
+        <Row Tag="LOC_11083D_NAME">
+            <Text>The more laudatory art, the better!</Text>
+        </Row>
+        <Row Tag="LOC_11083D_DESCRIPTION">
+            <Text>+2 [icon:YIELD_DIPLOMACY] Influence on all Great Works.</Text>
+        </Row>
+        <Row Tag="LOC_11084A_STORYTITLE">
+            <Text>The Eyes of the Empire</Text>
+        </Row>
+        <Row Tag="LOC_11084A_COMPLETION">
+            <Text>In the halls of the Qajar palace, life-sized portraits of royals gaze down upon passing visitors. The deep hues of the oils and incorporated symbols of power speak their legacy louder than the words their mouths once uttered.</Text>
+        </Row>
+        <Row Tag="LOC_11084B_NAME">
+            <Text>Portraiture is a vital art form that thrives on patronage.</Text>
+        </Row>
+        <Row Tag="LOC_11084B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11084C_NAME">
+            <Text>These expressive works are diplomats themselves.</Text>
+        </Row>
+        <Row Tag="LOC_11084C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11085A_STORYTITLE">
+            <Text>Advancements in Warfare</Text>
+        </Row>
+        <Row Tag="LOC_11085A_COMPLETION">
+            <Text>Modern times require a modern army, and a prominent governor pushes novel ideas about the future of Qajar forces. He invites advisors from other empires to instruct his troops and commissions the translations of military manuals from abroad.</Text>
+        </Row>
+        <Row Tag="LOC_11085B_NAME">
+            <Text>With these reforms, the Qajar will claim the world.</Text>
+        </Row>
+        <Row Tag="LOC_11085B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11085C_NAME">
+            <Text>Modernization stabilizes the empire.</Text>
+        </Row>
+        <Row Tag="LOC_11085C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11086A_STORYTITLE">
+            <Text>Traditions Old and New</Text>
+        </Row>
+        <Row Tag="LOC_11086A_COMPLETION">
+            <Text>Through the thick scent of coffee, patrons of the ghahve khaneh hold lively debates over intense games of backgammon and chess. But when the ta'ziyeh begins, the shops fall silent. All gather to witness ancient stories, their songs, their movements, their lessons.</Text>
+        </Row>
+        <Row Tag="LOC_11086B_NAME">
+            <Text>The takyeh preserves knowledge that cannot be forgotten.</Text>
+        </Row>
+        <Row Tag="LOC_11086B_DESCRIPTION">
+            <Text>{1_reward} but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11086C_NAME">
+            <Text>These coffee-fueled arguments stimulate future change.</Text>
+        </Row>
+        <Row Tag="LOC_11086C_DESCRIPTION">
+            <Text>{1_reward} but {2_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11086D_NAME">
+            <Text>The old world and the new guide the empire forward together.</Text>
+        </Row>
+        <Row Tag="LOC_11086D_DESCRIPTION">
+            <Text>+1 [icon:YIELD_DIPLOMACY] Influence on Bāq Unique Quarter.</Text>
+        </Row>
+        <Row Tag="LOC_11087A_STORYTITLE">
+            <Text>Gaining Ground</Text>
+        </Row>
+        <Row Tag="LOC_11087A_COMPLETION">
+            <Text>Territorial loss has plagued the Qajar Empire in the past — but no longer. A population once wrenched from its grasp is now restored. Yet restoration of former glory is only the first step to greatness.</Text>
+        </Row>
+        <Row Tag="LOC_11087B_NAME">
+            <Text>A growing populace must be supported to be productive.</Text>
+        </Row>
+        <Row Tag="LOC_11087B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11087C_NAME">
+            <Text>These victories speak to ingenuity among the generals.</Text>
+        </Row>
+        <Row Tag="LOC_11087C_DESCRIPTION">
+            <Text>{1_reward} on all current Sardār.</Text>
+        </Row>
+        <Row Tag="LOC_11087D_NAME">
+            <Text>All cities fall before the might of Xerxes.</Text>
+        </Row>
+        <Row Tag="LOC_11087D_DESCRIPTION">
+            <Text>{1_reward} on Gholām.</Text>
+        </Row>
+        <Row Tag="LOC_11088A_STORYTITLE">
+            <Text>False Submission</Text>
+        </Row>
+        <Row Tag="LOC_11088A_COMPLETION">
+            <Text>The Russian general cautiously approaches the local khan, ready to accept his defeat. Suddenly shots ring out. No one breathes. Then the general slumps in his saddle, and slowly falls to the ground.</Text>
+        </Row>
+        <Row Tag="LOC_11088B_NAME">
+            <Text>Now is the time to press the attack.</Text>
+        </Row>
+        <Row Tag="LOC_11088B_DESCRIPTION">
+            <Text>{1_reward} Gholām.</Text>
+        </Row>
+        <Row Tag="LOC_11088C_NAME">
+            <Text>Qajar generals would never fall for such a ruse.</Text>
+        </Row>
+        <Row Tag="LOC_11088C_DESCRIPTION">
+            <Text>{1_reward} on all current Sardār.</Text>
+        </Row>
+        <Row Tag="LOC_11089A_STORYTITLE">
+            <Text>Garden of Heaven</Text>
+        </Row>
+        <Row Tag="LOC_11089A_COMPLETION">
+            <Text>Within Eram Garden, the city’s chaos fades away. Trees murmur in the breeze. Waters ripple in the afternoon heat. Flowers exude heavenly scents. In the pavilion’s tiles, a poet’s words testify to the inspiration one may find here, if only one takes the time to sit still and listen.</Text>
+        </Row>
+        <Row Tag="LOC_11089B_NAME">
+            <Text>Moments of peace recharge the soul.</Text>
+        </Row>
+        <Row Tag="LOC_11089B_DESCRIPTION">
+            <Text>{1_reward} on Wonders.</Text>
+        </Row>
+        <Row Tag="LOC_11089C_NAME">
+            <Text>The power of the garden delights all who visit.</Text>
+        </Row>
+        <Row Tag="LOC_11089C_DESCRIPTION">
+            <Text>{1_reward} in all Towns.</Text>
+        </Row>
+        <Row Tag="LOC_11090A_STORYTITLE">
+            <Text>Stoked Engines</Text>
+        </Row>
+        <Row Tag="LOC_11090A_COMPLETION">
+            <Text>Across the Qajar Empire, the railways are never quiet. Steam engines roar and whistles screech, a cacophony of profit running night and day to usher goods and people across shrinking distances.</Text>
+        </Row>
+        <Row Tag="LOC_11090B_NAME">
+            <Text>The future is as bright as the gold upon which it is built.</Text>
+        </Row>
+        <Row Tag="LOC_11090B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11090C_NAME">
+            <Text>The modern world is built upon rails.</Text>
+        </Row>
+        <Row Tag="LOC_11090C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_12011A_STORYTITLE">
+            <Text>The Good Doctor and the Tourist</Text>
+        </Row>
+        <Row Tag="LOC_12011A_COMPLETION">
+            <Text>Dr Rizal is invited to have coffee with a Qajar prince, recently returned from his own tour of foreign lands. They share their tales freely between them.</Text>
+        </Row>
+        <Row Tag="LOC_12011B_NAME">
+            <Text>Ask of the operas he attended.</Text>
+        </Row>
+        <Row Tag="LOC_12011B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_12011C_NAME">
+            <Text>Ask of the great feasts he had.</Text>
+        </Row>
+        <Row Tag="LOC_12011C_DESCRIPTION">
+            <Text>{1_reward} in all Settlements.</Text>
+        </Row>
+    </EnglishText>
+</Database>

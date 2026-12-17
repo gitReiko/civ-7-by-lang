@@ -1,0 +1,407 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30001A_STORYTITLE">
+            <Text>The Brave New World</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30001A_COMPLETION">
+            <Text>Conversation steadily slows over the state dinner. Someone is scraping their utensils along a plate: the American envoy. Dignitaries shudder at the sound, only to gasp when he asks for extra sauce. And the final insult – the American asks in a loud voice, “When are we gonna finally sign this thing?” Americans are bold, brash, but they have much to learn about diplomacy.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30001B_NAME">
+            <Text>But this boldness is their strength. They break the cage of pompous pretension.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30001B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30001C_NAME">
+            <Text>Is it possible to find envoys who know how to eat properly?</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30001C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30002A_STORYTITLE">
+            <Text>Machu Aulanchis</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30002A_COMPLETION">
+            <Text>Still and silent, the stone-flanked, snow-crowned tirakuna watch over their valleys. In their shadows, the Inca build their first stone cities, balancing the gifts of the mountains: water, stones and light.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30002B_NAME">
+            <Text>But cities can rise upon peaks as well: make the mountains kin. Learn to live in the heights.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30002B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30002C_NAME">
+            <Text>The heights are beautiful, but the lowlands offer comfort.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30002C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30004A_STORYTITLE">
+            <Text>From Clan to Empire</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30004A_COMPLETION">
+            <Text>From Kintu, all beings on earth come, and foremost of these are the Baganda. The ebika divide the Ganda people into clans, each clan with its own role. But what role do clans have when the Baganda become a nascent empire, when hunters and farmers must be clerks and potters?</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30004B_NAME">
+            <Text>The ebika still watch over the Baganda, and still frame Ganda life.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30004B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30004C_NAME">
+            <Text>If time demands the clans change, then they change.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30004C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30005A_STORYTITLE">
+            <Text>Le Deuxième Critique</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30005A_COMPLETION">
+            <Text>A debate between two French sages devolves into a duel. One maintains that man emerges as an entirely blank slate, and must learn reason. The other maintains that his opponent has been sleeping with his wife.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30005B_NAME">
+            <Text>Debate – if not discretion – is the soul of France. Leave time for it.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30005B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30005C_NAME">
+            <Text>Surely there must be some order!</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30005C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30018A_STORYTITLE">
+            <Text>Temple Lessons</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30018A_COMPLETION">
+            <Text>Philosophers, scientists and holy men - rasool - are often one and the same: to discover the workings of the world below is to discover the mind of the world above. But what, one wonders, is the ultimate goal?</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30018B_NAME">
+            <Text>Spreading the truth to all that will hear.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30018B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30018C_NAME">
+            <Text>Practical application.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30018C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30019A_STORYTITLE">
+            <Text>Across a Sea</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30019A_COMPLETION">
+            <Text>The young raja-to-be sits on the water’s edge, twisting bamboo leaves into complicated shapes. Forms emerge: a tiny hull, a sliver of stalk for a mast, then great green sails. He sets it upon the water. Quickly, sails catch the faint breeze, and the ship is off – cutting the water’s still surface like a blade.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30019B_NAME">
+            <Text>It is a portent. Look to the sea.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30019B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30019C_NAME">
+            <Text>It is a hobby. He will soon learn statecraft.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30019C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30020A_STORYTITLE">
+            <Text>Kapu and Kahuna</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30020A_COMPLETION">
+            <Text>Just as Maui pulls the islands from the sea, the wanderer Pa’ao lays down the customs that will govern Hawaii, the laws of kapu. Kapu preserves and regulates mana, allows it to flourish, and allows the Hawaiian people and their lands to prosper.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30020B_NAME">
+            <Text>Set down kapu, render it into law, though it might limit some and embolden others.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30020B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30020C_NAME">
+            <Text>With the bounty of the sea and land, Hawaiians will make their own way, unburdened by laws.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30020C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30021A_STORYTITLE">
+            <Text>The Fading Light of Srivijaya</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30021A_COMPLETION">
+            <Text>The taste of cloves and nutmeg. The rustle and snap of silk cloth. The red spit of betel. The gleam of gold. This is the fire of royalty, but it is a fire that needs constant feeding if it is to shine bright. The Majapahit need luxury to shine, and divinity needs separation.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30021B_NAME">
+            <Text>The nobility are the heart of Majapahit. Let them shine.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30021B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30021C_NAME">
+            <Text>The population is the heart of the Majapahit. Let them grow.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30021C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30022A_STORYTITLE">
+            <Text>The Sun and Moon</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30022A_COMPLETION">
+            <Text>The Ming court lies behind walls, and walls, and walls. Some are of stone, some are of law, some are of custom and propriety. Critics say that Ming looks inward; supporters say there is nothing worth seeing anywhere else.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30022B_NAME">
+            <Text>Behind these walls the shining sun and moon grow ever brighter.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30022B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30022C_NAME">
+            <Text>Now is not the time for introspection.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30022C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30023A_STORYTITLE">
+            <Text>The Troublesome Youths of the Steppe</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30023A_COMPLETION">
+            <Text>Of all the troubles that plague empires, one of the most commonly experienced, but least talked-about, is sheep theft. The Mongol clans cannot stop raiding their neighbors, and the rivalries this creates are a constant nuisance in Mongol courts.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30023B_NAME">
+            <Text>A strong sense of military discipline will rein them in.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30023B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30023C_NAME">
+            <Text>Family heads and clan courts will solve these issues.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30023C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30024A_STORYTITLE">
+            <Text>A Norman Yoke</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30024A_COMPLETION">
+            <Text>A young Norman piles stones on a hilltop. Wherever they are, the Normans are foreigners to that land. But here, she wonders, one might make a landscape that the Normans could call home. Certainly those living there might object, but in time…</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30024B_NAME">
+            <Text>Claim this land as Norman land via law and custom.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30024B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30024C_NAME">
+            <Text>The Normans are, and will always be, a people apart from the land, ruling by steel and stone.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30024C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30025A_STORYTITLE">
+            <Text>The Untamed Tide</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30025A_COMPLETION">
+            <Text>Water is unruly. Rivers flow without regard to borders; the flood tears away even the most carefully-laid foundations. But water is also potential: its flow bears goods to distant lands; its floods nurture the crops. So it is with the Songhai – they are difficult to bind, and go where they will.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30025B_NAME">
+            <Text>A focus on the benefits of trade and production will incentivize settlement.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30025B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30025C_NAME">
+            <Text>Let them flow.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30025C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30026A_STORYTITLE">
+            <Text>Horizon</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30026A_COMPLETION">
+            <Text>The Spanish scout pauses at the crest of a hill: here, the horizon stretches out. In the murky distance, there are shapes made both by river and ridge, but also by ambition and wanderlust. There are always those that see the beauty of the land…and seek to claim it.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30026B_NAME">
+            <Text>An office, a department of exploration, expansion, and control – this is what Spain needs.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30026B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30026C_NAME">
+            <Text>A knight’s valor, a raised banner, a desire for conquest - this is what Spain needs.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30026C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30032A_STORYTITLE">
+            <Text>The Dawn</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30032A_COMPLETION">
+            <Text>Meiji dawns upon the world, its citizens eagerly seeking the knowledge of others… and to use that knowledge to fuel its ever-growing furnaces. Meiji diplomats wander the wilderness, compiling notes on customs, discoveries, practices, and send their findings back to the central palace for processing. The dawn burns ever hotter.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30032B_NAME">
+            <Text>Seek out scientific knowledge.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30032B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30032C_NAME">
+            <Text>Seek out military advantage.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30032C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30033A_STORYTITLE">
+            <Text>Plans among Plans</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30033A_COMPLETION">
+            <Text>Mexicans are those whose ancestors came from everywhere: some from across the seas, others over the mountain ridges, and still others from the next river valley over. Where they come together, then, is in the city square. And when they come together, they talk politics. Heatedly.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30033B_NAME">
+            <Text>Revolution is inevitable. But it does not have to be catastrophic. Give time to consider how Mexico progresses.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30033B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30033C_NAME">
+            <Text>Revolution is inevitable. But Mexico does not have to go into it alone. Give time for diplomacy.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30033C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30034A_STORYTITLE">
+            <Text>The Walled City</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30034A_COMPLETION">
+            <Text>A woman carrying two heavy buckets of water pauses in the shadow of a Mughal dome. The late afternoon sun turns the white marble to gold, and the first evening breeze cools the sweat on her skin. From inside the palace, the sound of laughter and a spike-fiddle extend to the street. She lifts her burden: in the shadow of Mughal luxury, Mughal subjects toil.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30034B_NAME">
+            <Text>Beauty is a thing which is lost with familiarity. Preserve the barriers of ruler and ruled, wealthy and commonplace.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30034B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30034C_NAME">
+            <Text>The Mughal rulers and their subjects will become one, over time.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30034C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30035A_STORYTITLE">
+            <Text>Tugenden</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30035A_COMPLETION">
+            <Text>Borders are not inscribed on the land. But one knows immediately when one rides into Prussian lands: the fields are plowed in straight lines; the ox-cart wheels shine with oil. And festivals are a relatively dull affair.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30035B_NAME">
+            <Text>Pleasure gives way to production. Moderation will give way to prosperity.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30035B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30035C_NAME">
+            <Text>Let people have their break.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30035C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30036A_STORYTITLE">
+            <Text>Stranger Rule</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30036A_COMPLETION">
+            <Text>The Manchu patrol receives guarded looks from local commoners as it watches its dominion – a parade of furs, flags, and bright metal. The Manchu Qing are a minority in these lands, but their military power and tight-knit clan groups make them formidable.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30036B_NAME">
+            <Text>The Banner system can be opened to outsiders, given reform.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30036B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30036C_NAME">
+            <Text>Qing rule is and will always be a machine for generating Manchu wealth.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30036C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30037A_STORYTITLE">
+            <Text>Slavophilia</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30037A_COMPLETION">
+            <Text>In the light of two fires, two stories. In the smoky serfs’ hut, a grandmother tells the story of Vasilisa the Beautiful and Baba Yaga, of the iron teeth. Of wolves of iron and houses with chicken feet. Far away, in the capital, flambeaus illuminate a carefully-staged foreign theater production, with each set more elaborate than the last. Both audiences attend to their stories, eyes wide with imagination. Two Russias, in love with beauty.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30037B_NAME">
+            <Text>The Russian nobility must appreciate their Slavic roots. What sets them apart, makes them Russian.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30037B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30037C_NAME">
+            <Text>The Russian nobility will be international; the serfs can tell their wolf-stories.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30037C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30038A_STORYTITLE">
+            <Text>From Meuang to Mandala</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30038A_COMPLETION">
+            <Text>Each Siamese city, each meuang, has its lord – one both in the physical world and one in the supernatural realm. Each subject pays their respect to their superior, on up the chain. But, for the court astrologer of {1_Capital}, this is not enough – all eyes should look to the rulers and divinities of the center, not to the local palace.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30038B_NAME">
+            <Text>Revise the feudal system – local lords will be from {1_Capital} families, local traditions will be subordinate to {2_Capital} traditions.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30038B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30038C_NAME">
+            <Text>In the diversity of cities and towns, there is strength.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30038C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10183A_STORYTITLE">
+            <Text>The Good Doctor in {1_SUBJECT_CIVILIZATION_ADJ} Lands</Text>
+        </Row>
+        <Row Tag="LOC_10183A_COMPLETION">
+            <Text>Dr Rizal’s guide leads him through the wide avenues of the {1_SUBJECT_CIVILIZATION_ADJ} capital and across the farmlands of the countryside. Many sights and sounds are familiar, but some are not, and it is the latter that piques the poet’s curiosity.</Text>
+        </Row>
+        <Row Tag="LOC_10183B_NAME">
+            <Text>Learn their customs.</Text>
+        </Row>
+        <Row Tag="LOC_10183B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10183C_NAME">
+            <Text>Meet with their leaders.</Text>
+        </Row>
+        <Row Tag="LOC_10183C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10183D_NAME">
+            <Text>Peruse their markets.</Text>
+        </Row>
+        <Row Tag="LOC_10183D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10183E_NAME">
+            <Text>Explore their borders.</Text>
+        </Row>
+        <Row Tag="LOC_10183E_DESCRIPTION">
+            <Text>{1_reward} in {2_capital}.</Text>
+        </Row>
+        <Row Tag="LOC_10183F_NAME">
+            <Text>Survey their defenses.</Text>
+        </Row>
+        <Row Tag="LOC_10183F_DESCRIPTION">
+            <Text>{1_reward} on Warriors.</Text>
+        </Row>
+        <Row Tag="LOC_10183G_NAME">
+            <Text>Visit their libraries.</Text>
+        </Row>
+        <Row Tag="LOC_10183G_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

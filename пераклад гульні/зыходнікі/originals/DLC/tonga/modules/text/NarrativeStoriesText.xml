@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_11091A_STORYTITLE">
+            <Text>Fonua</Text>
+        </Row>
+        <Row Tag="LOC_11091A_COMPLETION">
+            <Text>A chieftain and his matapule bathe in the vaikaukau, while their forebears rest nearby in royal tombs covered in hibiscus flower garlands. In the stillness of the water, in the constancy of the earth – mana.</Text>
+        </Row>
+        <Row Tag="LOC_11091B_NAME">
+            <Text>Mana holds Tonga together.</Text>
+        </Row>
+        <Row Tag="LOC_11091B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11091C_NAME">
+            <Text>Mana gives it strength.</Text>
+        </Row>
+        <Row Tag="LOC_11091C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11092A_STORYTITLE">
+            <Text>Taumafa Kava</Text>
+        </Row>
+        <Row Tag="LOC_11092A_COMPLETION">
+            <Text>The leaders of Tonga gather to welcome a new chieftain to their ranks. By drinking the kava, they seal the cosmic binding between themselves and the Tongan domain. All must go as the ancestors did, so that the ceremony is tapu, sacred.</Text>
+        </Row>
+        <Row Tag="LOC_11092B_NAME">
+            <Text>First place the offerings within the circle.</Text>
+        </Row>
+        <Row Tag="LOC_11092B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11092C_NAME">
+            <Text>First ensure all are in their proper seats.</Text>
+        </Row>
+        <Row Tag="LOC_11092C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11094A_STORYTITLE">
+            <Text>Maui's Burden</Text>
+        </Row>
+        <Row Tag="LOC_11094A_COMPLETION">
+            <Text>Visitors to Ha'amonga 'a Maui stare wide-eyed at the configuration of massive stones, believing that only Maui himself could perform such a feat. Tongan fishers watch the tourists from their boats in bemusement.</Text>
+        </Row>
+        <Row Tag="LOC_11094B_NAME">
+            <Text>Maui's burden is a boon to {1_STORY_CITY}.</Text>
+        </Row>
+        <Row Tag="LOC_11094B_DESCRIPTION">
+            <Text>+2 Population in {1_STORY_CITY}.</Text>
+        </Row>
+        <Row Tag="LOC_11094C_NAME">
+            <Text>Maui's burden is all of Tonga's boon.</Text>
+        </Row>
+        <Row Tag="LOC_11094C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11095A_STORYTITLE">
+            <Text>A Noble Task</Text>
+        </Row>
+        <Row Tag="LOC_11095A_COMPLETION">
+            <Text>Like others before him, the younger sibling of a noble lineage takes on the mantle of tehina, and all the charges that come with it – to herald the family's name on far-off shores, and keep its oceangoing traditions alive.</Text>
+        </Row>
+        <Row Tag="LOC_11095B_STORYTITLE">
+            <Text>A Noble Task</Text>
+        </Row>
+        <Row Tag="LOC_11095B_NAME">
+            <Text>This name will be known far and wide.</Text>
+        </Row>
+        <Row Tag="LOC_11095B_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_11095B_COMPLETION">
+            <Text>A formation of unfamiliar birds in the sky heralds a twofold success: land is near, and the tehina's skills are good and true.</Text>
+        </Row>
+        <Row Tag="LOC_11095B_IMPERATIVE">
+            <Text>Meet a Distant Lands Civilization or Independent Power.</Text>
+        </Row>
+        <Row Tag="LOC_11095C_NAME">
+            <Text>Traditions are strongest close to home.</Text>
+        </Row>
+        <Row Tag="LOC_11095C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11095D_NAME">
+            <Text>Guiding winds speed him on.</Text>
+        </Row>
+        <Row Tag="LOC_11095D_DESCRIPTION">
+            <Text>{1_reward} on Tehina.</Text>
+        </Row>
+        <Row Tag="LOC_11095E_NAME">
+            <Text>Distant strangers will know Tonga's name.</Text>
+        </Row>
+        <Row Tag="LOC_11095E_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11096A_STORYTITLE">
+            <Text>Home Again</Text>
+        </Row>
+        <Row Tag="LOC_11096A_COMPLETION">
+            <Text>The wanderlust that often possesses explorers drives them to discover the wonders of far-off places. But this Tongan discovers something far greater: that if you go far enough, you will find yourself at home once again.</Text>
+        </Row>
+        <Row Tag="LOC_11096B_NAME">
+            <Text>Have wanderers return with tribute.</Text>
+        </Row>
+        <Row Tag="LOC_11096B_DESCRIPTION">
+            <Text>+5 Sea Trade Route Range.</Text>
+        </Row>
+        <Row Tag="LOC_11096C_NAME">
+            <Text>Remind them where home is.</Text>
+        </Row>
+        <Row Tag="LOC_11096C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11097A_STORYTITLE">
+            <Text>Hungry for Power</Text>
+        </Row>
+        <Row Tag="LOC_11097A_COMPLETION">
+            <Text>When word returns with confirmation of {1_INDEPENDENT_CS}'s loyalty, many of the lesser nobles vie for hegemony over its lands. One chief, brash and young, promises to champion Tonga's dominance, while an elder guarantees an endless flow of tribute from the vassal.</Text>
+        </Row>
+        <Row Tag="LOC_11097B_NAME">
+            <Text>Establish martial dominance.</Text>
+        </Row>
+        <Row Tag="LOC_11097B_DESCRIPTION">
+            <Text>Free Monument Purchase.</Text>
+        </Row>
+        <Row Tag="LOC_11097C_NAME">
+            <Text>Promise healthy trade relations.</Text>
+        </Row>
+        <Row Tag="LOC_11097C_DESCRIPTION">
+            <Text>Free Market Purchase.</Text>
+        </Row>
+        <Row Tag="LOC_11098A_STORYTITLE">
+            <Text>The Land Giveth</Text>
+        </Row>
+        <Row Tag="LOC_11098A_COMPLETION">
+            <Text>In the aftermath of {1_Volcano}'s eruption, those who live in {2_STORY_CITY} wonder what it was that drew its settlers to seek the shelter of a volcano's shadow. The ruined homes and lost loved ones speak to folly; the richness of the surrounding lands, to wisdom.</Text>
+        </Row>
+        <Row Tag="LOC_11098B_NAME">
+            <Text>There is wisdom in folly.</Text>
+        </Row>
+        <Row Tag="LOC_11098B_DESCRIPTION">
+            <Text>+1 [icon:YIELD_CULTURE] Culture on Urban Districts Adjacent to Volcanoes.</Text>
+        </Row>
+        <Row Tag="LOC_11098C_NAME">
+            <Text>There is folly in wisdom.</Text>
+        </Row>
+        <Row Tag="LOC_11098C_DESCRIPTION">
+            <Text>+1 [icon:YIELD_HAPPINESS] Happiness on Urban Districts Adjacent to Volcanoes.</Text>
+        </Row>
+        <Row Tag="LOC_11099A_STORYTITLE">
+            <Text>A Gift from Pulotu</Text>
+        </Row>
+        <Row Tag="LOC_11099A_COMPLETION">
+            <Text>A family of three encounters a baby shark stuck in a tidepool, believing it to be a gift from the gods. After all, such creatures only come from Pulotu – paradise. But before they can catch it, the tide returns, and whisks the shark away.</Text>
+        </Row>
+        <Row Tag="LOC_11099B_NAME">
+            <Text>Call for a shark hunt.</Text>
+        </Row>
+        <Row Tag="LOC_11099B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11099C_NAME">
+            <Text>Give thanks to the gods.</Text>
+        </Row>
+        <Row Tag="LOC_11099C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11100A_STORYTITLE">
+            <Text>A Stain</Text>
+        </Row>
+        <Row Tag="LOC_11100A_COMPLETION">
+            <Text>As the dead are carted away, Tongan chieftains survey the aftermath of their campaign. {1_dispersed_independent} could have been a trading partner, or an ally against common enemies. Instead, all that remains here is a bloody patch of dirt.</Text>
+        </Row>
+        <Row Tag="LOC_11100B_NAME">
+            <Text>The warriors will never be unburdened of this pain.</Text>
+        </Row>
+        <Row Tag="LOC_11100B_DESCRIPTION">
+            <Text>{1_reward} on Infantry.</Text>
+        </Row>
+        <Row Tag="LOC_11100C_NAME">
+            <Text>The survivors will never let Tonga forget.</Text>
+        </Row>
+        <Row Tag="LOC_11100C_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward} on Towns.</Text>
+        </Row>
+        <Row Tag="LOC_12015A_STORYTITLE">
+            <Text>Dr. Rizal in Tonga</Text>
+        </Row>
+        <Row Tag="LOC_12015A_COMPLETION">
+            <Text>The first yields from the harvest always goes to the chief's house. Dr. Rizal pauses to ask a farmer why they should give away their food in the time of most hunger, and the reply is simply: "kingly power enables all things".</Text>
+        </Row>
+        <Row Tag="LOC_12015B_NAME">
+            <Text>A small part of a larger economy at work.</Text>
+        </Row>
+        <Row Tag="LOC_12015B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_12015C_NAME">
+            <Text>Dr. Rizal must meet this chief.</Text>
+        </Row>
+        <Row Tag="LOC_12015C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11093A_STORYTITLE">
+            <Text>Ceremonies</Text>
+        </Row>
+        <Row Tag="LOC_11093A_COMPLETION">
+            <Text>When preparing tea, all must go according to plan: the table must be set, the tea at the right temperature, the sugar added before the milk. Countless {1_Civilization_Adj} citizens perform this ritual daily, and yet so few remember a time when the bowl they brought to their lips was filled with kava.</Text>
+        </Row>
+        <Row Tag="LOC_11093B_NAME">
+            <Text>It is never too late to remember.</Text>
+        </Row>
+        <Row Tag="LOC_11093B_DESCRIPTION">
+            <Text>{1_reward} on Tofi'a Unique Quarter.</Text>
+        </Row>
+        <Row Tag="LOC_11093C_NAME">
+            <Text>It is one memory among many.</Text>
+        </Row>
+        <Row Tag="LOC_11093C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

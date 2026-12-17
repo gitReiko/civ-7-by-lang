@@ -1,0 +1,1500 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_PROJECT_TOWN_FISHING_NAME" Language="ru_RU">
+      <Text>Рыбацкий городок|рыбацкого городка|рыбацкому городку|рыбацкий городок|рыбацким городком|рыбацком городке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_FISHING_SHORT_NAME" Language="ru_RU">
+      <Text>Проект склада|проекта склада|проекту склада|проект склада|проектом склада|проекте склада</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_GRANARY_NAME" Language="ru_RU">
+      <Text>Фермерский городок|фермерского городка|фермерскому городку|фермерский городок|фермерским городком|фермерском городке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_GRANARY_SHORT_NAME" Language="ru_RU">
+      <Text>Проект склада|проекта склада|проекту склада|проект склада|проектом склада|проекте склада</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_INN_NAME" Language="ru_RU">
+      <Text>Городок-центр|городка-центра|городку-центру|городок-центр|городком-центром|городке-центре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_PRODUCTION_NAME" Language="ru_RU">
+      <Text>Шахтерский городок|шахтерского городка|шахтерскому городку|шахтерский городок|шахтерским городком|шахтерском городке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_PRODUCTION_SHORT_NAME" Language="ru_RU">
+      <Text>Проект склада|проекта склада|проекту склада|проект склада|проектом склада|проекте склада</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_TEMPLE_NAME" Language="ru_RU">
+      <Text>Религиозное место|религиозного места|религиозному месту|религиозное место|религиозным местом|религиозном месте</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_TRADE_NAME" Language="ru_RU">
+      <Text>Торговый форпост|торгового форпоста|торговому форпосту|торговый форпост|торговым форпостом|торговом форпосте</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_AGE_END_WARNING_DESC" Language="ru_RU">
+      <Text>Эпоха исследований подходит к концу. С этого момента на прогресс эпохи можно повлиять только одним образом — нажать «Следующий ход». Все прочие эффекты не действуют. Подумайте, какие еще возможности у вас остались, и подготовьте свою цивилизацию к вступлению в новую эру.</Text>
+    </Replace>
+    <Replace Tag="LOC_AGE_END_WARNING_DESC_FINAL_AGE" Language="ru_RU">
+      <Text>Эпоха исследований подходит к концу. С этого момента на прогресс эпохи можно повлиять только одним образом — нажать «Следующий ход». Все прочие эффекты не действуют. Если до конца эпохи не будет одержана ни одна победа, победителем станет игрок, набравший больше всех [B]очков наследия[/B] в течение эпохи. Подумайте, какие еще возможности у вас остались, и впишите наследие своей цивилизации в анналы истории.</Text>
+    </Replace>
+    <Replace Tag="LOC_AGE_END_WARNING_TITLE" Language="ru_RU">
+      <Text>Эпоха исследований подходит к концу</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_CAMELS_TOOLTIP" Language="ru_RU">
+      <Text>+2 к [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCE_CAPACITY_TOOLTIP]максимуму ресурсов[/TIP] в этом [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городе[/TIP]. Не расходует открытую ячейку</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_CLAY_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_PRODUCTION] производству в зданиях [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]складов[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_COTTON_TOOLTIP" Language="ru_RU">
+      <Text>+3[icon:YIELD_FOOD] к пище, +3[icon:YIELD_PRODUCTION] к производству</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_COWRIE_TOOLTIP" Language="ru_RU">
+      <Text>+5 к [icon:YIELD_GOLD] золоту в [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP], +3 к [icon:YIELD_SCIENCE] науке в [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_CRABS_TOOLTIP" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_FOOD] пище от [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]зданий складов[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_DATES_TOOLTIP" Language="ru_RU">
+      <Text>+3[icon:YIELD_FOOD] к пище, +3[icon:YIELD_HAPPINESS] к довольству</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_DYES_TOOLTIP" Language="ru_RU">
+      <Text>+5[icon:YIELD_HAPPINESS] к довольству</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_FISH_TOOLTIP" Language="ru_RU">
+      <Text>+5[icon:YIELD_FOOD] к пище</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_FLAX_TOOLTIP" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_SCIENCE] науке, +2 к [icon:YIELD_CULTURE] культуре</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_GOLD_DISTANT_LANDS_TOOLTIP" Language="ru_RU">
+      <Text>Создает [icon:UNIT_TREASURE_FLEET] серебряные караваны в случае улучшения в далеких землях</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_GOLD_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту и [icon:YIELD_HAPPINESS] довольству во всех [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP]. Дает 2 единицы [icon:TREASURE_FLEET] груза для [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряных караванов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_GYPSUM_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_PRODUCTION] производству в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP], +6 к [icon:YIELD_PRODUCTION] производству в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIPдалеких землях[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_HARDWOOD_TOOLTIP" Language="ru_RU">
+      <Text>+20% [icon:YIELD_PRODUCTION] производства при создании [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_HORSES_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерии[/TIP] (максимум +6)</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_INCENSE_TOOLTIP" Language="ru_RU">
+      <Text>+100% [icon:YIELD_PRODUCTION] производства при создании [icon:UNIT_MISSIONARY] миссионеров и строительстве храмов</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_IRON_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]пехоты[/TIP] (максимум +6)</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_IVORY_TOOLTIP" Language="ru_RU">
+      <Text>+3[icon:YIELD_HAPPINESS] к довольству, +3[icon:YIELD_PRODUCTION] к производству</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_JADE_TOOLTIP" Language="ru_RU">
+      <Text>+15%[icon:YIELD_GOLD] к золоту</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_KAOLIN_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_FOOD] пище в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP], +6 к [icon:YIELD_FOOD] пище в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_LIMESTONE_TOOLTIP" Language="ru_RU">
+      <Text>+10% [icon:YIELD_PRODUCTION] производства при строительстве [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_LLAMAS_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_PRODUCTION] производству, +5 к [icon:YIELD_HAPPINESS] довольству</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_MANGOS_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_FOOD] пище, +3 к [icon:YIELD_CULTURE] культуре</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_MARBLE_TOOLTIP" Language="ru_RU">
+      <Text>+10% [icon:YIELD_PRODUCTION] производства при строительстве [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_PEARLS_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_HAPPINESS] довольству в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP], +6 к [icon:YIELD_HAPPINESS] довольству в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_PITCH_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту от водных [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_RICE_TOOLTIP" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_FOOD] пище в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_RUBIES_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту в [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP], удваивается на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_SILK_TOOLTIP" Language="ru_RU">
+      <Text>+10% [icon:YIELD_CULTURE] к культуре</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_SILVER_DISTANT_LANDS_TOOLTIP" Language="ru_RU">
+      <Text>Создает [icon:UNIT_TREASURE_FLEET] серебряные караваны в случае улучшения в далеких землях</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_SILVER_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту и [icon:YIELD_FOOD] пище во всех [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP]. Дает 2 единицы [icon:TREASURE_FLEET] груза для [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряных караванов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_TIN_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_PRODUCTION] производству, +3 к [icon:YIELD_GOLD] золоту</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_TURTLES_TOOLTIP" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_CULTURE] культуре от [TIP:LOC_PEDIA_CONCEPTS_WAREHOUSE_TOOLTIP]зданий складов[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_WILD_GAME_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_FOOD] пище в [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP], +6 к [icon:YIELD_FOOD] пище в [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_WINE_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_HAPPINESS] довольству в [icon:NOTIFICATION_SELECT_CAPITAL] столице и +10 к [icon:YIELD_CULTURE] культуре во время [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]празднества[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_CAN_CREATE_TREASURE_FLEET" Language="ru_RU">
+      <Text>Создает [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряные караваны[/TIP] в случае улучшения в [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких землях[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_CITYCOMMAND_DESTROY_RAZE_PENALTY" Language="ru_RU">
+      <Text>-8 к [icon:YIELD_DIPLOMACY] влиянию за ход до конца эпохи после разрушения этого поселения</Text>
+    </Replace>
+    <Replace Tag="LOC_CITYCOMMAND_KEEP_PENALTY" Language="ru_RU">
+      <Text>-4 к [icon:YIELD_DIPLOMACY] влиянию за ход до конца эпохи, пока это поселение находится под вашим контролем</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_ACTION_ESPIONAGE_BUY_LOYALTY_DESCRIPTION" Language="ru_RU">
+      <Text>Получите копию наземного сухопутного юнита, разблокированного выбранным лидером. Юнит появится в вашей [icon:NOTIFICATION_SELECT_CAPITAL] столице.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_ACTION_ESPIONAGE_BUY_LOYALTY_NAME" Language="ru_RU">
+      <Text>Купить лояльность</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_CULTURAL_EXCHANGE_INITIAL" Language="ru_RU">
+      <Text>Произведите культурный обмен с другим лидером.[n]Принято: вы получаете +8 к [icon:YIELD_CULTURE] культуре за ход. Другой лидер получает +4 к [icon:YIELD_CULTURE] культуре за ход.[n]Поддержано: оба лидера получают +12 к [icon:YIELD_CULTURE] культуре за ход.[n]Отклонено: [icon:RELATIONSHIP] отношения ухудшаются.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_CULTURAL_EXCHANGE_SUPPORT" Language="ru_RU">
+      <Text>+12 [icon:YIELD_CULTURE] за ход для обоих лидеров.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_DEMAND_TRIBUTE_ACCEPT" Language="ru_RU">
+      <Text>Вы теряете 20 [icon:YIELD_GOLD] золота за ход. Создает [icon:UNIT_TREASURE_FLEET] серебряный караван, дающий 2 единицы груза рядом с выбранным поселением после завершения действия.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_DEMAND_TRIBUTE_DESCRIPTION" Language="ru_RU">
+      <Text>Выберите поселение с [icon:TREASURE_FLEET] ресурсами сокровищ. Забирает 20 [icon:YIELD_GOLD] золота за ход у владельца поселения в течение времени действия. Создает [icon:UNIT_TREASURE_FLEET] серебряный караван, дающий 2 единицы груза после завершения действия.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_DEMAND_TRIBUTE_INITIAL" Language="ru_RU">
+      <Text>Выберите поселение с [icon:TREASURE_FLEET] ресурсами сокровищ. Забирает 20 [icon:YIELD_GOLD] золота за ход у владельца поселения в течение времени действия. Создает [icon:UNIT_TREASURE_FLEET] серебряный караван, дающий 2 единицы груза после завершения действия.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_DEMAND_TRIBUTE_NAME" Language="ru_RU">
+      <Text>Потребовать дань</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_DEMAND_TRIBUTE_REJECT" Language="ru_RU">
+      <Text>Останавливает дипломатический процесс.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_FARMERS_MARKET_INITIAL" Language="ru_RU">
+      <Text>Поделитесь сельскохозяйственной продукцией с другим лидером.[n]Принято: вы получаете +4 к [icon:YIELD_FOOD] пище в своих [icon:YIELD_TOWNS] городках за ход. Другой лидер получает +4 к [icon:YIELD_GOLD] золоту за ход.[n]Поддержано: оба лидера получают +6 к [icon:YIELD_FOOD] пище в своих [icon:YIELD_TOWNS] городках за ход.[n]Отклонено: [icon:RELATIONSHIP] отношения ухудшаются.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_FARMERS_MARKET_SUPPORT" Language="ru_RU">
+      <Text>+6 [icon:YIELD_FOOD] за ход в [icon:YIELD_TOWNS] городках для обоих лидеров.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_FRIEND_OF_WA" Language="ru_RU">
+      <Text>Сделайте своего союзника другом Вэй.[n]Принято: оба лидера получают +25% к [icon:YIELD_SCIENCE] науке.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_FRIEND_OF_WA_INITIAL" Language="ru_RU">
+      <Text>Сделайте своего союзника другом Вэй.[n]Принято: оба лидера получают +25% к [icon:YIELD_SCIENCE] науке.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_GINSING_AGREEMENT_INITIAL" Language="ru_RU">
+      <Text>Заключите соглашения о женьшене с другим лидером.[n]Принято: ваши [icon:YIELD_CITIES] города будут получать +6 к [icon:YIELD_FOOD] пище за ход. Другой лидер будет получать +4 к [icon:YIELD_FOOD] пище в своих [icon:YIELD_CITIES] городах за ход.[n]Поддержано: оба лидера получают +10 к [icon:YIELD_FOOD] пище в своих [icon:YIELD_CITIES] городах за ход.[n]Отклонено: [icon:RELATIONSHIP] отношения ухудшаются.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_GINSING_AGREEMENT_SUPPORT" Language="ru_RU">
+      <Text>+10 [icon:YIELD_FOOD] за ход для обоих лидеров в их [icon:YIELD_CITIES] городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_LOCAL_FESTIVALS_INITIAL" Language="ru_RU">
+      <Text>Проведите местные фестивали вместе с другим лидером.[n]Принято: вы получаете +4 к [icon:YIELD_HAPPINESS] довольству во всех своих [icon:YIELD_CITIES] городах за ход. Другой лидер получает +4 к [icon:YIELD_DIPLOMACY] влиянию за ход.[n]Поддержано: оба лидера получают +6 к [icon:YIELD_HAPPINESS] довольству в своих [icon:YIELD_CITIES] городах за ход.[n]Отклонено: [icon:RELATIONSHIP] отношения ухудшаются.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_LOCAL_FESTIVALS_SUPPORT" Language="ru_RU">
+      <Text>+6 [icon:YIELD_HAPPINESS] за ход в [icon:YIELD_CITIES] городах для обоих лидеров.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_MILITARY_AID_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_GOLD] за ход.[n]Юниты других лидеров получают +2 к [icon:NAR_REW_COMBAT] боевой мощи.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_MINOR_TRADE_INITIAL" Language="ru_RU">
+      <Text>Откройте свободные рынки вместе с другим лидером.[n]Принято: вы получаете +8 к [icon:YIELD_GOLD] золоту за ход. Другой лидер получает +4 к [icon:YIELD_GOLD] золоту за ход.[n]Поддержано: оба лидера получают +12 к [icon:YIELD_GOLD] золоту за ход.[n]Отклонено: [icon:RELATIONSHIP] отношения ухудшаются.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_MINOR_TRADE_SUPPORT" Language="ru_RU">
+      <Text>+12 [icon:YIELD_GOLD] за ход для обоих лидеров.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_OPEN_BORDERS_ACCEPT" Language="ru_RU">
+      <Text>Дать им право прохода. [n][icon:YIELD_GOLD] +4 за ход.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_RESEARCH_COLLABORATION_INITIAL" Language="ru_RU">
+      <Text>Проведите совместные исследования с другим лидером.[n]Принято: вы получаете +8 к [icon:YIELD_SCIENCE] науке за ход. Другой лидер получает +4 к [icon:YIELD_SCIENCE] науке за ход.[n]Поддержано: оба лидера получают +12 к [icon:YIELD_SCIENCE] науке за ход.[n]Отклонено: [icon:RELATIONSHIP] отношения ухудшаются.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_RESEARCH_COLLABORATION_SUPPORT" Language="ru_RU">
+      <Text>+12 [icon:YIELD_SCIENCE] за ход для обоих лидеров.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_TRADE_MAP_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_GOLD] за ход.[n]Для другого лидера с течением времени раскрывается присвоенная вами территория.</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_CLOVES_TOOLTIP" Language="ru_RU">
+      <Text>+6 к[icon:YIELD_FOOD] пище, +10%[icon:YIELD_GOLD] золота</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_COCOA_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_HAPPINESS] довольству в [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]городках[/TIP], удваивается на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_FURS_TOOLTIP" Language="ru_RU">
+      <Text>+3 к [icon:YIELD_HAPPINESS] довольству в [icon:NOTIFICATION_SELECT_CAPITAL] столице и +10% [icon:YIELD_GOLD] золота во время [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]празднества[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_NITER_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] для [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]осадных[/TIP] и [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP] (максимум +6)</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_SPICES_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре и [icon:YIELD_DIPLOMACY] влиянию в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP], удваивается на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_SUGAR_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_FOOD] пище и [icon:YIELD_HAPPINESS] довольству в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP], удваивается на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_TEA_TOOLTIP" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_SCIENCE] науке и [icon:YIELD_PRODUCTION] производству в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP], удваивается на [TIP:LOC_PEDIA_CONCEPTS_HOMELANDS_TOOLTIP]родине[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_TRUFFLES_TOOLTIP" Language="ru_RU">
+      <Text>+20%[icon:YIELD_PRODUCTION] производства при подготовке юнитов</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_WHALES_TOOLTIP" Language="ru_RU">
+      <Text>+5[icon:YIELD_PRODUCTION] к производству</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_FUTURE_TECH_AGE_PROGRESS_DESCRIPTION" Language="ru_RU">
+      <Text>+10 к [icon:NOTIFICATION_TEAM_VICTORIOUS] [TIP:LOC_PEDIA_CONCEPTS_AGE_PROGRESS_TOOLTIP]прогрессу эпохи[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_FUTURE_TECH_ATTRIBUTE_DESCRIPTION" Language="ru_RU">
+      <Text>+1 [icon:ATTRIBUTE] [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]случайное очко характеристик[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_FUTURE_TECH_BOOST_DESCRIPTION" Language="ru_RU">
+      <Text>Усиление начальной [icon:RADIAL_TECH] [TIP:LOC_PEDIA_CONCEPTS_TECH_TOOLTIP]технологии[/TIP] в следующую [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_SETTLEMENT_CAP_INCREASE_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимиту поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_SETTLEMENT_CAP_INCREASE_MORE_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:SETTLEMENT_LIMIT] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимиту поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_SPECIALIST_CAP_INCREASE_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]лимиту специалистов[/TIP] во всех [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_CAVALRY_STRENGTH_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]кавалерии[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_CULTURE_BUILDING_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре за [icon:YIELD_CULTURE] культурные [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_FOOD_BUILDING_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_FOOD] пище за [icon:YIELD_FOOD] продуктовые [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_GOLD_BUILDING_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту за [icon:YIELD_GOLD] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_HAPPINESS_BUILDING_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_HAPPINESS] довольству за [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP], повышающие [icon:YIELD_HAPPINESS] довольство.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_INFANTRY_STRENGTH_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]пехоты[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_MILITARY_BUILDING_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_PRODUCTION] производству в [icon:MILITARY] военных [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданиях[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_NAVAL_STRENGTH_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морских юнитов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_PRODUCTION_BUILDING_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_PRODUCTION] производству в [icon:YIELD_PRODUCTION] производственных [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданиях[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_RANGED_STRENGTH_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:Action_Ranged] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [TIP:LOC_PEDIA_CONCEPTS_SIEGE_UNITS_TOOLTIP]осадных юнитов[/TIP] и юнитов [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнего боя[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_SCIENCE_BUILDING_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_SCIENCE] науке от [icon:YIELD_SCIENCE] научных [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_WALL_STRENGTH_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] [icon:CITY_FORTIFIED] [TIP:LOC_PEDIA_CONCEPTS_FORTIFIED_DISTRICTS_TOOLTIP]укрепленных районов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_DEEP_OCEAN_CIVILIAN_SUPPORT_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]гражданские[/TIP] юниты и [TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]юниты поддержки[/TIP] могут заходить на клетки глубоководья.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_DEEP_OCEAN_COMMANDER_DESCRIPTION" Language="ru_RU">
+      <Text>[icon:UNIT_FLEET_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Командиры флотов[/TIP] могут заходить на клетки глубоководья.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_DEEP_OCEAN_LAND_UNIT_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]сухопутные юниты[/TIP] [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]на кораблях[/TIP] могут заходить на клетки глубоководья.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_DEEP_OCEAN_NAVAL_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP] могут заходить на клетки глубоководья.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_DEEP_OCEAN_RELIGIOUS_DESCRIPTION" Language="ru_RU">
+      <Text>Все религиозные юниты могут заходить на клетки глубоководья.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_IMPERIALISM_RESOURCE_DESCRIPTION" Language="ru_RU">
+      <Text>Такие [icon:RADIAL_RESOURCES] ресурсы, как чай и специи, дают +1 [icon:TREASURE_FLEET] груз для [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряных караванов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_NO_DEEP_OCEAN_DAMAGE_CIVILIAN_SUPPORT_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]гражданские юниты[/TIP] и [TIP:LOC_PEDIA_CONCEPTS_SUPPORT_UNIT_TOOLTIP]юниты поддержки[/TIP] могут плавать через клетки глубоководья, не получая [icon:DAMAGED] урона.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_NO_DEEP_OCEAN_DAMAGE_LAND_UNIT_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]сухопутные юниты[/TIP] [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]на кораблях[/TIP] могут плавать через клетки глубоководья, не получая [icon:DAMAGED] урона.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_NO_DEEP_OCEAN_DAMAGE_NAVAL_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP] могут плавать через клетки глубоководья, не получая [icon:DAMAGED] урона.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_NO_DEEP_OCEAN_OBSTACLE_DESCRIPTION" Language="ru_RU">
+      <Text>На всех юнитов не действуют штрафы к [icon:Action_Move] перемещению по глубоководью.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_RELIC_DESCRIPTION" Language="ru_RU">
+      <Text>Получите 1 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]реликвию[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EXPLORATION_SOCIAL_CLASS_RESOURCE_DESCRIPTION" Language="ru_RU">
+      <Text>Такие [icon:RADIAL_RESOURCES] ресурсы, как меха и какао, дают +1 [icon:TREASURE_FLEET] груз для [icon:UNIT_TREASURE_FLEET] [TIP:LOC_PEDIA_CONCEPTS_TREASURE_CONVOY_TOOLTIP]серебряных караванов[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_OCEAN_CONQUISTADOR_DESCRIPTION" Language="ru_RU">
+      <Text>[icon:UNIT_CONQUISTADOR] Конкистадоры могут заходить на клетки глубоководья.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_CAMP_PRODUCTION_DESCRIPTION" Language="ru_RU">
+      <Text>+1[icon:YIELD_PRODUCTION] к производству за лагеря и лесорубов.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_FEUDALISM_FARMS" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_FOOD] пище от ферм и плантаций в фермерских городках, рыбацких городках и городках-фортах.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_FISHING_BOAT_FOOD_DESCRIPTION" Language="ru_RU">
+      <Text>+1[icon:YIELD_FOOD] к пище на рыбацких судах.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_MINE_PRODUCTION_DESCRIPTION" Language="ru_RU">
+      <Text>+1[icon:YIELD_PRODUCTION] к производству в глиняных ямах и рудниках.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_NAVAL_AUTO_EXPLORE_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP] уровня 2 и 3 могут использовать действие «Автоматическое исследование».</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_PASTURE_FOOD_DESCRIPTION" Language="ru_RU">
+      <Text>+1[icon:YIELD_FOOD] к пище на фермах, пастбищах и плантациях.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_QUARRY_PRODUCTION_DESCRIPTION" Language="ru_RU">
+      <Text>+1[icon:YIELD_PRODUCTION] к производству в каменоломнях.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_RELIC_SLOT_PAVILION" Language="ru_RU">
+      <Text>+1 ячейка реликвии в павильонах</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_EX_TRADE_RANGE" Language="ru_RU">
+      <Text>+5 к [TIP:LOC_PEDIA_CONCEPTS_TRADE_RANGE_TOOLTIP]дальности торговых путей[/TIP]</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_OCEAN_TRAVEL_T1_NAME" Language="ru_RU">
+      <Text>Флот дальнего плавания</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_TECH_OCEAN_TRAVEL_T2_NAME" Language="ru_RU">
+      <Text>Океанские перевозки</Text>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_FISHING_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_FOOD] пище на фермах, пастбищах, плантациях и рыбацких судах. Можно приобрести дополнительные [icon:YIELD_FOOD] продуктовые и водные здания в этом городке.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_GRANARY_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_FOOD] пище на фермах, пастбищах, плантациях и рыбацких судах. Можно приобрести дополнительные [icon:YIELD_FOOD] продуктовые и водные здания в этом городке.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_INN_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_DIPLOMACY] влиянию за каждое поселение, связанное с этим городком. Можно приобрести дополнительные здания, повышающие [icon:YIELD_DIPLOMACY] дипломатию, в этом городке. Не более 1 городка-центра на континент.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_PRODUCTION_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_PRODUCTION] производству на вырубках, в лагерях, глиняных ямах, рудниках и каменоломнях.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_RESORT_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_HAPPINESS] довольству и [icon:YIELD_GOLD] золоту на привлекательных клетках. +50% доходов с клеток за чудеса природы. Можно приобрести дополнительные здания, повышающие [icon:YIELD_HAPPINESS] довольство, в этом городке.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_TEMPLE_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_HAPPINESS] довольству всех зданий и +2 ячейки реликвии в храмах этого городка. +25% [icon:YIELD_GOLD] золота для покупки храмов в этом городке.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROJECT_TOWN_TRADE_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_HAPPINESS] довольству за каждую клетку ресурса в городке и +5 к дальности торговых путей. Можно приобрести дополнительные [icon:YIELD_GOLD] здания золота в этом городке.</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_ARCHITECTURE_QUOTE" Language="ru_RU">
+      <Text>«Цель строительства — не дать стенам и крышам упасть; цель архитектуры — поразить нас».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_ARCHITECTURE_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Ле Корбюзье</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_ASTRONOMY_QUOTE" Language="ru_RU">
+      <Text>«За пределами мира лежит бесконечная бездна… тысячи тысяч миров за пределами этого мира».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_ASTRONOMY_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Фахр ад-Дин ар-Рази</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_CARTOGRAPHY_QUOTE" Language="ru_RU">
+      <Text>«Карта была не достоверным изображением мира, а моделью для него».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_CARTOGRAPHY_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Тхонгчай Виничакул</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_CASTLES_QUOTE" Language="ru_RU">
+      <Text>«Замок Мацуяма, крыши его выше осеннего неба».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_CASTLES_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Масаока Сики</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_EDUCATION_QUOTE" Language="ru_RU">
+      <Text>«Лучшее вложение на один год — посадить зерно. Лучшее вложение на десять лет — посадить деревья. Лучшее вложение на всю жизнь — дать образование людям».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_EDUCATION_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Гуань Чжун</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_FEUDALISM_QUOTE" Language="ru_RU">
+      <Text>«Собрал у себя король всех рыцарей и одарил их землями; и наставил он их даровать пощаду тому, кто испросит».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_FEUDALISM_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Томас Мэлори</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_FIREARMS_QUOTE" Language="ru_RU">
+      <Text>«Наше дело — свинец».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_FIREARMS_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Великолепная семерка</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_FUTURE_TECH_AUTHOR" Language="ru_RU">
+      <Text p4:nil="true" xmlns:p4="xsi"></Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_FUTURE_TECH_QUOTE" Language="ru_RU">
+      <Text p4:nil="true" xmlns:p4="xsi"></Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_GUILDS_QUOTE" Language="ru_RU">
+      <Text>«Мастер и подмастерье любят мастера каждый по-своему».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_GUILDS_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Фридрих Ницше</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_GUNPOWDER_QUOTE" Language="ru_RU">
+      <Text>«Истинное назначение пороха — делать всех людей высокими».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_GUNPOWDER_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Томас Карлайл</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_HERALDRY_QUOTE" Language="ru_RU">
+      <Text>«Да, но… есть ли у вас флаг?»</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_HERALDRY_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Сюзи Эдди Иззард</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_MACHINERY_QUOTE" Language="ru_RU">
+      <Text>«Я весь свой ум и мысли посвятил формам и фигурам. И я расставил эти формы друг за другом».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_MACHINERY_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Ибн Халаф аль-Муради</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_METAL_CASTING_QUOTE" Language="ru_RU">
+      <Text>«Три дня и три ночи без устали дули меха, и бронза расплавилась и потекла, подобно воде».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_METAL_CASTING_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Михаил Критовул</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_METALLURGY_QUOTE" Language="ru_RU">
+      <Text>«Из новой золотой земли: солнце целиком из золота, шириной целый фатом, а также луну полностью из серебра».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_METALLURGY_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Альбрехт Дюрер</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_PROFESSIONAL_ARMY_QUOTE" Language="ru_RU">
+      <Text>«Один превосходный солдат стоит сотни негодных».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_PROFESSIONAL_ARMY_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Юэ Кэ</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_SHIPBUILDING_QUOTE" Language="ru_RU">
+      <Text>«Если бы искусство кораблестроения находилось в дереве, оно действовало бы подобно природе».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_SHIPBUILDING_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Аристотель</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_URBAN_PLANNING_QUOTE" Language="ru_RU">
+      <Text>«Если дом должен походить на малый город, то город подобен большому дому».</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_URBAN_PLANNING_QUOTE_AUTHOR" Language="ru_RU">
+      <Text>Леон Баттиста Альберти</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_TECHS_EX_NAME" Language="ru_RU">
+      <Text>Технология исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_AGE_TRANSITION_COMMANDERS_SUMMARY" Language="ru_RU">
+      <Text>Большая армия</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_AGE_TRANSITION_NAVAL_COMMANDERS_SUMMARY" Language="ru_RU">
+      <Text>Большой флот</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_DISTANT_LAND_CONVERSION_SUMMARY" Language="ru_RU">
+      <Text>Потеря религиозного присутствия в далеких землях</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_FIRST_CONVERSION_SUMMARY" Language="ru_RU">
+      <Text>Соперничающая религия</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_OPPONENT_FIRST_TREASURE_SUMMARY" Language="ru_RU">
+      <Text>Иноземный лидер возвращает сокровище</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_OPPONENT_FOREIGN_COLONIZATION_SUMMARY" Language="ru_RU">
+      <Text>Конкурирующая сила в далеких землях</Text>
+    </Replace>
+    <Replace Tag="LOC_TECH_ARCHITECTURE_NAME" Language="ru_RU">
+      <Text>Архитектура|архитектуры|архитектуре|архитектуру|архитектурой|архитектуре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_ASTRONOMY_NAME" Language="ru_RU">
+      <Text>Астрономия|астрономии|астрономии|астрономию|астрономией|астрономии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_CARTOGRAPHY_NAME" Language="ru_RU">
+      <Text>Картография|картографии|картографии|картографию|картографией|картографии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_CASTLES_NAME" Language="ru_RU">
+      <Text>Замки|замков|замкам|замков|замками|замках</Text>
+      <Gender>masculine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_EDUCATION_NAME" Language="ru_RU">
+      <Text>Образование|образования|образованию|образование|образованием|образовании</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_FEUDALISM_NAME" Language="ru_RU">
+      <Text>Феодализм|феодализма|феодализму|феодализм|феодализмом|феодализме</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_FIREARMS_NAME" Language="ru_RU">
+      <Text>Огнестрельное оружие|огнестрельного оружия|огнестрельному оружию|огнестрельное оружие|огнестрельным оружием|огнестрельном оружии</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_FUTURE_TECH_NAME" Language="ru_RU">
+      <Text>Технология будущего|технологии будущего|технологии будущего|технологию будущего|технологией будущего|технологии будущего</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_GUILDS_NAME" Language="ru_RU">
+      <Text>Гильдии|гильдий|гильдиям|гильдии|гильдиями|гильдиях</Text>
+      <Gender>feminine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_GUNPOWDER_NAME" Language="ru_RU">
+      <Text>Порох|пороха|пороху|порох|порохом|порохе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_HERALDRY_NAME" Language="ru_RU">
+      <Text>Геральдика|геральдики|геральдике|геральдику|геральдикой|геральдике</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_MACHINERY_NAME" Language="ru_RU">
+      <Text>Машиностроение|машиностроения|машиностроению|машиностроение|машиностроением|машиностроении</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_METAL_CASTING_NAME" Language="ru_RU">
+      <Text>Литье|литья|литью|литье|литьем|литье</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_METALLURGY_NAME" Language="ru_RU">
+      <Text>Металлургия|металлургии|металлургии|металлургию|металлургией|металлургии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_PROFESSIONAL_ARMY_NAME" Language="ru_RU">
+      <Text>Продвинутая армия|продвинутой армии|продвинутой армии|продвинутую армию|продвинутой армией|продвинутой армии</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_SHIPBUILDING_NAME" Language="ru_RU">
+      <Text>Судостроение|судостроения|судостроению|судостроение|судостроением|судостроении</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TECH_URBAN_PLANNING_NAME" Language="ru_RU">
+      <Text>Городское планирование|городского планирования|городскому планированию|городское планирование|городским планированием|городском планировании</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_CULTURAL_EXCHANGE_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_CULTURE] за ход.[n]{1_initialName} получает +8 [icon:YIELD_CULTURE] за ход.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_DEMAND_TRIBUTE_REQUEST" Language="ru_RU">
+      <Text>{1_leaderName} уменьшает наше [icon:YIELD_GOLD] золото за ход с помощью дипломатического процесса «Потребовать дань».</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_FARMERS_MARKET_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_GOLD] за ход.[n]{1_initialName} получает +4 [icon:YIELD_FOOD] за ход в [icon:YIELD_TOWNS] городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_FRIEND_OF_WA_ACCEPT" Language="ru_RU">
+      <Text>+25%[icon:YIELD_SCIENCE].[n]{1_initialName} получает +25%[icon:YIELD_SCIENCE].</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_GINSING_AGREEMENT_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_FOOD] за ход в ваших [icon:YIELD_CITIES] городах.[n]{1_initialName} получает +6 [icon:YIELD_FOOD] за ход в своих [icon:YIELD_CITIES] городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_IMPROVE_TRADE_RELATIONS_ACCEPT" Language="ru_RU">
+      <Text>+60 [icon:YIELD_GOLD].[n]{1_initialName} может проложить дополнительный [icon:TRADE_ROUTE] торговый путь с вами.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_LOCAL_FESTIVALS_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_DIPLOMACY] за ход.[n]+4 [icon:YIELD_HAPPINESS] за ход в [icon:YIELD_CITIES] городах для {1_initialName}.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_MINOR_TRADE_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_GOLD] за ход.[n]{1_initialName} получает +8 [icon:YIELD_GOLD] за ход.</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLOMACY_PROJECT_RESEARCH_COLLABORATION_ACCEPT" Language="ru_RU">
+      <Text>+4 [icon:YIELD_SCIENCE] за ход.[n]{1_initialName} получает +8 [icon:YIELD_SCIENCE] за ход.</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_EX_TECH_WALL_STRENGTH_PREVIEW" Language="ru_RU">
+      <Text>Замки: +{1_Amount}</Text>
+    </Replace>
+    <Replace Tag="LOC_NOTIFICATION_DIPLOMATIC_ESPIONAGE_BUY_LOYALTY_EFFECT" Language="ru_RU">
+      <Text>Мы купили преданность {1_unit[2]}!</Text>
+    </Replace>
+    <Replace Tag="LOC_NOTIFICATION_DIPLOMATIC_ESPIONAGE_BUY_LOYALTY_EFFECT_TARGET" Language="ru_RU">
+      <Text>Они купили преданность {1_unit[2]} из числа наших юнитов!</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_AGE_TRANSITION_COMMANDERS_MESSAGE" Language="ru_RU">
+      <Text>Многие солдаты поклялись отдать свою жизнь нашей империи, но у нас не хватает командиров, чтобы ими руководить. В дополнение к количеству юнитов, приставленных к нашим командирам армии, в начале следующей эпохи мы сможем сохранить не более {1_value} сухопутных юнитов. Без большего количества командиров армии мы потеряем {2_lostunits} {2_lostunits: plural 1?сухопутного юнита; 2?сухопутных юнита; 3?сухопутных юнитов;} после завершения эпохи.</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_AGE_TRANSITION_NAVAL_COMMANDERS_MESSAGE" Language="ru_RU">
+      <Text>Многие корабли поклялись быть верными нашей империи, но у нас не хватает командиров, чтобы ими руководить. В начале следующей эпохи мы сможем сохранить только морские юниты, которые могут быть приставлены к нашим командирам флота. Без большего количества командиров флота мы потеряем {1_lostunits} {1_lostunits: plural 1?морского юнита; 2?морских юнита; 3?морских юнитов;} после завершения эпохи.</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_DISTANT_LAND_CONVERSION_MESSAGE" Language="ru_RU">
+      <Text>Другая религия пустила корни в далеких {1_City} землях, и население отвергает влияние наших священников. Если мы вернем их в свое лоно, то сможем и далее получать выгоду от их веры.</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_FIRST_CONVERSION_MESSAGE" Language="ru_RU">
+      <Text>Чужеземные миссионеры очаровали жителей {1_City[2]} — и это дурное предзнаменование. Если мы потеряем сердца наших людей, то в дальнейшем можем потерять еще больше.</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_OPPONENT_FIRST_TREASURE_MESSAGE" Language="ru_RU">
+      <Text>Первый серебряный караван {1_leaderName[2]} только что в целости и сохранности добрался до порта. Для них это шаг к победе на тропе наследия «{LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}». Чтобы не отстать, мы должны как можно скорее построить собственные поселения в далеких землях.</Text>
+    </Replace>
+    <Replace Tag="LOC_WARNING_OPPONENT_FOREIGN_COLONIZATION_MESSAGE" Language="ru_RU">
+      <Text>Наши наблюдатели сообщают, что {2_LeaderName} {1: gender masculine?построил; feminine?построила;} поселение {1_City} в далеких землях. Этот соперник может затруднить наш путь к экономической или военной победе. Нужно держать ухо востро — на такой почве может легко вызреть война.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_START_BONUS_PLACEMENT_BODY" Language="ru_RU">
+      <Text>Вы можете размещать выбранные вами [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP]. Выберите одно из них, а затем выберите клетку, на которой оно будет располагаться. Старайтесь размещать свои поселения на пресной воде (выделенные бирюзовым клетки) и рядом с ценными [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсами[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_START_BONUS_PLACEMENT_TITLE" Language="ru_RU">
+      <Text>Размещение поселений</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_START_CARD_CHOICE_BODY" Language="ru_RU">
+      <Text>
+
+				Слева представлен список наследий — бонусов, которые помогут вашей империи успешно начать новую эпоху. Каждое наследие стоит определенное количество очков наследия, поэтому выбирайте с умом.
+
+				[n][n][BLIST][LI]{1_Prompts} на наследие, чтобы добавить его в свою подборку.
+
+				[LI]{1_Prompts} на наследие, чтобы удалить его из подборки.[/LIST]
+
+				[n][n]Выбрав все нужные наследия, нажмите {2_Prompts} [b]«Подтвердить»[/b].
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_START_CARD_CHOICE_TITLE" Language="ru_RU">
+      <Text>Начальные настройки</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_START_INTRO_BODY" Language="ru_RU">
+      <Text>Представляем вам поздний старт в [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпохе[/TIP] «{1_AgeName}»![n]У вас есть множество вариантов начальной империи из списка доступных наследий. Сделав свой выбор, вы можете разместить все имеющиеся у вас [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP], а затем начать свое путешествие в эпоху «{1_AgeName}».</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_START_INTRO_TITLE" Language="ru_RU">
+      <Text>Выбор наследия</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_TRANSITION_START_GAMEPAD" Language="ru_RU">
+      <Text> Нажмите [action:{1_Icon}] </Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_TRANSITION_START_GAMEPAD_ALT" Language="ru_RU">
+      <Text> Нажмите [action:{1_Icon}], чтобы </Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_TRANSITION_START_HYBRID" Language="ru_RU">
+      <Text> Нажмите [action:{1_Icon}] </Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_TRANSITION_START_HYBRID_ALT" Language="ru_RU">
+      <Text> Нажмите [action:{1_Icon}], чтобы </Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_TRANSITION_START_KBM" Language="ru_RU">
+      <Text>Щелкните</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ADVANCED_TRANSITION_START_TOUCH" Language="ru_RU">
+      <Text> Нажать </Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_AGE_TRANSITION_CARD_CHOICE_BODY" Language="ru_RU">
+      <Text>Вы можете выбрать до трех [b]устремлений[/b]. Каждое устремление дает мощный эффект, который длится всю [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху[/TIP], или мгновенный бонус.
+
+				[n][BLIST]
+
+				[LI] {1_Prompts} на устремление, чтобы добавить его в выбранное.
+
+				[LI] {1_Prompts} на устремление в выбранном, чтобы удалить его.[/LIST]
+
+				[n]После того как выбор сделан, {1_Prompts} [b]«Подтвердить»[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_AGE_TRANSITION_CARD_CHOICE_TITLE" Language="ru_RU">
+      <Text>Выбор устремлений</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_AGE_TRANSITION_INTRO_BODY" Language="ru_RU">
+      <Text>
+
+				Добро пожаловать в [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпоху[/TIP] «{1_AgeName}»!
+
+				[n]Здесь вы можете выбрать [b]устремления[/b] для своего народа, чтобы получить мощные эффекты или мгновенные бонусы. Доступные варианты зависят от [TIP:LOC_PEDIA_CONCEPTS_MAJOR_TRIUMPH_TOOLTIP]великих триумфов[/TIP], которые вы завершили, от того, как вы справились с кризисом, и от [TIP:LOC_PEDIA_CONCEPTS_ATTRIBUTE_TOOLTIP]характеристик[/TIP] вашей империи.
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_AGE_TRANSITION_INTRO_TITLE" Language="ru_RU">
+      <Text>Устремления</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_BELIEF_BODY" Language="ru_RU">
+      <Text>Теперь вы можете выбрать верование укрепления!
+
+				[n][b]Верования укрепления[/b] могут облегчить распространение вашей [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]религии[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_BELIEF_TITLE" Language="ru_RU">
+      <Text>Религия: верования укрепления</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_1_ADVISOR_BODY" Language="ru_RU">
+      <Text>Валюта мира — это не золото, а слава. Давайте собирать все прекрасное, престижное, священное, чтобы {1_CivAdj[3]}ая цивилизация была везде синонимом добра.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_1_BODY" Language="ru_RU">
+      <Text>Задача: изучить социальный институт [icon:NOTIFICATION_CULTURE_TREE_REVEALED][b]{LOC_CIVIC_PIETY_NAME[2]}[/b], что станет первым шагом к созданию [icon:YIELD_CULTURE] культурного наследия [b][icon:NOTIFICATION_TEAM_VICTORIOUS]{LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} [/b]эпохи исследований.
+
+				[n][icon:NOTIFICATION_CULTURE_TREE_REVEALED][b]{LOC_CIVIC_PIETY_NAME} [/b]позволит вам построить [icon:BUILDING_TEMPLE][b]{LOC_BUILDING_TEMPLE_NAME:lower} [/b]и [b]создать религию[/b].
+
+				[n][n]Помните: [icon:NOTIFICATION_TEAM_VICTORIOUS][b] наследия [/b]повышают вашу успешность в последующие эпохи, но [b]вы можете выбрать одно, несколько или вообще ни одного[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_1_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_1_TRACKING_BODY" Language="ru_RU">
+      <Text>Изучить: [icon:NOTIFICATION_CULTURE_TREE_REVEALED] {LOC_CIVIC_PIETY_NAME[4]} {1_itemComplete}
+
+				[n]Построить: [icon:BUILDING_TEMPLE] {LOC_BUILDING_TEMPLE_NAME[4]} {2_itemComplete}
+
+				[n]Создать религию {3_itemComplete}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_1_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_2_ADVISOR_BODY" Language="ru_RU">
+      <Text>Приверженцы нашей религии провозглашают ее универсальное послание как для наших соперников, так и для нас самих. Давайте проверим это на практике. Создайте миссионеров и отправьте их в иностранные поселения.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_2_BODY" Language="ru_RU">
+      <Text>Теперь вы можете подготовить {1_missionaryIcon} [b]{2_missionaryName[4]}[/b], способного [b]обращать [/b]поселения в вашу религию. В случае поселений, исповедующих другую религию, вам нужно будет [b]обратить [/b]как [b]деревенскую[/b], так и [b]городскую [/b]клетку; поселения без религии нужно [b]обратить [/b]только один раз.
+
+				[n]Следующая задача: подготовить {1_missionaryIcon} [b]{2_missionaryName[4]} [/b]и [b]обратить [/b]иностранное поселение.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_2_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_2_TRACKING_BODY" Language="ru_RU">
+      <Text>Подготовить: {1_missionaryIcon}{2_missionaryName} {3_itemComplete}
+
+				[n]Обратить иностранное поселение в свою религию {4_itemComplete}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_2_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_3_ADVISOR_BODY" Language="ru_RU">
+      <Text>Наша религия захватывает все больше сердец, но ей пока не хватает утонченности. Примите верование укрепления, чтобы помочь ей распространиться повсюду.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_3_BODY" Language="ru_RU">
+      <Text>Изучение социального института [icon:NOTIFICATION_CULTURE_TREE_REVEALED] [b]{LOC_CIVIC_THEOLOGY_NAME[2]} [/b]позволит вам принять [b]верование укрепления[/b], которое облегчит обращение поселений и создание реликвий.
+
+			[n]Следующая задача: изучить социальный институт [icon:NOTIFICATION_CULTURE_TREE_REVEALED] {LOC_CIVIC_THEOLOGY_NAME[2]} и принять верование укрепления.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_3_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_3_TRACKING_BODY" Language="ru_RU">
+      <Text>Изучить: [icon:NOTIFICATION_CULTURE_TREE_REVEALED] {LOC_CIVIC_THEOLOGY_NAME} {1_itemComplete}
+
+				[n]Принять верование укрепления {2_itemComplete}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_3_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_4_ADVISOR_BODY" Language="ru_RU">
+      <Text>Мы сформировали мечты наших людей, их надежды. Будьте осторожнее с этим.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_4_BODY" Language="ru_RU">
+      <Text>Теперь, когда у вашей религии есть [b]верование укрепления[/b], вы можете легко обращать поселения. Помните: вы зарабатываете реликвии на основании принятого вами верования-реликвария. 
+
+				[n]Как и в случае с [b]кодексами [/b]эпохи античности, вам нужно будет построить определенные здания, такие как [icon:BUILDING_TEMPLE] {LOC_BUILDING_TEMPLE_NAME:lower}, и чудеса света, чтобы [b]выставлять реликвии[/b]. Каждая выставляемая реликвия позволяет вам продвинуться дальше по тропе наследия [b]{LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME}[/b].
+
+				[n]Следующая задача: собрать и выставить [b]шесть реликвий[/b], достигнув первой вехи на тропе наследия [b]{LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME}[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_4_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_4_TRACKING_BODY" Language="ru_RU">
+      <Text>Собрать и выставить реликвии: {1_RelicsCurrent}/{2_RelicsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_4_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_5_ADVISOR_BODY" Language="ru_RU">
+      <Text>Ковчег сияет золотом, драгоценностями и объединенными надеждами верующих.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_5_BODY" Language="ru_RU">
+      <Text>Вы выставили 6 реликвий! Реликвии можно заработать с помощью [b]верования-реликвария[/b], но это также возможно, если вы участвуете в сюжетных событиях, становитесь [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]сюзереном[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP] и т. д.
+
+				[n]Следующая задача: собрать и выставить [b]9 реликвий[/b], достигнув второй вехи на [b]тропе наследия «{LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME}»[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_5_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_5_TRACKING_BODY" Language="ru_RU">
+      <Text>Собрать и выставить реликвии: {1_RelicsCurrent}/{2_RelicsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_5_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_6_ADVISOR_BODY" Language="ru_RU">
+      <Text>Ходят слухи, что реликвии оказывают божественную помощь нашему делу. Правда это или нет, но коллекция впечатляет.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_6_BODY" Language="ru_RU">
+      <Text>Вы выставили 9 реликвий! Реликвии можно заработать с помощью [b]верования-реликвария[/b], но это также возможно, если вы участвуете в сюжетных событиях, становитесь [TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]сюзереном[/TIP] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]города-государства[/TIP] и т. д.
+
+				[n]Следующая задача: собрать и выставить [b]12 реликвий[/b], достигнув третьей и последней вехи на [b]тропе наследия «{LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME}»[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_6_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} VI</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_6_TRACKING_BODY" Language="ru_RU">
+      <Text>Собрать и выставить реликвии: {1_RelicsCurrent}/{2_RelicsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_6_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME} VI</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_LINE_COMPLETED_ADVISOR_BODY" Language="ru_RU">
+      <Text>Слава наших реликвий не ограничивается лишь блеском их золотых оболочек. Мы добились того, на что надеются все: нас будут помнить.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_LINE_COMPLETED_BODY" Language="ru_RU">
+      <Text>Поздравляем! Вы выставили 12 [b]реликвий [/b]и завершили [b][icon:NOTIFICATION_TEAM_VICTORIOUS] культурную тропу наследия {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME}[/b][icon:YIELD_CULTURE] в эпоху исследований.[n]Вы можете открыть [b]экран троп наследия[/b], чтобы посмотреть другие тропы наследия, по которым можно следовать, или же проложить собственную тропу.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_CULTURE_QUEST_LINE_COMPLETED_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_1_ADVISOR_BODY" Language="ru_RU">
+      <Text>Если мы хотим попытать счастья в далеких землях, нам понадобятся правильные знания и инструменты.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_1_BODY" Language="ru_RU">
+      <Text>Задача: изучить технологии [icon:NOTIFICATION_TECH_DISCOVERED] [b]{LOC_TECH_CARTOGRAPHY_NAME[2]} [/b]и [icon:NOTIFICATION_TECH_DISCOVERED] [b]{LOC_TECH_ASTRONOMY_NAME[2]}[/b], что станет первым шагом к созданию [icon:YIELD_GOLD] экономического наследия [b][icon:NOTIFICATION_TEAM_VICTORIOUS] {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} [/b]эпохи исследований.
+
+				[n][b]{LOC_TECH_CARTOGRAPHY_NAME} [/b]позволит вашим юнитам пересекать опасное [b]глубоководье[/b], а [b]{LOC_TECH_ASTRONOMY_NAME:lower} [/b]откроет мощного командира {1_CommanderIcon}{2_CommanderName}, который может собирать ваши [b]морские юниты[/b].
+
+				[n][n]Помните: [icon:NOTIFICATION_TEAM_VICTORIOUS][b] наследия [/b]повышают вашу успешность в последующие эпохи, но [b]вы можете выбрать одно, несколько или вообще ни одного[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_1_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_1_TRACKING_BODY" Language="ru_RU">
+      <Text>Исследовать: [icon:NOTIFICATION_TECH_DISCOVERED] {LOC_TECH_CARTOGRAPHY_NAME[4]} {1_itemComplete}
+				[n]Исследовать: [icon:NOTIFICATION_TECH_DISCOVERED] {LOC_TECH_ASTRONOMY_NAME[4]} {2_itemComplete}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_1_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_2_ADVISOR_BODY" Language="ru_RU">
+      <Text>Теперь, когда мы знаем, как туда добраться, мы можем захватить часть далеких берегов.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_2_BODY" Language="ru_RU">
+      <Text>
+				[b]Далекими землями[/b] считаются любые земли, до которых нельзя добраться в эпоху античности. Обычно их отделяет от вас [b]глубоководье[/b]. Пересекать океаны опасно, но за горизонтом вас ждут новые [icon:RADIAL_RESOURCES] [b]ресурсы [/b]и [b]народы[/b].
+				[n]Следующая задача: постройте поселение в [b]далеких землях[/b]. Затем найдите и улучшите там [icon:RESOURCE_TYPE_DISTANT_TREASURE] сокровище далеких земель.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_2_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_2_TRACKING_BODY" Language="ru_RU">
+      <Text>
+
+				Создать поселение в далеких землях {1_CompletionIcon}
+
+				[n]Улучшить [icon:RESOURCE_TYPE_DISTANT_TREASURE] сокровище в далеком поселении {2_CompletionIcon}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_2_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_3_ADVISOR_BODY" Language="ru_RU">
+      <Text>Теперь, когда у нас есть новая база в далеких землях, начинается настоящая работа. Давайте улучшим ресурсы раньше наших соперников, чтобы получить выгоду.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_3_BODY" Language="ru_RU">
+      <Text>В [b]далеких землях[/b] есть [icon:RADIAL_RESOURCES] [b]ресурсы[/b], отличающиеся от ресурсов вашей родины, и спустя некоторое время можно загрузить [b]серебряный караван[/b], чтобы доставить их домой.
+
+				[n]Следующая задача: улучшите пять видов [icon:RESOURCE_TYPE_DISTANT_TREASURE] [b]сокровищ далеких земель[/b] и дождитесь создания [b]серебряного каравана [/b]в [b]поселении[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_3_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_3_TRACKING_BODY" Language="ru_RU">
+      <Text>Улучшить: [icon:RESOURCE_TYPE_DISTANT_TREASURE][b]сокровища далеких земель[/b] {1_treasureResourcesImproved}/{2_treasureResourcesGoal}
+
+				[n]Создать: серебряный караван {3_CompletionIcon}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_3_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_4_ADVISOR_BODY" Language="ru_RU">
+      <Text>Мы получили первую прибыль, но предстоит еще много работы. Нельзя приготовить вкусное блюдо, а потом оставить его остывать на столе.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_4_BODY" Language="ru_RU">
+      <Text>Теперь, когда у вас есть [b]серебряный караван[/b], полный ценных [icon:RADIAL_RESOURCES] [b]сокровищ[/b], вам нужно обеспечить ему безопасный проход до [b]поселения на родине[/b].
+				[n]Разгрузив сокровища, вы получите одно очко тропы наследия {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} за каждое [b]сокровище[/b], улучшенное в поселении, из которого прибыл серебряный караван.
+				[n]Следующая задача: [b]набрать 10 очков (СФ) тропы наследия {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}[/b], достигнув первой вехи на [b]{LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}тропе наследия «»[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_4_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_4_TRACKING_BODY" Language="ru_RU">
+      <Text>Набрать очки СФ, разгружая серебряные караваны в поселениях на родине {1_ScoreCurrent}/{2_ScoreTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_4_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_5_ADVISOR_BODY" Language="ru_RU">
+      <Text>Мне сообщили о прибытии нашего серебряного каравана. Вполне себе повод для торжества, но это только начало. Теперь вся наша империя надеется на процветание благодаря далеким землям. Не будем заставлять их ждать.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_5_BODY" Language="ru_RU">
+      <Text>Вы можете увеличить количество получаемых очков, основывая больше [b]поселений в дальних землях[/b], [b]приобретая больше [icon:RADIAL_RESOURCES] сокровищ[/b].
+
+				[n]Следующая задача: [b]набрать 20 очков тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}» (СФ)[/b], достигнув второй вехи на [b]тропе наследия «{LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}»[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_5_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_5_TRACKING_BODY" Language="ru_RU">
+      <Text>Набрать очки СФ, разгружая серебряные караваны в поселениях на родине {1_ScoreCurrent}/{2_ScoreTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_5_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_6_ADVISOR_BODY" Language="ru_RU">
+      <Text>Пассаты были более чем благосклонны к нам, позволяя привозить несметные богатства из далеких земель. Если мы будем стараться, никто не посмеет усомниться в наследии, которое мы создаем.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_6_BODY" Language="ru_RU">
+      <Text>Вы можете увеличить количество получаемых очков, основывая больше [b]поселений в дальних землях[/b], [b]приобретая больше [icon:RADIAL_RESOURCES] сокровищ[/b].
+				[n]Следующая задача: [b]набрать 30 очков тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}» (СФ)[/b], достигнув третьей и последней вехи на [b]{LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}тропе наследия «»[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_6_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} VI</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_6_TRACKING_BODY" Language="ru_RU">
+      <Text>Набрать очки СФ, разгружая серебряные караваны в поселениях на родине {1_ScoreCurrent}/{2_ScoreTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_6_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} VI</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_LINE_COMPLETED_ADVISOR_BODY" Language="ru_RU">
+      <Text>С помощью последнего серебряного каравана мы обеспечили не только процветание нашего народа, но навсегда вписали наши достижения в мировую историю. Действительно, несметное богатство.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_LINE_COMPLETED_BODY" Language="ru_RU">
+      <Text>Поздравляем! Вы заработали 30 очков тропы наследия {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} и завершили [b][icon:NOTIFICATION_TEAM_VICTORIOUS] экономическую тропу наследия {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME} [/b][icon:YIELD_GOLD] в эпоху исследований.[n]Вы можете открыть [b]экран троп наследия[/b], чтобы посмотреть другие тропы наследия, по которым вы можете следовать, или же проложить собственную тропу.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_ECONOMIC_QUEST_LINE_COMPLETED_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_ECONOMIC_NAME}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_EXPLORATION_WELCOME_BODY" Language="ru_RU">
+      <Text>
+
+				Новые морские приключения ждут вас![n][TIP:LOC_PEDIA_CONCEPTS_EXPLORATION_AGE_TOOLTIP]Эпоха исследований[/TIP] открывает множество новых возможностей:
+
+				[BLIST]
+
+				[LI] Исследуйте великие океаны в поисках [TIP:LOC_PEDIA_CONCEPTS_DISTANT_LANDS_TOOLTIP]далеких земель[/TIP]. Ваши [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP] могут исцеляться в прибрежных водах.
+
+				[LI] Основывайте [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселения[/TIP] в далеких землях, знакомьтесь с новыми цивилизациями и собирайте новые [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсы[/TIP], чтобы обогатить свою империю.
+
+				[LI] Примите [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]религию[/TIP], [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]построив[/TIP] храм. После этого вы сможете готовить миссионеров, чтобы они распространяли вашу веру по всему земному шару.
+
+				[/LIST]
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_EXPLORATION_WELCOME_TITLE" Language="ru_RU">
+      <Text>Встречайте эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_FLEET_COMMANDER_AVAILABLE_BODY" Language="ru_RU">
+      <Text>В то время как {LOC_UNIT_ARMY_COMMANDER_NAME} оказывает поддержку [TIP:LOC_PEDIA_CONCEPTS_LAND_UNITS_TOOLTIP]сухопутным юнитам[/TIP], {1_fleetCommanderIcon} [b]{2_fleetCommanderName}[/b] организовывает и направляет [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_FLEET_COMMANDER_AVAILABLE_TITLE" Language="ru_RU">
+      <Text>Владыки морей</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_GREATPERSON_AVAILABLE_BODY" Language="ru_RU">
+      <Text>Ваша цивилизация породила великого человека. У каждого великого человека есть свой уникальный эффект, который можно активировать в определенных локациях. У всех цивилизаций с великими людьми — разные условия их подготовки, узнать о которых можно на экране лидера или в Цивилопедии.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_GREATPERSON_AVAILABLE_TITLE" Language="ru_RU">
+      <Text>Великие люди</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_LEGACY_PATH_CULTURE_DESCRIPTION" Language="ru_RU">
+      <Text>Создайте новую веру и ее особые реликвии!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_LEGACY_PATH_ECONOMIC_DESCRIPTION" Language="ru_RU">
+      <Text>Изучите новые земли и вернитесь домой с ценным сокровищем!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_LEGACY_PATH_MILITARY_DESCRIPTION" Language="ru_RU">
+      <Text>Отправьтесь в новые земли и расширьте свою империю!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_LEGACY_PATH_SCIENCE_DESCRIPTION" Language="ru_RU">
+      <Text>Создайте процветающие города!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_LIGHT_HEAVY_NAVAL_BODY" Language="ru_RU">
+      <Text>В [TIP:LOC_PEDIA_CONCEPTS_EXPLORATION_AGE_TOOLTIP]эпоху исследований[/TIP] и в последующие эпохи [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]морские юниты[/TIP] могут быть легкими и тяжелыми. [n]Легкие морские юниты быстры, но могут атаковать только соседние цели, а тяжелые могут атаковать дальше и наносить больше урона. Используйте эти типы кораблей в своих интересах в открытом океане.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_LIGHT_HEAVY_NAVAL_TITLE" Language="ru_RU">
+      <Text>Легкие и тяжелые морские юниты</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_ADVISOR_BODY" Language="ru_RU">
+      <Text>{1_Quest1AdvisorBodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_ADVISOR_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Новые земли ждут за океаном, обещая богатства и власть тем, кто осмелится захватить их. Однако в тенях скрываются неизвестные угрозы, жаждущие нашей погибели. Мы должны сделать первый ход, чтобы обеспечить светлое будущее нашему народу. Пришла пора распустить паруса!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_ADVISOR_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Мир расширяется, и за нашими границами таятся старые и новые опасности. Родина — фундамент нашего успеха. Мы должны защитить ее любой ценой, а для этого нужно показать силу. Какое поселение мы завоюем первым?</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_BODY" Language="ru_RU">
+      <Text>{1_Quest1BodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Задача: изучить технологии [icon:NOTIFICATION_TECH_DISCOVERED] [b]{LOC_TECH_CARTOGRAPHY_NAME[2]} [/b]и [icon:NOTIFICATION_TECH_DISCOVERED] [b]{LOC_TECH_ASTRONOMY_NAME[2]}[/b], что станет первым шагом к созданию [icon:NOTIFICATION_DECLARE_WAR] военного наследия [b][icon:NOTIFICATION_TEAM_VICTORIOUS]{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} [/b]эпохи исследований.
+
+				[n][b]{LOC_TECH_CARTOGRAPHY_NAME}[/b] позволит вашим юнитам пересекать опасное [b]глубоководье[/b], а [b]{LOC_TECH_ASTRONOMY_NAME:lower} [/b]откроет мощного командира {1_CommanderIcon}{2_CommanderName}, который может собирать ваши [b]морские юниты[/b].
+
+				[n][n]Помните: [icon:NOTIFICATION_TEAM_VICTORIOUS][b] наследия [/b]повышают вашу успешность в последующие эпохи, но [b]вы можете выбрать одно, несколько или вообще ни одного[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>{LOC_CIVILIZATION_MONGOLIA_NAME} дает вам уникальный путь к [icon:NOTIFICATION_DECLARE_WAR] военному наследию в эпоху исследований. Пока другие цивилизации вынуждены пересекать [b]глубоководье[/b], вы получаете очки за [b]захват поселений на своей родине[/b]. 
+
+				[n]Задача: использовать уникального монгольского командира, {1_CommanderIcon} {2_CommanderName}, чтобы [b]завоевать поселение[/b].
+
+				[n][n]Помните: [icon:NOTIFICATION_TEAM_VICTORIOUS] [b]наследия [/b]повышают вашу успешность в последующие эпохи, но [b]вы можете выбрать одно, несколько или вообще ни одного[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_TRACKING_BODY" Language="ru_RU">
+      <Text>{1_Quest1TrackingPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_TRACKING_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Исследовать: [icon:NOTIFICATION_TECH_DISCOVERED] {LOC_TECH_CARTOGRAPHY_NAME} {1_itemComplete}
+				[n]Исследовать: [icon:NOTIFICATION_TECH_DISCOVERED] {LOC_TECH_ASTRONOMY_NAME} {2_itemComplete}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_TRACKING_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Захватить любое поселение: {1_SettlementCaptured}/{2_SettlementNeeded}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_1_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_ADVISOR_BODY" Language="ru_RU">
+      <Text>{1_Quest2AdvisorBodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_ADVISOR_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Наши навигаторы теперь знают все хитрости океана. Они готовы направить нас в далекие земли и ждут лишь вашего приказа. Мы должны построить плацдарм за океаном — поселение, которое станет нашим главным штабом.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_ADVISOR_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Поселение пало под напором нашего войска. Славная битва, и как храбро сражались наши воины! Наши нойоны не знают страха и с нетерпением ждут ваших приказов. На кого они нацелят клинки дальше?</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_BODY" Language="ru_RU">
+      <Text>{1_Quest2BodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>[b]Далекими землями [/b]считаются любые земли, до которых нельзя добраться в эпоху античности. Обычно их отделяет от вас [b]глубоководье[/b]. Пересекать океаны опасно, но за горизонтом вас ждут новые [icon:RADIAL_RESOURCES] [b]ресурсы[/b], земля для [b]поселений[/b] и [b]народы[/b].
+				[n]Следующая задача: постройте поселение в [b]далеких землях[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>{LOC_CIVILIZATION_MONGOLIA_NAME} получает за захват [b]любого[/b] поселения очки наследия {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}. Если на вашей родине не хватает поселений, попробуйте последовать совету вашего [icon:YIELD_GOLD] [b]экономического советника [/b]и добраться до [b]далеких земель[/b].
+				[n][b]Далекими землями[/b] считаются любые земли, до которых нельзя добраться в эпоху античности. Обычно их отделяет от вас [b]глубоководье[/b]. Пересекать океаны очень опасно.
+				[n]Следующая задача: захватить [b]еще одно поселение[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_TRACKING_BODY" Language="ru_RU">
+      <Text>{1_Quest2TrackingPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_TRACKING_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Создать поселение в далеких землях {1_CompletionIcon}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_TRACKING_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Захватить поселения: {1_SettlementCaptured}/{2_SettlementNeeded}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_2_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_ADVISOR_BODY" Language="ru_RU">
+      <Text>{1_Quest3AdvisorBodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_ADVISOR_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Наше новое поселение процветает, его жители полны энтузиазма и амбиций. Однако одинокий городок не переживет бурю истории. Мы должны немедленно начать экспансию.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_ADVISOR_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Мы захватили уже два поселения, показав всему миру нашу силу и свирепость. Теперь враги подумают дважды, прежде чем перейти нам дорогу. Все дрожат от страха перед {1_civAdj[3]}ой армией — и правильно делают. Мы доберемся и до них.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_BODY" Language="ru_RU">
+      <Text>{1_Quest3BodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>[n]Следующая задача: [b]заработать {1_PointsTarget} {1_PointsTarget: plural 1?очко; 2?очка; 3?очков;} тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}» [/b]за создание и захват поселений в [b]далеких землях[/b]. Это позволит вам достичь второй вехи на тропе наследия [b]{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}[/b].
+ 
+ [n]Основанные поселения дают 1 очко.
+ 
+ [n]Захваченные поселения дают 2 очка.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Следующая задача: [b]заработать {1_PointsTarget} {1_PointsTarget: plural 1?очко; 2?очка; 3?очков;} тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}» [/b]за завоевание [b]поселений[/b]. Это позволит вам достичь первой вехи на тропе наследия [b]«{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}»[/b].
+ 
+ [n]Если на вашей родине мало поселений, попробуйте последовать советам своего [icon:YIELD_GOLD] [b]экономического советника [/b]и добраться до [b]далеких земель[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_TRACKING_BODY" Language="ru_RU">
+      <Text>{1_Quest3TrackingPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_TRACKING_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Заработать очки на тропе наследия «{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}» за создание и захват поселений в далеких землях: {1_PointsCurrent}/{2_PointsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_TRACKING_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Заработать очки на тропе {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} за захват поселений {1_PointsCurrent}/{2_PointsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_3_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_ADVISOR_BODY" Language="ru_RU">
+      <Text>{1_Quest4AdvisorBodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_ADVISOR_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Растут {1_civAdj[3]}ие поселения, а с ними растет безопасность и благополучие граждан. Наша демонстрация силы воодушевляет их, и другие империи прислушиваются к их словам. Наш долг — защищать их и впредь.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_ADVISOR_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Пламя войны расширяет нашу империю — а с ней растут безопасность и благополучие {1_civAdj[3]}их граждан. Наша демонстрация силы воодушевляет их, и они стремятся изменить мир за пределами поля боя. Наш долг — защищать их начинания и впредь.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_BODY" Language="ru_RU">
+      <Text>{1_Quest4BodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>[n]Следующая задача: [b]заработайте {1_PointsTarget} {1_PointsTarget : plural 1?очко; 2?очка; 3?очков;} тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}» [/b]за создания и захват поселений в [b]далеких землях[/b]. Это позволит вам достичь второй вехи на тропе наследия [b]{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}[/b].
+ 
+ [n]Основанные поселения дают 1 очко.
+ 
+ [n]Захваченные поселения дают 2 очка.
+ 
+ [n]Обращенные в вашу религию поселения дают 2 очка. Попробуйте использовать советы своего [icon:YIELD_CULTURE] [b]культурного советника[/b], чтобы обращать поселения.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Следующая задача: [b]заработать {1_PointsTarget} {1_PointsTarget: plural 1?очко; 2?очка; 3?очков;} тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}» [/b]за завоевание [b]поселений[/b]. Это позволит вам достичь первой вехи на тропе наследия [b]«{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}»[/b].
+ 
+ [n]Если на вашей родине мало поселений, попробуйте последовать советам своего [icon:YIELD_GOLD] [b]экономического советника [/b]и добраться до [b]далеких земель[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_TRACKING_BODY" Language="ru_RU">
+      <Text>{1_Quest4TrackingPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_TRACKING_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Заработать очки на тропе наследия {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} за создание, обращение и захват поселений в далеких землях: {1_PointsCurrent}/{2_PointsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_TRACKING_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Заработать очки на тропе {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} за захват поселений {1_PointsCurrent}/{2_PointsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_4_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_ADVISOR_BODY" Language="ru_RU">
+      <Text>{1_Quest5AdvisorBodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_ADVISOR_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Мир замер в благоговении перед великой {1_civAdj[3]}ой империей. Теперь никто нас не остановит! Однако наши разведчики сообщают, что еще остались неосвоенные земли — или не завоеванные. Мы должны воплотить все свои амбиции, пока удача сопутствует нам.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_ADVISOR_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Мир преклоняется перед яростью великой {1_civAdj[3]}ой империи. Наши армии не остановить! Однако разведчики сообщают, что еще остались неосвоенные земли — или не завоеванные. Зачем же заставлять их ждать?</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_BODY" Language="ru_RU">
+      <Text>{1_Quest5BodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>[n]Следующая задача: [b]заработать {1_PointsTarget} {1_PointsTarget: plural 1?очко; 2?очка; 3?очков;} тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}» [/b]за создание и захват поселений в [b]далеких землях[/b]. Это позволит вам достичь третьей и последней вехи на тропе наследия [b]{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}[/b].
+ 
+ [n]Основанные поселения дают 1 очко.
+ 
+ [n]Захваченные поселения дают 2 очка.
+ 
+ [n]Обращенные в вашу религию поселения дают 2 очка. Попробуйте использовать советы своего [icon:YIELD_CULTURE] [b]культурного советника[/b], чтобы обращать поселения.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Следующая задача: [b]заработать {1_PointsTarget} {1_PointsTarget: plural 1?очко; 2?очка; 3?очков;} тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}» [/b]за завоевание [b]поселений[/b]. Это позволит вам достичь первой вехи на тропе наследия [b]«{LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}»[/b].
+ 
+ [n]Если на вашей родине мало поселений, попробуйте последовать советам своего [icon:YIELD_GOLD] [b]экономического советника [/b]и добраться до [b]далеких земель[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_TRACKING_BODY" Language="ru_RU">
+      <Text>{1_Quest5TrackingPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_TRACKING_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Заработать очки на тропе наследия {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} за создание, обращение и захват поселений в далеких землях: {1_PointsCurrent}/{2_PointsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_TRACKING_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Заработать очки на тропе {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} за захват поселений {1_PointsCurrent}/{2_PointsTarget}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_5_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_LINE_COMPLETE_ADVISOR_BODY" Language="ru_RU">
+      <Text>{1_QuestCompleteAdvisorBodyPathInjection}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_LINE_COMPLETE_ADVISOR_BODY_GENERIC_PATH" Language="ru_RU">
+      <Text>Наши поселения покрывают сушу и море, и костры нашего народа озаряют горизонт от края до края. Мы построили империю, которая изменила судьбу мира. Великолепие {1_civAdj[3]}ой цивилизации будет жить вечно!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_LINE_COMPLETE_ADVISOR_BODY_MONGOLIA_PATH" Language="ru_RU">
+      <Text>Наши поселения покрыли землю — плод трудов солдат и мирных граждан. Мы и впрямь построили империю, которая изменила судьбу мира. Все преклоняются перед могуществом {1_civAdj[3]}ой цивилизации!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_LINE_COMPLETE_BODY" Language="ru_RU">
+      <Text>Поздравляем! Вы заработали 12 очков тропы наследия {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} и завершили [b][icon:NOTIFICATION_TEAM_VICTORIOUS] военную тропу наследия {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME} [/b][icon:NOTIFICATION_DECLARE_WAR]в эпоху исследований.[n]Вы можете открыть [b]экран троп наследия[/b], чтобы посмотреть другие тропы наследия, по которым вы можете следовать, или же проложить собственную тропу.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MILITARY_QUEST_LINE_COMPLETE_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_MILITARY_NAME}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MISSIONARY_AVAILABLE_BODY" Language="ru_RU">
+      <Text>Теперь вам доступен юнит {1_MissionaryIcon} [b]{2_MissionaryName:lower}[/b], который может распространять вашу религию — [b]{3_ReligionName}[/b]!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MISSIONARY_AVAILABLE_TITLE" Language="ru_RU">
+      <Text>Миссионеры</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MISSIONARY_TRAINED_BODY" Language="ru_RU">
+      <Text>{1_MissionaryIcon} [b]{2_MissionaryName}[/b] был обучен в {3_CityName[6]}!
+
+				[n]Чтобы обратить [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP] без [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]религии[/TIP], вам нужно один раз использовать действие «Обратить» в его границах.
+
+				[n]Если у поселения уже есть религия, вам придется обратить и [TIP:LOC_PEDIA_CONCEPTS_RURAL_TOOLTIP]деревенское[/TIP], и городское [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]население[/TIP]. Используйте действие «Обратить» один раз на [b]городской клетке[/b] и один раз на [b]деревенской клетке[/b].</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_MISSIONARY_TRAINED_TITLE" Language="ru_RU">
+      <Text>Обращение поселения</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_OVERBUILDING_BODY" Language="ru_RU">
+      <Text>В то время, как {1_CivAdj[3]}ие архитекторы рисуют планы новых [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP], вы, возможно, не хотите создавать новые городские кварталы. В эпоху [b]исследований[/b] и далее вы можете построить новое здание поверх существующего устаревшего здания — сделать [b]застройку[/b].[n]Прямо сейчас застройка не дает никаких особых преимуществ, но вы можете обнаружить [TIP:LOC_PEDIA_CONCEPTS_SOCIAL_POLICY_TOOLTIP]общественные курсы[/TIP], [b]способности цивилизации[/b] и не только, которые делают застройку особенно эффективной.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_OVERBUILDING_TITLE" Language="ru_RU">
+      <Text>Застройка</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_PIRATE_BODY" Language="ru_RU">
+      <Text>Некоторые юниты обладают способностью [icon:UNIT_CAUTION][TIP:LOC_PEDIA_CONCEPTS_PIRATE_TOOLTIP]«Пиратство»[/TIP] либо могут получить ее от способности цивилизации или лидера. С ее помощью юниты могут атаковать других юнитов, с которыми они не находятся в состоянии войны. Будьте начеку: возможно, вам придется дать отпор [icon:UNIT_CAUTION] пиратам.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_PIRATE_TITLE" Language="ru_RU">
+      <Text>Пиратство</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_ALREADY_FOLLOWING" Language="ru_RU">
+      <Text>Уже выбрано</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_BUTTON_CULTURE" Language="ru_RU">
+      <Text>Культура|культуры|культуре|культуру|культурой|культуре</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_BUTTON_ECONOMIC" Language="ru_RU">
+      <Text>Экономика|экономики|экономике|экономику|экономикой|экономике</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_BUTTON_MILITARY" Language="ru_RU">
+      <Text>Военное дело|военного дела|военному делу|военное дело|военным делом|военном деле</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_BUTTON_SCIENCE" Language="ru_RU">
+      <Text>Наука|науки|науке|науку|наукой|науке</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_CONFIRM_BODY" Language="ru_RU">
+      <Text>{1_PathDescription}[n][b]{2_LegacyPathAdvisor} [/b]вашей цивилизации {2: plural 1?{2: gender m?готов; f?готова;}; other?готовы;} провести вас по этой тропе, если вы того желаете.[n]Помните, что вы в любой момент можете выбрать другой путь.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_CONFIRM_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {1_LegacyPathAdvisor}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_PATH_ADVISOR" Language="ru_RU">
+      <Text>{1_LegacyPathAdvisor}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_QUOTE_CULTURE" Language="ru_RU">
+      <Text>Мир ограничивает горизонт. У воображения же нет границ.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_QUOTE_ECONOMIC" Language="ru_RU">
+      <Text>Земли за горизонтом обещают безграничные возможности и процветание.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_QUOTE_MILITARY" Language="ru_RU">
+      <Text>Наша армия — великий щит, за которым процветает империя.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_QUOTE_SCIENCE" Language="ru_RU">
+      <Text>Двигатель прогресса — не гении-одиночки, а сообщество мыслителей.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_SELECTION_BODY" Language="ru_RU">
+      <Text>Человечество помнит цивилизации за их достижения, за тот путь, что они прошли в истории. Одни раскидывают сети широко, а другие посвящают себя одной цели.[n]Советники готовы провести вас по выбранному вами пути. Как любой великий лидер, вы вольны в любой момент поменять стратегию.[n]А теперь решите, на чем сосредоточить усилия {1_civAdj[3]}ого народа.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_SELECTION_BODY_NO_ADVISORS" Language="ru_RU">
+      <Text>(Тропы наследия в настоящее время отключены. Если их включить, советники будут направлять вас на выбранной тропе.)</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_QUEST_SELECTION_TITLE" Language="ru_RU">
+      <Text>Создание своего наследия</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_RELIGION_BODY" Language="ru_RU">
+      <Text>Вы построили [icon:BUILDING_TEMPLE]{LOC_BUILDING_TEMPLE_NAME}, теперь {1_civAdj}ий народ может основать [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]религию[/TIP]!
+
+				[n]Как и [TIP:LOC_PEDIA_CONCEPTS_PANTHEON_TOOLTIP]пантеоны[/TIP], религии могут усиливать различные части вашей цивилизации в зависимости от выбранных вами [b]верований[/b]. Больше верований можно открыть с помощью [icon:YIELD_CULTURE] [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]древа социальных институтов[/TIP].
+
+				[n]Ваше [b]верование-реликварий[/b] определит, как вы будете зарабатывать [TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]реликвии[/TIP], имеющие решающее значение для тропы наследия «{LOC_LEGACY_PATH_EXPLORATION_CULTURE_NAME}».</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_RELIGION_TECH_UNLOCKED_BODY" Language="ru_RU">
+      <Text>Теперь вы можете построить [b]храм[/b] в одном из своих [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселений[/TIP], что позволит вам создать [TIP:LOC_PEDIA_CONCEPTS_RELIGION_TOOLTIP]религию[/TIP]. Чтобы сформировать свою религию, вам нужно будет выбрать 2 верования: [b]верование укрепления[/b] и [b]верование основателя[/b].[BLIST][LI]Особые [TIP:LOC_PEDIA_CONCEPTS_CIVIC_TOOLTIP]социальные институты[/TIP] и сюжетные события также дают дополнительные верования.[LI]Создайте юнита-[b]миссионера[/b], чтобы обратить в свою веру другие поселения.[/LIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_RELIGION_TECH_UNLOCKED_TITLE" Language="ru_RU">
+      <Text>Основание религии</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_RELIGION_TITLE" Language="ru_RU">
+      <Text>Религия</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_1_ADVISOR_BODY" Language="ru_RU">
+      <Text>Чтобы стать просветленным народом, мы должны сразиться с тайнами этой новой эпохи. Нам нужны точность, страсть и — самое главное — сотрудничество! Соберите наши лучшие умы в городах, чтобы они обменялись друг с другом мудростью и знаниями.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_1_BODY" Language="ru_RU">
+      <Text>[icon:YIELD_SCIENCE] Научная тропа наследия [b][icon:NOTIFICATION_TEAM_VICTORIOUS] {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME}[/b] эпохи исследования сфокусирована на улучшении прибыли в ваших поселениях.
+ 
+				[n]Задача: изучите технологию [icon:NOTIFICATION_TECH_DISCOVERED] [b]{LOC_TECH_EDUCATION_NAME}[/b], чтобы повысить лимит специалистов в одном районе, а затем[b] разместите {1_Number} {1 : plural 1?специалиста; 2?специалиста; 3?специалистов;}[/b] в районах за пределами центров городов.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_1_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_1_TRACKING_BODY" Language="ru_RU">
+      <Text>
+
+				Исследовать: [icon:NOTIFICATION_TECH_DISCOVERED]{LOC_TECH_EDUCATION_NAME} {1_Icon}
+
+				[n]Разместить [icon:MOD_EX_SPECIALIST_CAP_INCREASE] специалистов {2_Number}/{3_Number} {4_Icon}
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_1_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} I</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_2_ADVISOR_BODY" Language="ru_RU">
+      <Text>Наши города гудят беседами и дебатами, в них процветает сотрудничество. Знания — наше богатство. Но их всегда может быть больше.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_2_BODY" Language="ru_RU">
+      <Text>Специалисты повышают бонусы к прибыли за соседство в своем районе. Район с большим количеством специалистов может давать высокие прибыли. Следующая задача: Получить общую прибыль, равную [b]{1_NumYield} или более[/b], на клетке за пределами центра города и разместить [b] {2_NumSpecialists} или более специалистов [/b]на одной клетке за пределами центра города.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_2_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_2_TRACKING_BODY" Language="ru_RU">
+      <Text>Прибыль с одной клетки не в центре города {1_NumYield}/{2_TargetYield} {3_Icon}
+			[n]Cпециалистов на клетке не в центре города {4_NumSpecialists} {5_Icon}
+			
+
+			</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_2_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} II</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_3_ADVISOR_BODY" Language="ru_RU">
+      <Text>Никогда в истории под одним сводом не собиралось такое множество великих умов. Их творения послужат вдохновением для всех.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_3_BODY" Language="ru_RU">
+      <Text>Следующая задача: достичь суммарной прибыли {1_Amount} или более на одной клетке не в центре города.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_3_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_3_TRACKING_BODY" Language="ru_RU">
+      <Text>Достичь прибыли на одной клетке: {1_YieldCurrent}/{2_YieldGoal}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_3_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} III</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_4_ADVISOR_BODY" Language="ru_RU">
+      <Text>Увлеченность наукой и новыми открытиями не может не радовать. При правильном подходе такая эпидемия — радость для любого правителя, не так ли?</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_4_BODY" Language="ru_RU">
+      <Text>Следующая задача: достичь прибыли {1_Amount} на {2_Amount} или более клетках не в центре города.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_4_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_4_TRACKING_BODY" Language="ru_RU">
+      <Text>Достигните прибыли {1_Amount} на {2_YieldCurrent}/{3_YieldGoal} клет. не в центре города.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_4_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} IV</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_5_ADVISOR_BODY" Language="ru_RU">
+      <Text>Городские улицы нашей цивилизации бурлят мечтами и идеями. Однако их может быть еще больше.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_5_BODY" Language="ru_RU">
+      <Text>Следующая задача: достичь прибыли {1_Amount} на {2_Amount} или более клетках не в центре города.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_5_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_5_TRACKING_BODY" Language="ru_RU">
+      <Text>Достигните прибыли {1_Amount} на {2_YieldCurrent}/{3_YieldGoal} клет. не в центре города.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_5_TRACKING_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} V</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_LINE_COMPLETED_ADVISOR_BODY" Language="ru_RU">
+      <Text>В какой бы уголок нашей цивилизации ни привели меня ноги, везде я вижу невероятную страсть к открытиям. Какое прекрасное и фундаментальное Прекрасное и глубокое выражение способности разума к воображению.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_LINE_COMPLETED_BODY" Language="ru_RU">
+      <Text>Поздравляем! Вы прошли все вехи {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME} и успешно завершили [b][icon:NOTIFICATION_TEAM_VICTORIOUS] [icon:YIELD_SCIENCE] научную тропу наследия {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME}[/b] в эпоху исследований!
+
+[n]Вы можете открыть [b]экран троп наследия[/b], чтобы посмотреть другие тропы наследия, по которым вы можете следовать, или же проложить собственную тропу.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_SCIENCE_QUEST_LINE_COMPLETED_TITLE" Language="ru_RU">
+      <Text>Тропа наследия: {LOC_LEGACY_PATH_EXPLORATION_SCIENCE_NAME}</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_UNIT_DAMAGED_AT_SEA_BODY" Language="ru_RU">
+      <Text>Путешествия по океану возможны, но [b]опасны[/b]. [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Морские юниты[/TIP] ходят медленнее в клетках [b]глубоководья[/b] и [b]получают урон[/b], если их ход заканчивается там.
+
+				[n][b][icon:NOTIFICATION_TECH_DISCOVERED]{LOC_TECH_CARTOGRAPHY_NAME}[/b] позволит вашим не являющимся [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]военными юнитам[/TIP] выжить в этой непростой миссии.
+
+				[n][b]Освоение технологии [icon:NOTIFICATION_TECH_DISCOVERED]«{LOC_TECH_SHIPBUILDING_NAME}»[/b] обеспечит безопасность всех юнитов на воде.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_UNIT_DAMAGED_AT_SEA_BODY_ALT" Language="ru_RU">
+      <Text>Путешествия по океану возможны, но [b]опасны[/b]. [TIP:LOC_PEDIA_CONCEPTS_NAVAL_UNITS_TOOLTIP]Морские юниты[/TIP] ходят медленнее в клетках [b]глубоководья[/b] и [b]получают урон[/b], если их ход заканчивается там.
+
+				[n][b][icon:NOTIFICATION_TECH_DISCOVERED]{LOC_TECH_CARTOGRAPHY_NAME}[/b] позволит вашим не являющимся [TIP:LOC_PEDIA_CONCEPTS_MILITARY_UNIT_TOOLTIP]военными юнитам[/TIP] выжить в этой непростой миссии.
+
+				[n][b][icon:NOTIFICATION_TECH_DISCOVERED]{LOC_TECH_SHIPBUILDING_NAME}[/b] избавит ваших юнитов от опасностей путешествия и сделает его быстрее.
+
+				[n][b]Освоение технологии [icon:NOTIFICATION_TECH_DISCOVERED]«{LOC_TECH_SHIPBUILDING_NAME}»[/b] позволит всем вашим юнитам [TIP:LOC_PEDIA_CONCEPTS_EMBARK_TOOLTIP]погрузиться на борт[/TIP] для этого путешествия.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_UNIT_DAMAGED_AT_SEA_TITLE" Language="ru_RU">
+      <Text>Тут обитают драконы</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORIES_AVAILABLE_BODY" Language="ru_RU">
+      <Text>Чтобы победить в Civilization VII, нужно стать лидером в одной из четырех областей: военное дело, культура, наука или экономика.
+
+				[n]Игрок считается сильнейшим, если его результат в категории в несколько раз превышает результаты игрока на втором месте. Требуемый множитель победы со временем снижается, поэтому по мере игры победа требует все меньше превосходства. Когда игрок достигнет нужного показателя, ему нужно удерживать господство еще несколько ходов. 
+
+				[n]Научная победа отличается: для нее нужно набрать 100 инноваций, независимо от результатов других игроков. Она становится доступна только в современную эпоху, поскольку для начала обратного отсчета до победы требуется построить космодром.
+
+				[n]Добивайтесь любой победы, которая вам по душе, или продолжайте эксперименты! У ваших советников тоже могут быть соображения на этот счет.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORIES_AVAILABLE_TITLE" Language="ru_RU">
+      <Text>Достижение победы</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORIES_EXPLORATION_BODY" Language="ru_RU">
+      <Text>{1_UnlockCondition} Можете прямо сейчас оценить свой прогресс, а информация о победах появится, когда они станут доступны!</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORIES_EXPLORATION_BODY_ADVANCED_START" Language="ru_RU">
+      <Text>Победы будут доступны в современную эпоху.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORIES_EXPLORATION_BODY_NORMAL_UNLOCK" Language="ru_RU">
+      <Text>Победы пока недоступны, но откроются, когда прогресс эпохи дойдет до 50%.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORIES_EXPLORATION_TITLE" Language="ru_RU">
+      <Text>Победы в эпоху исследований</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORY_SCREEN_CALLOUT_BODY" Language="ru_RU">
+      <Text>Победы теперь доступны всем игрокам! Хотя в эпоху исследований одержать их почти нереально, сейчас самое время разобраться, как нужно побеждать.</Text>
+    </Replace>
+    <Replace Tag="LOC_TUTORIAL_VICTORY_SCREEN_CALLOUT_TITLE" Language="ru_RU">
+      <Text>Победы стали доступны!</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

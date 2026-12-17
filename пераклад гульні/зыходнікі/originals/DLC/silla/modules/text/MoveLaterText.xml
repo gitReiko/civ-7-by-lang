@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_NOTIFICATION_TRADE_ROUTE_TERMINATED_MESSAGE">
+			<Text>Trade Route Terminated</Text>
+		</Row>
+		<Row Tag="LOC_NOTIFICATION_TRADE_ROUTE_TERMINATED_SUMMARY">
+			<Text>Your Alliance with {1_LeaderName} has ended. The free Trade Routes between your capitals have been removed.</Text>
+		</Row>
+		<Row Tag="LOC_NOTIFICATION_TRADE_ROUTE_TERMINATED_DUE_TO_ALLIANCE_SUMMARY">
+			<Text>Your Alliance with {1_LeaderName} grants you free Trade Routes between your capitals. Your previous Trade Route there has been cancelled and the Merchant who started it is now in your Capital.</Text>
+		</Row>
+	</EnglishText>
+</Database>

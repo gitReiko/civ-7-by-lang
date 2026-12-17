@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_ROME_OTTOMANS_TOOLTIP">
+			<Text>[B]Rome [/B] was a precursor Civilization to the [B]Ottomans[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_CARTHAGE_OTTOMANS_TOOLTIP">
+			<Text>[B]Carthage[/B] and the [B]Ottomans[/B] were both Mediterranean powers.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_Egypt_OTTOMANS_TOOLTIP">
+			<Text>[B]Egypt [/B] was a precursor Civilization to the [B]Ottomans[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_NORMAN_OTTOMANS_TOOLTIP">
+			<Text>The [B]Abbasid[/B] were a precursor Civilization to the [B]Ottomans[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_CONQUERED_CAPITAL_DESCRIPTION">
+			<Text>[B]Conquer[/B] a Capital.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_CONQUERED_CAPITAL_OTTOMANS_TOOLTIP">
+			<Text>[B]Conquering a Capital[/B] was an important part of the [B]Ottomans'[/B] identity.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_CONQUERED_CAPITAL_OTTOMANS_NARRATIVE">
+			<Text>First through the breached walls of the fallen capital, a group of {1_Civilization_Adj} soldiers from the frontier lead the celebratory march. Their comrades eye them with admiration and envy, eager to join the elite squad. The taste of glory sparks a way of life.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_IBN_BATTUTA_OTTOMANS_TOOLTIP">
+			<Text>The [B]Ottomans[/B] strategically complement [B]Ibn Battuta[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_SAYYIDA_AL_HURRA_OTTOMANS_TOOLTIP">
+			<Text>[B]Sayyida al Hurra[/B] allied with [B]Ottoman[/B] corsairs.</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_ALEXANDER_OTTOMANS_TOOLTIP">
+			<Text>[B]Alexander[/B] was from the same Geographic area as the [B]Ottomans[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_OTTOMANS_DESCRIPTION">
+			<Text>Play as the [B]Ottomans[/B].</Text>
+		</Row>
+		<Row Tag="LOC_UNLOCK_PLAY_AS_OTTOMANS_OTTOMANS_TOOLTIP">
+			<Text>The [B]Ottomans[/B] are able to endure throughout the Ages.</Text>
+		</Row>
+	</EnglishText>
+</Database>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Shawnee Unique Units -->
+		<Row Tag="LOC_UNIT_KISPOKO_NENA_TO_NAME">
+			<Text>Kispoko Nena’to</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KISPOKO_NENA_TO_BASE_DESCRIPTION">
+			<Text>Shawnee Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every unique [icon:RESOURCECLASS_EMPIRE] [TIP:LOC_PEDIA_CONCEPTS_EMPIRE_RESOURCES_TOOLTIP]Empire Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KISPOKO_NENA_TO_DESCRIPTION">
+			<Text>Tier 1 Shawnee Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every unique [icon:RESOURCECLASS_EMPIRE] [TIP:LOC_PEDIA_CONCEPTS_EMPIRE_RESOURCES_TOOLTIP]Empire Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KISPOKO_NENA_TO_2_DESCRIPTION">
+			<Text>Tier 2 Shawnee Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every unique [icon:RESOURCECLASS_EMPIRE] [TIP:LOC_PEDIA_CONCEPTS_EMPIRE_RESOURCES_TOOLTIP]Empire Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_KISPOKO_NENA_TO_3_DESCRIPTION">
+			<Text>Tier 3 Shawnee Unique [TIP:LOC_PEDIA_CONCEPTS_INFANTRY_UNITS_TOOLTIP]Infantry Unit[/TIP]. +1 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for every unique [icon:RESOURCECLASS_EMPIRE] [TIP:LOC_PEDIA_CONCEPTS_EMPIRE_RESOURCES_TOOLTIP]Empire Resource[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_KISPOKO_NENA_TO_RESOURCE_COMBAT_DESCRIPTION">
+			<Text>+{1_Amount} for unique [TIP:LOC_PEDIA_CONCEPTS_EMPIRE_RESOURCES_TOOLTIP]Empire Resource[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HOCEEPKILENI_NAME">
+			<Text>Hoceepkileni </Text>
+		</Row>
+		<Row Tag="LOC_UNIT_HOCEEPKILENI_DESCRIPTION">
+			<Text>Shawnee Unique Missionary. +1 [icon:Action_Move] Movement. Rivers do not end this Unit's [icon:Action_Move] Movement.</Text>
+		</Row>
+	</EnglishText>
+</Database>

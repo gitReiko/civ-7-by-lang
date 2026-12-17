@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_NAME">
+			<Text>Dhal</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_DESCRIPTION">
+			<Text>Round protector.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+2 [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] defending in friendly territory.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_COMBAT_PREVIEW">
+			<Text>+{1_Amount} Dhal Memento</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_NAME">
+			<Text>Baadal's Reins</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_DESCRIPTION">
+			<Text>Remembrance of a loyal steed.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_DIPLOMACY][/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] per Pasture [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvement[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_NAME">
+			<Text>Flag of Jhansi</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_DESCRIPTION">
+			<Text>Symbol of the people.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+2 [icon:YIELD_DIPLOMACY][/B] for each [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]Army Commander[/TIP] [TIP:LOC_PEDIA_CONCEPTS_PROMOTION_TOOLTIP]Promotion[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_DHAL_UNLOCK_TITLE">
+			<Text>Unlock at Lakshmibai level 2</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_BAADALS_REINS_UNLOCK_TITLE">
+			<Text>Unlock at Lakshmibai level 5</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_LAKSHMIBAI_FLAG_OF_JHANSI_UNLOCK_TITLE">
+			<Text>Unlock at Lakshmibai level 9</Text>
+		</Row>
+	</EnglishText>
+</Database>

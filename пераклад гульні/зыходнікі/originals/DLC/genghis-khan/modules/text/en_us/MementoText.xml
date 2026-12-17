@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_PAIZA_NAME">
+			<Text>Paiza</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_PAIZA_DESCRIPTION">
+			<Text>Tax-free and ready to ride.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_PAIZA_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]-1 [icon:YIELD_GOLD][/B] [TIP:LOC_PEDIA_CONCEPTS_MAINTENANCE_TOOLTIP]Maintenance[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP]</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_SADDLE_NAME">
+			<Text>Saddle</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_SADDLE_DESCRIPTION">
+			<Text>Union of horse and warrior.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_SADDLE_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_FOOD][/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]Stationed[/TIP] on a [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP] or City Hall.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_SULDE_NAME">
+			<Text>Sulde</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_SULDE_DESCRIPTION">
+			<Text>Banner of war.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_SULDE_FUNCTIONAL_DESCRIPTION">
+			<Text>[B]+1 [icon:YIELD_CULTURE][/B] per [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]Age[/TIP] on [TIP:LOC_PEDIA_CONCEPTS_CAVALRY_UNITS_TOOLTIP]Cavalry Units[/TIP] [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]Stationed[/TIP] on a [TIP:LOC_PEDIA_CONCEPTS_PALACE_TOOLTIP]Palace[/TIP] or [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP] Hall.</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_PAIZA_UNLOCK_TITLE">
+			<Text>Unlock at Genghis Khan level 2</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_SADDLE_UNLOCK_TITLE">
+			<Text>Unlock at Genghis Khan level 5</Text>
+		</Row>
+		<Row Tag="LOC_MEMENTO_GENGHIS_KHAN_LETTER_TO_JAMAICA_UNLOCK_TITLE">
+			<Text>Unlock at Genghis Khan level 9</Text>
+		</Row>
+	</EnglishText>
+</Database>

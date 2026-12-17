@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Authoritarianism -->
+		<Row Tag="LOC_GOLDEN_AGE_AUTHORITARIANISM_NAME">
+			<Text>Authoritarianism</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_AUTHORITARIANISM_1_DESCRIPTION">
+			<Text>+20%[icon:YIELD_PRODUCTION] Production towards training Military Units for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_AUTHORITARIANISM_2_DESCRIPTION">
+			<Text>+2 [icon:WAR_SUPPORT] War Support on Wars you Declare for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<!-- Bureaucratic Monarchy -->
+		<Row Tag="LOC_GOLDEN_AGE_BUREAUCRATIC_MONARCHY_NAME">
+			<Text>Bureaucratic Monarchy</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_BUREAUCRATIC_MONARCHY_1_DESCRIPTION">
+			<Text>+1000 [icon:YIELD_GOLD] Gold immediately (Scales by Game Speed).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_BUREAUCRATIC_MONARCHY_2_DESCRIPTION">
+			<Text>+20% [icon:YIELD_DIPLOMACY] Influence towards initiating all Diplomatic Actions for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<!-- Elective Republic -->
+		<Row Tag="LOC_GOLDEN_AGE_ELECTIVE_REPUBLIC_NAME">
+			<Text>Elective Republic</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_ELECTIVE_REPUBLIC_1_DESCRIPTION">
+			<Text>+1000 [icon:YIELD_SCIENCE] Science immediately (Scales by Game Speed).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_ELECTIVE_REPUBLIC_2_DESCRIPTION">
+			<Text>+1 [icon:YIELD_CULTURE] Culture on [icon:CITY_UNIQUE_QUARTER] Quarters in Happy Settlements, or +2 [icon:YIELD_CULTURE] in Joyous Settlements, or +3 [icon:YIELD_CULTURE] in Ecstatic Settlements, for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<!-- Revolucion -->
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_NAME">
+			<Text>Revolución</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_1_DESCRIPTION">
+			<Text>+2[icon:YIELD_CULTURE] Culture in Happy Settlements, or +6 in Joyous Settlements, or +10 in Ecstatic Settlements, for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_2_DESCRIPTION">
+			<Text>Gain one free Infantry Unit in each City immediately.</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_3_DESCRIPTION">
+			<Text>+2[icon:YIELD_DIPLOMACY] Influence in every Joyous or happier Settlement, for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_REVOLUCION_4_DESCRIPTION">
+			<Text>+3[icon:YIELD_SCIENCE] Science in every Joyous or happier Settlement, for {1_numTurns} Turn(s).</Text>
+		</Row>
+		<!-- Dark Ages -->
+		<Row Tag="LOC_GOLDEN_AGE_DARK_AGE_HAPPINESS_NAME">
+			<Text>Isolationism</Text>
+		</Row>
+		<Row Tag="LOC_GOLDEN_AGE_DARK_AGE_HAPPINESS_DESCRIPTION">
+			<Text>+15%[icon:YIELD_CULTURE] Culture and[icon:YIELD_SCIENCE] Science for {1_numTurns} Turn(s).</Text>
+		</Row>
+	</EnglishText>
+</Database>

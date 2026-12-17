@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Edward Teach Main Menu Char Select Text-->
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_EDWARD_TEACH_ANY">
+			<Text>Fix me deadlights, matey. We aim for plunder and profit, and give naught to king nor God. </Text>
+		</Row>
+
+		<!--  Edward Teach Statement Text-->
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_EDWARD_TEACH_ANY">
+			<Text>Hark ye to the Admiral of the Black, the scourge of the seven seas - Edward Teach, Blackbeard in the flesh. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_EDWARD_TEACH_ANY">
+			<Text>Hark ye to the Admiral of the Black, the scourge of the seven seas - Edward Teach, Blackbeard in the flesh. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_EDWARD_TEACH_ANY">
+			<Text>Hark ye to the Admiral of the Black, the scourge of the seven seas - Edward Teach, Blackbeard in the flesh. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_EDWARD_TEACH_ANY">
+			<Text>Bring a spring on her cable, hearties! There's blood to be had. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_EDWARD_TEACH_ANY">
+			<Text>Damnation seize my soul if I give you quarter or take any from ye! </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_AI_LEADER_EDWARD_TEACH_ANY">
+			<Text>Aye, ye've sunk me. 'Tween the Devil and Davey Jones, there's thee. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_EDWARD_TEACH">
+			<Text>Done handsomely. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_EDWARD_TEACH">
+			<Text>Scupper that! </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_EDWARD_TEACH">
+			<Text>Well don't that light me fuses.</Text>
+		</Row>		
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_EDWARD_TEACH">
+			<Text>I'd call ye a scurvy dog, but I am fond of dogs.</Text>
+		</Row>				
+		<!-- Edward Teach Victory Flythrough Text -->
+		<Row Tag="LOC_VICTORY_LEADER_EDWARD_TEACH">
+			<Text>Raise the black flag, me hearties, pull!</Text>
+		</Row>
+	</EnglishText>
+</Database>

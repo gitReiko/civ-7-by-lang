@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civ Unique Improvements-->
+		<Row Tag="LOC_IMPROVEMENT_HIDDEN_FORTRESS_NAME">
+			<Text>Hidden Fortress</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_HIDDEN_FORTRESS_DESCRIPTION">
+			<Text>Bulgarian [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP]. +4 [icon:YIELD_PRODUCTION] Production. +2 [icon:YIELD_CULTURE] Culture for each adjacent [TIP:LOC_PEDIA_CONCEPTS_MOUNTAIN_TOOLTIP]Mountain[/TIP]. Units on this tile gain [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Stealth[/TIP]. Counts as a [icon:Action_Fortify] Fortification, granting +6 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units defending on the tile. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP] not adjacent to another Hidden Fortress.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_HIDDEN_FORTRESS_TOOLTIP">
+			<Text>Effect: Units on this tile gain [TIP:LOC_PEDIA_CONCEPTS_STEALTH_TOOLTIP]Stealth[/TIP]. Counts as a [icon:Action_Fortify] Fortification, granting +6 [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]Combat Strength[/TIP] for Units defending on the tile. Must be placed on [TIP:LOC_PEDIA_CONCEPTS_ROUGH_TERRAIN_TOOLTIP]Rough Terrain[/TIP] not adjacent to another Hidden Fortress.[n]Bulgarian [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Unique Improvement[/TIP].</Text>
+		</Row>
+		<!--Wonders-->
+		<Row Tag="LOC_WONDER_RILA_MONASTERY_NAME">
+			<Text>Rila Monastery</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_RILA_MONASTERY_DESCRIPTION">
+			<Text>+4 [icon:YIELD_CULTURE]. Has 3 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] slots. Gain a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]Relic[/TIP] every time you construct a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP], including this one. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Cannot be placed adjacent to a [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_RILA_MONASTERY_TOOLTIP">
+			<Text>Has 3 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]Great Work[/TIP] slots. Gain a [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_RELIC_TOOLTIP]Relic[/TIP] every time you construct a [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP], including this one.[N]Cannot be placed adjacent to a [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_RILA_MONASTERY">
+			<Text>The hermit’s wealth lies not in silver or gold, but in perfect poverty, denial of will, and boundless humility.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_RILA_MONASTERY">
+			<Text>John of Rila</Text>
+		</Row>
+	</EnglishText>
+</Database>

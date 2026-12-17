@@ -1,0 +1,272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_11101A_STORYTITLE">
+            <Text>Lâle Devri</Text>
+        </Row>
+        <Row Tag="LOC_11101A_COMPLETION">
+            <Text>As foreign trade increases, an Ottoman noble imports untold numbers of tulips for his lavish garden parties. Many see this as a sign that the empire is thriving, but others call it wasteful extravagance.</Text>
+        </Row>
+        <Row Tag="LOC_11101B_NAME">
+            <Text>Life is a party. Keep the tulips coming.</Text>
+        </Row>
+        <Row Tag="LOC_11101B_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward} in all Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_11101C_NAME">
+            <Text>At least use homegrown tulips.</Text>
+        </Row>
+        <Row Tag="LOC_11101C_DESCRIPTION">
+            <Text>{1_reward}, but {2_reward} in all Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_11102A_STORYTITLE">
+            <Text>Fatih</Text>
+        </Row>
+        <Row Tag="LOC_11102A_COMPLETION">
+            <Text>Together, the Grand Bazaar and the Sultanahmet Camii watch proudly over one of the busiest parts of {1_story_city}. To one side, the allure of handwoven textiles, aromatic spices and more. To the other, the call to devotion and reflection.</Text>
+        </Row>
+        <Row Tag="LOC_11102B_NAME">
+            <Text>All that is of value passes through the Grand Bazaar.</Text>
+        </Row>
+        <Row Tag="LOC_11102B_DESCRIPTION">
+            <Text>{1_reward} on Gold Buildings.</Text>
+        </Row>
+        <Row Tag="LOC_11102C_NAME">
+            <Text>In the Sultanahmet Camii, all may know themselves.</Text>
+        </Row>
+        <Row Tag="LOC_11102C_DESCRIPTION">
+            <Text>{1_reward} on Happiness Buildings.</Text>
+        </Row>
+        <Row Tag="LOC_11103A_STORYTITLE">
+            <Text>Raiders</Text>
+        </Row>
+        <Row Tag="LOC_11103A_COMPLETION">
+            <Text>The Barbary pirates abscond to their ships with pillage, already raising sail as their victims count their dead. They will be gone well before the fires have cooled.</Text>
+        </Row>
+        <Row Tag="LOC_11103B_NAME">
+            <Text>Ensure they do not withhold plunder.</Text>
+        </Row>
+        <Row Tag="LOC_11103B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11103C_NAME">
+            <Text>Prepare for a backlash.</Text>
+        </Row>
+        <Row Tag="LOC_11103C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11103D_NAME">
+            <Text>Only the best sail with Sayyida al Hurra.</Text>
+        </Row>
+        <Row Tag="LOC_11103D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11104A_STORYTITLE">
+            <Text>The Tanẓîmât</Text>
+        </Row>
+        <Row Tag="LOC_11104A_COMPLETION">
+            <Text>As a shift toward Baroque architecture sweeps the empire, traditionalists decry what they see as a foreign contamination of Ottoman art. But others contend that foreign knowledge keeps Ottoman forces competitive.</Text>
+        </Row>
+        <Row Tag="LOC_11104B_NAME">
+            <Text>The empire's strength is rooted in tradition.</Text>
+        </Row>
+        <Row Tag="LOC_11104B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11104C_NAME">
+            <Text>The empire changes, or it dies.</Text>
+        </Row>
+        <Row Tag="LOC_11104C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11105A_STORYTITLE">
+            <Text>The Old Guard</Text>
+        </Row>
+        <Row Tag="LOC_11105A_COMPLETION">
+            <Text>Once the pride of the Ottoman military, the Janissary Corps struggles to maintain its relevance in the face of ever more advanced enemies. Military leaders look to modernize, though the Janissaries are not known for their cooperativeness...</Text>
+        </Row>
+        <Row Tag="LOC_11105B_STORYTITLE">
+            <Text>The Old Guard</Text>
+        </Row>
+        <Row Tag="LOC_11105B_NAME">
+            <Text>They will be taught to cooperate.</Text>
+        </Row>
+        <Row Tag="LOC_11105B_DESCRIPTION">
+            <Text>{1_reward} with 5 Promotions, but +2 Maintenance on Janissaries.</Text>
+        </Row>
+        <Row Tag="LOC_11105B_COMPLETION">
+            <Text>Not battle-hardened, but with extensive training, the new commander surveys the janissary regiments.</Text>
+        </Row>
+        <Row Tag="LOC_11105B_IMPERATIVE">
+            <Text>Build a Military Academy.</Text>
+        </Row>
+        <Row Tag="LOC_11105C_STORYTITLE">
+            <Text>The Old Guard</Text>
+        </Row>
+        <Row Tag="LOC_11105C_NAME">
+            <Text>Their weapons are obsolete, not they.</Text>
+        </Row>
+        <Row Tag="LOC_11105C_DESCRIPTION">
+            <Text>{1_reward} on Janissaries.</Text>
+        </Row>
+        <Row Tag="LOC_11105C_COMPLETION">
+            <Text>Newly armed and outfitted, the Janissaries march forth as the juggernaut they have always been.</Text>
+        </Row>
+        <Row Tag="LOC_11105C_IMPERATIVE">
+            <Text>Train 3 Tier 3 Janissaries.</Text>
+        </Row>
+        <Row Tag="LOC_11105D_NAME">
+            <Text>The Janissaries are not the priority.</Text>
+        </Row>
+        <Row Tag="LOC_11105D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11106A_STORYTITLE">
+            <Text>Commedia and Tragedy</Text>
+        </Row>
+        <Row Tag="LOC_11106A_COMPLETION">
+            <Text>Ambassadors returning from abroad describe a new art form called "opera" – musical epics with elaborate costumes and sets. It is a far cry from the shadow plays and improvised comedies enjoyed by locals in shops and coffee houses.</Text>
+        </Row>
+        <Row Tag="LOC_11106B_STORYTITLE">
+            <Text>Commedia and Tragedy</Text>
+        </Row>
+        <Row Tag="LOC_11106B_NAME">
+            <Text>The pratfall is the highest form of art.</Text>
+        </Row>
+        <Row Tag="LOC_11106B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11106B_COMPLETION">
+            <Text>An ortaoyunu troupe performs on a makeshift stage in the center of a shop. As Pişekar slowly realizes that Kavuklu is standing right behind him, the audience crowded around them erupts in laughter.</Text>
+        </Row>
+        <Row Tag="LOC_11106B_IMPERATIVE">
+            <Text>Place a Specialist on a Department Store.</Text>
+        </Row>
+        <Row Tag="LOC_11106C_STORYTITLE">
+            <Text>Commedia and Tragedy</Text>
+        </Row>
+        <Row Tag="LOC_11106C_NAME">
+            <Text>The empire must keep up with the times.</Text>
+        </Row>
+        <Row Tag="LOC_11106C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11106C_COMPLETION">
+            <Text>The cream of Ottoman society fills the stalls and boxes of the opera house for the premiere of a new tragedy. As Antonina's aria finale reaches its crescendo, there is not a dry eye in the house.</Text>
+        </Row>
+        <Row Tag="LOC_11106C_IMPERATIVE">
+            <Text>Place a Specialist on an Opera House.</Text>
+        </Row>
+        <Row Tag="LOC_11106D_NAME">
+            <Text>Each has its place.</Text>
+        </Row>
+        <Row Tag="LOC_11106D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11107A_STORYTITLE">
+            <Text>Hallowed Halls</Text>
+        </Row>
+        <Row Tag="LOC_11107A_COMPLETION">
+            <Text>Ushering his students out of the mekteb after lessons, the şeyh eyes the new rüşdiye nearby with suspicion. It is said that students there must follow strict lesson plans and read from state-issued textbooks, with no regard for children's curiosity.</Text>
+        </Row>
+        <Row Tag="LOC_11107B_NAME">
+            <Text>Is that what they call progress?</Text>
+        </Row>
+        <Row Tag="LOC_11107B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11107C_NAME">
+            <Text>The rüşdiye will produce the empire's future.</Text>
+        </Row>
+        <Row Tag="LOC_11107C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11107D_NAME">
+            <Text>Not if the ulema has anything to say.</Text>
+        </Row>
+        <Row Tag="LOC_11107D_DESCRIPTION">
+            <Text>+9 [icon:YIELD_CULTURE] Culture on Ulema Quarter.</Text>
+        </Row>
+        <Row Tag="LOC_11108A_STORYTITLE">
+            <Text>The Divine State</Text>
+        </Row>
+        <Row Tag="LOC_11108A_COMPLETION">
+            <Text>All around the külliye complex, imams conduct prayers, müderrisler lecture students, and doctors minister patients. Here is determined the soul of the Devlet-i Aliyye, the divine state.</Text>
+        </Row>
+        <Row Tag="LOC_11108B_STORYTITLE">
+            <Text>The Divine State</Text>
+        </Row>
+        <Row Tag="LOC_11108B_NAME">
+            <Text>Let that power spread.</Text>
+        </Row>
+        <Row Tag="LOC_11108B_DESCRIPTION">
+            <Text>{1_reward} on current Commanders.</Text>
+        </Row>
+        <Row Tag="LOC_11108B_COMPLETION">
+            <Text>Now {1_story_city}, too, has entered the Protected Lands – so says the külliye.</Text>
+        </Row>
+        <Row Tag="LOC_11108B_IMPERATIVE">
+            <Text>Have a Settlement Captured this Age with a Külliye.</Text>
+        </Row>
+        <Row Tag="LOC_11108C_NAME">
+            <Text>Concentrate that power locally.</Text>
+        </Row>
+        <Row Tag="LOC_11108C_DESCRIPTION">
+            <Text>+3 [icon:YIELD_CULTURE] Culture on Külliye Quarter.</Text>
+        </Row>
+        <Row Tag="LOC_11110A_STORYTITLE">
+            <Text>Relief at Last</Text>
+        </Row>
+        <Row Tag="LOC_11110A_COMPLETION">
+            <Text>Further excavations in the old arena reveal a tall, red granite obelisk bearing Egyptian inscriptions. Wondering how it came to {1_STORY_CITY}, archaeologists are drawn to the reliefs on the obelisk's base.</Text>
+        </Row>
+        <Row Tag="LOC_11110B_NAME">
+            <Text>Preserve the obelisk for study.</Text>
+        </Row>
+        <Row Tag="LOC_11110B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11110C_NAME">
+            <Text>Let stone turn to dust.</Text>
+        </Row>
+        <Row Tag="LOC_11110C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_12013A_STORYTITLE">
+            <Text>The Good Doctor in the Ottoman Empire</Text>
+        </Row>
+        <Row Tag="LOC_12013A_COMPLETION">
+            <Text>Dr Rizal shares a mutual love for poetry with an Ottoman intellectual over hot, fragrant coffee. Just when they've decided to browse the books at a nearby sahaf, a troop of janissaries comes marching down the street.</Text>
+        </Row>
+        <Row Tag="LOC_12013B_NAME">
+            <Text>The janissaries command such respect.</Text>
+        </Row>
+        <Row Tag="LOC_12013B_DESCRIPTION">
+            <Text>{1_reward} on Line Infantry.</Text>
+        </Row>
+        <Row Tag="LOC_12013C_NAME">
+            <Text>But the books...</Text>
+        </Row>
+        <Row Tag="LOC_12013C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11109A_STORYTITLE">
+            <Text>What a Relief</Text>
+        </Row>
+        <Row Tag="LOC_11109A_COMPLETION">
+            <Text>Amidst the sacking of {1_story_city}, a general orders an obelisk of red granite to be taken away, but the base is damaged in the process. Though dismayed at first, the general sees this as an opportunity to rededicate the monument with new reliefs.</Text>
+        </Row>
+        <Row Tag="LOC_11109B_NAME">
+            <Text>Honor the royal family.</Text>
+        </Row>
+        <Row Tag="LOC_11109B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_11109C_NAME">
+            <Text>Depict the commonfolk.</Text>
+        </Row>
+        <Row Tag="LOC_11109C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

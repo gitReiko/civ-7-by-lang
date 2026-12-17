@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30017A_STORYTITLE">
+            <Text>Breaking the Bone-Rank</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30017A_COMPLETION">
+            <Text>The bone-rank system governs Silla life. Power descends by ancestry; one’s spouse, profession, clothing, wealth, status, and worth as a person emanates from deep within. But as Silla expands, it incorporates those from outside of the system whose families are unknown, and customs strange.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30017B_NAME">
+            <Text>They must be governed by Silla nobles of good families and proper seonggol. Keep the system.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30017B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30017C_NAME">
+            <Text>Bone-rank must be more flexible. Let us call it cartilage-rank.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30017C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30060A_STORYTITLE">
+            <Text>Setting the Bone</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30060A_COMPLETION">
+            <Text>New advances in biology have yielded results: a quantification of bone-rank. This allows Silla nobility to definitively prove their superiority over commoners. There is one complication: many noble houses have members that repeatedly fail the test, thus disqualifying them from advancement.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30060B_NAME">
+            <Text>Surely there must be something wrong with the test.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30060B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30060C_NAME">
+            <Text>Surely there must be something wrong with the nobles.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30060C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!-- Toyotomi Hideyoshi Main Menu Char Select Text-->
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_TOYOTOMI_HIDEYOSHI_ANY">
+			<Text>If one thinks they will succeed, they will succeed. If one thinks they will fail, they will fail. </Text>
+		</Row>
+
+		<!--  Toyotomi Hideyoshi Statement Text-->
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_TOYOTOMI_HIDEYOSHI_ANY">
+			<Text>Those who called me monkey, who called me farmer's-son: they now call me lord. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_TOYOTOMI_HIDEYOSHI_ANY">
+			<Text>Those who called me monkey, who called me farmer's-son: they now call me lord. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_TOYOTOMI_HIDEYOSHI_ANY">
+			<Text>Those who called me monkey, who called me farmer's-son: they now call me lord. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_TOYOTOMI_HIDEYOSHI_ANY">
+			<Text>Virtue is swift.  </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_TOYOTOMI_HIDEYOSHI_ANY">
+			<Text>I have failed to convince you. Very well. Throw yourself against our swords. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_AI_LEADER_TOYOTOMI_HIDEYOSHI_ANY">
+			<Text>I have over-reached, like a monkey reaching for the moon. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_TOYOTOMI_HIDEYOSHI">
+			<Text>It is settled. </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_TOYOTOMI_HIDEYOSHI">
+			<Text>Do you think me an idiot? </Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_INCREASED_LEADER_TOYOTOMI_HIDEYOSHI">
+			<Text>Let me warm your sandals in my coat.</Text>
+		</Row>		
+		<Row Tag="LOC_DIPLO_RELATIONSHIP_DECREASED_LEADER_TOYOTOMI_HIDEYOSHI">
+			<Text>The drama has ended. You can stop playing the fool.</Text>
+		</Row>		
+		<!-- Toyotomi Hideyoshi Victory Flythrough Text -->
+		<Row Tag="LOC_VICTORY_LEADER_TOYOTOMI_HIDEYOSHI">
+			<Text>A grand day. But there are plans to be drafted for tomorrow.</Text>
+		</Row>
+	</EnglishText>
+</Database>

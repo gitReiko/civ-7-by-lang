@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_BUILDING_CAMII_NAME">
+			<Text>Cami</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CAMII_DESCRIPTION">
+			<Text>Ottoman [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Culture Building[/TIP]. +9 [icon:YIELD_CULTURE] Culture. +1[icon:YIELD_HAPPINESS] Happiness Adjacency with Science [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and +1[icon:YIELD_CULTURE] Culture Adjacency with [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]. Has 2 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP] slots.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_CAMII_TOOLTIP">
+			<Text>Ottoman [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP]. Has 2 [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_ARTIFACT_TOOLTIP]Artifact[/TIP] slots.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_HAMMAM_NAME">
+			<Text>Hammam</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_HAMMAM_DESCRIPTION">
+			<Text>Ottoman [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Happiness Building[/TIP]. +9 [icon:YIELD_HAPPINESS] Happiness. +1[icon:YIELD_GOLD] Gold Adjacency with Culture [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] and +1[icon:YIELD_HAPPINESS] Happiness Adjacency with [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_HAMMAM_TOOLTIP">
+			<Text>Ottoman [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_BUILDING_TOOLTIP]Unique Building[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_KULLIYE_NAME">
+			<Text>Külliye</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_KULLIYE_DESCRIPTION">
+			<Text>Ottoman [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_QUARTER_TOOLTIP]Unique Quarter[/TIP]. Created by constructing the Cami and Hammam in the same [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]District[/TIP]. +3 [icon:YIELD_CULTURE] Culture and +2 [icon:YIELD_GOLD] Gold on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUARTER_KULLIYE_TOOLTIP">
+			<Text>+3 [icon:YIELD_CULTURE] Culture and +2 [icon:YIELD_GOLD] Gold on [icon:SPECIALIST] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_TOOLTIP]Specialists[/TIP] in this [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<!--Wonders-->
+		<Row Tag="LOC_WONDER_SULTANAHMET_CAMII_NAME">
+			<Text>Sultanahmet Camii</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_SULTANAHMET_CAMII_DESCRIPTION">
+			<Text>+4 [icon:YIELD_HAPPINESS]. +2 [icon:YIELD_CULTURE] and [icon:YIELD_GOLD] on [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. This is doubled for Exploration [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] and tripled for Antiquity [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP]. [TIP:LOC_PEDIA_CONCEPTS_AGELESS_TOOLTIP]Ageless[/TIP]. Must be built adjacent to another [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_WONDER_SULTANAHMET_CAMII_TOOLTIP">
+			<Text>+2 [icon:YIELD_CULTURE] and [icon:YIELD_GOLD] on [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] in this [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlement[/TIP]. This is doubled for Exploration [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP] and tripled for Antiquity [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonders[/TIP].[n]Must be built adjacent to another [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Wonder[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_WONDER_SULTANAHMET_CAMII">
+			<Text>I hear and answer the prayer of the suppliant when he calls to Me. So let them respond to My call and believe in Me.</Text>
+		</Row>
+		<Row Tag="LOC_QUOTE_AUTHOR_WONDER_SULTANAHMET_CAMII">
+			<Text>Qur'an 2:186</Text>
+		</Row>
+	</EnglishText>
+</Database>

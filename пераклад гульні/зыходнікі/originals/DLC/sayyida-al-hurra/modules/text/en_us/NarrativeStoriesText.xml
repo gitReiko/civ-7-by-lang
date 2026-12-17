@@ -1,0 +1,569 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_10066A_STORYTITLE">
+            <Text>Power through Piracy</Text>
+        </Row>
+        <Row Tag="LOC_10066A_COMPLETION">
+            <Text>Sayyida al Hurra’s crew steer their ship toward the much larger craft. As the vessels match speed, a grappling hook makes contact – and then another, launching a cacophony of steel sinking into wood.</Text>
+        </Row>
+        <Row Tag="LOC_10066B_NAME">
+            <Text>In her name!</Text>
+        </Row>
+        <Row Tag="LOC_10066B_DESCRIPTION">
+            <Text>{1_reward} on Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10066C_NAME">
+            <Text>For the spoils!</Text>
+        </Row>
+        <Row Tag="LOC_10066C_DESCRIPTION">
+            <Text>{1_reward} on Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10067A_STORYTITLE">
+            <Text>The Favor</Text>
+        </Row>
+        <Row Tag="LOC_10067A_COMPLETION">
+            <Text>A master negotiator, Sayyida al Hurra is stunned by the diplomatic rejection. There are few reasons to deny her, especially when the prospect of gold is involved.</Text>
+        </Row>
+        <Row Tag="LOC_10067B_NAME">
+            <Text>There is power in intimidation.</Text>
+        </Row>
+        <Row Tag="LOC_10067B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10067C_NAME">
+            <Text>The sea is an endless bounty.</Text>
+        </Row>
+        <Row Tag="LOC_10067C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10068A_STORYTITLE">
+            <Text>Ruler of the Seven Seas</Text>
+        </Row>
+        <Row Tag="LOC_10068A_COMPLETION">
+            <Text>Atop the mainmast, a lookout frantically signals the captain when he spots a ship flying Sayyida al Hurra's flag on the horizon. More vessels emerge one by one until her fleet dominates the skyline.</Text>
+        </Row>
+        <Row Tag="LOC_10068B_NAME">
+            <Text>Their fear is great motivation.</Text>
+        </Row>
+        <Row Tag="LOC_10068B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10068C_NAME">
+            <Text>Their captain makes for a fine ransom.</Text>
+        </Row>
+        <Row Tag="LOC_10068C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250A_STORYTITLE">
+            <Text>The Free Lady</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250A_COMPLETION">
+            <Text>The monument-carver hands the chisel to his queen for the final strokes. She pauses to think before the hammer falls, repeatedly, in a frenzy. When she is done, she has not carved her birth name, Lalla Aisha, but Sayyida al Hurra. The free lady.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250B_STORYTITLE">
+            <Text>The Free Lady</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250B_NAME">
+            <Text>Now this freedom extends outward.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250B_COMPLETION">
+            <Text>The legend of Sayyida al Hurra extends outward, inspiring others.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250B_IMPERATIVE">
+            <Text>Become Suzerain over City-State.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250C_STORYTITLE">
+            <Text>The Free Lady</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250C_NAME">
+            <Text>Freedom must have a home.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250C_COMPLETION">
+            <Text>In the shade of the wonder, a new home begins to grow.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250C_IMPERATIVE">
+            <Text>Build a Wonder.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250D_NAME">
+            <Text>Resources will be spent elsewhere.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1250D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251A_STORYTITLE">
+            <Text>Alternatives</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251A_COMPLETION">
+            <Text>To be friendly with Sayyida al Hurra has come to mean trade and prosperity. It is far preferable to being her enemy.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251B_STORYTITLE">
+            <Text>Alternatives</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251B_NAME">
+            <Text>A good first step to an alliance.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251B_COMPLETION">
+            <Text>Sayyida al Hurra concludes the negotiations – neither party shall take hostile action against the other. While she, being a good diplomat, has surrendered her scimitar to the guard, she has been careful to leave the hilt of her yatagan visible from her boot.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251B_IMPERATIVE">
+            <Text>Be in an Alliance.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251C_NAME">
+            <Text>Focus on local issues first.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1251C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252A_STORYTITLE">
+            <Text>Creating a Legacy</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252A_COMPLETION">
+            <Text>Sayyida al Hurra slips into the bustle of the cultural quarter, trying to remain discreet. The buzz of art, drama, and community surrounds her.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252B_STORYTITLE">
+            <Text>Creating a Legacy</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252B_NAME">
+            <Text>This, though wonderful, is not yet greatness.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252B_COMPLETION">
+            <Text>The newly finished wonder serves as the backdrop for song and dance. Making no effort to conceal herself this time, Sayyida al Hurra accepts celebratory mint tea and joins her people in the festivities.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252B_IMPERATIVE">
+            <Text>Have 4 Wonders.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252C_NAME">
+            <Text>A little pragmatism goes a long way.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1252C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10069A_STORYTITLE">
+            <Text>An Intimidating Force</Text>
+        </Row>
+        <Row Tag="LOC_10069A_COMPLETION">
+            <Text>With ships anchored and restless bodies now ashore, it is hard to say where the waterfront ends and the city begins. As the more experienced of Sayyida al Hurra’s crew happily take their leave, it leaves a few itching for something to do.</Text>
+        </Row>
+        <Row Tag="LOC_10069B_NAME">
+            <Text>Round up the restless and take them on an excursion.</Text>
+        </Row>
+        <Row Tag="LOC_10069B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10069C_NAME">
+            <Text>Enforce a rest period, the crew needs it.</Text>
+        </Row>
+        <Row Tag="LOC_10069C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10070A_STORYTITLE">
+            <Text>A Fated Encounter</Text>
+        </Row>
+        <Row Tag="LOC_10070A_COMPLETION">
+            <Text>Where Spain and Sayyida al Hurra stand is murky. Like when sand stirs the ocean floor, leaving nothing to interpret but bits of shell. Relationships are a continuous effort – and it's clear she will extend little.</Text>
+        </Row>
+        <Row Tag="LOC_10070B_NAME">
+            <Text>Spain gains no allies here.</Text>
+        </Row>
+        <Row Tag="LOC_10070B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10070C_NAME">
+            <Text>The scorn is warranted, and others shall be warned.</Text>
+        </Row>
+        <Row Tag="LOC_10070C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10071A_STORYTITLE">
+            <Text>Sea of Gold</Text>
+        </Row>
+        <Row Tag="LOC_10071A_COMPLETION">
+            <Text>The pirates sailing under Sayyida al Hurra overwhelm the captured vessel, heedless of its flag. As the crew secures the ship, the captain turns their attention to the drenched captives.</Text>
+        </Row>
+        <Row Tag="LOC_10071B_NAME">
+            <Text>Let them keep their flag.</Text>
+        </Row>
+        <Row Tag="LOC_10071B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10071C_NAME">
+            <Text>Take any valuables they may have.</Text>
+        </Row>
+        <Row Tag="LOC_10071C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10072A_STORYTITLE">
+            <Text>Sea of Gold</Text>
+        </Row>
+        <Row Tag="LOC_10072A_COMPLETION">
+            <Text>Returning home with stolen riches, the captain is surprised by the split response Sayyida al Hurra's people have for the unlucky crew.</Text>
+        </Row>
+        <Row Tag="LOC_10072B_NAME">
+            <Text>Remind them the captives were conscripted.</Text>
+        </Row>
+        <Row Tag="LOC_10072B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10072C_NAME">
+            <Text>Encourage them to be sympathetic.</Text>
+        </Row>
+        <Row Tag="LOC_10072C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10073A_STORYTITLE">
+            <Text>To Fail</Text>
+        </Row>
+        <Row Tag="LOC_10073A_COMPLETION">
+            <Text>Where Spain goes, coercion follows, and always to their own benefit. Sayyida al Hurra will not be intimidated.</Text>
+        </Row>
+        <Row Tag="LOC_10073B_NAME">
+            <Text>Reassure the people.</Text>
+        </Row>
+        <Row Tag="LOC_10073B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10073C_NAME">
+            <Text>Threaten Spain.</Text>
+        </Row>
+        <Row Tag="LOC_10073C_DESCRIPTION">
+            <Text>+1 War Support on all wars.</Text>
+        </Row>
+        <Row Tag="LOC_10074A_STORYTITLE">
+            <Text>Asunder</Text>
+        </Row>
+        <Row Tag="LOC_10074A_COMPLETION">
+            <Text>Rain falls sideways like daggers onto bodies already felled by swords of steel. The forces behind this assault seek to take the captain hostage, but he has other plans - one where he goes down swinging.</Text>
+        </Row>
+        <Row Tag="LOC_10074B_NAME">
+            <Text>A hard lesson, but a necessary one.</Text>
+        </Row>
+        <Row Tag="LOC_10074B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10074C_NAME">
+            <Text>See that the families are taken care of.</Text>
+        </Row>
+        <Row Tag="LOC_10074C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10075A_STORYTITLE">
+            <Text>Only Foes</Text>
+        </Row>
+        <Row Tag="LOC_10075A_COMPLETION">
+            <Text>Plumes of smoke rise everywhere, harbingers of Sayyida al Hurra’s armies. They march and sail wherever they please, take whatever they want, and leave behind a husk of what once was.</Text>
+        </Row>
+        <Row Tag="LOC_10075B_NAME">
+            <Text>Keep raiding and damn the consequences.</Text>
+        </Row>
+        <Row Tag="LOC_10075B_DESCRIPTION">
+            <Text>+25% Yields and HP from Pillaging, but -10 [icon:YIELD_DIPLOMACY] Influence when you Pillage.</Text>
+        </Row>
+        <Row Tag="LOC_10075C_NAME">
+            <Text>Peace talks are never out of the question.</Text>
+        </Row>
+        <Row Tag="LOC_10075C_DESCRIPTION">
+            <Text>{1_reward} on all Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_10076A_STORYTITLE">
+            <Text>Consider It Carefully</Text>
+        </Row>
+        <Row Tag="LOC_10076A_COMPLETION">
+            <Text>Word of the {1_SUBJECT_CIVILIZATION_ADJ} rejection sends Sayyida al Hurra’s crew into a frenzy. She tempers their reaction with a glance, knowing they yearn for retribution.</Text>
+        </Row>
+        <Row Tag="LOC_10076B_NAME">
+            <Text>Leave nothing of value behind.</Text>
+        </Row>
+        <Row Tag="LOC_10076B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10076C_NAME">
+            <Text>Let this be a warning to others.</Text>
+        </Row>
+        <Row Tag="LOC_10076C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10077A_STORYTITLE">
+            <Text>A Pirate's Honor</Text>
+        </Row>
+        <Row Tag="LOC_10077A_COMPLETION">
+            <Text>Sayyida al Hurra has heard rumblings of this Republic of Pirates. Their captains see to all matters aboard their ships – the equal distribution of gold, insurance for the wounded, casting votes for important matters...</Text>
+        </Row>
+        <Row Tag="LOC_10077B_NAME">
+            <Text>It is an admirable code of conduct.</Text>
+        </Row>
+        <Row Tag="LOC_10077B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10077C_NAME">
+            <Text>Even pirate captains need accountability.</Text>
+        </Row>
+        <Row Tag="LOC_10077C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10078A_STORYTITLE">
+            <Text>A Hand Outstretched</Text>
+        </Row>
+        <Row Tag="LOC_10078A_COMPLETION">
+            <Text>As {1_SUBJECT_CIVILIZATION_ADJ} relations warm, Sayyida al Hurra takes note of the stark difference in naval power. Her fleets circle theirs as sharks circle minnows.</Text>
+        </Row>
+        <Row Tag="LOC_10078B_NAME">
+            <Text>Let it remain thus.</Text>
+        </Row>
+        <Row Tag="LOC_10078B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10078C_NAME">
+            <Text>Reassure the {1_SUBJECT_CIVILIZATION_ADJ} government.</Text>
+        </Row>
+        <Row Tag="LOC_10078C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1253A_STORYTITLE">
+            <Text>Charting the Way</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1253A_COMPLETION">
+            <Text>The fleet commander awaits his lady's orders – carry a message of cooperation and trade, or tell tales of the greatness and beauty of Sayyida al Hurra's cities?</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1253B_NAME">
+            <Text>Foster relationships, or drown.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1253B_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1253C_NAME">
+            <Text>Carry culture with the tide.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1253C_DESCRIPTION">
+            <Text>Story continues.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254A_STORYTITLE">
+            <Text>Blueprint for Success</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254A_COMPLETION">
+            <Text>Laborers work the pumps in an endless toil. When one grows too tired, another rushes to take his place. The great ship lies exposed, carpenters crowding its hull like flies. When it is completed, it will go far.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254B_STORYTITLE">
+            <Text>Blueprint for Success</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254B_NAME">
+            <Text>It will extend trade.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254B_COMPLETION">
+            <Text>Sayyida al Hurra's trade ships return to her shores with goods of all sorts – and the good will of her trading partners.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254B_IMPERATIVE">
+            <Text>Start 3 more Naval Trade Routes.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254C_NAME">
+            <Text>It will bring war.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1254C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1255A_STORYTITLE">
+            <Text>Ears are Burning</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1255A_COMPLETION">
+            <Text>Sayyida al Hurra looks for respite from the cheering crowds of the rally, and overhears a pair of courtiers around a corner. Thinking themselves alone, they whisper salacious rumors of their leader's incompetence…</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1255B_STORYTITLE">
+            <Text>Ears are Burning</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1255B_NAME">
+            <Text>Find the source of the rumors.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1255B_DESCRIPTION">
+            <Text>{1_reward} in all Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1255B_COMPLETION">
+            <Text>Spies learn the rumors being spread about Sayyida al Hurra are harmless, ranging from humorous to impossible. Humbling, but not a threat.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1255B_IMPERATIVE">
+            <Text>Do 5 Espionage Actions.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256A_STORYTITLE">
+            <Text>Changing Course</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256A_COMPLETION">
+            <Text>Feet stomp to the beat of a drum, and voices join in with poetry. Sayyida al Hurra oversees the festivities when her fleet commander returns with a group of people huddled together, eyes sunken and wearing tattered clothes.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256B_STORYTITLE">
+            <Text>Changing Course</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256B_NAME">
+            <Text>Help them. This could be any of us.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256B_COMPLETION">
+            <Text>New hospitals provide for new migrants – Sayyida al Hurra knows what it means to be a stranger in need.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256B_IMPERATIVE">
+            <Text>Have 3 Hospitals.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256C_NAME">
+            <Text>Turn the refugees away.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1256C_DESCRIPTION">
+            <Text>{1_reward} in all Settlements.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1257A_STORYTITLE">
+            <Text>Near and Far</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1257A_COMPLETION">
+            <Text>Pilgrimage paths cut through Sayyida al Hurra's lands, crossing from holy temple to holy temple. But the faithful in Sayyida al Hurra's overseas settlements begin to wonder about their own role in the faith – surely those far from home could use some inspiration.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1257B_STORYTITLE">
+            <Text>Near and Far</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1257B_NAME">
+            <Text>Give them something.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1257B_DESCRIPTION">
+            <Text>+2 [icon:YIELD_CULTURE] Culture in Settlements per Great Work Slotted.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1257B_COMPLETION">
+            <Text>There is holiness near and far. Even the sea is blessed.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1257B_IMPERATIVE">
+            <Text>Have 2 Temples in Distant Lands.</Text>
+        </Row>
+        <Row Tag="LOC_10079A_STORYTITLE">
+            <Text>That's No Ordinary Ship</Text>
+        </Row>
+        <Row Tag="LOC_10079A_COMPLETION">
+            <Text>In Sayyida's shipyard, deft hands work with titanium, curving and caressing the material under extreme heat. The engineer's blueprint shows a massive structure not unlike a ship, with a crude doodle of a pirate peeking through the periscope, looking for their next target.</Text>
+        </Row>
+        <Row Tag="LOC_10079B_NAME">
+            <Text>A new age of piracy has begun!</Text>
+        </Row>
+        <Row Tag="LOC_10079B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10079C_NAME">
+            <Text>Rumors of a stealth unit puts fear into other Civilizations.</Text>
+        </Row>
+        <Row Tag="LOC_10079C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10080A_STORYTITLE">
+            <Text>Cup Overfloweth</Text>
+        </Row>
+        <Row Tag="LOC_10080A_COMPLETION">
+            <Text>{1_Capital} is Sayyida al Hurra’s crowning jewel, yet buildings crumble and busy streets are pockmarked with holes. Her citizens deserve to enjoy modern luxuries, not cracked walls and chipped paint.</Text>
+        </Row>
+        <Row Tag="LOC_10080B_NAME">
+            <Text>Improve on permanent housing.</Text>
+        </Row>
+        <Row Tag="LOC_10080B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10080C_NAME">
+            <Text>Provide higher quality goods.</Text>
+        </Row>
+        <Row Tag="LOC_10080C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10081A_STORYTITLE">
+            <Text>Black Flags Sail</Text>
+        </Row>
+        <Row Tag="LOC_10081A_COMPLETION">
+            <Text>Sayyida al Hurra’s corsairs come from all over Ottoman Empire, eager to sail under her banner. Glorious raids are led by massive and powerful fleets, capable of striking fear and awe.</Text>
+        </Row>
+        <Row Tag="LOC_10081B_NAME">
+            <Text>Share the spoils among the crew.</Text>
+        </Row>
+        <Row Tag="LOC_10081B_DESCRIPTION">
+            <Text>{1_reward} on Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_10081C_NAME">
+            <Text>Pocket most of the gold before sharing.</Text>
+        </Row>
+        <Row Tag="LOC_10081C_DESCRIPTION">
+            <Text>{1_reward} on Naval Units.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258A_STORYTITLE">
+            <Text>A Dilemma</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258A_COMPLETION">
+            <Text>Advisors close windows as they wait for Sayyida al Hurra. Shouting from unhappy citizens questioning their leader fills the street.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258B_STORYTITLE">
+            <Text>A Dilemma</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258B_NAME">
+            <Text>Ask that they have trust.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258B_DESCRIPTION">
+            <Text>{1_child_reward}</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258B_COMPLETION">
+            <Text>Sayyida al Hurra restores her people’s faith by setting up an appeals system. Members of the community can now voice their opinions on decisions made for their empire.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258B_IMPERATIVE">
+            <Text>Be at +4 War Support in a war and have no Wars with Negative War Support.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258C_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258D_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1258D_DESCRIPTION">
+            <Text>{1_reward} and enter a Celebration.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259A_STORYTITLE">
+            <Text>An Echo</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259A_COMPLETION">
+            <Text>Sayyida al Hurra has always been a stranger. Here, in the dust of an archaeological dig, she finds other stories of other pasts, other homes lost to time.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259B_STORYTITLE">
+            <Text>An Echo</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259B_NAME">
+            <Text>Tell these stories.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259B_DESCRIPTION">
+            <Text>{1_child_reward}</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259B_COMPLETION">
+            <Text>Sayyida al Hurra displays the artifacts the way they were found – chipped bowls and cracked vases tell the story of lives lived and lost to the destroying angel of history.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259B_IMPERATIVE">
+            <Text>Have 8 Displayed Artifacts.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259C_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259D_NAME">
+            <Text>Close.</Text>
+        </Row>
+        <Row Tag="LOC_LEADER_CHAIN_1259D_DESCRIPTION">
+            <Text>{1_reward} and enter a Celebration.</Text>
+        </Row>
+    </EnglishText>
+</Database>

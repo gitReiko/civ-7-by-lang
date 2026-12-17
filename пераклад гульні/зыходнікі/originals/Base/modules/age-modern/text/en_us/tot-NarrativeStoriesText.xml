@@ -1,0 +1,407 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30043A_STORYTITLE">
+            <Text>Romanes Eunt Domus</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30043A_COMPLETION">
+            <Text>A young dissident has been caught writing “Romans go home” in the town square. Unfortunately, he has written “Romanes eunt domus” instead of the correct “Romani ite domum”.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30043B_NAME">
+            <Text>Into the stockade with him.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30043B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30043C_NAME">
+            <Text>Make him write it over and over until he gets it right.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30043C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30045A_STORYTITLE">
+            <Text>Hurin Pacha</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30045A_COMPLETION">
+            <Text>Wealth has its king - the horned, red-faced Supay, who dwells under the earth. Good, human work is done by and for the community, but new economic theories claim that a market, the world of Hurin Pacha and the domain of wealth’s king, can distribute goods better and more efficiently.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30045B_NAME">
+            <Text>Perhaps Supay deserves his day.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30045B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30045C_NAME">
+            <Text>Such deals can only lead to destruction.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30045C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30046A_STORYTITLE">
+            <Text>The Neon Obelisk</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30046A_COMPLETION">
+            <Text>Neon hieroglyphs buzz and crackle over the entrance to the necropolis, and inside, electricians wire the false sky with lightbulbs. As an artificial sun makes the tomb as brilliant as the day, priests stand ready with offerings. But the lid of the sarcophagus remains shut.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30046B_NAME">
+            <Text>Nonsense. The pharaohs have emerged, unseen. Celebrate.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30046B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30046C_NAME">
+            <Text>Aziz, more light.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30046C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30049A_STORYTITLE">
+            <Text>Aksumite Arteries</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30049A_COMPLETION">
+            <Text>At each dock and station, the foreman counts the luxury goods unloaded. On each crate, he emblazons the mark of the local lord, the negus: a saint, a lion, a sword, a cross - and collects a price for each seal. It is through these, and not through customary payments, that the smaller lords fill their coffers.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30049B_NAME">
+            <Text>Such is the price of royalty.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30049B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30049C_NAME">
+            <Text>Surely trade would go more smoothly without these.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30049C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30050A_STORYTITLE">
+            <Text>Akademia</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30050A_COMPLETION">
+            <Text>Greek is the language of academics, from scientists to artists. But a new journal dares to challenge Greek supremacy. As though the very language used to record knowledge could be a tool of power.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30050B_NAME">
+            <Text>The irony. Akademia is by definition Greek.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30050B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30050C_NAME">
+            <Text>Perhaps they have a point.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30050C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30051A_STORYTITLE">
+            <Text>The Grand Exam</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30051A_COMPLETION">
+            <Text>After an exhaustive search, each candidate for the imperial exam is ushered to a spare cell. Farmer and soldier, noble and merchant, young and old, each is granted the same amenities: a toilet, a bed, a desk, writing paper, brushes (many of these), and ink. Hair-pins tremble and hands shake: it is this, and not popularity or family connections, that will make futures. Or lose them forever.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30051B_NAME">
+            <Text>They are right to fear. This is how Han ensures merit.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30051B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30051C_NAME">
+            <Text>Even the Grand Exam needs reform now and again.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30051C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30052A_STORYTITLE">
+            <Text>Beng Mealea</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30052A_COMPLETION">
+            <Text>Centuries have passed since the baray were dug. Over time, they were at times ignored, dredged and cleaned. They have been reservoirs, swimming pools and sewage systems. But the baray of old will not do for any of these purposes in the modern era: they are too small, too dirty, too old.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30052B_NAME">
+            <Text>The baray are reservoirs still. Dredge and seal them.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30052B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30052C_NAME">
+            <Text>Plant lotus flowers.The wheel turns, and the world moves on.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30052C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30053A_STORYTITLE">
+            <Text>The Chhatra Expands</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30053A_COMPLETION">
+            <Text>Tolerance was the founding principles of Maurya. But a new wave of migrants into Maurya from the empire’s foes sparks a wave of distrust. No community wants them, and they risk becoming outcasts through no choice of their own.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30053B_NAME">
+            <Text>If Maurya is to be inclusive, it must be open.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30053B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30053C_NAME">
+            <Text>If Maurya is to be strong, it must be pure.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30053C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30054A_STORYTITLE">
+            <Text>Pok Ta’ Pok</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30054A_COMPLETION">
+            <Text>Pok ta’ pok - the ball game - is life. Urban youth wear cloth replicas of game-players’ armor, cities proudly hang the banners of their teams. The post-game sacrifices are the height of spectacle. Games are big business. The astrologers’ guild, on the other hand, is woefully underfunded.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30054B_NAME">
+            <Text>Surely the stars are greater than any pok ta’ pok ball.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30054B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30054C_NAME">
+            <Text>Take pok ta’ pok international.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30054C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30055A_STORYTITLE">
+            <Text>Mass-Produced Mounds</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30055A_COMPLETION">
+            <Text>The corporate headquarters of Mississippian industry are built atop mounds, each seeking to rise higher than the next. Clerks, applicants, and porters find themselves mounting ever-growing stairways just to get to work, but the symbolic weight of an ever-taller building is intoxicating.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30055B_NAME">
+            <Text>Let Mississippian industry rise above the competition! Literally.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30055B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30055C_NAME">
+            <Text>Institute height limits.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30055C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30056A_STORYTITLE">
+            <Text>The Voice of Persia</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30056A_COMPLETION">
+            <Text>Each day at noon, traffic stops across Persia. There is a raspy crackle as loudspeakers on the major roads and city squares come to life and a blast of recorded music: the national anthem, and a daily address. With a buzz of static and a final blast of music, the recording stops, and people begin moving again.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30056B_NAME">
+            <Text>Such broadcasts should be patriotic.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30056B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30056C_NAME">
+            <Text>Such broadcasts should be informative.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30056C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30061A_STORYTITLE">
+            <Text>Grand Vizier Chat</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30061A_COMPLETION">
+            <Text>The title of the Grand Vizier has long been one that oversaw the daily administration of Abbasid bureaucracy. But with the introduction of yet another ministry to oversee, the current vizier has stepped down. Ministry heads propose council rule.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30061B_NAME">
+            <Text>The current vizier has stepped down (but is still there in secret).</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30061B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30061C_NAME">
+            <Text>Council rule it is!</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30061C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30062A_STORYTITLE">
+            <Text>The Five Hundred Lords against the Family</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30062A_COMPLETION">
+            <Text>Though the Chola house rules in name, it is the merchant guilds of the Five Hundred Lords that pull the levers of power. But recently, a local newspaper has dared to call out to the Chola rajas to put restrictions on the Five Hundred Lords. In their boardrooms, dressed in elaborate silk veshti and over golden betel containers, the Lords discuss their plans.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30062B_NAME">
+            <Text>Buy off the nobles. They know who pays for their gilded palaces.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30062B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30062C_NAME">
+            <Text>Buy the newspaper. It will print pro-business pieces from now on.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30062C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30063A_STORYTITLE">
+            <Text>Kapu</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30063A_COMPLETION">
+            <Text>Kapu - the system of laws and traditions that preserve royal power - binds nobles in place, constrains their actions, and makes sure that they serve the flow of power that sustains the universe. But these are modern times, and a modern, literate Hawaiian constituency demands a codified system of laws, in which kings serve not only mana, but the people.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30063B_NAME">
+            <Text>Draft kapu into written law.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30063B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30063C_NAME">
+            <Text>Kapu is above written words.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30063C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30064A_STORYTITLE">
+            <Text>The Inviolate Kraton</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30064A_COMPLETION">
+            <Text>Entering the walls of the kraton - the court - is like entering another world. Woven silk, refined spices, and gold - always gold. And behind this world are the shadows of yet another world: the palace evokes the heavens. But now, the merchant council issues a statement of protest: gold and finery in the center do not make for good economic policy.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30064B_NAME">
+            <Text>Excess is excess. Favor the merchants.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30064B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30064C_NAME">
+            <Text>Excess is divine. Favor the kraton.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30064C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30065A_STORYTITLE">
+            <Text>The State as Monopoly</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30065A_COMPLETION">
+            <Text>Merchants arrive in Ming ports, and immediately report to the military checkpoint. Goods are removed, inspected, stamped, and then moved to state-run divisions. It is through monopolies over luxury goods, not through taxation, that the Ming makes their empire run.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30065B_NAME">
+            <Text>Each coin in the central treasury makes the Ming dynasty shine brighter.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30065B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30065C_NAME">
+            <Text>Issue a reprieve for technological goods.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30065C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30066A_STORYTITLE">
+            <Text>The New Shamans</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30066A_COMPLETION">
+            <Text>As organized religions wane in the modern era, udgan - shamans of the sky - return. The sound of drums echoes in the alleyways of cities and across the fields of towns alike. But these are modern shamans, lacking the formalized apprenticeships that they had in the past. Many modern Mongolians complain that they are becoming a nuisance.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30066B_NAME">
+            <Text>Organize the new shamans and give them nationalist talking points.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30066B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30066C_NAME">
+            <Text>Allow all to worship as they see fit.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30066C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30067A_STORYTITLE">
+            <Text>Everyday Descent</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30067A_COMPLETION">
+            <Text>A legal scandal embroils the Norman courts. A man convicted of corruption in the shire court claims descent from a distant line of chevalers, and has produced questionable paperwork to stake this claim. Proving he had a noble title would move the case to an entirely different legal system, and open the gates for every commoner to seek the same treatment.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30067B_NAME">
+            <Text>Institute one universal law covering all.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30067B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30067C_NAME">
+            <Text>Send the case back to the shire’s sheriff. There is no time for this.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30067C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30068A_STORYTITLE">
+            <Text>The Jaliyaa Continues</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30068A_COMPLETION">
+            <Text>The train shudders down its track, but the griot at the front of the car does not miss a beat. Each train has its poet. The griot sings of the road…</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30068B_NAME">
+            <Text>…and the call to adventure.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30068B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30068C_NAME">
+            <Text>…and the comfort of home.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30068C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30069A_STORYTITLE">
+            <Text>El Campo y la Ciudad</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30069A_COMPLETION">
+            <Text>As industrialization continues, Spain prospers… in some places. Even as cities bloom and industries grow ever larger, rural Spain is still a place of haystacks and donkey-carts, idealized by military leaders and nationalist poets but mocked by urbanites and capitalists.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30069B_NAME">
+            <Text>Soldiers fight better if they imagine their home as poor and timeless.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30069B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30069C_NAME">
+            <Text>All of Spain should join the present age.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30069C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10185A_STORYTITLE">
+            <Text>The Good Doctor and All Things {1_SUBJECT_CIVILIZATION_ADJ}</Text>
+        </Row>
+        <Row Tag="LOC_10185A_COMPLETION">
+            <Text>To Dr Rizal, the {1_SUBJECT_CIVILIZATION_ADJ} capital is nothing so much as a sprawling labyrinth, or a puzzle box: a thing containing infinite possibilities, infinite paths, indeed infinite truths.</Text>
+        </Row>
+        <Row Tag="LOC_10185B_NAME">
+            <Text>The truth is what is most dearly believed.</Text>
+        </Row>
+        <Row Tag="LOC_10185B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10185C_NAME">
+            <Text>The truth is what can be agreed upon.</Text>
+        </Row>
+        <Row Tag="LOC_10185C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10185D_NAME">
+            <Text>The truth is what sells.</Text>
+        </Row>
+        <Row Tag="LOC_10185D_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_10185E_NAME">
+            <Text>The truth is what can be grasped.</Text>
+        </Row>
+        <Row Tag="LOC_10185E_DESCRIPTION">
+            <Text>{1_reward} in {2_capital}.</Text>
+        </Row>
+        <Row Tag="LOC_10185F_NAME">
+            <Text>The truth is what can be enforced.</Text>
+        </Row>
+        <Row Tag="LOC_10185F_DESCRIPTION">
+            <Text>{1_reward} on Line Infantry.</Text>
+        </Row>
+        <Row Tag="LOC_10185G_NAME">
+            <Text>The truth is what can be proven.</Text>
+        </Row>
+        <Row Tag="LOC_10185G_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_SHAWNEE_ABILITY_NAME">
+			<Text>Nepekifaki</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_SHAWNEE_DESCRIPTION">
+			<Text>+2 [icon:YIELD_FOOD] Food on [icon:CITY_UNIMPROVED] Minor and Navigable River Terrain in Settlements adjacent to Navigable Rivers.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SHAWNEE_ABILITY_AQ_DESCRIPTION">
+			<Text>[BLIST][LI][B]+1 [icon:YIELD_FOOD] Food[/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [icon:CITY_UNIMPROVED] [B]Minor and Navigable River Terrain[/B] in [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP][/B] adjacent to [B]Navigable Rivers[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SHAWNEE_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI][B]+2 [icon:YIELD_FOOD] Food[/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [icon:CITY_UNIMPROVED] [B]Minor and Navigable River Terrain[/B] in [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP][/B] adjacent to [B]Navigable Rivers[/B].[LI][B]+1 [icon:RADIAL_RESOURCES] Resource Capacity[/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] Capital[/B] per [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP][/B] you are [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP][/B] of.[LI][B]+30%[icon:YIELD_PRODUCTION] Production[/B] towards constructing [B]Serpent Mound[/B].[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_SHAWNEE_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI][B]+3 [icon:YIELD_FOOD] Food[/B] on [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]Improvements[/TIP] and [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]Districts[/TIP] on [icon:CITY_UNIMPROVED] [B]Minor and Navigable River Terrain[/B] in [B][TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Settlements[/TIP][/B] adjacent to [B]Navigable Rivers[/B].[LI][B]+1 [icon:RADIAL_RESOURCES] Resource Capacity[/B] in the [B][icon:NOTIFICATION_SELECT_CAPITAL] Capital[/B] per [B][icon:CITYSTATE] [TIP:LOC_PEDIA_CONCEPTS_CITY_STATE_TOOLTIP]City-State[/TIP][/B] you are [B][TIP:LOC_PEDIA_CONCEPTS_SUZERAIN_TOOLTIP]Suzerain[/TIP][/B] of.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_SHAWNEE_DESCRIPTION">
+			<Text>+30%[icon:YIELD_PRODUCTION] Production from being the Shawnee's associated [icon:WONDER] Wonder.</Text>
+		</Row>
+	</EnglishText>
+</Database>

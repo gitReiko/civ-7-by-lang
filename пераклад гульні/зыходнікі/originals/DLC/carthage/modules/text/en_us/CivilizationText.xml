@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<!--Civilization Traits-->
+		<Row Tag="LOC_TRAIT_CARTHAGE_ABILITY_NAME">
+			<Text>Phoenician Heritage</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_CARTHAGE_DESCRIPTION">
+			<Text>Can only have 1 [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] can purchase Water [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] with any [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]Town Focus[/TIP], but cannot use Convert to City. Receive a second [icon:UNIT_MERCHANT] Merchant or [icon:UNIT_COLONIST] Colonist each time you purchase or train one.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CARTHAGE_ABILITY_DESCRIPTION">
+			<Text>[BLIST][LI]Can only have 1 [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] can purchase Water [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] with any [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]Town Focus[/TIP], but cannot use [B]Convert to City[/B].[LI]Receive a second [icon:UNIT_MERCHANT] [B]Merchant[/B] or [icon:UNIT_COLONIST] [B]Colonist[/B] each time you purchase or train one.[LI][B]+30%[icon:YIELD_PRODUCTION] Production [/B]towards constructing [B]Byrsa[/B].[/LIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CARTHAGE_ABILITY_EX_DESCRIPTION">
+			<Text>[BLIST][LI]Can only have 1 [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] can purchase Water [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] with any [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]Town Focus[/TIP], but cannot use [B]Convert to City[/B].[LI]Receive a second [icon:UNIT_MERCHANT] [B]Merchant[/B] or [icon:UNIT_SETTLER] [B]Settler[/B] each time you purchase or train one.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CARTHAGE_ABILITY_MO_DESCRIPTION">
+			<Text>[BLIST][LI]Can only have 1 [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP]. [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Towns[/TIP] can purchase Water [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Buildings[/TIP] with any [TIP:LOC_PEDIA_CONCEPTS_TOWN_FOCUS_TOOLTIP]Town Focus[/TIP], but cannot use [B]Convert to City[/B].[LI]Receive a second [icon:UNIT_MERCHANT] [B]Merchant[/B] or [icon:UNIT_SETTLER] [B]Settler[/B] each time you purchase or train one.[/BLIST]</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CIV_WONDER_PRODUCTION_CARTHAGE_DESCRIPTION">
+			<Text>+30%[icon:YIELD_PRODUCTION] Production from being Carthage's associated [icon:WONDER] Wonder.</Text>
+		</Row>
+	</EnglishText>
+</Database>

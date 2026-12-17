@@ -1,0 +1,1605 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_HEIAN1" Language="ru_RU">
+      <Text>Хэйан-кё</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN10" Language="ru_RU">
+      <Text>Исэ</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN11" Language="ru_RU">
+      <Text>Хаката|Хакаты|Хакате|Хакату|Хакатой|Хакате</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN12" Language="ru_RU">
+      <Text>Нанива|Нанивы|Наниве|Наниву|Нанивой|Наниве</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN13" Language="ru_RU">
+      <Text>Сакаи</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN14" Language="ru_RU">
+      <Text>Цуруга|Цуруги|Цуруге|Цуругу|Цуругой|Цуруге</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN15" Language="ru_RU">
+      <Text>Нара|Нары|Наре|Нару|Нарой|Наре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN16" Language="ru_RU">
+      <Text>Хираидзуми</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN17" Language="ru_RU">
+      <Text>Фукухара|Фукухары|Фукухаре|Фукухару|Фукухарой|Фукухаре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN18" Language="ru_RU">
+      <Text>Нагаока|Нагаоки|Нагаоке|Нагаоку|Нагаокой|Нагаоке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN2" Language="ru_RU">
+      <Text>Камакура|Камакуры|Камакуре|Камакуру|Камакурой|Камакуре</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN3" Language="ru_RU">
+      <Text>Хэйдзё</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN4" Language="ru_RU">
+      <Text>Асука|Асуки|Асуке|Асуку|Асукой|Асуке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN5" Language="ru_RU">
+      <Text>Дадзайфу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN6" Language="ru_RU">
+      <Text>Хитати</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN7" Language="ru_RU">
+      <Text>Мусаси</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN8" Language="ru_RU">
+      <Text>Сагами</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_HEIAN9" Language="ru_RU">
+      <Text>Муцу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_1" Language="ru_RU">
+      <Text>Шаддиту|Шаддиту|Шаддиту|Шаддиту|Шаддиту|Шаддиту</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_10" Language="ru_RU">
+      <Text>Мубаллитат-Шеруа|Мубаллитат-Шеруа|Мубаллитат-Шеруа|Мубаллитат-Шеруа|Мубаллитат-Шеруа|Мубаллитат-Шеруа</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_2" Language="ru_RU">
+      <Text>Либбали-шаррат|Либбали-шаррат|Либбали-шаррат|Либбали-шаррат|Либбали-шаррат|Либбали-шаррат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_3" Language="ru_RU">
+      <Text>Ташмету-шаррат|Ташмету-шаррат|Ташмету-шаррат|Ташмету-шаррат|Ташмету-шаррат|Ташмету-шаррат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_4" Language="ru_RU">
+      <Text>Самму-рамат|Самму-рамат|Самму-рамат|Самму-рамат|Самму-рамат|Самму-рамат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_5" Language="ru_RU">
+      <Text>Ахат-Абиша|Ахат-Абиши|Ахат-Абише|Ахат-Абишу|Ахат-Абишей|Ахат-Абише</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_6" Language="ru_RU">
+      <Text>Закуту|Закуту|Закуту|Закуту|Закуту|Закуту</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_7" Language="ru_RU">
+      <Text>Шеруа-эттират|Шеруа-эттират|Шеруа-эттират|Шеруа-эттират|Шеруа-эттират|Шеруа-эттират</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_8" Language="ru_RU">
+      <Text>Эшарра-хаммат|Эшарра-хаммат|Эшарра-хаммат|Эшарра-хаммат|Эшарра-хаммат|Эшарра-хаммат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_FEMALE_9" Language="ru_RU">
+      <Text>Раима|Раимы|Раиме|Раиму|Раимой|Раиме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_1" Language="ru_RU">
+      <Text>Арда-Мулишши|Арда-Мулишши|Арда-Мулишши|Арда-Мулишши|Арда-Мулишши|Арда-Мулишши</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_10" Language="ru_RU">
+      <Text>Ашшур-этель-илани|Ашшур-этель-илани|Ашшур-этель-илани|Ашшур-этель-илани|Ашшур-этель-илани|Ашшур-этель-илани</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_2" Language="ru_RU">
+      <Text>Син-аху-усур|Син-аху-усура|Син-аху-усуру|Син-аху-усур|Син-аху-усуром|Син-аху-усуре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_3" Language="ru_RU">
+      <Text>Мутаккиль-Нуску|Мутаккиль-Нуску|Мутаккиль-Нуску|Мутаккиль-Нуску|Мутаккиль-Нуску|Мутаккиль-Нуску</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_4" Language="ru_RU">
+      <Text>Тукульти-Нинурта|Тукульти-Нинурты|Тукульти-Нинурте|Тукульти-Нинурту|Тукульти-Нинуртой|Тукульти-Нинурте</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_5" Language="ru_RU">
+      <Text>Ашшур-раби|Ашшур-раби|Ашшур-раби|Ашшур-раби|Ашшур-раби|Ашшур-раби</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_6" Language="ru_RU">
+      <Text>Шамши-илу|Шамши-илу|Шамши-илу|Шамши-илу|Шамши-илу|Шамши-илу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_7" Language="ru_RU">
+      <Text>Адад-нирари|Адад-нирари|Адад-нирари|Адад-нирари|Адад-нирари|Адад-нирари</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_8" Language="ru_RU">
+      <Text>Син-надин-апли|Син-надин-апли|Син-надин-апли|Син-надин-апли|Син-надин-апли|Син-надин-апли</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_HEIAN_MALE_9" Language="ru_RU">
+      <Text>Ашшур-дан|Ашшур-дана|Ашшур-дану|Ашшур-дана|Ашшур-даном|Ашшур-дане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_HEIAN_ADJECTIVE" Language="ru_RU">
+      <Text>Хэйанский|Хэйанск|хэйанск</Text>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_HEIAN_FULLNAME" Language="ru_RU">
+      <Text>Империя Хэйан|империи Хэйан|империи Хэйан|империю Хэйан|империей Хэйан|империи Хэйан</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_HEIAN_NAME" Language="ru_RU">
+      <Text>Япония Хэйан|Японии Хэйан|Японии Хэйан|Японию Хэйан|Японией Хэйан|Японии Хэйан</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Первые зачатки узнаваемой японской культуры проявились с приходом буддизма и китайской письменности в 538 году. Однако именно в период Хэйан (794–1185 гг. н. э.) самобытные японские искусства и литература достигли своего расцвета. Из тщательно спланированного города Хэйан-кё (современный Киото) зародилась эпоха относительного спокойствия, настолько, что само его название — Хэйан — означает «мир». Столица стала местом поэзии, утонченности, придворной жизни и интриг.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Однако вид, открывающийся с хэйанских дворцов и улиц, дает лишь ограниченное представление о происходившем тогда. За пределами городских стен Япония эпохи Хэйан была охвачена конфликтами — как между японоязычным населением и остатками народа, восходящего к культуре Дзёмон, на севере, так и между местными землевладельцами, вынужденными бороться с повсеместной нищетой и разбоем, и центральным двором, погруженным в собственную культурную жизнь.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>До периода Хэйан Япония поддерживала тесные культурные связи с Китаем, рассматривая китайскую династию Тан как источник буддийских знаний и литературной культуры. Однако по мере того как династия Тан столкнулась с растущей нестабильностью и в конечном итоге пришла в упадок в 907 году, эти связи были разорваны, и Япония эпохи Хэйан, оказавшись в изоляции, приступила к реализации собственных культурных и религиозных нововведений.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>И это привело к бурному расцвету: хотя использование китайских иероглифов и китайского языка было распространено среди японской элиты уже на протяжении нескольких столетий, писатели эпохи Хэйан пошли своим собственным путем, что особенно ярко проявилось в культуре придворных дам. Были разработаны новые системы письма — катакана и хирагана — для более точного отражения японского языка, а в XI веке Мурасаки Сикибу написала «Повесть о Гэндзи» — драматическое повествование о придворной любви, которое повсеместно считается первым романом в мировой литературе.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Период Хэйан также характеризовался развитием буддизма — космополитической религии, сосуществовавшей с исконными практиками синтоизма. В утонченном мире хэйанского двора были популярны сложные ритуалы буддийских школ Тэндай и Сингон, а в провинции получила распространение упрощенная школа Чистой земли, связанная с почитанием будды Амиды. Эти культурные различия между знатью и простолюдинами усиливали изоляцию — блестящую изоляцию — двора, даже несмотря на то, что стране все больше угрожали беззаконие и экономический кризис.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>За пределами Хэйан-кё владельцы сёэнов (сельских поместий) сочли необходимым создать класс воинов-рыцарей, чтобы поддерживать контроль в условиях повсеместного бандитизма. Так появились самураи, и по мере роста их военной силы им предстояло оставить свой след в японской политике последующих веков.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>В результате конфликта между утонченным городом и воинственной провинцией возникли могущественные кланы. Самым влиятельным из них был клан Фудзивара из Хэйан-кё (Киото). Фудзивара были тесно связаны с центральным двором: представители рода отправляли своих дочерей в императорский дворец и через них имели сильное влияние на императоров, рожденных от этих браков. Однако такой системе неформального контроля было суждено рухнуть: император Го-Сандзё, один из первых за многие столетия, чья мать не принадлежала к клану Фудзивара, поставил перед собой задачу лишить Фудзивара их влияния при дворе. В 1156 году Фудзивара предприняли последнюю отчаянную попытку захватить власть во время смуты Хогэн, но были подавлены. Правда, если Го-Сандзё и стремился к независимости, достичь ее ему не удалось: эта война привела не к новой эпохе прямого императорского правления, свободного от влияния кланов, а лишь к замене кукловодов из клана Фудзивара на другой клан — Тайра.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_HEIAN_CHAPTER_HISTORY_PARA_8" Language="ru_RU">
+      <Text>Интриги клана Тайра также закончились трагедией, поскольку другие кланы, видя крах Фудзивара, тоже попытались вступить в борьбу за власть — прежде всего во время войны Гэмпэй между кланом Тайра из Киото и набирающим силу кланом Минамото, чье влияние было сосредоточено в провинции. В 1185 году в битве при Данноуре в проливе Симоносеки флот Тайра был уничтожен. Согласно легенде, семьи Тайра, наблюдавшие за битвой с берега, бросились в море, не желая потерпеть поражение. Победившие Минамото перенесли центр фактической власти в Камакуру, хотя двор и столица оставались в Киото. Такая система — отдаленная военная столица, защищающая замкнутый на себе императорский двор, — породила новую эпоху власти и новую модель правления — сёгунат.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_JINJA_LAND_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Иностранцам религиозная жизнь Японии может показаться делом сложным и запутанным — синтоистские святилища, буддистские храмы и отсылки к конфуцианству в современном относительно светском обществе. Но синтоистские святилища дзиндзя и сегодня остаются мощным символом коренной религии Японского архипелага, в которой центральное место занимают ками — большие и малые боги. Ками обитают и почитаются в этих святилищах, где верующие просят их послать удачу и богатство или же снять (а иногда наложить) порчу и проклятия. Дзиндзя также выполняют в обществе функции, которые обходит стороной более отрешенный от всего мирского буддизм. Так бракосочетание традиционно является синтоистским ритуалом, ведь синтоизм отвечает за успех в земных делах. А смерть, связанная с миром потусторонним, попадает в сферу влияния буддизма. Дзиндзя часто располагаются в местах с особой природной красотой, где живут ками, — в горах или у водопадов, а иногда и на берегу моря.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_JINJA_LAND_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В эпоху Хэйан синтоизм занял место основной религии. Так в одном из текстов этой эпохи, Энгисики, содержится список из более двух тысяч святилищ страны (и более трех тысяч почитавшихся в них ками). В Энгисики также можно найти список способов задобрить ками, ведь их благосклонность могла обеспечить успех в войне, торговле или просто в повседневной жизни в древней Японии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_JINJA_SEA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Иностранцам религиозная жизнь Японии может показаться делом сложным и запутанным — синтоистские святилища, буддистские храмы и отсылки к конфуцианству в современном относительно светском обществе. Но синтоистские святилища дзиндзя и сегодня остаются мощным символом коренной религии Японского архипелага, в которой центральное место занимают ками — большие и малые боги. Ками обитают и почитаются в этих святилищах, где верующие просят их послать удачу и богатство или же снять (а иногда наложить) порчу и проклятия. Дзиндзя также выполняют в обществе функции, которые обходит стороной более отрешенный от всего мирского буддизм. Так бракосочетание традиционно является синтоистским ритуалом, ведь синтоизм отвечает за успех в земных делах. А смерть, связанная с миром потусторонним, попадает в сферу влияния буддизма. Дзиндзя часто располагаются в местах с особой природной красотой, где живут ками, — в горах или у водопадов, а иногда и на берегу моря.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_JINJA_SEA_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В эпоху Хэйан синтоизм занял место основной религии. Так в одном из текстов этой эпохи, Энгисики, содержится список из более двух тысяч святилищ страны (и более трех тысяч почитавшихся в них ками). В Энгисики также можно найти список способов задобрить ками, ведь их благосклонность могла обеспечить успех в войне, торговле или просто в повседневной жизни в древней Японии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_HEIAN_MONO_NO_AWARE_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Все, что мы видим, и все в нашей жизни временно и скоротечно. Цветы распускаются, увядают и опадают. На смену юности приходит старость, и даже самые благородные из нас умирают. Но все эти преходящие вещи наполняют нас эмоциями именно из-за своей недолговечности. Знание о том, что мгновение пройдет, несет в себе печаль, которая делает это мгновение еще более прекрасным. Это признание красоты в мимолетности бытия — анитья в буддизме — было центральной темой в литературе эпохи Хэйан и до сих пор остается ключевым принципом в японской эстетике.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_HEIAN_RITSURYO_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Система рицурё, основанная на китайских законах, формировала структуру раннего японского общества. Элиты периодов Асука и Нара, предшествовавших периоду Хэйан, опирались на кладезь знаний, заимствованный из Китая династии Тан. С их помощью они с переменным успехом пытались объединить расколотую Японию. Система рицурё централизовала власть при дворе и установила официальные министерства для контроля над различными сферами японского общества. Кроме того, в рицурё были стандартизированы правила поведения, уголовный кодекс и налогообложение, а также узаконено разделение общества на сословия. Как и в случае со многими другими заимствованиями из Китая, система рицурё постепенно утратила свое значение в период Хэйан, когда Япония порвала связь с династией Тан и пошла по своему уникальному японскому пути.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_HEIAN_URBAN_GRID_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Столица Хэйан-кё — будущий Киото — должна была стать моделью новой Японии. Построенная в 794 году н. э. императором Камму, Хэйан-кё была спроектирована по образцу танской столицы Чанъань и ее план также представлял собой решетку. Эта решетка не только соответствовала представлениям о прекрасном — она была моделью общества. Дворец находился на севере, а остальная часть города была разделена бульварами на торговые, административные и жилые кварталы. Город также был построен в соответствие с принципами философии фэншуй — предполагалось, что это обеспечит процветание страны. Однако этот городской план оказался слишком амбициозным, и к концу периода окраины города превратились в фермы.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_HEIAN_WAKA_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В период Хэйан связь Японии с Китаем династии Тан ослабла, и японские писатели создали свои собственные литературные стили. В этом время (по мнению некоторых историков) был изобретен жанр романа, созданы фонетическая слоговая азбука кана и вака — классический жанр японской поэзии. Такие стихотворения состояли из пяти строк и в общей сложности 31 слога (по схеме 5/7/5/7/7). Хотя среди поэтов вака были также и мужчины (например, Ки-но Цураюки), женщины, такие как Идзуми Сикибу и Мурасаки Сикибу (автор «Повести о Гэндзи»), создали значительную часть произведений этой эпохи, особенно написанных азбукой кана. В более поздние периоды из первых трех строк вака развилось хайку, однако стихи в жанре вака пишутся и сегодня.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SHIJIN_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>На протяжении большей части ранней японской истории японские авторы писали и читали китайскую поэзию. Труды таких поэтов, как Ли Бо, считались шедеврами в эпоху Хэйан, как и в наши дни. Однако по мере того, как Япония эпохи Хэйан набирала силу, а Китай династии Тин приходил в упадок, японцы начали искать вдохновение внутри страны. В начале IX века японский посол в Китае, Сугавара-но Митидзанэ отказался от своего поста, заявив, что Китай больше ничего не может дать Японии.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_SHIJIN_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В последовавшей за этим изоляции начался расцвет литературы. Были изобретены фонетические слоговые азбуки кана (хирагана и катакана), что позволило писать на японском языке. Центральное место в литературе занимали меланхоличные темы, вдохновленные образом скрытой облаками луны, — любовь и гибель любви, увядание лета и наступление осени и красота руин. Ута-моноготари («истории-стихи») — романы, в которых перемежались стихи и проза, стали особенно популярны, преимущественно среди писателей-женщин. В этом жанре первое место занимает «Повесть о Гэндзи» Мурасаки Сикибу, написанная около 1010 года н. э. — история сына императора от наложницы низшего ранга. Лишенный своего титула, он проводит время в любовных похождения при дворе, высшие эшелоны которого для него закрыты.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_YUMI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Термин «юми» относится не к человеку, а к оружию — так называют японский лук. Наряду со знаковым мечом (в эпоху Хэйан это был более тяжелый меч тати), лук был одним из основным видов оружия для самурая. Юми — ассиметричный лук, нижняя часть его огромной дуги меньше, чем верхняя. Его размеры делали выстрел более мощным, а ассиметричная форма позволяла стрелять с лошади или с колен. В период Хэйан оружейники экспериментировали с древесиной и бамбуком, чтобы увеличить силовой импульс лука, что позволило им сделать это и без того смертоносное оружие еще более устрашающим.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_YUMI_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Самый известный японский лучник того времени — Насу но Ёити, самурай клана Минамото. Согласно легенде, он сбил знамя клана Тайра с главного корабля одним выстрелом, чем показал превосходство войск Минамото в конфликте между кланами.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HOO_DO_HALL_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Изначально построенный как вилла для клана Миномото в 998 году н. э., Бёдо-ин был превращен в храм кланом Фудзивара в 1052 году нашей эры. В следующем году в храме был возведен великолепный павильон с центральным залом и крыльями, обхватывающими искусственное озеро. Строение напоминало птицу-феникса, и зал получил название Хоо-до — «Павильон Феникса». Крышу здания украшает золотая статуя птицы хоо, которая с высоты любуется его красотой.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HOO_DO_HALL_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Павильон был посвящен Будде Амиде из школы Чистой земли. Это более популистское течение в буддизме делало упор на стремление к перерождению. Последователи школы верили, что вот-вот настанет последний век буддизма, и что непрестанно повторяя название Чистой земли, «Амида», можно было получить шанс переродиться там после гибели нашего мира. Позолоченная статуя Будды Амиды из древесины кипариса была установлена в павильоне.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_WONDER_HOO_DO_HALL_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Конец света так и не наступил, и павильон со статуей Будды до сих пор стоят на своих местах.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_LAND_NAME" Language="ru_RU">
+      <Text>Дзиндзя (наземное)|дзиндзя (наземного)|дзиндзя (наземному)|дзиндзя (наземное)|дзиндзя (наземным)|дзиндзя (наземном)</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_NAME" Language="ru_RU">
+      <Text>Дзиндзя|дзиндзя|дзиндзя|дзиндзя|дзиндзя|дзиндзя</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_SEA_NAME" Language="ru_RU">
+      <Text>Дзиндзя (морское)|дзиндзя (морского)|дзиндзя (морскому)|дзиндзя (морское)|дзиндзя (морским)|дзиндзя (морском)</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HOO_DO_HALL_NAME" Language="ru_RU">
+      <Text>Павильон Феникса|Павильона Феникса|Павильону Феникса|Павильон Феникса|Павильоном Феникса|Павильоне Феникса</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_MONO_NO_AWARE_NAME" Language="ru_RU">
+      <Text>Моно-но аварэ</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_RITSURYO_NAME" Language="ru_RU">
+      <Text>Рицурё|рицурё|рицурё|рицурё|рицурё|рицурё</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_URBAN_GRID_NAME" Language="ru_RU">
+      <Text>Городская сетка|городской сетки|городской сетке|городскую сетку|городской сеткой|городской сетке</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_WAKA_NAME" Language="ru_RU">
+      <Text>Вака|вака|вака|вака|вака|вака</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_SHIKIBU_GENJI_NAME" Language="ru_RU">
+      <Text>Повесть о Гэндзи|Повести о Гэндзи|Повести о Гэндзи|Повесть о Гэндзи|Повестью о Гэндзи|Повести о Гэндзи</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_SHONAGON_PILLOW_NAME" Language="ru_RU">
+      <Text>Записки у изголовья|Записок у изголовья|Запискам у изголовья|Записки у изголовья|Записками у изголовья|Записках у изголовья</Text>
+      <Gender>feminine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11124A_COMPLETION" Language="ru_RU">
+      <Text>Аристократ морщится от неуклюжих метафор в стихотворении своей будущей невесты. Он берет кисть, зная, что она ждет его ответа за перегородкой из рисовой бумаги.</Text>
+    </Replace>
+    <Replace Tag="LOC_11124A_STORYTITLE" Language="ru_RU">
+      <Text>Я отправила вам свои стихи, прошу вас ответить</Text>
+    </Replace>
+    <Replace Tag="LOC_11124B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11124B_NAME" Language="ru_RU">
+      <Text>При должном образовании ее мастерство будет под стать ее страсти.</Text>
+    </Replace>
+    <Replace Tag="LOC_11124C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11124C_NAME" Language="ru_RU">
+      <Text>Стиль у нее, безусловно... уникален.</Text>
+    </Replace>
+    <Replace Tag="LOC_11125A_COMPLETION" Language="ru_RU">
+      <Text>В зал для аудиенций входит полководец, озаренный сиянием победы. Однако, несмотря на мастерство на поле боя, кланяется он неуклюже, а его одежда изодрана в клочья. Среди хэйанской знати слышатся произносимые шепотом насмешки и едва сдерживаемое хихиканье.</Text>
+    </Replace>
+    <Replace Tag="LOC_11125A_STORYTITLE" Language="ru_RU">
+      <Text>Социальное неравенство</Text>
+    </Replace>
+    <Replace Tag="LOC_11125B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11125B_NAME" Language="ru_RU">
+      <Text>Научить этого провинциала хорошим манерам.</Text>
+    </Replace>
+    <Replace Tag="LOC_11125C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11125C_NAME" Language="ru_RU">
+      <Text>Проявить сострадание к этим героям.</Text>
+    </Replace>
+    <Replace Tag="LOC_11126A_COMPLETION" Language="ru_RU">
+      <Text>Молодую аристократку из мелкого рода представляют при хэйанском дворе, где все зависит от вкуса, который может как создать вам репутацию, так и погубить ее. Придворные дамы с зубами, покрытыми модным черным лаком, внимательно изучают все — от пудры на ее лице до сочетания слоев в ее дзюни-хитоэ.</Text>
+    </Replace>
+    <Replace Tag="LOC_11126A_STORYTITLE" Language="ru_RU">
+      <Text>О вкусах не спорят</Text>
+    </Replace>
+    <Replace Tag="LOC_11126B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11126B_NAME" Language="ru_RU">
+      <Text>Какой выдержкой нужно обладать, чтобы носить столь грубый шелк?</Text>
+    </Replace>
+    <Replace Tag="LOC_11126C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11126C_NAME" Language="ru_RU">
+      <Text>Еще недавно была среди рисовых полей, а уже о ней говорят в столице!</Text>
+    </Replace>
+    <Replace Tag="LOC_11127A_COMPLETION" Language="ru_RU">
+      <Text>Лианы оплетают камни зданий, годами пребывавших в руинах. Делегация из переселенных жителей деревень, разочарованных безразличием двора, подходит к воротам дворца, требуя, чтобы их выслушали.</Text>
+    </Replace>
+    <Replace Tag="LOC_11127A_STORYTITLE" Language="ru_RU">
+      <Text>Нарушение спокойствия</Text>
+    </Replace>
+    <Replace Tag="LOC_11127B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11127B_NAME" Language="ru_RU">
+      <Text>Впустить. Долг правителя — забота о подданных.</Text>
+    </Replace>
+    <Replace Tag="LOC_11127C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11127C_NAME" Language="ru_RU">
+      <Text>Не впускать. Веселье только начинается.</Text>
+    </Replace>
+    <Replace Tag="LOC_11128A_COMPLETION" Language="ru_RU">
+      <Text>Солдат опускает лук и наблюдает в море за последними мгновениями корабля, пораженного единственной стрелой. Он машинально проводит пальцем по слоеному бамбуку лука, не обращая внимания на ветер и дождь, хлещущие его по лицу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11128A_STORYTITLE" Language="ru_RU">
+      <Text>Юми</Text>
+    </Replace>
+    <Replace Tag="LOC_11128B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} для юми.</Text>
+    </Replace>
+    <Replace Tag="LOC_11128B_NAME" Language="ru_RU">
+      <Text>Для верности выпустить еще одну стрелу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11128C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11128C_NAME" Language="ru_RU">
+      <Text>Проявить уважение к павшим.</Text>
+    </Replace>
+    <Replace Tag="LOC_11129A_COMPLETION" Language="ru_RU">
+      <Text>После наводнения, обрушившегося на {1_Capital[4]}, правительственные чиновники бредут по воде, чтобы оценить ущерб. Однако во дворце придворные советники считают тайфун предзнаменованием.</Text>
+    </Replace>
+    <Replace Tag="LOC_11129A_STORYTITLE" Language="ru_RU">
+      <Text>Плохие вести</Text>
+    </Replace>
+    <Replace Tag="LOC_11129B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11129B_NAME" Language="ru_RU">
+      <Text>Сделать соответствующие подношения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11129C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11129C_NAME" Language="ru_RU">
+      <Text>Помочь в восстановлении.</Text>
+    </Replace>
+    <Replace Tag="LOC_11130A_COMPLETION" Language="ru_RU">
+      <Text>Построено новое дзиндзя, но рабочие замечают семейство лис, потревоженных из-за новых ворот тории. Верующие устроили святилище духу лисы. Такие святилища известны своей способностью приносить удачу, но также своими тайнами и, возможно, колдовством.</Text>
+    </Replace>
+    <Replace Tag="LOC_11130A_STORYTITLE" Language="ru_RU">
+      <Text>Кицунэ</Text>
+    </Replace>
+    <Replace Tag="LOC_11130B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11130B_NAME" Language="ru_RU">
+      <Text>Лисы могут быть сильными союзниками.</Text>
+    </Replace>
+    <Replace Tag="LOC_11130C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11130C_NAME" Language="ru_RU">
+      <Text>Сосредоточиться на менее подозрительных ками.</Text>
+    </Replace>
+    <Replace Tag="LOC_11131A_COMPLETION" Language="ru_RU">
+      <Text>Золотого феникса, расправившего крылья, опускают на черепичную крышу павильона. Жрецы храма молча наблюдают за этим, размышляя о завершении его строительства и о том, какую роль ему предстоит сыграть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11131A_STORYTITLE" Language="ru_RU">
+      <Text>Павильон Феникса</Text>
+    </Replace>
+    <Replace Tag="LOC_11131B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11131B_NAME" Language="ru_RU">
+      <Text>С помощью таких шедевров правящий класс поддерживает свою власть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11131C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от чудес.</Text>
+    </Replace>
+    <Replace Tag="LOC_11131C_NAME" Language="ru_RU">
+      <Text>Это напоминание о том, что просветление приходит через возрождение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11132A_COMPLETION" Language="ru_RU">
+      <Text>Вельможа с раздражением осматривает свой новый сад. Здесь — тихий пруд, гладь которого нарушает острый камень, там — очертания кипарисовой рощи. Мало что изменилось. Он требует ответа от своего садовника.</Text>
+    </Replace>
+    <Replace Tag="LOC_11132A_STORYTITLE" Language="ru_RU">
+      <Text>Все по канону</Text>
+    </Replace>
+    <Replace Tag="LOC_11132B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11132B_NAME" Language="ru_RU">
+      <Text>Меня направляла сама природа.</Text>
+    </Replace>
+    <Replace Tag="LOC_11132C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11132C_NAME" Language="ru_RU">
+      <Text>Я начну заново.</Text>
+    </Replace>
+    <Replace Tag="LOC_11133A_COMPLETION" Language="ru_RU">
+      <Text>Два соперничающих рода обращаются ко двору со своими прошениями: один предлагает имеющую связи, но избалованную дочь в качестве невесты, другой — группу переселенных крестьян, теперь пытающихся устроиться в городе.</Text>
+    </Replace>
+    <Replace Tag="LOC_11133A_STORYTITLE" Language="ru_RU">
+      <Text>Ценность даров</Text>
+    </Replace>
+    <Replace Tag="LOC_11133B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городах, но {2_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11133B_NAME" Language="ru_RU">
+      <Text>Выбрать дочь — влияние бесценно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11133C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} в городах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11133C_NAME" Language="ru_RU">
+      <Text>Выбрать крестьян — население бесценно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11206A_COMPLETION" Language="ru_RU">
+      <Text>Слышен звон бронзового колокола, который разносится далеко, прежде чем затихнуть. Пение птиц наполняет утренний воздух, а затем смолкает. Жизнь идет, а затем прекращается.</Text>
+    </Replace>
+    <Replace Tag="LOC_11206A_STORYTITLE" Language="ru_RU">
+      <Text>Мимолетность</Text>
+    </Replace>
+    <Replace Tag="LOC_11206B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11206B_NAME" Language="ru_RU">
+      <Text>Они не исчезают, а меняются.</Text>
+    </Replace>
+    <Replace Tag="LOC_11206C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11206C_NAME" Language="ru_RU">
+      <Text>Таков порядок вещей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11207A_COMPLETION" Language="ru_RU">
+      <Text>Госпожа Мурасаки (это не настоящее ее имя) занимает низкое положение, но благодаря знаниям поэзии, о которых ходило немало слухов, ей открылись двери хэйанского двора. Для придворных, заботящихся лишь о родовом статусе, она никто — незримо присутствующая на пирах и среди придворных игр, но видящая каждую утраченную любовь, каждое сожаление, каждую сердечную боль.</Text>
+    </Replace>
+    <Replace Tag="LOC_11207A_STORYTITLE" Language="ru_RU">
+      <Text>Мурасаки Сикибу</Text>
+    </Replace>
+    <Replace Tag="LOC_11207B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward} за культурные здания.</Text>
+    </Replace>
+    <Replace Tag="LOC_11207B_NAME" Language="ru_RU">
+      <Text>При наличии правильной мотивации она могла бы стать великолепной шпионкой.</Text>
+    </Replace>
+    <Replace Tag="LOC_11207C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11207C_NAME" Language="ru_RU">
+      <Text>Оставить ее в покое.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208A_COMPLETION" Language="ru_RU">
+      <Text>Госпожа Мурасаки задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Бегущий ручей замерз, но под ясным небом...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11208A_STORYTITLE" Language="ru_RU">
+      <Text>Повесть о Гэндзи</Text>
+    </Replace>
+    <Replace Tag="LOC_11208B_COMPLETION" Language="ru_RU">
+      <Text>Мурасаки кивает — тени ей по душе.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208B_NAME" Language="ru_RU">
+      <Text>«...лунный свет и тени приходят и уходят».</Text>
+    </Replace>
+    <Replace Tag="LOC_11208C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208D_COMPLETION" Language="ru_RU">
+      <Text>Мурасаки хмурится. Нет, совсем не подходит. Слишком прямолинейно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208D_NAME" Language="ru_RU">
+      <Text>«...я исполняю заветное желание твоего сердца».</Text>
+    </Replace>
+    <Replace Tag="LOC_11208E_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11208E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11209A_COMPLETION" Language="ru_RU">
+      <Text>Дочь Такасуэ путешествует с отцом от двора к его далеким владениям. Каждую ночь ее кисть записывает, что она видела, кого они встретили, что встретилось на пути. Она утверждает, что будет записывать каждую деталь своей жизни: свое удивление и странствия, любовь и утраты, старость и одиночество.</Text>
+    </Replace>
+    <Replace Tag="LOC_11209A_STORYTITLE" Language="ru_RU">
+      <Text>Госпожа Сарасина</Text>
+    </Replace>
+    <Replace Tag="LOC_11209B_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту от активных традиций.</Text>
+    </Replace>
+    <Replace Tag="LOC_11209B_NAME" Language="ru_RU">
+      <Text>Посоветовать ей уделять внимание деталям — что важно для государственного управления.</Text>
+    </Replace>
+    <Replace Tag="LOC_11209C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре от активных традиций.</Text>
+    </Replace>
+    <Replace Tag="LOC_11209C_NAME" Language="ru_RU">
+      <Text>Посоветовать развивать ее поэтическую сторону — что важно для самого искусства.</Text>
+    </Replace>
+    <Replace Tag="LOC_11209D_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре от всех шедевров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11209D_NAME" Language="ru_RU">
+      <Text>Посоветовать ей прочитать «Повесть о Гэндзи».</Text>
+    </Replace>
+    <Replace Tag="LOC_11210A_COMPLETION" Language="ru_RU">
+      <Text>Госпожа Сарасина задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Зачем ты приходишь в гости ко мне, покинутой старухе...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11210A_STORYTITLE" Language="ru_RU">
+      <Text>Сарасина никки</Text>
+    </Replace>
+    <Replace Tag="LOC_11210B_COMPLETION" Language="ru_RU">
+      <Text>Госпожа Сарасина одобрительно кивает. Гость, скрывающий свой визит, навлекает на себя позор.</Text>
+    </Replace>
+    <Replace Tag="LOC_11210B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11210B_NAME" Language="ru_RU">
+      <Text>«...скрытой тенями безлунной ночи?»</Text>
+    </Replace>
+    <Replace Tag="LOC_11210C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11210C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11210D_COMPLETION" Language="ru_RU">
+      <Text>Госпожа Сарасина хмурится. Нет, так не пойдет. Не хватает остроты.</Text>
+    </Replace>
+    <Replace Tag="LOC_11210D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11210D_NAME" Language="ru_RU">
+      <Text>«...и какие радости ты мне несешь?»</Text>
+    </Replace>
+    <Replace Tag="LOC_11210E_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11210E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11211A_COMPLETION" Language="ru_RU">
+      <Text>Застряв в веренице повозок, Сэй-Сёнагон пропускает чтение сутр. Когда спустя несколько часов она наконец выходит из своей повозки и встречает неодобрительные взгляды других аристократов, она приносит свои извинения... и безупречно цитирует сутры. Очевидно, ей и не нужно было о них напоминать.</Text>
+    </Replace>
+    <Replace Tag="LOC_11211A_STORYTITLE" Language="ru_RU">
+      <Text>Мастер текстов</Text>
+    </Replace>
+    <Replace Tag="LOC_11211B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11211B_NAME" Language="ru_RU">
+      <Text>Какие знания! Посмотрим, как она будет преподавать ученикам.</Text>
+    </Replace>
+    <Replace Tag="LOC_11211C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11211C_NAME" Language="ru_RU">
+      <Text>Ей бы следовало научиться уважению! Поставить ее на место.</Text>
+    </Replace>
+    <Replace Tag="LOC_11211D_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре от всех шедевров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11211D_NAME" Language="ru_RU">
+      <Text>Госпожа Мурасаки указывает Сэй на две роковые ошибки в ее цитатах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212A_COMPLETION" Language="ru_RU">
+      <Text>Сэй задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Неподобающие вещи. Для перса — быть бедным. Для лекаря — заболеть».</Text>
+    </Replace>
+    <Replace Tag="LOC_11212A_STORYTITLE" Language="ru_RU">
+      <Text>Записки у изголовья</Text>
+    </Replace>
+    <Replace Tag="LOC_11212B_COMPLETION" Language="ru_RU">
+      <Text>Сэй хмурится. Нет, бесстрашный солдат — это слишком уж напоминает порождение фантазий полководцев.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212B_NAME" Language="ru_RU">
+      <Text>«Для воина — испытывать страх».</Text>
+    </Replace>
+    <Replace Tag="LOC_11212C_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212D_COMPLETION" Language="ru_RU">
+      <Text>Сэй улыбается. Каждый должен знать свое место.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212D_NAME" Language="ru_RU">
+      <Text>«Для мясника — читать священные тексты».</Text>
+    </Replace>
+    <Replace Tag="LOC_11212E_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11212E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11213A_COMPLETION" Language="ru_RU">
+      <Text>То, что Идзуми-сикибу холодна, высокомерна и порой язвительна, никто не отрицает. Но и ее талант неоспорим. Страницы множатся под ее кистью, как и разбитые сердца у ее порога.</Text>
+    </Replace>
+    <Replace Tag="LOC_11213A_STORYTITLE" Language="ru_RU">
+      <Text>Идзуми-сикибу</Text>
+    </Replace>
+    <Replace Tag="LOC_11213B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11213B_NAME" Language="ru_RU">
+      <Text>Как один человек может причинить столько разрушений? Нужно умерить ее пыл.</Text>
+    </Replace>
+    <Replace Tag="LOC_11213C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11213C_NAME" Language="ru_RU">
+      <Text>Как один человек может причинить столько разрушений? Понаблюдаем за представлением.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214A_COMPLETION" Language="ru_RU">
+      <Text>Идзуми задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Хотя здесь ветер дует свирепый...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11214A_STORYTITLE" Language="ru_RU">
+      <Text>Хотя здесь ветер</Text>
+    </Replace>
+    <Replace Tag="LOC_11214B_COMPLETION" Language="ru_RU">
+      <Text>Идзуми пишет строку. Лунный свет — слабое утешение, но все же утешение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214B_NAME" Language="ru_RU">
+      <Text>«...лунный свет пробивается сквозь балки этого разрушенного дома».</Text>
+    </Replace>
+    <Replace Tag="LOC_11214C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214D_COMPLETION" Language="ru_RU">
+      <Text>Идзуми морщится. Слишком напористо.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214D_NAME" Language="ru_RU">
+      <Text>«...мысль о тебе жжет мне грудь».</Text>
+    </Replace>
+    <Replace Tag="LOC_11214E_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11214E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11215A_COMPLETION" Language="ru_RU">
+      <Text>Большинство поэтов передают то, как утрата и горе, любовь и изумление овладевают нами, с помощью метафор: крик кукушки, замерзший родник... Поэтесса, известная как мать Митицуна, более прямолинейна — она с грустью пишет о собственных переживаниях.</Text>
+    </Replace>
+    <Replace Tag="LOC_11215A_STORYTITLE" Language="ru_RU">
+      <Text>Мать Митицуна</Text>
+    </Replace>
+    <Replace Tag="LOC_11215B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11215B_NAME" Language="ru_RU">
+      <Text>Пожалуй, ей стоит думать не только о себе.</Text>
+    </Replace>
+    <Replace Tag="LOC_11215C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11215C_NAME" Language="ru_RU">
+      <Text>Писатели должны уметь говорить прямо.</Text>
+    </Replace>
+    <Replace Tag="LOC_11216A_COMPLETION" Language="ru_RU">
+      <Text>Поэт задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Часы, которые я жду в одиночестве, в слезах, до рассвета...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11216A_STORYTITLE" Language="ru_RU">
+      <Text>Часы</Text>
+    </Replace>
+    <Replace Tag="LOC_11216B_COMPLETION" Language="ru_RU">
+      <Text>Поэт хмурится. Где же горечь утраты?</Text>
+    </Replace>
+    <Replace Tag="LOC_11216B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11216B_NAME" Language="ru_RU">
+      <Text>«Сова и древесный жук — мои спутники».</Text>
+    </Replace>
+    <Replace Tag="LOC_11216C_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11216C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11216D_COMPLETION" Language="ru_RU">
+      <Text>Поэт криво улыбается, и в этой улыбке больше боли, чем радости. Можно ли это знать? Можно ли вообще?</Text>
+    </Replace>
+    <Replace Tag="LOC_11216D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11216D_NAME" Language="ru_RU">
+      <Text>«Ты, случайно, не знаешь, сколько это будет длиться?»</Text>
+    </Replace>
+    <Replace Tag="LOC_11216E_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в том случае, если другой лидер выбирает вас целью дипломатической санкции.</Text>
+    </Replace>
+    <Replace Tag="LOC_11216E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11217A_COMPLETION" Language="ru_RU">
+      <Text>Поэзия эпохи Хэйан живет на бумаге: любовные записки передают под бумажными перегородками, вкладывая в нетерпеливые ладони. Довольно часто вместе с бумагой она и погибает — смятая и выброшенная, испорченная дождем или слезами. Осикоти-но Мицунэ стремится увековечить поэзию своего времени, собирая тома, которые можно будет хранить в библиотеке, или рисуя стихи на шелковых ширмах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11217A_STORYTITLE" Language="ru_RU">
+      <Text>Осикоти-но Мицунэ</Text>
+    </Replace>
+    <Replace Tag="LOC_11217B_DESCRIPTION" Language="ru_RU">
+      <Text>Библиотека получает +1 ячейку шедевра, но {1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11217B_NAME" Language="ru_RU">
+      <Text>Дать ему все необходимое для этого.</Text>
+    </Replace>
+    <Replace Tag="LOC_11217C_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_GOLD] золоту от всех шедевров.</Text>
+    </Replace>
+    <Replace Tag="LOC_11217C_NAME" Language="ru_RU">
+      <Text>Стихи опадают, как весенние лепестки; на их место придут новые.</Text>
+    </Replace>
+    <Replace Tag="LOC_11218A_COMPLETION" Language="ru_RU">
+      <Text>Осикоти задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Весной тетивы луков из катальпы натягивают и отпускают».</Text>
+    </Replace>
+    <Replace Tag="LOC_11218A_STORYTITLE" Language="ru_RU">
+      <Text>Месяцы и года</Text>
+    </Replace>
+    <Replace Tag="LOC_11218B_COMPLETION" Language="ru_RU">
+      <Text>Да. И каждый выстрел — как укол.</Text>
+    </Replace>
+    <Replace Tag="LOC_11218B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11218B_NAME" Language="ru_RU">
+      <Text>«Мне кажется, месяцы и годы пролетают подобно стрелам».</Text>
+    </Replace>
+    <Replace Tag="LOC_11218C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и дополнительно +1 каждые 5 ходов (зависит от скорости игры), максимум +5.</Text>
+    </Replace>
+    <Replace Tag="LOC_11218C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11218D_COMPLETION" Language="ru_RU">
+      <Text>Осикоти хмурится. Кому какое дело до воинов и полководцев?</Text>
+    </Replace>
+    <Replace Tag="LOC_11218D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11218D_NAME" Language="ru_RU">
+      <Text>«Трубы военачальника сотрясают молодые лепестки».</Text>
+    </Replace>
+    <Replace Tag="LOC_11218E_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11218E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11219A_COMPLETION" Language="ru_RU">
+      <Text>Ки-но Томонори собирает не только стихи, но и людей. Его доверенные лица рыщут по стране, подслушивая во дворах и задавая острые вопросы на пирах. Стране нужны поэты.</Text>
+    </Replace>
+    <Replace Tag="LOC_11219A_STORYTITLE" Language="ru_RU">
+      <Text>Ки-но Томонори</Text>
+    </Replace>
+    <Replace Tag="LOC_11219B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11219B_NAME" Language="ru_RU">
+      <Text>Поэту нужно больше поэтов. Удобно. Вернитесь к финансовым отчетам.</Text>
+    </Replace>
+    <Replace Tag="LOC_11219C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}, но {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11219C_NAME" Language="ru_RU">
+      <Text>Будет составлен список величайших поэтов всех времен. Окажите помощь.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220A_COMPLETION" Language="ru_RU">
+      <Text>Томонори задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«В мирном свете весеннего дня, когда все умы встревожены...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11220A_STORYTITLE" Language="ru_RU">
+      <Text>В мирном свете</Text>
+    </Replace>
+    <Replace Tag="LOC_11220B_COMPLETION" Language="ru_RU">
+      <Text>Поэт кивает. Даже среди человеческих распрей никуда не исчезают цветение и весна, солнце и луна.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220B_NAME" Language="ru_RU">
+      <Text>«Цвет сакуры все еще опадает?»</Text>
+    </Replace>
+    <Replace Tag="LOC_11220C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220D_COMPLETION" Language="ru_RU">
+      <Text>Поэт хмурится. Одна иллюзия за другой.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220D_NAME" Language="ru_RU">
+      <Text>«Пиала саке согревает».</Text>
+    </Replace>
+    <Replace Tag="LOC_11220E_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11220E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11221A_COMPLETION" Language="ru_RU">
+      <Text>Кисть Ки-но Цураюки погнулась, а ее щетина истрепалась. Его рука временами дрожит от раздражения, пока он пишет критику последнего «стихотворения» своего соперника.</Text>
+    </Replace>
+    <Replace Tag="LOC_11221A_STORYTITLE" Language="ru_RU">
+      <Text>Ки-но Цураюки</Text>
+    </Replace>
+    <Replace Tag="LOC_11221B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11221B_NAME" Language="ru_RU">
+      <Text>Критика редко бывает красивой. Больше стихов, меньше жалоб.</Text>
+    </Replace>
+    <Replace Tag="LOC_11221C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11221C_NAME" Language="ru_RU">
+      <Text>В хорошем сочинении есть структура. Пусть он четко ее изложит.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222A_COMPLETION" Language="ru_RU">
+      <Text>Цураюки задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Старый мастер среди двадцати заснеженных гор. Лишь одно всегда в движении...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11222A_STORYTITLE" Language="ru_RU">
+      <Text>Двадцать заснеженных гор</Text>
+    </Replace>
+    <Replace Tag="LOC_11222B_COMPLETION" Language="ru_RU">
+      <Text>Поэт хмурится. Нет, это рисует в воображении человеческие шаги, а в пейзаже привлекает то, что не относится к человеку.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222B_NAME" Language="ru_RU">
+      <Text>«...его ноги».</Text>
+    </Replace>
+    <Replace Tag="LOC_11222C_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222D_COMPLETION" Language="ru_RU">
+      <Text>Поэт улыбается. Идеально. Небольшое движение лишь подчеркивает неподвижность всей сцены.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222D_NAME" Language="ru_RU">
+      <Text>«...глаза дрозда».</Text>
+    </Replace>
+    <Replace Tag="LOC_11222E_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от улучшений чудес природы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11222E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11223A_COMPLETION" Language="ru_RU">
+      <Text>В поэтическом состязании Тадаминэ сходятся два поэта. Когда Тадаминэ зачитывает первую строку стихотворения, каждый из участников задумывается над своим ответом. Первый поэт дает отсылку на классическую литературу; отсылка второго намеренно неуместна, почти вульгарна.</Text>
+    </Replace>
+    <Replace Tag="LOC_11223A_STORYTITLE" Language="ru_RU">
+      <Text>Мибу-но Тадаминэ</Text>
+    </Replace>
+    <Replace Tag="LOC_11223B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11223B_NAME" Language="ru_RU">
+      <Text>Классическое мастерство. Им обладает первый поэт.</Text>
+    </Replace>
+    <Replace Tag="LOC_11223C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11223C_NAME" Language="ru_RU">
+      <Text>Для подрывной деятельности требуются знания. Приз достанется второму.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224A_COMPLETION" Language="ru_RU">
+      <Text>Тадаминэ задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Тяжелые от снега облака, раздвигаемые вершинами гор...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11224A_STORYTITLE" Language="ru_RU">
+      <Text>Когда дует ветер</Text>
+    </Replace>
+    <Replace Tag="LOC_11224B_COMPLETION" Language="ru_RU">
+      <Text>Когда Тадаминэ пишет эту строку, его рука дрожит от волнения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224B_NAME" Language="ru_RU">
+      <Text>«...никогда не сравнятся с холодом твоего сердца».</Text>
+    </Replace>
+    <Replace Tag="LOC_11224C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} в шахтерских городках.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224D_COMPLETION" Language="ru_RU">
+      <Text>Тадаминэ начинает писать, затем сминает бумагу в комок. Слишком скучно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224D_NAME" Language="ru_RU">
+      <Text>«...приносят новую жизнь в весну».</Text>
+    </Replace>
+    <Replace Tag="LOC_11224E_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11224E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11225A_COMPLETION" Language="ru_RU">
+      <Text>Дом, где Накаяма Тадатика пишет, стоит на склоне горы — тихое убежище от столичной суеты, где он уединяется, когда управленческие обязанности слишком тяготят. У подножия горы виднеется яркое пятно — гонец c каким-то обыденным поручением. Тадатика прячется в корзине для риса.</Text>
+    </Replace>
+    <Replace Tag="LOC_11225A_STORYTITLE" Language="ru_RU">
+      <Text>Накаяма Тадатика</Text>
+    </Replace>
+    <Replace Tag="LOC_11225B_DESCRIPTION" Language="ru_RU">
+      <Text>+10 к [icon:YIELD_CULTURE] культуре за каждое повышение всех командиров, но {1_reward} в {2_capital[6]}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11225B_NAME" Language="ru_RU">
+      <Text>Поэзия требует уединения. Оставьте его в покое.</Text>
+    </Replace>
+    <Replace Tag="LOC_11225C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11225C_NAME" Language="ru_RU">
+      <Text>Отправьте за ним очень крупного и очень сильного гонца.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226A_COMPLETION" Language="ru_RU">
+      <Text>Тадатика задумывается, пытаясь подобрать подходящие слова для стихотворения.[nn]«Глядя в мерцающее зеркало...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11226A_STORYTITLE" Language="ru_RU">
+      <Text>Большое зеркало</Text>
+    </Replace>
+    <Replace Tag="LOC_11226B_COMPLETION" Language="ru_RU">
+      <Text>Тадатика размышляет: все, что у нас есть, — это настоящее. Все прошлое и будущее — здесь и сейчас. Мощь этого откровения ошеломляет его.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226B_NAME" Language="ru_RU">
+      <Text>«...я вижу прошлое и будущее в настоящем».</Text>
+    </Replace>
+    <Replace Tag="LOC_11226C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226C_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226D_COMPLETION" Language="ru_RU">
+      <Text>Тадатика неодобрительно фыркает. Такое лучше приберечь для Идзуми.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226D_NAME" Language="ru_RU">
+      <Text>«...я вижу только твое лицо».</Text>
+    </Replace>
+    <Replace Tag="LOC_11226E_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11226E_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227A_COMPLETION" Language="ru_RU">
+      <Text>Хэйанские аристократы собираются, чтобы услышать нечто новое. Судья произносит первую строку и ждет, когда будет сочинена вторая.[nn]«Когда ты уходишь, луна появляется из-за облаков...»</Text>
+    </Replace>
+    <Replace Tag="LOC_11227A_STORYTITLE" Language="ru_RU">
+      <Text>Ута-авасэ</Text>
+    </Replace>
+    <Replace Tag="LOC_11227B_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227B_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227B_COMPLETION" Language="ru_RU">
+      <Text>Толпа выражает недовольство. Это уж слишком. Нужно более тонко.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227B_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227B_NAME" Language="ru_RU">
+      <Text>«Она яркая, как моя любовь».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227C_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227C_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227C_COMPLETION" Language="ru_RU">
+      <Text>Толпа ошеломлена. «Рыбьи сны» — это же полная чушь. Кто-то начинает смеяться, за ним еще кто-то, пока весь зал не заливается смехом. Один аристократ, вытирая слезы, кивает: «А ведь хорошо».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227C_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227C_NAME" Language="ru_RU">
+      <Text>«Рыбьи сны».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227D_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227D_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227D_COMPLETION" Language="ru_RU">
+      <Text>Луна — это любовь между ними, ведь она скрывается, когда они вместе, и появляется, когда они врозь. Толпа молчит в знак одобрения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227D_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227D_NAME" Language="ru_RU">
+      <Text>«Прости меня. Я не увидел».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227E_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227E_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227E_COMPLETION" Language="ru_RU">
+      <Text>Одобрительный шепот. Здесь есть нужное чувство, но не хватает метафоры.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227E_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227E_NAME" Language="ru_RU">
+      <Text>«Там, где когда-то мы смотрели вместе, теперь я смотрю один».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227F_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227F_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227F_COMPLETION" Language="ru_RU">
+      <Text>Луна, здесь символизирующая чувство, часто скрыта. Роса, подобно жизни, со временем высыхает. Толпа молчит в знак одобрения.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227F_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227F_NAME" Language="ru_RU">
+      <Text>«И освещает лишь росу на траве».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227G_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227G_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227G_COMPLETION" Language="ru_RU">
+      <Text>Толпа выражает недовольство. Это уж слишком. Нужно более тонко.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227G_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227G_NAME" Language="ru_RU">
+      <Text>«Сбежать может только один из нас».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227H_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227H_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227H_COMPLETION" Language="ru_RU">
+      <Text>Одобрительный шепот. Луна — любовь — показывается, но лишь для уходящего путника. Поэт остается один с омраченным сердцем. Хорошо.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227H_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227H_NAME" Language="ru_RU">
+      <Text>«А я все еще в тени».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227I_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>Ничего.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227I_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227I_COMPLETION" Language="ru_RU">
+      <Text>Толпа выражает недовольство. Что это должно означать?</Text>
+    </Replace>
+    <Replace Tag="LOC_11227I_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227I_NAME" Language="ru_RU">
+      <Text>«И теперь я очень хочу спать».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227J_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227J_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227J_COMPLETION" Language="ru_RU">
+      <Text>Одобрительный шепот. Луна прервала влюбленных.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227J_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227J_NAME" Language="ru_RU">
+      <Text>«Незваная гостья».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227K_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227K_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227K_COMPLETION" Language="ru_RU">
+      <Text>Стихотворение Хидэёси трогает до глубины души: любовь, как и жизнь, — это сон во сне.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227K_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227K_NAME" Language="ru_RU">
+      <Text>«Сон во сне».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227L_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от культурных зданий.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227L_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227L_COMPLETION" Language="ru_RU">
+      <Text>Стихотворение Ады не выдерживает размера, не соответствует теме, но наблюдения в нем верны.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227L_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227L_NAME" Language="ru_RU">
+      <Text>«Но тьме это было не нужно, ведь она и так уже была вселенной».</Text>
+    </Replace>
+    <Replace Tag="LOC_11227M_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} и {2_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227M_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227M_COMPLETION" Language="ru_RU">
+      <Text>Немного прямолинейно, но идея одобряется.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227M_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227M_NAME" Language="ru_RU">
+      <Text>«О, испейте нектар, что жизнь предлагает, а горький осадок пусть лежит на дне!»</Text>
+    </Replace>
+    <Replace Tag="LOC_11227N_COMPLETE_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}</Text>
+    </Replace>
+    <Replace Tag="LOC_11227N_COMPLETE_NAME" Language="ru_RU">
+      <Text>Закрыть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227N_COMPLETION" Language="ru_RU">
+      <Text>Собравшиеся заметно нервничают, но одобрительно кивают. Ночью и правда темно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227N_DESCRIPTION" Language="ru_RU">
+      <Text>Завершите стихотворение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11227N_NAME" Language="ru_RU">
+      <Text>Александр с тяжелым стуком кладет меч на стол. «Ночью темно», — объявляет он.</Text>
+    </Replace>
+    <Replace Tag="LOC_11278A_COMPLETION" Language="ru_RU">
+      <Text>При хэйанском дворе слова острее, чем тати. Неподходящий для времени года узор, неуклюжий стих, пятно от еды на дзюни-хитоэ — все это может погубить карьеру. Поэтому иметь дело с чужеземцами при дворе непросто, ведь они, по всей видимости, всегда оказываются неправы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11278A_STORYTITLE" Language="ru_RU">
+      <Text>Хэйан моногатари</Text>
+    </Replace>
+    <Replace Tag="LOC_11278B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11278B_NAME" Language="ru_RU">
+      <Text>А вы видели, как чужеземный посол смеялся с открытым ртом? Как крокодил.</Text>
+    </Replace>
+    <Replace Tag="LOC_11278C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11278C_NAME" Language="ru_RU">
+      <Text>Приличия — это одна игра. Политика — другая. У каждой свои правила, и смешивать их нельзя.</Text>
+    </Replace>
+    <Replace Tag="LOC_11279A_COMPLETION" Language="ru_RU">
+      <Text>Каждый вечер в одно и то же время в хэйанских землях оживают радиоприемники, и люди целыми семьями садятся на татами, чтобы послушать очередной выпуск с чтением «Дневника Сарасины». На этой неделе принц бежит из плена и пытается отправить письмо своей возлюбленной, но разбойники нападают на гонца, и она считает принца погибшим.</Text>
+    </Replace>
+    <Replace Tag="LOC_11279A_STORYTITLE" Language="ru_RU">
+      <Text>Хэйанская драма</Text>
+    </Replace>
+    <Replace Tag="LOC_11279B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11279B_NAME" Language="ru_RU">
+      <Text>Это вдохнуло новую жизнь в старый вид искусства.</Text>
+    </Replace>
+    <Replace Tag="LOC_11279C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11279C_NAME" Language="ru_RU">
+      <Text>Но настоящая литература пишется на бумаге.</Text>
+    </Replace>
+    <Replace Tag="LOC_12016A_COMPLETION" Language="ru_RU">
+      <Text>Добрый доктор Рисаль находит родственные души среди хэйанской знати, беседуя с ними о поэзии на залитой лунным светом террасе. Однако, когда они приступают к очередному совместному сочинению, он невольно замечает стопку неоткрытых прошений.</Text>
+    </Replace>
+    <Replace Tag="LOC_12016A_STORYTITLE" Language="ru_RU">
+      <Text>Доктор Рисаль при хэйанском дворе</Text>
+    </Replace>
+    <Replace Tag="LOC_12016B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12016B_NAME" Language="ru_RU">
+      <Text>Да, вдохновение — штука непостоянная.</Text>
+    </Replace>
+    <Replace Tag="LOC_12016C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12016C_NAME" Language="ru_RU">
+      <Text>Надо открыть хотя бы одно прошение.</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_YUMI_DESCRIPTION" Language="ru_RU">
+      <Text>+5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP], если этот юнит не [icon:Action_Move] двигался на этом ходу.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_MONO_NO_AWARE_AUTHOR" Language="ru_RU">
+      <Text>Мурасаки Сикибу</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_MONO_NO_AWARE_QUOTE" Language="ru_RU">
+      <Text>«Реальные вещи во тьме кажутся не более реальными, чем сны».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_RITSURYO_AUTHOR" Language="ru_RU">
+      <Text>Канъити Асакава</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_RITSURYO_QUOTE" Language="ru_RU">
+      <Text>«Возможно, впервые в своей истории японский народ понял, что подразумевается под государством».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_URBAN_GRID_AUTHOR" Language="ru_RU">
+      <Text>Мэттью Ставрос</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_URBAN_GRID_QUOTE" Language="ru_RU">
+      <Text>«Проектировщики Хэйан-ке начали не с общей планировки города, а с отдельной единицы».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_WAKA_AUTHOR" Language="ru_RU">
+      <Text>Исэ</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_WAKA_QUOTE" Language="ru_RU">
+      <Text>«Наши слезы не роса, а море в центре нашего круга».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_HEIAN_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_CULTURE] культуре на [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшениях[/TIP] и на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих клетках[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_IZUMI_SHIKIBUTIR_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на алтаре, чтобы добавить зданию +3 к [icon:YIELD_CULTURE] культуре.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_IZUMI_SHIKIBUTIR_NAME" Language="ru_RU">
+      <Text>Идзуми-сикибу</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TOMONORI_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на дворце, чтобы добавить зданию +3 к [icon:YIELD_HAPPINESS] довольству.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TOMONORI_NAME" Language="ru_RU">
+      <Text>Ки-но Томонори</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TSURAYUKI_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на здании или чуде с ячейкой для шедевра, чтобы добавить всем зданиям в этом поселении с ячейкой шедевра +1 ячейку.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_KI_NO_TSURAYUKI_NAME" Language="ru_RU">
+      <Text>Ки-но Цураюки</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_LADY_SARASHINA_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на здании или чуде с ячейкой для шедевра и получите +1 к [icon:YIELD_CULTURE] культуре этому поселению за каждую заполненную ячейку шедевра.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_LADY_SARASHINA_NAME" Language="ru_RU">
+      <Text>Госпожа Сарасина</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MIBU_NO_TADAMINE_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на [icon:YIELD_CULTURE] культурном здании в городе. Его специалисты дают +1 к [icon:YIELD_CULTURE] культуре.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MIBU_NO_TADAMINE_NAME" Language="ru_RU">
+      <Text>Мибу-но Тадаминэ</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MICHITSUNA_S_MOTHER_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на дзиндзя, чтобы добавить +2 к [icon:YIELD_HAPPINESS] довольству всем дзиндзя в этом поселении.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MICHITSUNA_S_MOTHER_NAME" Language="ru_RU">
+      <Text>Мать Митицуна</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MURASAKI_SHIKIBU_DESCIPTION" Language="ru_RU">
+      <Text>Активируйте на здании или чуде с ячейкой для шедевра, чтобы получить «Повесть о Гэндзи», которая дает +2 к [icon:YIELD_CULTURE] культуре.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_MURASAKI_SHIKIBU_NAME" Language="ru_RU">
+      <Text>Мурасаки Сикибу</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_NAKAYAMA_TADACHIKA_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на дворце, чтобы добавить зданию +3 к [icon:YIELD_DIPLOMACY] влиянию.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_NAKAYAMA_TADACHIKA_NAME" Language="ru_RU">
+      <Text>Накаяма Тадатика</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_OSHIKOCHI_NO_MITSUNE_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на [icon:YIELD_CULTURE] культурном здании, чтобы дать +2 к [icon:YIELD_CULTURE] культуре всем [icon:YIELD_CULTURE] культурным зданиям в этом поселении.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_OSHIKOCHI_NO_MITSUNE_NAME" Language="ru_RU">
+      <Text>Осикоти-но Мицунэ</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_SEI_SHONAGON_DESCRIPTION" Language="ru_RU">
+      <Text>Активируйте на здании или чуде с ячейкой для шедевра, чтобы получить «Записки у изголовья», которые дают +2 к [icon:YIELD_HAPPINESS] довольству.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_SHIJIN_SEI_SHONAGON_NAME" Language="ru_RU">
+      <Text>Сэй-Сёнагон</Text>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_SHIKIBU_GENJI_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к культуре.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_SHONAGON_PILLOW_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к довольству</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Хэйан, которое можно разместить как на земле, так и на море. +2 к [icon:YIELD_HAPPINESS] довольству. Бонус за соседство +2 к [icon:YIELD_CULTURE] культуре от [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]притягивающих и потрясающих[/TIP] клеток. Одно дзиндзя (наземное) и одно дзиндзя (морское) на [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_LAND_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Хэйан. +2 к [icon:YIELD_HAPPINESS] довольству. Бонус за соседство +2 к [icon:YIELD_CULTURE] культуре от [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]притягивающих и потрясающих[/TIP] клеток. Одно дзиндзя (наземное) на [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_LAND_TOOLTIP" Language="ru_RU">
+      <Text> Одно дзиндзя (наземное) на [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP].[n][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Хэйан.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_SEA_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Хэйан. +2 к [icon:YIELD_HAPPINESS] довольству. Бонус за соседство +2 к [icon:YIELD_CULTURE] культуре от [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]притягивающих и потрясающих[/TIP] клеток. Одно дзиндзя (морское) на [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_JINJA_SEA_TOOLTIP" Language="ru_RU">
+      <Text> Одно дзиндзя (морское) на [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP].[n][TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Хэйан.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_HEIAN" Language="ru_RU">
+      <Text>За двором хэйанской Японии лучше всего наблюдать при лунном свете, пробивающемся сквозь облака. Поэты пишут о любви и временах года, о страданиях и красоте придворной жизни. Возьмите в руки кисть и напишите свою похвалу тени.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_HEIAN" Language="ru_RU">
+      <Text>В Японии Хэйан заботятся о престиже местности. Вы можете активировать линзу по престижу над мини-картой, чтобы увидеть, какие клетки являются потрясающими.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_HEIAN_COMPLETE_WONDER_HOO_DO_HALL_DESC" Language="ru_RU">
+      <Text>Играя за Японию Хэйан, завершите Павильон Феникса.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_HEIAN_COMPLETE_WONDER_HOO_DO_HALL_NAME" Language="ru_RU">
+      <Text>Павильон Феникса</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_HEIAN_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих культурных или дипломатических триумфа за одну эпоху зенита, играя за хэйанскую Японию.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_HEIAN_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 Великих триумфа хэйанской Японии</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_HEIAN_DESCRIPTION" Language="ru_RU">
+      <Text>+30% [icon:YIELD_PRODUCTION] производства за [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо света[/TIP], связанное с Хэйаном.</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_EX_HEIAN_RENAISSANCE_NAME" Language="ru_RU">
+      <Text>Возрождение Хэйана</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_MO_HEIAN_MODERNIZATION_NAME" Language="ru_RU">
+      <Text>Модернизация Хэйана</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_AUTHOR_WONDER_HOO_DO_HALL" Language="ru_RU">
+      <Text>Басё</Text>
+    </Replace>
+    <Replace Tag="LOC_QUOTE_WONDER_HOO_DO_HALL" Language="ru_RU">
+      <Text>О, как бы я хотел отмыть никчемный этот мир каплями росы.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HEIAN_SYNCRETISM_EXPLORATION_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_CULTURE][/B] на [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшениях[/TIP] и в [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районах[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих[/TIP] клетках.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HEIAN_SYNCRETISM_MODERN_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_CULTURE][/B] на [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшениях[/TIP] и в [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районах[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих[/TIP] клетках.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_INSEI_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 к [icon:YIELD_HAPPINESS][/B] от [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]культурных зданий[/TIP] не во время [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]празднества[/TIP]. [B]+2 к [icon:YIELD_CULTURE][/B] от зданий довольства во время [icon:CELEBRATION] празднества.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_INSEI_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+4 к [icon:YIELD_HAPPINESS][/B] от [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]культурных зданий[/TIP] не во время [icon:CELEBRATION] [TIP:LOC_PEDIA_CONCEPTS_CELEBRATIONS_TOOLTIP]празднества[/TIP]. [B]+4 к [icon:YIELD_CULTURE][/B] от зданий довольства во время [icon:CELEBRATION] празднества.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JO_BO_SYSTEM_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] получают бонус за соседство [B]+0,5 к [icon:YIELD_CULTURE][/B] от [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих[/TIP] клеток.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JO_BO_SYSTEM_II_DESCRIPTION" Language="ru_RU">
+      <Text>Все [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] получают бонус за соседство [B]+1 к [icon:YIELD_CULTURE][/B] от [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих[/TIP] клеток.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MONOGATARI_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]Здания[/TIP] с [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]шедеврами[/TIP] получают бонус [B]+1 за соседство к [icon:YIELD_HAPPINESS][/B] на притягивающих клетках и бонус [B]+2 за соседство к [icon:YIELD_FOOD][/B] на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих[/TIP] клетках.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_UTSUROU_DESCRIPTION" Language="ru_RU">
+      <Text>[TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]Поселения[/TIP] с [TIP:LOC_PEDIA_CONCEPTS_STATIONED_TOOLTIP]размещенным[/TIP] [icon:UNIT_ARMY_COMMANDER] [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_TOOLTIP]командиром армии[/TIP] получают [B]+2 к [icon:YIELD_CULTURE][/B] за каждый выставленный [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]шедевр[/TIP], но [icon:UNIT_ARMY_COMMANDER] командиры теряют [B]-25% [TIP:LOC_PEDIA_CONCEPTS_COMMANDER_EXPERIENCE_TOOLTIP]опыта[/TIP][/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_HEIAN_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]+2 к [icon:YIELD_CULTURE] культуре для [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшений[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих клетках[/TIP].[LI]+30% [icon:YIELD_PRODUCTION] производства при строительстве Павильона Феникса.[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_HEIAN_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]+3 к [icon:YIELD_CULTURE] культуре на [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшениях[/TIP] и на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих клетках[/TIP].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_HEIAN_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]+3 к [icon:YIELD_CULTURE] культуре на [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшениях[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих клетках[/TIP].[LI][b]Города[/b] получают +2 к [icon:CULTURE_VP] туризму за каждое [icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_IMPROVEMENT_TOOLTIP]улучшение[/TIP] и [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]район[/TIP] на [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающих клетках[/TIP], если не менее 7 клеток являются [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]потрясающими[/TIP].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_HEIAN_ABILITY_NAME" Language="ru_RU">
+      <Text>Чистая Земля</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_AQ_HEIAN_NAME" Language="ru_RU">
+      <Text>Социальные институты Хэйана</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SHIJIN_DESCRIPTION" Language="ru_RU">
+      <Text>Великий человек, 1 заряд способности. Вы получаете его, когда завершаете [icon:CITY_BUILDING_LIST][TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здание[/TIP] или [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо[/TIP] с ячейкой [icon:NAR_REW_GREATWORK] [TIP:LOC_PEDIA_CONCEPTS_GREAT_WORKS_TOOLTIP]шедевра[/TIP] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городе[/TIP] или когда завершаете [icon:CITY_BUILDING_LIST] здание довольства [icon:YIELD_CITIES] в городе. При этом вы получаете случайного сидзина. Каждого сидзина можно получить только один раз.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_YUMI_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Хэйан 2 уровня. +2 к [icon:Action_Move] перемещению. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP], если этот юнит не [icon:Action_Move] двигался на этом ходу.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_YUMI_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Хэйан. +2 к [icon:Action_Move] перемещению. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP], если этот юнит не [icon:Action_Move] двигался на этом ходу.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_YUMI_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Хэйан 1 уровня. +2 к [icon:Action_Move] перемещению. +5 к [icon:NAR_REW_COMBAT] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP], если этот юнит не [icon:Action_Move] двигался на этом ходу.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_HEIAN_DESCRIPTION" Language="ru_RU">
+      <Text>Играйте за [B]Хэйан[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_HEIAN_TOOLTIP" Language="ru_RU">
+      <Text>[B]Хэйан[/B] способен выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_HIMIKO_HEIAN_TOOLTIP" Language="ru_RU">
+      <Text>[B]Химико[/B] была родом из Японии, что отлично дополняет игровой процесс.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_ISABELLA_HEIAN_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Хэйан[/B] стратегически сочетаются с игрой за [B]Изабеллу[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_JOSE_RIAZAL_HEIAN_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Хэйана[/B] стратегически сочетаются с игрой за [B]Хосе Рисаля[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_TOYOTOMI_HIDEYOSHI_HEIAN_TOOLTIP" Language="ru_RU">
+      <Text>[B]Тоётоми Хидэёси[/B] был родом из Японии.</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HOO_DO_HALL_DESCRIPTION" Language="ru_RU">
+      <Text>[icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Чудеса[/TIP] дают +1 к [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]престижу[/TIP] для ближайших клеток. [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Потрясающие[/TIP] клетки получают +1 к [icon:YIELD_PRODUCTION], +1 к [icon:YIELD_CULTURE] и +1 к [icon:YIELD_HAPPINESS] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. Размещается на [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]ровном ландшафте[/TIP] по соседству с [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]рекой[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_WONDER_HOO_DO_HALL_TOOLTIP" Language="ru_RU">
+      <Text>[icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]Чудеса[/TIP] дают +1 к [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]престижу[/TIP] для ближайших клеток. [TIP:LOC_PEDIA_CONCEPTS_APPEAL_TOOLTIP]Потрясающие[/TIP] клетки получают +1 к [icon:YIELD_PRODUCTION], +1 к [icon:YIELD_CULTURE] и +1 к [icon:YIELD_HAPPINESS] в этом [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселении[/TIP]. [N]Размещается на [TIP:LOC_PEDIA_CONCEPTS_FLAT_TERRAIN_TOOLTIP]ровном ландшафте[/TIP] по соседству с [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]рекой[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_YUMI_PREVIEW" Language="ru_RU">
+      <Text>+{1_Amount}: за отсутствие перемещения на этом ходу</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HEIAN_SYNCRETISM_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Сиккэн I|сиккэна I|сиккэну I|сиккэна I|сиккэном I|сиккэне I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HEIAN_SYNCRETISM_MODERN_NAME" Language="ru_RU">
+      <Text>Сиккэн II|сиккэна II|сиккэну II|сиккэна II|сиккэном II|сиккэне II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_INSEI_II_NAME" Language="ru_RU">
+      <Text>Инсэй I|инсэй I|инсэй I|инсэй I|инсэй I|инсэй I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_INSEI_NAME" Language="ru_RU">
+      <Text>Инсэй II|инсэй II|инсэй II|инсэй II|инсэй II|инсэй II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JO_BO_SYSTEM_II_NAME" Language="ru_RU">
+      <Text>Система дзё-бо II|системы дзё-бо II|системе дзё-бо II|систему дзё-бо II|системой дзё-бо II|системе дзё-бо II</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_JO_BO_SYSTEM_NAME" Language="ru_RU">
+      <Text>Система дзё-бо I|системы дзё-бо I|системе дзё-бо I|систему дзё-бо I|системой дзё-бо I|системе дзё-бо I</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MONOGATARI_NAME" Language="ru_RU">
+      <Text>Монотагари|монотагари|монотагари|монотагари|монотагари|монотагари</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_UTSUROU_NAME" Language="ru_RU">
+      <Text>Уцуро</Text>
+      <Gender>neuter</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_SHIJIN_NAME" Language="ru_RU">
+      <Text>Сидзин|сидзина|сидзину|сидзина|сидзином|сидзине</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_YUMI_NAME" Language="ru_RU">
+      <Text>Юми|Юми|Юми|Юми|Юми|Юми</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>

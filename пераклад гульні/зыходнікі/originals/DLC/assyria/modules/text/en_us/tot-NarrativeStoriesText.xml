@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <Row Tag="LOC_TOT_30014A_STORYTITLE">
+            <Text>The Hand of Ashur</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30014A_COMPLETION">
+            <Text>A famed war-engineer turns their mind now towards works of art: public fountains, water-screws, wheels operated by steam. The generals mutter - what is the use of all this?</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30014B_NAME">
+            <Text>Innovation has always benefited Assyria, even with no obvious application. Bolster science.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30014B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30014C_NAME">
+            <Text>Science for science’s sake is useless. Make better siege engines.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30014C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30057A_STORYTITLE">
+            <Text>The Steel Lamassu</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30057A_COMPLETION">
+            <Text>A lamassu of steel gazes down on the engineering quadrangle at Assyria’s premier university. It is customary for all graduates to leave a copy of their senior thesis at the giant clawed feet, and proclaim how they will extend the reach of Ashur across the world. But now, surprisingly, students begin to reject this as “antiquated” and even “militaristic nonsense.”</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30057B_NAME">
+            <Text>It is militaristic. It is not nonsense.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30057B_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30057C_NAME">
+            <Text>This does seem ridiculous.</Text>
+        </Row>
+        <Row Tag="LOC_TOT_30057C_DESCRIPTION">
+            <Text>{1_reward}.</Text>
+        </Row>
+    </EnglishText>
+</Database>

@@ -1,0 +1,886 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_CITY_NAME_BABYLON1" Language="ru_RU">
+      <Text>Вавилон|Вавилона|Вавилону|Вавилон|Вавилоном|Вавилоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON10" Language="ru_RU">
+      <Text>Дур-Куригальзу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON11" Language="ru_RU">
+      <Text>Умма|Уммы|Умме|Умму|Уммой|Умме</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON12" Language="ru_RU">
+      <Text>Ларак|Ларака|Лараку|Ларак|Лараком|Лараке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON13" Language="ru_RU">
+      <Text>Эшнунна|Эшнунны|Эшнунне|Эшнунну|Эшнунной|Эшнунне</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON14" Language="ru_RU">
+      <Text>Борсиппа|Борсиппы|Борсиппе|Борсиппу|Борсиппой|Борсиппе</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON15" Language="ru_RU">
+      <Text>Царпан|Царпана|Царпану|Царпан|Царпаном|Царпане</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON16" Language="ru_RU">
+      <Text>Машкан-шапир|Машкан-шапира|Машкан-шапиру|Машкан-шапир|Машкан-шапиром|Машкан-шапире</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON17" Language="ru_RU">
+      <Text>Исин|Исина|Исину|Исин|Исиным|Исине</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON18" Language="ru_RU">
+      <Text>Сиппар|Сиппара|Сиппару|Сиппар|Сиппаром|Сиппаре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON19" Language="ru_RU">
+      <Text>Хиндану</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON2" Language="ru_RU">
+      <Text>Ур|Ура|Уру|Ур|Уром|Уре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON20" Language="ru_RU">
+      <Text>Зарату</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON21" Language="ru_RU">
+      <Text>Куту</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON22" Language="ru_RU">
+      <Text>Гирсу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON23" Language="ru_RU">
+      <Text>Эреш|Эреша|Эрешу|Эреш|Эрешем|Эреше</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON24" Language="ru_RU">
+      <Text>Сузы|Сузов|Сузам|Сузы|Сузами|Сузах</Text>
+      <Gender>feminine</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON25" Language="ru_RU">
+      <Text>Киш|Киша|Кишу|Киш|Кишем|Кише</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON26" Language="ru_RU">
+      <Text>Тинтир|Тинтира|Тинтиру|Тинтир|Тинтиром|Тинтире</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON27" Language="ru_RU">
+      <Text>Лухату</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON28" Language="ru_RU">
+      <Text>Элип|Элипа|Элипу|Элип|Элипом|Элипе</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON29" Language="ru_RU">
+      <Text>Дунну-саиди</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON3" Language="ru_RU">
+      <Text>Ниппур|Ниппура|Ниппуру|Ниппур|Ниппуром|Ниппуре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON30" Language="ru_RU">
+      <Text>Бад-Тибира|Бад-Тибиры|Бад-Тибире|Бад-Тибиру|Бад-Тибирой|Бад-Тибире</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON4" Language="ru_RU">
+      <Text>Урук|Урука|Уруку|Урук|Уруком|Уруке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON5" Language="ru_RU">
+      <Text>Лагаш|Лагаша|Лагашу|Лагаша|Лагашем|Лагаше</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON6" Language="ru_RU">
+      <Text>Аккад|Аккада|Аккаду|Аккада|Аккадом|Аккаде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON7" Language="ru_RU">
+      <Text>Гаршана|Гаршаны|Гаршане|Гаршану|Гаршаной|Гаршане</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON8" Language="ru_RU">
+      <Text>Харран|Харрана|Харрану|Харрана|Харраном|Харране</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITY_NAME_BABYLON9" Language="ru_RU">
+      <Text>Дуранки</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_1" Language="ru_RU">
+      <Text>Нинлиль-илат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_10" Language="ru_RU">
+      <Text>Кудашу</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_2" Language="ru_RU">
+      <Text>Лу-бальтат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_3" Language="ru_RU">
+      <Text>Ташмету-аткаль</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_4" Language="ru_RU">
+      <Text>Нанайя-ришат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_5" Language="ru_RU">
+      <Text>Табату-Ишшар</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_6" Language="ru_RU">
+      <Text>Белессуну</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_7" Language="ru_RU">
+      <Text>Базиту</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_8" Language="ru_RU">
+      <Text>Эсагиль-рамат</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_FEMALE_9" Language="ru_RU">
+      <Text>Нидинту</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_1" Language="ru_RU">
+      <Text>Ибни-Иштар|Ибни-Иштара|Ибни-Иштару|Ибни-Иштара|Ибни-Иштаром|Ибни-Иштаре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_10" Language="ru_RU">
+      <Text>Талиму</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_2" Language="ru_RU">
+      <Text>Иддин-Бель|Иддин-Беля|Иддин-Белю|Иддин-Беля|Иддин-Белем|Иддин-Беле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_3" Language="ru_RU">
+      <Text>Ахху-табу</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_4" Language="ru_RU">
+      <Text>Абу-уль-иде</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_5" Language="ru_RU">
+      <Text>Адад-дайяну</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_6" Language="ru_RU">
+      <Text>Мину-эпуш-иди</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_7" Language="ru_RU">
+      <Text>Арад-или-раби</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_8" Language="ru_RU">
+      <Text>Кишти-Мардук|Кишти-Мардука|Кишти-Мардуку|Кишти-Мардука|Кишти-Мардуком|Кишти-Мардуке</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CITIZEN_BABYLON_MALE_9" Language="ru_RU">
+      <Text>Гимиль-Гула|Гимиль-Гулы|Гимиль-Гуле|Гимиль-Гулу|Гимиль-Гулой|Гимиль-Гуле</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_BABYLON_ADJECTIVE" Language="ru_RU">
+      <Text>Вавилонский|Вавилонск|вавилонск
+</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_BABYLON_FULLNAME" Language="ru_RU">
+      <Text>Вавилонская империя|Вавилонской империи|Вавилонской империи|Вавилонскую империю|Вавилонской империей|Вавилонской империи</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_BABYLON_NAME" Language="ru_RU">
+      <Text>Вавилон|Вавилона|Вавилону|Вавилон|Вавилоном|Вавилоне</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_36_MAJOR_BABYLON_NAME" Language="ru_RU">
+      <Text>Харакс Спасину|Харакса Спасину|Хараксу Спасину|Харакс Спасину|Хараксом Спасину|Хараксе Спасину</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_36_MINOR_BABYLON_NAME" Language="ru_RU">
+      <Text>Харакенский|Харакенск|харакенск</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_45_MAJOR_BABYLON_NAME" Language="ru_RU">
+      <Text>Эриду</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ANTIQUITY_45_MINOR_BABYLON_NAME" Language="ru_RU">
+      <Text>Шумерский|Шумерск|шумерск</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Вавилон остался в истории как город красоты, культуры, а иногда и упадка. Но на заре своих времен, около четырех тысяч лет назад, он был незначительным городком-государством. Великий царь Хаммурапи пришел к власти приблизительно в 1700 г. до н. э., и в его эпоху вавилонская культура распространилась по всем южным регионам Месопотамии, которые мы сейчас называем Древней Вавилонией. Достижения Хаммурапи и его астрономов оказали огромное влияние на политику, культуру и науку, но этот период был очень недолгим. После смерти Хаммурапи империя быстро пришла в упадок, Вавилон утратил значимость и за последующие века неоднократно переходил под власть то одной, то другой державы. Однако культурное влияние города оставалось непревзойденным, и контроль над Вавилоном считался символом престижа даже в те времена, когда город постоянно боролся за свою независимость.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>К началу XVII века до н. э. Вавилоном заинтересовалась великая Ассирийская империя на севере. Царь Синнахериб держал Вавилон в осаде пятнадцать месяцев, а после разграбил его и частично разрушил, лишив изрядной доли красоты. Когда царя убили собственные сыновья, его преемник Асархадон отстроил Вавилон и вернул на родину многих его жителей. Отношения Ассирии и Вавилона были сложными. Когда у империй разные культуры, это неизбежно приводит к конфликтам, но культуры этих народов были слишком похожи. Ассирийская много заимствовала у Вавилонии, в обеих разговаривали на одних языках (аккадийском и арамейском — второй в то время постепенно вытеснял первый). У них были одинаковые пантеоны, хотя и разные боги считались старшими. Военная мощь Ассирии превосходила вавилонскую, но ассирийцы питали глубокое уважение к культуре Вавилона. Скорее всего, именно жестокость Синаххериба по отношению к городу послужила причиной его гибели.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>В 631 году до н. э., после смерти царя Ашшурбанапала, в Ассирии начались распри, и Вавилон решил этим воспользоваться. Некто Набопаласар поднял восстание против ассирийского генерала, который командовал регионом, и успешно сверг его. Набополасара короновали на царство, и Вавилон вновь обрел независимость. Понимая, что Ассирия слаба, он не снижал напора и вскоре объединился с близлежащим Мидийским царством. Вместе они захватывали Месопотамию, один город за другим. В 612 году под натиском мидийско-вавилонских войск пала столица Ассирии Ниневия. Это стало началом конца Ассирийской империи. К 605 году Набополасар завоевал своего единственного соперника, Египет, и присоединил ассирийские территории к тому, что мы называем Нововавилонским царством или Халдейской империей. Увы, он умер, не успев пожать плоды своего завоевания.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_4" Language="ru_RU">
+      <Text>Наследником Набополасара стал Навуходоносор II, и когда мы говорим о красоте Вавилона, то имеем в виду именно последствия его правления. Были на его счету и военные свершения, включая знаменитое завоевание Леванта (и порабощение еврейского народа, описанное в еврейской Библии), в истории он остался в первую очередь как великий строитель, при котором Вавилон достиг вершины процветания и могущества, а вавилонская культура была распространена и прославлена по всей долине Месопотамии. В наибольшей же степени величию вавилонского царства способствовали его строительные проекты. Это началось еще во времена наследников Хаммурапи, чьи надписи сохранились на фундаментах построенных ими сооружений. Реновации Навуходоносора включали раскопки этих древних фундаментов и поиск надписей. Он отдал должное находкам и дополнил собственными надписями. Кроме того, он восстанавливал и строил дворцы, храмы, улицы, каналы и прочую инфраструктуру, использовал самые крепкие материалы и оставлял на них свое имя. Самый знаменитый его проект (помимо Висячих садов, которые, вероятно, были мифом), пожалуй, Врата Иштар — одни из северных врат внутреннего Вавилона. Врата были облицованы глазурованными кирпичами цвета индиго и украшены барельефами разных животных, которых в Вавилоне почитали воплощениями божеств, например, драконов Мардука и львов Иштар. Фрагменты врат обнаружили при раскопках в XX веке. Сегодня реконструированную версию этого сооружения можно увидеть в Пергамском музее в Берлине.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_5" Language="ru_RU">
+      <Text>Помимо строительства зданий и монументов Навуходоносор преуспел и в создании процветающей экономической системы, в центре которой стоял Вавилон, ставший к тому времени столицей мира. Вассальные государства по всей империи платили дань, а богатая торговая сеть вавилонских купцов простиралась от Анатолии до Египта и на восток в Иран. Морские торговцы, особенно финикийцы, что состояли при дворе Навуходоносора, были живым свидетельством размаха вавилонской торговли и космополитичной натуры города. Самые ранние упоминания о банковском деле встречаются именно в эту эпоху. Знатнейшие вавилонские семейства, особенно дом Эгиби, занимались ростовщичеством, инвестициями и торговлей недвижимостью. Люди невавилонского происхождения часто становились торговцами, ремесленниками и фермерами. Подчиняя народы, Навуходоносор привозил в город пленников для строительства великих проектов. В Вавилоне встречались представители самых разных народов и носители самых разных языков, как свободные, так и невольники — вероятно, это частично послужило основой истории о Вавилонской башне — легенды о самонадеянности вавилонских архитекторов (с точки зрения подданных империи) и мультикультурализме.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_6" Language="ru_RU">
+      <Text>Навуходоносор умер в 562 г. до н. э., не оставив определенного наследника, что привело к серии переворотов, от которых империя не смогла оправиться. Вскоре возникла новая угроза: Кир, будущий предводитель персов. Последний вавилонский царь Набонид практически не был готов к столкновению. В 539 г. до н. э., после одного-единственного сражения у городских стен, власть над Вавилоном перешла персам. Набонида пленили и изгнали. Больше Вавилону не суждено было стать независимой державой.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_CIVILIZATION_BABYLON_CHAPTER_HISTORY_PARA_7" Language="ru_RU">
+      <Text>Захватив Вавилон, персидский царь Кир не уничтожил былое величие города. До падения династии Ахеменидов в городе располагалась их зимняя резиденция. Кир придерживался идей терпимости, и город оставался экономическим центром до конца эпохи персов и еще долго после того, как Александр Великий захватил его в 333 г. до н. э. Упадок Вавилона начался лишь в VII веке нашей эры, а к XIII веку от него осталась лишь мелкая деревушка, утратившая значимость на века. В наши дни он вернулся к жизни при Саддаме Хуссейне, который, согласно традициям вавилонских царей, вознамерился вернуть Вавилону былую славу. И хотя план строительства новых Висячих садов так и не воплотился в жизнь, Хуссейн создал собственный портрет с Навуходоносором и подписью в стиле Навуходоносора, где тот называл Саддама своим сыном. Сегодня это памятник мировой культуры, а на территории старого города располагается множество деревень.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_KIRIMAHU_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Подобно многим античным культурам Месопотамии, вавилонские цари и знать считали природу бесценным источником покоя и объектом для созерцания. Киримаху, сады удовольствий, обычно размещали перед дворцами, но все равно на прилегающей территории. На окраинах некоторых городов разбивали более обширные сады, больше похожие на заповедники дикой природы и ботанические сады. Ярким образцом служит Ниневия, столица Ассирии, которую Вавилон завоевал в 612 г. н. э. Известно, что в городском центре Вавилона было особое место — «Можжевеловый сад» (kirî burāši) меж двух храмов, в глубине которого, помимо прочих построек, находились библиотека и «Дом размышлений».</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_IMPROVEMENT_KIRIMAHU_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Воду для поддержания садов доставляли из Евфрата с помощью сложной сети каналов. Упоминания этих каналов встречаются в середине второго тысячелетия до нашей эры, в эпоху Древней Вавилонии. Это говорит о том, что вавилоняне применяли высокоразвитое инженерное искусство и в сельском хозяйстве, и для удовлетворения эстетических запросов знати.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_AKITU_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Еще с третьего тысячелетия до н. э. вавилоняне устраивали Акиту — фестиваль или серию празднеств в начале весны, знаменовавшем наступление нового года и начало сева, а также в начале осени. Вавилон заполнялся гостями из соседних городов всех размеров, расцветала торговля и религиозные обряды, повсюду царила атмосфера праздника. Многие новые деловые союзы — харрану, — заключались на Акиту, так как это был единственный шанс в году встретить новых партнеров и заключить выгодные торговые соглашения.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_AKITU_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Празднества Акиту охватывали весь город, а центром их был Эсагила — храм Мардука, где о начале и об окончании фестиваля возвещал верховный жрец. В течение двенадцати дней жрецы проводили серию обрядов, в которых участвовали царь и различные вавилонские божества, приходившие почтить Мардука. Они зачитывали эпос «Энума Элиш» и разыгрывали сцену победы Мардука над Тиамат. В определенный момент царя в храме Мардука подвергали ритуальному унижению, и он должен был доказать верность Мардуку. Жрец бил царя по щеке, чтобы вызвать слезы — это считалось добрым предзнаменованием. Подобный обряд проводили и осенью, когда царя заключали в темницу на всю ночь и возвращали ему власть наутро.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_AKITU_CHAPTER_HISTORY_PARA_3" Language="ru_RU">
+      <Text>Акиту праздновали по всей долине Месопотамии на протяжении первого тысячелетия н. э. В XX веке фестиваль возродился в качестве Ассирийского Нового года. По сей день его празднуют диаспоры ассирийцев, халдеев и арамейцев. В Ираке его отмечают 1 апреля. Участники наряжаются в национальные костюмы или костюмы ассирийской монархии, а женщины украшают парадные двери домов гирляндами — «бородой апреля», которая приветствует весну.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_ENUMA_ELISH_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Великий вавилонский эпос о сотворении мира «Энума Элиш» рассказывает о возникновении всего сущего, о великом сражении Мардука с прочими богами, о его восхождении к вершинам власти, о том, как он создал землю и человека, и о том, как для него построили Вавилон. Самый ранний манускрипт обнаружили в Ниневии в XIX веке — он датируется IX в. до н. э. Написана поэма на пару веков раньше, — скорее всего, в эпоху Второй династии Исина (прибл. 1155-1026 гг. до н. э.), когда Мардук возглавил пантеон. До Мардука над богами властвовала Энлил, которая говорила со своими последователями через Мардука и Иштар — других важных вавилонских божеств. И хотя в «Энума Элиш» Иштар играет лишь второстепенную роль, в других произведениях она занимает центральное место. Среди них — поэма «Нисхождение Иштар», гимны Агушайе и Аммидитаны, а также, конечно же, шумерский эпос о Гильгамеше.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_ENUMA_ELISH_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>В «Энума Элиш» около тысячи строк нерифмованных куплетов, записанных клинописью на семи глиняных скрижалях. Их содержание во многом схоже с другими мифами о сотворении мира, включая Книгу Бытия. Но определенные различия исключают копирование или заимствование. Битва Мардука с Тиамат во многом заимствована из легенд об Анзу, а у мифа о сотворении много общего с содержанием вавилонского астрологического трактата «Энума Ану Энлиль». Человек создан из крови и костей убитого божества — что напоминает орфическую легенду о происхождении человечества и может в определенной степени свидетельствовать о влиянии месопотамской мифологии на греческую.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_GOLDEN_INTERVAL_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Экономика Вавилона в эпоху Новой Вавилонии, в частности во время затянувшегося VI века, была на пике развития. Рост урбанизации и промышленности привел к образованию эффективного цикла экономического развития, и уровень жизни горожан в этот период резко повысился. Ученые-вавилонисты назвали этот период «золотым интервалом» — экономист Джон Мейнард Кейнс придумал этот термин для описания редких случаев экономического процветания в доиндустриальном мире.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_GOLDEN_INTERVAL_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Относительная стабильность, которую Вавилон принес региону после завоевания Ассирийской империи, создала условия для экономического роста. В то время в регионе установился и здоровый климат — уровни влажности и речной воды в бассейне Тигра и Евфрата были стабильны. Возросла эффективность сельского хозяйства, население выросло. Рабочие потянулись в город и начали осваивать специализации. Большую часть рабочей силы составляли свободные люди mār banê, которым за труд платили серебром. Изменилась и структура потребления. Приданное стало более богатым, в домах появились качественные изделия из материалов, которые век назад считались редкими. Государство стимулировало развитие инфраструктуры, поддерживало растущую экономику, а системы частного владения землей и частного предпринимательства обеспечивали фронт неиссякаемых возможностей. Знатоки истории экономики считают этот период Вавилона образцом раннего капитализма. Впрочем, золотой интервал продлился недолго. Когда персы завоевали Вавилон, город остался центром торговли, но мятежи и беспорядки уничтожили стабильность, процветание прекратилось, и рост остановился.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_PURATTU_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Река Евфрат (Пуратту на аккадском), текла через город Вавилон, и вместе с рекой Тигр служила важнейшим элементом ирригационной системы, питавшей сады и окрестные фермы. Признаки того, что бассейн Евфрата использовали для ирригации, датируются аж 6000-ми годами до н. э., но сложная система доставки и подъема воды через каналы и механические приспособления возникла в регионе только в первом тысячелетии до н. э.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_NODE_CIVIC_AQ_BABYLON_PURATTU_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Входные протоки каналов закрывали мубалитами — сооружениями из дерева и тростника, которые позволяли контролировать объем воды, поступавшей из реки в канал. Вдоль канала размещали выпускные отверстия с клапанами для контроля уровня воды. Иногда для направления воды на более высокие уровни использовали подъемники и колеса. В описании Висячих садов Диодор упоминает эти механизмы и говорит, что они были скрыты в стенах и доставляли воду на самые высокие ярусы, оставаясь незаметными для посетителей.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_QASTI_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>В военное время вавилонских лучников кашти (букв.: «(люди) лука») вербовали преимущественно в храмах. В вавилонскую армию брали в основном мужчин, которые в мирное время имели гражданские профессии — это касалось и храмовых лучников. В отсутствие войн эти люди работали пастухами, земледельцами и занимались другими ремеслами, поскольку храмовые обители владели землями, где всегда требовалась рабочая сила и помощь. Кроме того, многие из них были военнопленными, которых отдавали храмам в качестве работников, поэтому особого выбора у них не было.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_QASTI_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Лучников кашти делили на декурии в соответствии с их мирными занятиями — декурия пастухов, декурия садовников и так далее, и каждым десятком командовал раб кашти (начальник лучников). Они вооружались составными луками аккадской конструкции (медленными, но мощными) и киммерийского типа (скорострельными). Для производства и ремонта луков кашти храм нанимал мастеров-оружейников. Также на вооружении кашти состояли кинжалы, которые ковали храмовые кузнецы, а в колчане у каждого лучника было 50 стрел, за каждую из которых нужно было отчитываться.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TAMKARU_CHAPTER_HISTORY_PARA_1" Language="ru_RU">
+      <Text>Богатая и обширная экономическая система как в Древней, так и в Новой Вавилонии во многом опиралась на тамкаров — профессиональных купцов. Существовали как гражданские тамкары, так и царские — «тамкар шарри». Все они занимались ростовщичеством, логистикой, участвовали в дальней и местной купле и продаже товаров, недвижимости и рабов. Тамкары торговали разнообразными товарами — драгоценными металлами, строительными материалами, продовольствием, предметами роскоши и так далее — по всей Месопотамии, Анатолии, а также в Египте и на территории современного Ирана.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_TAMKARU_CHAPTER_HISTORY_PARA_2" Language="ru_RU">
+      <Text>Большинство самых зажиточных тамкаров принадлежали к вавилонским семействам, однако это не было обязательным условием ни в одной из групп. Профессиональными купцами могли быть даже уроженцы покоренных территорий, например, иуди. Такие тамкары-невавилоняне чаще занимались дальней торговлей — это позволяло им налаживать торговые связи родных земель со столицей. Скорее всего, именно эти чужеземцы играли ключевую роль в расширении вавилонской торговой сети.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_KIRIMAHU_NAME" Language="ru_RU">
+      <Text>Киримаху|киримаху|киримаху|киримаху|киримаху|киримаху</Text>
+      <Gender>neutrum</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_ARAHTU_NAME" Language="ru_RU">
+      <Text>Арахту</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_IDIGLAT_NAME" Language="ru_RU">
+      <Text>Идиглат|Идиглата|Идиглату|Идиглат|Идиглатом|Идиглате</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_LIBIL_HENGALLA_NAME" Language="ru_RU">
+      <Text>Либиль-хенгалла|Либиль-хенгаллы|Либиль-хенгалле|Либиль-хенгаллу|Либиль-хенгаллой|Либиль-хенгалле</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_ME_ENLILLA_NAME" Language="ru_RU">
+      <Text>Ме-Энлилла|Ме-Энлиллы|Ме-Энлилле|Ме-Энлиллу|Ме-Энлиллой|Ме-Энлилле</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_RIVER_PURATTU_NAME" Language="ru_RU">
+      <Text>Пуратту</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_AMMANANA_NAME" Language="ru_RU">
+      <Text>Амманана|Аммананы|Амманане|Амманану|Аммананой|Амманане</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_BASAR_NAME" Language="ru_RU">
+      <Text>Башар|Башара|Башару|Башар|Башаром|Башаре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_LABNANA_NAME" Language="ru_RU">
+      <Text>Лабнана|Лабнаны|Лабнане|Лабнану|Лабнаной|Лабнане</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_MASU_NAME" Language="ru_RU">
+      <Text>Машу</Text>
+      <Gender>feminine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_VOLCANO_NISIR_NAME" Language="ru_RU">
+      <Text>Нисир|Нисира|Нисиру|Нисир|Нисиром|Нисире</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_AKITU_NAME" Language="ru_RU">
+      <Text>Акиту|Акиту|Акиту|Акиту|Акиту|Акиту</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ENUMA_ELISH_NAME" Language="ru_RU">
+      <Text>Энума Элиш|Энума Элиш|Энума Элиш|Энума Элиш|Энума Элиш|Энума Элиш</Text>
+      <Gender>neutrum</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_GOLDEN_INTERVAL_NAME" Language="ru_RU">
+      <Text>золотой интервал|золотого интервала|золотому интервалу|золотой интервал|золотым интервалом|золотом интервале</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_PURATTU_NAME" Language="ru_RU">
+      <Text>Пуратту|Пуратту|Пуратту|Пуратту|Пуратту|Пуратту</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_GREATWORK_CODEX_ENUMA_ANU_ENLIL_NAME" Language="ru_RU">
+      <Text>Энума Ану Энлиль</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_11232A_COMPLETION" Language="ru_RU">
+      <Text>Сегодня троим матросам приходится уговаривать осла зайти в куппу. Возможно, он чует бурю дальше по течению. Скорее всего, просто хочет лакомства. Надзирающий тамкару размышляет о дальнейших карьерных перспективах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11232A_STORYTITLE" Language="ru_RU">
+      <Text>Погрузка на куппу</Text>
+    </Replace>
+    <Replace Tag="LOC_11232B_DESCRIPTION" Language="ru_RU">
+      <Text>+3 к дальности торгового пути</Text>
+    </Replace>
+    <Replace Tag="LOC_11232B_NAME" Language="ru_RU">
+      <Text>Дальняя торговля — испытание, но и выгода велика.</Text>
+    </Replace>
+    <Replace Tag="LOC_11232C_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_GOLD] золоту от торговых путей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11232C_NAME" Language="ru_RU">
+      <Text>В ссудной конторе ослов нет.</Text>
+    </Replace>
+    <Replace Tag="LOC_11233A_COMPLETION" Language="ru_RU">
+      <Text>Магарру мчится по полю боя навстречу одинокому кашти, и воин на колеснице явно намеревается лишить врага головы и вырвать ему глаза. Тяжело дыша, лучник молится Мардуку-мстителю и выпускает стрелу. Свист, удар и грохот. Возница падает на землю, а колесница, пошатнувшись, останавливается. Сегодня кашти сохранит свои глаза.</Text>
+    </Replace>
+    <Replace Tag="LOC_11233A_STORYTITLE" Language="ru_RU">
+      <Text>Божественная меткость</Text>
+    </Replace>
+    <Replace Tag="LOC_11233B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} от кашти.</Text>
+    </Replace>
+    <Replace Tag="LOC_11233B_NAME" Language="ru_RU">
+      <Text>Кашти — рука Мардука.</Text>
+    </Replace>
+    <Replace Tag="LOC_11233C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11233C_NAME" Language="ru_RU">
+      <Text>Хвала великому Мстителю.</Text>
+    </Replace>
+    <Replace Tag="LOC_11234A_COMPLETION" Language="ru_RU">
+      <Text>Словно зеленый театр, сады поднимаются ярус за ярусом, а на самом верхнем уровне раскинулись огромные деревья, тянущиеся к небу. Цветы и вьющиеся растения украшают балконы, а каменные стены скрывают каналы и трубы, питающие почву водой. Гости из далеких городов дивятся этому зрелищу.</Text>
+    </Replace>
+    <Replace Tag="LOC_11234A_STORYTITLE" Language="ru_RU">
+      <Text>Чудесные террасы</Text>
+    </Replace>
+    <Replace Tag="LOC_11234B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11234B_NAME" Language="ru_RU">
+      <Text>Красота станет наследием Вавилона.</Text>
+    </Replace>
+    <Replace Tag="LOC_11234C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11234C_NAME" Language="ru_RU">
+      <Text>Истинное чудо — это каналы и механизмы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11235A_COMPLETION" Language="ru_RU">
+      <Text>Два вавилонских астролога спорят у дворца. Один считает, что день следует разделить на десять частей — от нуля до девяти. Другой находит эту мысль нелепой. «Шестьдесят — несомненно, лучшее число, — заявляет он. — А ноль — это ничто». Зеваки согласно кивают.</Text>
+    </Replace>
+    <Replace Tag="LOC_11235A_STORYTITLE" Language="ru_RU">
+      <Text>Есть минутка?</Text>
+    </Replace>
+    <Replace Tag="LOC_11235B_DESCRIPTION" Language="ru_RU">
+      <Text>+2 к [icon:YIELD_CULTURE] культуре от кодексов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11235B_NAME" Language="ru_RU">
+      <Text>Шестьдесят — изящное решение.</Text>
+    </Replace>
+    <Replace Tag="LOC_11235C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11235C_NAME" Language="ru_RU">
+      <Text>Ноль — тоже число.</Text>
+    </Replace>
+    <Replace Tag="LOC_11236A_COMPLETION" Language="ru_RU">
+      <Text>Древнюю стелу все еще можно увидеть с территории академии {1_story_city}. Двое ученых спорят о значении законов, высеченных на ее поверхности, — теперь они едва различимы, но память о них жива. Общество меняется, камень крошится; быть может, законы тоже должны меняться.</Text>
+    </Replace>
+    <Replace Tag="LOC_11236A_STORYTITLE" Language="ru_RU">
+      <Text>Око за око</Text>
+    </Replace>
+    <Replace Tag="LOC_11236B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11236B_NAME" Language="ru_RU">
+      <Text>Закон — вне времени.</Text>
+    </Replace>
+    <Replace Tag="LOC_11236C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11236C_NAME" Language="ru_RU">
+      <Text>Представления о справедливости меняются вместе с обществом.</Text>
+    </Replace>
+    <Replace Tag="LOC_11237A_COMPLETION" Language="ru_RU">
+      <Text>Животные со всех уголков империи и даже из соседних земель обрели новый дом в киримаху. Их изящество, сила и разнообразие служат наглядным примером красоты и сложности жизни. Однако некоторые граждане утверждают, что величайшая ценность любого животного — это его плоть.</Text>
+    </Replace>
+    <Replace Tag="LOC_11237A_STORYTITLE" Language="ru_RU">
+      <Text>Вопрос господства</Text>
+    </Replace>
+    <Replace Tag="LOC_11237B_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_FOOD] пище от выбранных бонусных ресурсов.</Text>
+    </Replace>
+    <Replace Tag="LOC_11237B_NAME" Language="ru_RU">
+      <Text>Охота — часть природы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11237C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11237C_NAME" Language="ru_RU">
+      <Text>Сад — место для размышлений.</Text>
+    </Replace>
+    <Replace Tag="LOC_11238A_COMPLETION" Language="ru_RU">
+      <Text>Когда торговый караван прибывает к месту назначения, тамкару восхищается видами города. Улицы запружены горожанами, но приезжих легко заметить, ведь они с благоговением указывают пальцами на дивные сооружения. Сердце торговца пронзает легкий укол зависти. Вавилонские города — прекраснейшие из всех.</Text>
+    </Replace>
+    <Replace Tag="LOC_11238A_STORYTITLE" Language="ru_RU">
+      <Text>Прекраснейший город из всех</Text>
+    </Replace>
+    <Replace Tag="LOC_11238B_DESCRIPTION" Language="ru_RU">
+      <Text>+1 к [icon:YIELD_CULTURE] культуре от торговых путей.</Text>
+    </Replace>
+    <Replace Tag="LOC_11238B_NAME" Language="ru_RU">
+      <Text>Торговцы разнесут вести о вавилонских чудесах.</Text>
+    </Replace>
+    <Replace Tag="LOC_11238C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11238C_NAME" Language="ru_RU">
+      <Text>Быстрее, еще кирпичей!</Text>
+    </Replace>
+    <Replace Tag="LOC_11239A_COMPLETION" Language="ru_RU">
+      <Text>Мастер осторожно покрывает кирпичи медной глазурью в форме льва. «Хвала Иштар, владычице людей», — напевает он, перенося покрытые глазурью кирпичи в печь, где они нагреваются, чтобы глазурь расплавилась. Однако на одном кирпиче остался отпечаток собачьей лапы. Мастер презрительно фыркает и откладывает его в сторону.</Text>
+    </Replace>
+    <Replace Tag="LOC_11239A_STORYTITLE" Language="ru_RU">
+      <Text>Собачья надпись</Text>
+    </Replace>
+    <Replace Tag="LOC_11239B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11239B_NAME" Language="ru_RU">
+      <Text>На этом кирпиче место лишь львиной лапе.</Text>
+    </Replace>
+    <Replace Tag="LOC_11239C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11239C_NAME" Language="ru_RU">
+      <Text>Собаки тоже божественные создания.</Text>
+    </Replace>
+    <Replace Tag="LOC_11240A_COMPLETION" Language="ru_RU">
+      <Text>Некогда богач, а ныне больной нищий преклоняет колени перед алтарем. Какой-то бог обрушил на него злые превратности судьбы, но теперь он вновь чувствует в себе жизнь. Еще вчера семья готовилась к его похоронам. Сегодня бог заслуживает благодарности.</Text>
+    </Replace>
+    <Replace Tag="LOC_11240A_STORYTITLE" Language="ru_RU">
+      <Text>Поэма о невинном страдальце</Text>
+    </Replace>
+    <Replace Tag="LOC_11240B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11240B_NAME" Language="ru_RU">
+      <Text>Спасибо Мардуку, создателю.</Text>
+    </Replace>
+    <Replace Tag="LOC_11240C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11240C_NAME" Language="ru_RU">
+      <Text>Хвала Сину, вершителю судеб.</Text>
+    </Replace>
+    <Replace Tag="LOC_11241A_COMPLETION" Language="ru_RU">
+      <Text>Солнечный свет играет на ярких кирпичах и высоких стенах в {1_story_city}. Вокруг звучит множество языков, а люди толкаются, спеша увидеть последнее чудо строительного искусства. Куда ни глянь — красота, и на каждом лице — улыбка.</Text>
+    </Replace>
+    <Replace Tag="LOC_11241A_STORYTITLE" Language="ru_RU">
+      <Text>Город мира</Text>
+    </Replace>
+    <Replace Tag="LOC_11241B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11241B_NAME" Language="ru_RU">
+      <Text>Кирпич — средство для создания чудес.</Text>
+    </Replace>
+    <Replace Tag="LOC_11241C_DESCRIPTION" Language="ru_RU">
+      <Text>Начните празднество.</Text>
+    </Replace>
+    <Replace Tag="LOC_11241C_NAME" Language="ru_RU">
+      <Text>Красота — повод для празднества.</Text>
+    </Replace>
+    <Replace Tag="LOC_11242A_COMPLETION" Language="ru_RU">
+      <Text>В ночном небе тупшаррум видит звезду птицы Анзу в созвездии Козерога — знамение мира, способное успокоить разбушевавшиеся Плеяды. Он выцарапывает на глине стилусом подробности наблюдения, заполняя последнюю строку пятьдесят третьей таблички.</Text>
+    </Replace>
+    <Replace Tag="LOC_11242A_STORYTITLE" Language="ru_RU">
+      <Text>Энума Ану Энлиль</Text>
+    </Replace>
+    <Replace Tag="LOC_11242B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11242B_NAME" Language="ru_RU">
+      <Text>Принести еще глины, чтобы запечатлеть оставшиеся знамения этой ночи.</Text>
+    </Replace>
+    <Replace Tag="LOC_11242C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11242C_NAME" Language="ru_RU">
+      <Text>Поспешить ко двору с благой вестью.</Text>
+    </Replace>
+    <Replace Tag="LOC_11243A_COMPLETION" Language="ru_RU">
+      <Text>Юный вавилонянин грузит на повозку последние пожитки. Сегодня он в последний раз деревенский житель, ведь завтра он станет горожанином. Больше ему не придется проводить дни под палящим солнцем, ухаживая за рядами финиковых пальм. Впереди его ждет так много нового.</Text>
+    </Replace>
+    <Replace Tag="LOC_11243A_STORYTITLE" Language="ru_RU">
+      <Text>День переезда</Text>
+    </Replace>
+    <Replace Tag="LOC_11243B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11243B_NAME" Language="ru_RU">
+      <Text>Для красоты Вавилона нужны архитекторы.</Text>
+    </Replace>
+    <Replace Tag="LOC_11243C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11243C_NAME" Language="ru_RU">
+      <Text>Благодаря инженерам Вавилон сыт и доволен.</Text>
+    </Replace>
+    <Replace Tag="LOC_11306A_COMPLETION" Language="ru_RU">
+      <Text>Вавилонский народ расселился по всей земле, словно забыв о величии древнего Вавилона и его башен. Но теперь один архитектор предлагает с помощью стали и обожженного кирпича вернуть былую славу высотным строениям — возвести Вавилонскую башню.</Text>
+    </Replace>
+    <Replace Tag="LOC_11306A_STORYTITLE" Language="ru_RU">
+      <Text>Мегаполис будущего</Text>
+    </Replace>
+    <Replace Tag="LOC_11306B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11306B_NAME" Language="ru_RU">
+      <Text>Звучит великолепно.</Text>
+    </Replace>
+    <Replace Tag="LOC_11306C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11306C_NAME" Language="ru_RU">
+      <Text>Звучит как безумие.</Text>
+    </Replace>
+    <Replace Tag="LOC_11307A_COMPLETION" Language="ru_RU">
+      <Text>Слава столицы разнеслась далеко — самозваные владыки крошечных поместий называют свои башни «Вавилоном», а себя — «мардуками». Грубо высеченные из камня ламассу охраняют входы в городища. Это слава… но не оскорбительна ли она?</Text>
+    </Replace>
+    <Replace Tag="LOC_11307A_STORYTITLE" Language="ru_RU">
+      <Text>Распространение мардуков</Text>
+    </Replace>
+    <Replace Tag="LOC_11307B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11307B_NAME" Language="ru_RU">
+      <Text>Положить этому конец — Вавилон один, и храм Мардука один. Остальные должны называться иначе.</Text>
+    </Replace>
+    <Replace Tag="LOC_11307C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_11307C_NAME" Language="ru_RU">
+      <Text>Может, считать это франшизой?</Text>
+    </Replace>
+    <Replace Tag="LOC_12033A_COMPLETION" Language="ru_RU">
+      <Text>После долгого дня, проведенного за исследованием вавилонской столицы, доктор Рисаль находит минутку отдохнуть среди пышной зелени киримаху. Как же прекрасно иметь такое место в столь большом и густонаселенном городе, как {1_Capital}, где каждый клочок земли на вес золота.</Text>
+    </Replace>
+    <Replace Tag="LOC_12033A_STORYTITLE" Language="ru_RU">
+      <Text>Добрый доктор в Вавилоне</Text>
+    </Replace>
+    <Replace Tag="LOC_12033B_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward}.</Text>
+    </Replace>
+    <Replace Tag="LOC_12033B_NAME" Language="ru_RU">
+      <Text>Какие же мысли должны рождаться здесь, в мечтательном забытьи…</Text>
+    </Replace>
+    <Replace Tag="LOC_12033C_DESCRIPTION" Language="ru_RU">
+      <Text>{1_reward} во всех поселениях.</Text>
+    </Replace>
+    <Replace Tag="LOC_12033C_NAME" Language="ru_RU">
+      <Text>Сколько же воды требуется этим садам наслаждений…</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_QASTI_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] за [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]район[/TIP] и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо света[/TIP] в пределах 1 клетки. [B]+15% [icon:YIELD_PRODUCTION] производства[/B] кашти в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] со [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданием[/TIP] алтаря.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_AKITU_AUTHOR" Language="ru_RU">
+      <Text>Навуходоносор II</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_AKITU_QUOTE" Language="ru_RU">
+      <Text>«Плоды гор, богатство морей — щедрое подношение, великолепный дар моему Вавилону».</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ENUMA_ELISH_AUTHOR" Language="ru_RU">
+      <Text>Энума Элиш</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_ENUMA_ELISH_QUOTE" Language="ru_RU">
+      <Text>О бог Мардук, ты — наш мститель. Твое оружие всегда разит прямо в цель, сокрушая твоих врагов.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_GOLDEN_INTERVAL_AUTHOR" Language="ru_RU">
+      <Text>Даниил 4:30</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_GOLDEN_INTERVAL_QUOTE" Language="ru_RU">
+      <Text>Это ли не величественный Вавилон, который построил я в дом царства силою моего могущества и в славу моего величия!</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_PURATTU_AUTHOR" Language="ru_RU">
+      <Text>Гимн Агушайе</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVIC_PURATTU_QUOTE" Language="ru_RU">
+      <Text>Воспойте Иштар, самую грозную из богинь! Да будет она почитаема, царица всех существ, величайшая из игигов. Ее уста сладки как мед, ее дыхание — жизнь.</Text>
+    </Replace>
+    <Replace Tag="LOC_CIVILIZATION_BABYLON_DESCRIPTION" Language="ru_RU">
+      <Text>За каждое построенное в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городе[/TIP] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]продуктовое здание[/TIP], культурное здание или [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо света[/TIP] вы будете получать дополнительный рост. [B]-2 от [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_KIRIMAHU_DESCRIPTION" Language="ru_RU">
+      <Text>[icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Вавилона. [B]+2 к [icon:YIELD_FOOD] пище[/B]. Бонус [B]+2 к [icon:YIELD_FOOD] пище[/B] за соседство с [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районами[/TIP]. Не более одного на [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP]. Должно находиться по соседству с [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]рекой[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_KIRIMAHU_TOOLTIP" Language="ru_RU">
+      <Text>Не более одного на [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселение[/TIP]. Должно находиться по соседству с [TIP:LOC_PEDIA_CONCEPTS_RIVER_TOOLTIP]рекой[/TIP].[n][icon:CITY_RURAL] [TIP:LOC_PEDIA_CONCEPTS_UNIQUE_IMPROVEMENT_TOOLTIP]Уникальное улучшение[/TIP] Вавилона.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_INTRO_TEXT_BABYLON" Language="ru_RU">
+      <Text>Реки богатств стекаются в центр мира — Вавилон, где собираются все народы. Лазурные врата отражают благосклонность Иштар, а великолепные сады являют щедрость Мардука. Башни тянутся от горизонта до зенита небес, чтобы все могли узреть славу Вавилона. Соберите своих кашти и защищайте каждый кирпич и камень, ибо здесь заложено основание всей красоты.</Text>
+    </Replace>
+    <Replace Tag="LOC_LOADING_CIV_TIPS_TEXT_BABYLON" Language="ru_RU">
+      <Text>У Вавилона лимит поселений ниже, чем у других цивилизаций, поэтому может потребоваться более тщательное планирование. Зато у них больше населения, так что размещайте специалистов!</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_BABYLON_COMPLETE_HANGING_GARDENS_DESC" Language="ru_RU">
+      <Text>Играя за Вавилон, завершите Висячие сады.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_BABYLON_COMPLETE_HANGING_GARDENS_NAME" Language="ru_RU">
+      <Text>Висячие сады</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_BABYLON_FOUR_MAJOR_TRIUMPHS_DESC" Language="ru_RU">
+      <Text>Завершите 4 великих культурных или экспансионистских триумфа за одну эпоху зенита, играя за Вавилон.</Text>
+    </Replace>
+    <Replace Tag="LOC_METAPROGRESSION_CHALLENGE_BABYLON_FOUR_MAJOR_TRIUMPHS_NAME" Language="ru_RU">
+      <Text>4 великих триумфа Вавилона</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_CIV_WONDER_PRODUCTION_BABYLON_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+30% [icon:YIELD_PRODUCTION] к производству[/B] за [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо света[/TIP], связанное с Вавилоном.</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_EX_BABYLON_RENAISSANCE_NAME" Language="ru_RU">
+      <Text>Возрождение Вавилона</Text>
+    </Replace>
+    <Replace Tag="LOC_NODE_CIVIC_MO_BABYLON_MODERNIZATION_NAME" Language="ru_RU">
+      <Text>Модернизация Вавилона</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_AMMI_DITANAS_HYMN_DESCRIPTION" Language="ru_RU">
+      <Text>Все [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] получают бонус [B]+1 к [icon:YIELD_HAPPINESS][/B] за соседство со [icon:CITY_BUILDING_LIST] зданиями довольства в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BABYLON_SYNCRETISM_EXPLORATION_DESCRIPTION" Language="ru_RU">
+      <Text>Все [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] получают бонус [B]+1 к [icon:YIELD_FOOD][/B] за соседство с [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]кварталами[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BABYLON_SYNCRETISM_MODERN_DESCRIPTION" Language="ru_RU">
+      <Text>Все [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]здания[/TIP] получают бонус [B]+1 к [icon:YIELD_FOOD][/B] за соседство с [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]кварталами[/TIP] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HARRANU_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_CULTURE][/B] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] за каждый действующий [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP], созданный вами.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HARRANU_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+1 к [icon:YIELD_CULTURE] и [icon:YIELD_FOOD][/B] в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] за каждый действующий [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP], созданный вами.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MAR_BANE_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+2 [icon:YIELD_CULTURE][/B] за каждую единицу [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населения городов[/TIP] и [B]+1 [icon:SPECIALIST][/B] [TIP:LOC_PEDIA_CONCEPTS_SPECIALIST_LIMIT_TOOLTIP]к лимиту специалистов[/TIP] в [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столице[/TIP]. [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Городки[/TIP] получают [B]-10% [icon:YIELD_GOLD][/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MUBALLITUM_I_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+10% [icon:YIELD_PRODUCTION][/B] при строительстве [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP] и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес света[/TIP]; удваивается в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP], где [TIP:LOC_PEDIA_CONCEPTS_RURAL_TOOLTIP]деревенского[/TIP] населения больше, чем [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]городского[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MUBALLITUM_II_DESCRIPTION" Language="ru_RU">
+      <Text>[B]+15% [icon:YIELD_PRODUCTION][/B] при строительстве [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданий[/TIP] и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудес света[/TIP]; удваивается в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городах[/TIP] с [icon:YIELD_POPULATION] [TIP:LOC_PEDIA_CONCEPTS_POPULATION_TOOLTIP]населением[/TIP] более 20.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_BABYLON_ABILITY_AQ_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]За каждое построенное в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городе[/TIP] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]продуктовое здание[/TIP], культурное здание или [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо света[/TIP] вы будете получать дополнительный рост.[LI][B]-2 от [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP] в начале [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпохи[/TIP].[LI]+30% [icon:YIELD_PRODUCTION] производства при строительстве Висячих садов.[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_BABYLON_ABILITY_EX_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]За каждое построенное в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городе[/TIP] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]продуктовое здание[/TIP], культурное здание или [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо света[/TIP] вы будете получать дополнительный рост.[LI][B]-4 от [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP] в начале [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпохи[/TIP].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_BABYLON_ABILITY_MO_DESCRIPTION" Language="ru_RU">
+      <Text>[BLIST][LI]За каждое построенное в [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]городе[/TIP] [icon:CITY_BUILDING_LIST] [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]продуктовое здание[/TIP], культурное здание или [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудо света[/TIP] вы будете получать дополнительный рост.[LI][B]-6 от [icon:SETTLEMENT_LIMIT][/B] [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_LIMIT_TOOLTIP]лимита поселений[/TIP] в начале [TIP:LOC_PEDIA_CONCEPTS_AGE_TOOLTIP]эпохи[/TIP].[LI] [B]+1 к [icon:CULTURE_VP][/B] [TIP:LOC_PEDIA_CONCEPTS_TOURISTS_TOOLTIP]туризму[/TIP] за каждый [icon:CITY_UNIQUE_QUARTER] [TIP:LOC_PEDIA_CONCEPTS_QUARTER_TOOLTIP]квартал[/TIP].[/BLIST]</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_BABYLON_ABILITY_NAME" Language="ru_RU">
+      <Text>Город в центре мира</Text>
+    </Replace>
+    <Replace Tag="LOC_TREE_CIVICS_AQ_BABYLON_NAME" Language="ru_RU">
+      <Text>Социальные институты Вавилона</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_QASTI_2_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Вавилона 2 уровня. [B]+1 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] за [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районы[/TIP] и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудеса света[/TIP] в пределах 1 клетки. [B]+50% [icon:YIELD_PRODUCTION] производства[/B] кашти в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] со [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданием[/TIP] алтаря.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_QASTI_BASE_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] Вавилона. [B]+1 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] за [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районы[/TIP] и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудеса света[/TIP] в пределах 1 клетки. [B]+50% [icon:YIELD_PRODUCTION] производства[/B] кашти в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] со [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]зданием[/TIP] алтаря.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_QASTI_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный вавилонский [TIP:LOC_PEDIA_CONCEPTS_RANGED_UNITS_TOOLTIP]дальнобойный юнит[/TIP] 1 уровня. [B]+1 к [icon:NAR_REW_COMBAT][/B] [TIP:LOC_PEDIA_CONCEPTS_COMBAT_STRENGTH_TOOLTIP]боевой мощи[/TIP] за [icon:CITY_URBAN] [TIP:LOC_PEDIA_CONCEPTS_DISTRICT_TOOLTIP]районы[/TIP] и [icon:WONDER] [TIP:LOC_PEDIA_CONCEPTS_WONDERS_TOOLTIP]чудеса света[/TIP] в радиусе 1 клетки. [B]+50% [icon:YIELD_PRODUCTION] производства[/B] при подготовке кашти в [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселениях[/TIP] с [TIP:LOC_PEDIA_CONCEPTS_BUILDINGS_TOOLTIP]алтарем[/TIP].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TAMKARU_DESCRIPTION" Language="ru_RU">
+      <Text>Уникальный [icon:UNIT_MERCHANT] торговец Вавилона. [TIP:LOC_PEDIA_CONCEPTS_CIVILIAN_UNIT_TOOLTIP]Гражданский юнит[/TIP], способный создать [icon:TRADE_ROUTE] [TIP:LOC_PEDIA_CONCEPTS_TRADE_ROUTE_TOOLTIP]торговый путь[/TIP] для импорта [icon:RADIAL_RESOURCES] [TIP:LOC_PEDIA_CONCEPTS_RESOURCES_TOOLTIP]ресурсов[/TIP] из чужеземных [TIP:LOC_PEDIA_CONCEPTS_SETTLEMENT_TOOLTIP]поселений[/TIP]. Дает [B]10 [icon:YIELD_CULTURE] ед. культуры[/B] за каждую клетку вашей [icon:NOTIFICATION_SELECT_CAPITAL] [TIP:LOC_PEDIA_CONCEPTS_CAPITAL_TOOLTIP]столицы[/TIP] при прокладывании [icon:TRADE_ROUTE] торгового пути (меняется в соответствии со скоростью игры).</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_BABYLON_DESCRIPTION" Language="ru_RU">
+      <Text>Игра за [B]Вавилон[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_BABYLON_TOOLTIP" Language="ru_RU">
+      <Text>[B]Вавилон[/B] способен выстоять на протяжении эпох.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_GILGAMESH_BABYLON_TOOLTIP" Language="ru_RU">
+      <Text>[B]Гильгамеш[/B] был родом с того же континента, где находился [B]Вавилон[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_UNLOCK_PLAY_AS_HATSHEPSUT_BABYLON_TOOLTIP" Language="ru_RU">
+      <Text>Особенности [B]Вавилона[/B] стратегически сочетаются с игрой за [B]Хатшепсут[/B].</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_QASTI_PREVIEW" Language="ru_RU">
+      <Text>+{1_Amount}: от ближайших районов и чудес</Text>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_AMMI_DITANAS_HYMN_NAME" Language="ru_RU">
+      <Text>гимн Аммидитаны|гимна Аммидитаны|гимну Аммидитаны|гимн Аммидитаны|гимном Аммидитаны|гимне Аммидитаны</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BABYLON_SYNCRETISM_EXPLORATION_NAME" Language="ru_RU">
+      <Text>Угарум I|угарума I|угаруму I|угарум I|угарумом I|угаруме I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_BABYLON_SYNCRETISM_MODERN_NAME" Language="ru_RU">
+      <Text>Угарум II|угарума II|угаруму II|угарум II|угарумом II|угаруме II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HARRANU_I_NAME" Language="ru_RU">
+      <Text>харрану I|харрану I|харрану I|харрану I|харрану I|харрану I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_HARRANU_II_NAME" Language="ru_RU">
+      <Text>харрану I|харрану II|харрану II|харрану II|харрану II|харрану II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MAR_BANE_NAME" Language="ru_RU">
+      <Text>мар-банэ|мар-банэ|мар-банэ|мар-банэ|мар-банэ|мар-банэ</Text>
+      <Gender>neutrum</Gender>
+      <Plurality>2</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MUBALLITUM_I_NAME" Language="ru_RU">
+      <Text>Мубалит I|мубалита I|мубалиту I|мубалит I|мубалитом I|мубалите I</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_TRADITION_MUBALLITUM_II_NAME" Language="ru_RU">
+      <Text>Мубалит II|мубалита II|мубалиту II|мубалит II|мубалитом II|мубалите II</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_QASTI_NAME" Language="ru_RU">
+      <Text>Кашти|кашти|кашти|кашти|кашти|кашти</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TAMKARU_NAME" Language="ru_RU">
+      <Text>Тамкар|тамкара|тамкару|тамкара|тамкаром|тамкаре</Text>
+      <Gender>masculine</Gender>
+      <Plurality>1</Plurality>
+    </Replace>
+  </LocalizedText>
+</Database>
